@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1569,
+  "total": 1570,
   "dated": 85,
-  "undated": 1484,
-  "placed": 1413,
+  "undated": 1485,
+  "placed": 1414,
   "unplaced": 156,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -6719,6 +6719,18 @@
    "fresh": false,
    "pid": "44.6942,-75.4863",
    "place": "Ogdensburg",
+   "place_src": "text"
+  },
+  {
+   "di": 713,
+   "display": "Erik LaMay",
+   "text": "Transferred to SUNY Canton for the spring 2021 semester, in the Health and Fitness Promotion program (SUNY Canton news page)",
+   "source": "SUNY Canton news page",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
    "place_src": "text"
   },
   {
