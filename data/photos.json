@@ -503,7 +503,7 @@
    "type": "Facebook profile picture"
   },
   {
-   "evidence": "No source links on file.",
+   "evidence": "No source links on file. JD verdict Nov 28, 2026: the name-only Facebook photo match found in the Nov 28, 2026 photo-availability pass is NOT her — do not re-propose that candidate.",
    "name": "Annabelle Boudreau",
    "photo_url": null,
    "source_page": null,
@@ -2129,14 +2129,6 @@
    "source_page": "https://nyheritage.contentdm.oclc.org/digital/collection/clarkson/id/7362",
    "status": "confirmed",
    "type": "Instagram profile picture"
-  },
-  {
-   "evidence": "Only link on file is Facebook (auth).",
-   "name": "Donald Colbert",
-   "photo_url": null,
-   "source_page": null,
-   "status": "auth_only",
-   "type": null
   },
   {
    "added": "2026-10-28",
@@ -7893,6 +7885,6 @@
    "type": "staff headshot"
   }
  ],
- "total": 705,
+ "total": 704,
  "updated": "2026-11-27"
 }
