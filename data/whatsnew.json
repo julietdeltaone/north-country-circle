@@ -4,6 +4,38 @@
  "items": [
   {
    "date": "2026-11-28",
+   "kind": "filed",
+   "display": "Elisa Meyers",
+   "text": "Online contact (2026-11-27, iMessage): exchanged messages — shared a photo in the Familia group thread captioned about the siblings climbing a few steps in Guanajuato",
+   "source": "iMessage Contacts Report",
+   "url": ""
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "filed",
+   "display": "Elisa Meyers",
+   "text": "Online contact (2026-11-28, iMessage): exchanged messages — shared a photo in the Familia group thread and said she was watching the Macy's Thanksgiving parade",
+   "source": "iMessage Contacts Report",
+   "url": ""
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "filed",
+   "display": "Jeeves Green",
+   "text": "Online contact (2026-11-27, iMessage): exchanged messages — reacted with a heart to a photo in the Familia group thread",
+   "source": "iMessage Contacts Report",
+   "url": ""
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "filed",
+   "display": "David Zufall",
+   "text": "Online contact (2026-11-28, iMessage): exchanged messages — shared that he had just gotten back from a Canadian dance, a last-minute trip an hour and a half drive from Lisbon, and said he would keep JD in the loop for the other ones",
+   "source": "iMessage Contacts Report",
+   "url": ""
+  },
+  {
+   "date": "2026-11-28",
    "kind": "photo",
    "display": "Jazmyn Villnave",
    "text": "Primary photo filed (grade: likely)",
@@ -2369,38 +2401,6 @@
    "text": "Listed 781 Bagdad Rd, Potsdam, for sale as listing agent with NOCO Homestead LLC",
    "source": "Homes.com",
    "url": "https://www.homes.com/potsdam-ny/acreage/p2/"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "filed",
-   "display": "Philip Lloyd Paige",
-   "text": "Listed 333 Lakeshore Dr, Norwood, for sale as listing agent with NOCO Homestead LLC",
-   "source": "Homes.com",
-   "url": "https://www.homes.com/norwood-ny/"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "filed",
-   "display": "Philip Lloyd Paige",
-   "text": "Listed 2309 County Route 35, Norwood, for sale as listing agent with NOCO Homestead LLC",
-   "source": "Homes.com",
-   "url": "https://www.homes.com/norwood-ny/"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "filed",
-   "display": "Nancy Hull",
-   "text": "Performed on piano with tenor Justin John Moniz in the Women Composers Concert at SUNY Potsdam's Crane School of Music, Mar 20, 2011",
-   "source": "SUNY Potsdam",
-   "url": "https://webspace.potsdam.edu/groups/craneperformance/FAC%20775.pdf"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "filed",
-   "display": "Nancy Hull",
-   "text": "Performed as pianist for the Crane Men's Ensemble and on piano and accordion with the Potsdam Community Chorus at SUNY Potsdam, Apr 21, 2013",
-   "source": "SUNY Potsdam",
-   "url": "https://webspace.potsdam.edu/groups/craneperformance/CHO%20138.pdf"
   }
  ]
 }
