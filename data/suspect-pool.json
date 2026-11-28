@@ -2,7 +2,7 @@
  "generated": "2026-10-27",
  "method": "Suspect Pool thought experiment (JD's coursework document, 2026-10-27): define the pool, define a yes/no question, filter by observable behavior categories, weigh by rarity (base rates), then check the result with a prediction. Demographics are banned as categories by construction — the library below contains behavior patterns only, each tied to a real on-file snippet. Survivors are a shortlist, not a conclusion.",
  "doc_ref": "goals/north-country-circle-friend-map/files/suspect-pool-thought-experiment-2026-10-27.md",
- "directory_n": 727,
+ "directory_n": 728,
  "names": {
   "ig:_cathaccino_": "Catherine Green",
   "ig:_lanie_brown": "Elena Brown",
@@ -192,7 +192,7 @@
   "ig:juliefelicianosec": "Julie Feliciano",
   "ig:kaitance.jenks19": "Katie Jenks",
   "ig:kalbelleau": "Kallie Belleau",
-  "ig:kale_hitchman": "Elak Namhctih",
+  "ig:kale_hitchman": "Kale Hitchman",
   "ig:karajdaniels": "Kara Daniels",
   "ig:karijmoulton": "Kari Moulton",
   "ig:katelynmatthews10": "Katelyn Matthews",
@@ -252,7 +252,6 @@
   "ig:megan.furner": "Megan Furner",
   "ig:meganrconverse": "Megan Converse",
   "ig:meggreg4": "Meg Lapinski",
-  "ig:megphill_": "Megan Phillips",
   "ig:melody_maurer": "Melody Maurer",
   "ig:mercy.maurer": "Mercy Maurer",
   "ig:micahmcculley_": "Micah McCulley",
@@ -305,7 +304,6 @@
   "ig:savannah2416": "Savannah Newtown",
   "ig:si3rragrace": "Sierra Smith",
   "ig:sierra_damon": "Sierra Damon",
-  "ig:slaminsam22": "Sam",
   "ig:sphip_06": "Sydnie Phippen",
   "ig:spurgeonfiddle": "Haddon Brown",
   "ig:sregan1717": "Stephanie Regan",
@@ -402,7 +400,6 @@
   "ct:paige alves": "Paige Alves",
   "ct:julia andryuk": "Julia Andryuk",
   "ct:justin daniels": "Justin Daniels",
-  "ct:debbie swyka": "Debbie Swyka",
   "ct:sarah pederson": "Sarah Pederson",
   "ct:david hartman": "David Hartman",
   "ct:andrew wiseman": "Andrew Wiseman",
@@ -426,7 +423,6 @@
   "ct:william dunphey": "William Dunphey",
   "ct:katelyn tomford": "Katelyn Tomford",
   "sf:gabby-olivia": "Gabby Olivia",
-  "sf:aaron-cote": "Aaron Cote",
   "sf:acacia-white": "Acacia White",
   "sf:alan-k-daniels": "Alan K Daniels",
   "sf:alex-koberda": "Alex Koberda",
@@ -454,7 +450,6 @@
   "sf:benjamin-emmanuel": "Benjamin Emmanuel",
   "sf:benjamin-horner": "Benjamin Horner",
   "sf:beth-randall": "Beth Randall",
-  "sf:betty-cryderman-parlow": "Betty Cryderman Parlow",
   "sf:bob-blewett": "Bob Blewett",
   "sf:bob-dale": "Bob Dale",
   "sf:brayden-amo": "Brayden Amo",
@@ -471,9 +466,7 @@
   "sf:catherine-m-thomas": "Catherine M Thomas",
   "sf:cathy-boyle": "Cathy Boyle",
   "sf:charlie-sharon-sweet": "Charlie-Sharon Sweet",
-  "sf:chelsea-mg": "Chelsea MG",
   "sf:christa-scott": "Christa Scott",
-  "sf:christine-johnson": "Christine Johnson",
   "sf:christine-sinicropi-anderson": "Christine Sinicropi Anderson",
   "sf:christopher-towler": "Christopher Towler",
   "sf:cj-tomford": "CJ Tomford",
@@ -492,9 +485,7 @@
   "sf:deanna-colbert-dennis": "Deanna Colbert Dennis",
   "sf:devon-sutton": "Devon Sutton",
   "sf:dianalyn-martin": "Dianalyn Martin",
-  "sf:donald-colbert": "Donald Colbert",
   "sf:eliza-sullivan": "Eliza Sullivan",
-  "sf:elizabeth-marquez": "Elizabeth Marquez",
   "sf:ellen-m-miller": "Ellen M Miller",
   "sf:elliot-martin": "Elliot Martin",
   "sf:emily-baxter": "Emily Baxter",
@@ -538,7 +529,7 @@
   "sf:james-gilchrist": "James Gilchrist",
   "sf:james-harmer": "James Harmer",
   "sf:jared-thibodeau": "Jared Thibodeau",
-  "sf:jdmeyers_": "Jdmeyers",
+  "sf:jdmeyers_": "JD Meyers",
   "sf:jennifer-gallagher-moore": "Jennifer Gallagher Moore",
   "sf:jennifer-kevin-blanchard": "Jennifer-Kevin Blanchard",
   "sf:jeremy-taylor": "Jeremy Taylor",
@@ -590,7 +581,7 @@
   "fdb:maggie_marceau": "Maggie Marceau",
   "sf:maggie-tibs": "Maggie Tibs",
   "sf:makiah-barber": "Makiah Barber",
-  "sf:maria-tallo": "Maria Tallo",
+  "sf:maria-tallo": "Maria Criscitello",
   "sf:marissa-carl": "Marissa Carl",
   "sf:martha-martin": "Martha Martin",
   "sf:matthew-cote": "Matthew Cote",
@@ -606,7 +597,6 @@
   "sf:morgan-arquette": "Morgan Arquette",
   "sf:morgan-williams": "Morgan Williams",
   "sf:nanette-yervasi-holt": "Nanette Yervasi Holt",
-  "sf:natalie-wilson": "Natalie Wilson",
   "sf:nicole-lee-haverstock": "Nicole Lee Haverstock",
   "sf:nina-criscitello": "Nina Criscitello",
   "sf:noah-michael": "Noah Michael",
@@ -625,7 +615,6 @@
   "sf:richard-gilchrist": "Richard Gilchrist",
   "sf:rina-nicole": "Rina Nicole",
   "sf:rob-larrabee": "Rob Larrabee",
-  "sf:robert-castro": "Robert Castro",
   "sf:robin-dipasquale": "Robin DiPasquale",
   "sf:rohallah-hakimvand": "Rohallah Hakimvand",
   "sf:rumbidzai-mushamba": "Rumbidzai Mushamba",
@@ -690,7 +679,6 @@
   "sf:jennifer-meyer": "Jennifer Meyer",
   "sf:christopher-pagan": "Christopher Pagan",
   "sf:raymond-persons": "Raymond Persons",
-  "sf:ellison-pertuz": "Ellison Pertuz",
   "sf:cristian-ruiz-marquez": "Cristian Ruiz-Marquez",
   "sf:nadia-thomas": "Nadia Thomas",
   "sf:daniel-todhunter": "Daniel Todhunter",
@@ -705,17 +693,14 @@
   "sf:kayla-watkins": "Kayla Watkins",
   "sf:nelson-dane": "Nelson Dane",
   "sf:debbie-flack": "Debbie Flack",
-  "sf:damaris-duarte": "Damaris Duarte",
   "sf:kathy-whiteford": "Kathy Whiteford",
   "sf:conor-miller-lynch": "Conor Miller-Lynch",
   "sf:carol-fox": "Carol Fox",
   "sf:julie-cardinal": "Julie Cardinal",
-  "sf:lydia-wangerin": "Lydia Wangerin",
   "sf:hannah-whiteford": "Hannah Whiteford",
   "sf:liana-sinclair": "Liana Hull",
   "sf:danica-dunphey": "Danica Dunphey",
   "sf:janice-dane": "Janice Dane",
-  "sf:jai-dane": "Janice Dane",
   "sf:theresa-smith": "Theresa Smith",
   "sf:julianna-smith": "Julianna Smith",
   "sf:stephen-blackwood-smith": "Stephen Blackwood Smith",
@@ -729,7 +714,24 @@
   "sf:rosie-hoover": "Rosie Hoover",
   "sf:brianna-brothers": "Brianna Brothers",
   "sf:raegan-grant": "Raegan Grant",
-  "sf:sam-rusaw": "Sam Rusaw"
+  "sf:sam-rusaw": "Sam Rusaw",
+  "sf:eli-larson": "Eli Larson",
+  "sf:nicholas-oddey": "Nicholas Oddey",
+  "sf:erik-lamay": "Erik LaMay",
+  "sf:matthew-merria": "Matthew Merria",
+  "sf:zachary-dean": "Zachary Dean",
+  "ct:azlyn richardson": "Azlyn Richardson",
+  "sf:janelle-evans": "Janelle Evans",
+  "sf:jenna-smellie": "Jenna Smellie",
+  "sf:raedyn-spademan": "Raedyn Spademan",
+  "sf:isa-goettl": "Isa Goettl",
+  "sf:kaitlyn-mallette": "Kaitlyn Mallette",
+  "sf:breanne-sapp": "Breanne Sapp",
+  "sf:steve-evans": "Steve Evans",
+  "sf:cassandra-fernandez": "Cassandra Fernandez",
+  "sf:michelle-tolar": "Michelle Tolar",
+  "sf:caleb-froats": "Caleb Froats",
+  "ct:gabriel wangerin": "Gabriel Wangerin"
  },
  "categories": [
   {
@@ -737,28 +739,28 @@
    "name": "Holds a leadership or logistics role",
    "definition": "On file with a role that carries responsibility for people, operations, or a program.",
    "evidence_rule": "A snippet naming the role (pastor, coordinator, director, president, chief, leader, organizer, founder, captain, manager, chair). Academic honors (President's List) never count.",
-   "directory_n": 133
+   "directory_n": 179
   },
   {
    "id": "action",
    "name": "Has organized or run a specific activity",
    "definition": "On-file text describes a specific, named activity they organized, hosted, founded, coordinated, launched, or led.",
    "evidence_rule": "An action verb tied to a specific activity. Holding a title, without a described activity, does not count here.",
-   "directory_n": 32
+   "directory_n": 84
   },
   {
    "id": "recurrence",
    "name": "Shows up repeatedly, over time",
    "definition": "The record shows the behavior recurring: duration language (weekly, regularly, since a year, for N years) or activity mentions spanning two or more distinct years.",
    "evidence_rule": "A snippet carrying duration/repetition language, or footprint mentions of their activity in two or more distinct years.",
-   "directory_n": 65
+   "directory_n": 124
   },
   {
    "id": "service",
    "name": "Volunteers, mentors, teaches, or serves on a body",
    "definition": "On-file text shows them giving time to others: volunteering, mentoring, teaching, tutoring, helping, or serving on a board/council/body.",
    "evidence_rule": "A service verb in the snippet. A job title containing 'Assistant' never counts.",
-   "directory_n": 74
+   "directory_n": 144
   },
   {
    "id": "hosts",
@@ -772,7 +774,7 @@
    "name": "Recurring correspondent on file",
    "definition": "A recurring correspondent in the threads on file — someone who actually writes back, repeatedly.",
    "evidence_rule": "The footprint calls them a recurring correspondent, or two or more footprint bullets cite their email threads.",
-   "directory_n": 37
+   "directory_n": 33
   }
  ],
  "people_evidence": {
@@ -811,6 +813,12 @@
    ]
   },
   "ig:adria.t18": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Named team captain of the University of New England women's ice hockey team for her senior season, 2026-27 (University of New England Athletics)"
+    }
+   ],
    "recurrence": [
     {
      "src": "synopsis",
@@ -844,7 +852,7 @@
     },
     {
      "src": "footprint",
-     "snippet": "Appointed a 1.0 FTE Elementary/Special Education teacher with the Thousand Islands Central School District effective September 1, 2023, with a four-year probationary period to August 31, 2027 (Thousand Islands Central School District)"
+     "snippet": "Advanced in the Thousand Islands Central School District teacher salary schedule to M Step 2, effective June 2, 2025 (Thousand Islands Central School District)"
     }
    ]
   },
@@ -861,6 +869,12 @@
     {
      "src": "footprint",
      "snippet": "Waddington Democratic Chair (SUNY Potsdam)"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Served as marketing coordinator for the New York Army National Guard Recruiting and Retention Battalion before his Congressional Fellowship (New York State DMNA)"
     }
    ],
    "service": [
@@ -940,6 +954,22 @@
     }
    ]
   },
+  "ig:annabellerose.07": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Annabelle Dowling teaches Beginner Tap and Tap 1 classes at The Arts Program of NNY's Madrid Dance Studio in Madrid, NY (The Arts Program of NNY)"
+    }
+   ]
+  },
+  "ig:askinnerusa": {
+   "service": [
+    {
+     "src": "specialty",
+     "snippet": "Shooting, Teaching"
+    }
+   ]
+  },
   "ig:benlevendusky": {
    "role": [
     {
@@ -995,8 +1025,22 @@
      "snippet": "Second-grade teacher, Madrid-Waddington Central School"
     },
     {
+     "src": "synopsis",
+     "snippet": "Brianna Hammond is a second-grade teacher at Madrid-Waddington Central School and lives in Waddington, New York"
+    },
+    {
      "src": "footprint",
      "snippet": "Joined Madrid-Waddington Central School as a second-grade teacher, starting fall 2022 (Madrid-Waddington Central School)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Joined Madrid-Waddington Central School as a second-grade teacher, starting fall 2022 (Madrid-Waddington Central School)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served on the Village of Waddington NY Forward Local Planning Committee, representing Madrid-Waddington Central School, Dec 2023 (Village of Waddington NY Forward Strategic Investment Plan)"
     }
    ]
   },
@@ -1019,6 +1063,10 @@
     {
      "src": "footprint",
      "snippet": "Roles have included music history teaching assistant, theory and aural skills tutor, dean's office student worker, voice and piano teacher, and dance instructor; volunteered with Honor Choir and A Night to Shine (Lee University)"
+    },
+    {
+     "src": "specialty",
+     "snippet": "Music, Skiing, Piano, Teaching"
     }
    ]
   },
@@ -1118,6 +1166,36 @@
     }
    ]
   },
+  "ig:ceciliesmith2025": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Resigned as a Massena Central junior-high teacher aide effective March 16, 2026, and was approved as a district substitute effective March 17, 2026 (Massena Central School District)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Worked as a teacher aide at Nightengale Elementary in the Massena Central School District, 2025-26 (Massena Central School District)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Worked as a teacher aide at Nightengale Elementary in the Massena Central School District, 2025-26 (Massena Central School District)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Resigned as a Massena Central junior-high teacher aide effective March 16, 2026, and was approved as a district substitute effective March 17, 2026 (Massena Central School District)"
+    }
+   ]
+  },
+  "ig:certified.sauce": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Announced as Chaplain and Bible & Theology Teacher at Awakening Christian Academy, Aug 2026 (Awakening Christian Academy)"
+    }
+   ]
+  },
   "ig:charlie_garrelts": {
    "role": [
     {
@@ -1154,6 +1232,12 @@
      "src": "footprint",
      "snippet": "From West Stockholm, New York; a Graphic and Multimedia Design major at SUNY Canton who in February 2024 established the SUNY Canton chapter of the National Society of Leadership and Success and served as its president (SUNY Canton)"
     }
+   ],
+   "action": [
+    {
+     "src": "synopsis",
+     "snippet": "She founded the SUNY Canton chapter of the National Society of Leadership and Success"
+    }
    ]
   },
   "ig:coreyd123103": {
@@ -1163,12 +1247,20 @@
      "snippet": "EHS Manager, Keystone Safety Services (Clarkson graduate)"
     },
     {
-     "src": "synopsis",
-     "snippet": "Corey Delisa is an EHS Manager with Keystone Safety Services and a Clarkson University graduate"
+     "src": "highlights",
+     "snippet": "President, Clarkson University EMS"
     },
     {
+     "src": "synopsis",
+     "snippet": "Corey Delisa is an EHS Manager with Keystone Safety Services and a Clarkson University graduate"
+    }
+   ]
+  },
+  "ig:cyrusking.47": {
+   "service": [
+    {
      "src": "footprint",
-     "snippet": "Identified by Keystone Safety Services as a Clarkson graduate and Keystone employee serving as an EHS Manager on a client construction project (Keystone Safety Services · LinkedIn)"
+     "snippet": "Transferred to Bucknell University in Spring 2019 as a chemical engineering student and helped make the E-Week video that spring (The Bucknellian)"
     }
    ]
   },
@@ -1272,15 +1364,15 @@
    "recurrence": [
     {
      "src": "footprint",
+     "snippet": "Led a Mom's Cadre study and co-led a Practical Parenting session with Rick Sinclair at Christian Fellowship Center Potsdam's Blueprint Conference, Sep 2012 (Christian Fellowship Center newsletter (Constant Contact))"
+    },
+    {
+     "src": "footprint",
      "snippet": "Directed the Arts Program of NNY's theater operation from 2017 to 2019, including its dance classes and summer musical theater camp (Email, Aug 2019)"
     },
     {
      "src": "footprint",
      "snippet": "Directed productions for The Arts Program of NNY in Madrid, including its first official production, Tenderly: The Rosemary Clooney Musical (2019) (The Arts Program of NNY)"
-    },
-    {
-     "src": "footprint",
-     "snippet": "Ran conducting workshops in fall 2021 and directed A Christmas Carol, The Musical at Christian Fellowship Center in Madrid (December 2021) (Email, Nov 2021)"
     }
    ],
    "correspondent": [
@@ -1308,6 +1400,22 @@
      "src": "footprint",
      "snippet": "Professional profile identifies him as Associate Pastor at Christian Fellowship Centers, Inc"
     }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Helped run a food pantry in Madrid in early 2021 and taught a class at Christian Fellowship Academy that winter (iMessage record)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Identified as \"Pastor David Tulloch,\" scheduled to preside at a September 10, 2016 service in Madrid (Buck Funeral Home)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Helped run a food pantry in Madrid in early 2021 and taught a class at Christian Fellowship Academy that winter (iMessage record)"
+    }
    ]
   },
   "ig:davidzufall": {
@@ -1333,6 +1441,24 @@
     {
      "src": "synopsis",
      "snippet": "Debbie Gordon is a Reading Teacher at Potsdam Central School in Potsdam, New York"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Appointed by Potsdam Central School District as a certified reading teacher effective September 1, 2007 (NYSED Commissioner Decision)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Appointed by Potsdam Central School District as a certified reading teacher effective September 1, 2007 (NYSED Commissioner Decision)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Her reading teacher position was abolished effective July 1, 2011 and she was placed on a preferred eligibility list; her seniority appeal against the district was sustained in part by the Commissioner on December 20, 2013 (NYSED…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Her reading teacher position was abolished effective July 1, 2011 and she was placed on a preferred eligibility list; her seniority appeal against the district was sustained in part by the Commissioner on December 20, 2013 (NYSED…"
     }
    ]
   },
@@ -1345,6 +1471,10 @@
     {
      "src": "footprint",
      "snippet": "Serves as Clubhouse Coordinator at the Horizons Youth Clubhouse in Massena for the Seaway Valley Prevention Council (Seaway Valley Prevention Council)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Plans to pursue a Master of Business Administration (MBA) in the future, alongside her role as Clubhouse Coordinator at the Horizons Youth Clubhouse in Massena"
     }
    ]
   },
@@ -1361,6 +1491,14 @@
     {
      "src": "synopsis",
      "snippet": "He served as a graduate assistant coach at Utica and was appointed an Adult Volunteer Football Coach at Brasher Falls Central School District in 2022"
+    }
+   ]
+  },
+  "ig:desknaebel": {
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Graduated from Clarkson University in 2015 and has worked at LC Drives since 2015 (Clarkson University)"
     }
    ]
   },
@@ -1422,6 +1560,18 @@
      "src": "footprint",
      "snippet": "Listed in the NPI registry as authorized official (President/dentist) of Dental Associates of Cumberland, LLC (NPI Registry)"
     }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Founded Go Be International with her husband Alex in 2017 (Go Be International)"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Serves as the CMDA State Representative for Rhode Island and is a Fellow of the CMDA Mentorship Academy (Go Be International)"
+    }
    ]
   },
   "ig:dragon.n.hobbes": {
@@ -1441,12 +1591,26 @@
     {
      "src": "highlights",
      "snippet": "Co-founder, Nuovo Brands LLC (beverage venture, Clarkson Ignite)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "A statement from Ethan Flamand, described as a Clarkson student organizer, was read aloud at the April 19, 2025 protest rally in Potsdam because he was unable to attend"
     }
    ],
    "action": [
     {
      "src": "synopsis",
      "snippet": "Ethan Flamand, a Clarkson University senior majoring in Engineering and Management, co-launched Nuovo, a beverage venture developed through Clarkson Ignite's Cube incubator"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Clarkson Engineering & Management Class of 2026 student; co-launched Nuovo, a beverage venture, with Rocco Albanese '27 through Clarkson Ignite's Cube incubator (Clarkson University)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "A statement from Ethan Flamand, described as a Clarkson student organizer, was read aloud at the April 19, 2025 protest rally in Potsdam because he was unable to attend"
     },
     {
      "src": "footprint",
@@ -1459,6 +1623,10 @@
     {
      "src": "footprint",
      "snippet": "Has tutored students through a local homeschool co-op since 2017 and takes Spanish interpreting referrals (Email, Oct 2026)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Was teaching Spanish lessons in 2018: in January 2018 she sent an ad for Spanish lessons through the Christian Fellowship Academy mailing list, received two inquiries, and worked on a price chart for private and group lessons and…"
     }
    ],
    "recurrence": [
@@ -1478,11 +1646,43 @@
     }
    ]
   },
+  "ig:elisedeuel": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Is a captain of the Champlain College Dance Team (Champlain College)"
+    }
+   ]
+  },
+  "ig:ellie.jent": {
+   "role": [
+    {
+     "src": "highlights",
+     "snippet": "Chief Development Officer, Joint Council for Economic Opportunity (JCEO)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Works as Development Director at the Joint Council for Economic Opportunity (JCEO) (Strictly Business NY)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Chief Development Officer at the Joint Council for Economic Opportunity (JCEO) as of Mar 2026, previously Development Director (Sun Community News)"
+    }
+   ]
+  },
   "ig:elliecriscitello": {
    "service": [
     {
      "src": "footprint",
      "snippet": "Began volunteering at Viable Options, a Canton nonprofit, during a gap year (SUNY Potsdam)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served on a yearbook staff in spring 2017"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served on the Legacy conference board in summer 2016, helping plan that year's conference alongside Merrick Sinclair and Ethan James"
     }
    ],
    "recurrence": [
@@ -1496,7 +1696,25 @@
     }
    ]
   },
+  "ig:em_anuel_xa": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Taught a data science class at the University of Toledo, reported Feb 2025 (UToledo News)"
+    },
+    {
+     "src": "specialty",
+     "snippet": "Mathematics, Teaching"
+    }
+   ]
+  },
   "ig:emma_bortnick5": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Planned an August 2023 wedding to a fiancé she met while working as a supervisor at the SUNY Canton Fitness Center (SUNY Canton)"
+    }
+   ],
    "recurrence": [
     {
      "src": "footprint",
@@ -1504,7 +1722,31 @@
     }
    ]
   },
+  "ig:emma_morse315": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Served on the Christian Fellowship Academy yearbook staff in the 2015-16 school year, helping plan grade and class pictures in February 2016"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Served on the Christian Fellowship Academy yearbook staff in the 2015-16 school year, helping plan grade and class pictures in February 2016"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served on the Christian Fellowship Academy yearbook staff in the 2015-16 school year, helping plan grade and class pictures in February 2016"
+    }
+   ]
+  },
   "ig:ethan_j_bates": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Ethan Bates served on the DOCCS corrections mission in fall 2025, working with the S1 team at AO North headquarters at Fort Drum"
+    }
+   ],
    "recurrence": [
     {
      "src": "highlights",
@@ -1517,6 +1759,42 @@
     {
      "src": "footprint",
      "snippet": "Police Officer with the Saranac Lake Police Department, listed on the official Village roster as serving since 2023 (Village of Saranac Lake)"
+    }
+   ]
+  },
+  "ig:fulton.julia": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Served as president of the Hope Democrats club at Hope College, Sep 2017 (Hope College)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served as community coordinator for Lighthouse Immigrant Advocates in Holland, Michigan, in summer 2018 (Hope College)"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Served as community coordinator for Lighthouse Immigrant Advocates in Holland, Michigan, in summer 2018 (Hope College)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Served as president of the Hope Democrats club at Hope College, Sep 2017 (Hope College)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served as community coordinator for Lighthouse Immigrant Advocates in Holland, Michigan, in summer 2018 (Hope College)"
+    }
+   ]
+  },
+  "ig:furious_myles": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "His mother hosted the Iolanthe cast party in May 2015"
     }
    ]
   },
@@ -1550,11 +1828,33 @@
     },
     {
      "src": "synopsis",
-     "snippet": "Gabi Ramsdell is a teaching assistant with the Massena Central School District"
+     "snippet": "Gabi White (nee Ramsdell) is a teaching assistant with the Massena Central School District"
     },
     {
      "src": "footprint",
      "snippet": "Teaching assistant with the Massena Central School District (Facebook)"
+    }
+   ]
+  },
+  "ig:haashaus": {
+   "action": [
+    {
+     "src": "synopsis",
+     "snippet": "Jen Haas is part of Christian Fellowship Center and hosts or helps lead an Acts bible study group in South Colton, New York"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Hosts or helps lead an Acts bible study group in South Colton, New York, meeting Thursday evenings at 6:30 PM at 49 Windmill Road (iMessage record)"
+    }
+   ],
+   "service": [
+    {
+     "src": "synopsis",
+     "snippet": "Jen Haas is part of Christian Fellowship Center and hosts or helps lead an Acts bible study group in South Colton, New York"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Hosts or helps lead an Acts bible study group in South Colton, New York, meeting Thursday evenings at 6:30 PM at 49 Windmill Road (iMessage record)"
     }
    ]
   },
@@ -1632,6 +1932,10 @@
    "recurrence": [
     {
      "src": "footprint",
+     "snippet": "Worked as Assistant Manager at The Dirty Gringo Mexican Restaurant in Ogdensburg, NY, Jun 2016–Mar 2019 (Bold.pro)"
+    },
+    {
+     "src": "footprint",
      "snippet": "Resume dates her SkyWest Airlines work to April 2019–January 2020 as a cross-utilized agent and supervisor, then General Manager in Ogdensburg from January 2020 (Bold)"
     },
     {
@@ -1657,6 +1961,12 @@
    ]
   },
   "ig:hjlevendusky": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Served as an assistant coach for the Slingshot Wrestling Club in Avon, New York, a faith-based club founded in 2013 and led by head coach Derek Levendusky (NY Youth Wrestling)"
+    }
+   ],
    "service": [
     {
      "src": "synopsis",
@@ -1665,14 +1975,52 @@
     {
      "src": "footprint",
      "snippet": "Served on the Team New York women's wrestling coaching staff at the 2019 nationals in Oklahoma (Armdrag)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Appointed by Avon Central School (NY) as JV volleyball coach for the fall 2019 season and as a volunteer wrestling coach for the 2019-20 winter season (Avon Central School District)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Served as an assistant coach for the Slingshot Wrestling Club in Avon, New York, a faith-based club founded in 2013 and led by head coach Derek Levendusky (NY Youth Wrestling)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served on the Team New York women's wrestling coaching staff at the 2019 nationals in Oklahoma (Armdrag)"
     }
    ]
   },
   "ig:hulton2moulton": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Ran the New York City Marathon, in addition to her collegiate cross-country and track career (Hospital for Special Surgery)"
+    }
+   ],
    "recurrence": [
     {
      "src": "highlights",
      "snippet": "Certified Pediatric Nurse Practitioner (CPNP-BC), Hospital for Special Surgery, orthopedic pediatrics (since 2019); MSN/BSN Virginia Commonwealth, BS Biology St"
+    }
+   ]
+  },
+  "ig:inawangerin": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Served on the Christian Fellowship Academy yearbook staff in the 2015-16 school year, taking part in staff planning in February 2016"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Served on the Christian Fellowship Academy yearbook staff in the 2015-16 school year, taking part in staff planning in February 2016"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served on the Christian Fellowship Academy yearbook staff in the 2015-16 school year, taking part in staff planning in February 2016"
     }
    ]
   },
@@ -1689,6 +2037,12 @@
     {
      "src": "footprint",
      "snippet": "Sources: https://meritpages.com/James-Philip-Meyers/6675391; https://potsdam.meritpages.com/stories/James-Meyers-Named-to-SUNY-Potsdam-President-s-List/135213403"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Hosted a bonfire social dance at the house on September 27, 2025, expecting around 20 people (iMessage record)"
     }
    ],
    "recurrence": [
@@ -1729,6 +2083,10 @@
     {
      "src": "synopsis",
      "snippet": "He was appointed to lead the Canton congregation when it launched weekly services in May 2016"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Jamie Sinclair led the Canton Christian Fellowship Center congregation that rented space from another local church until August 2018, then met at a local university and rented space every Sunday at the Best Western Hotel, with 34…"
     }
    ],
    "recurrence": [
@@ -1739,6 +2097,10 @@
     {
      "src": "synopsis",
      "snippet": "He was appointed to lead the Canton congregation when it launched weekly services in May 2016"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Jamie Sinclair led the Canton Christian Fellowship Center congregation that rented space from another local church until August 2018, then met at a local university and rented space every Sunday at the Best Western Hotel, with 34…"
     }
    ]
   },
@@ -1772,6 +2134,18 @@
     }
    ]
   },
+  "ig:jessicaeevans": {
+   "action": [
+    {
+     "src": "highlights",
+     "snippet": "Founded a photography business (LLC, 2022)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Founded a photography business organized as an LLC in 2022 and works as a freelance photographer (SUNY Potsdam)"
+    }
+   ]
+  },
   "ig:jessicahurlbut": {
    "role": [
     {
@@ -1785,6 +2159,22 @@
     {
      "src": "footprint",
      "snippet": "Serves as a pastor at New Testament Church in Massena, New York"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Co-founded All 4 One Adoption Awareness with her husband Greg after adopting a sibling group of two from foster care in 2015, and organized a 110-mile run across St"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Hosted the 100th episode of the Full Spectrum Parent Podcast with Greg Hurlbut, Oct 2025 (Christian Parenting)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Lawrence County on National Adoption Day (run for three years straight); featured in Runner's World Magazine in 2018 for attempting the run through a snowstorm (Jessica Hurlbut)"
     }
    ]
   },
@@ -1807,12 +2197,56 @@
   "ig:jlevens18": {
    "role": [
     {
+     "src": "synopsis",
+     "snippet": "Joye Levendusky is Director of Strength and Conditioning and an assistant women's wrestling coach at King University, and a five-time collegiate wrestling All-American who earned an MBA from Southern Oregon University"
+    },
+    {
      "src": "footprint",
      "snippet": "Joined King University in 2025 as Director of Strength and Conditioning and as an assistant coach for the women's wrestling program"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Led a two-day wrestling clinic for Legacy Elite Wrestling Club in Medford, Oregon, Aug 2026 (Legacy Elite Wrestling Club)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Joined King University in 2025 as Director of Strength and Conditioning and as an assistant coach for the women's wrestling program"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Led a two-day wrestling clinic for Legacy Elite Wrestling Club in Medford, Oregon, Aug 2026 (Legacy Elite Wrestling Club)"
+    }
+   ]
+  },
+  "ig:jocelynrose04": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Serves as social media director for LifeGroup, a Christian college group in Potsdam (SUNY Canton (student ambassador bio))"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Performed in five musical theater productions and served as backstage director for six shows (SUNY Canton)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Worked at a daycare for three years before enrolling at SUNY Canton (SUNY Canton)"
     }
    ]
   },
   "ig:joetherockboyle": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Chair of the Department of Modern Languages and International Baccalaureate faculty at Massena Central (CIENCE)"
+    }
+   ],
    "service": [
     {
      "src": "highlights",
@@ -1825,6 +2259,22 @@
     {
      "src": "footprint",
      "snippet": "Massena High School's staff directory lists him as a Spanish Teacher (Massena Central School)"
+    }
+   ]
+  },
+  "ig:john_zufall": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Zufall Farm (20 Campbell Road, Lisbon, NY) hosted a Cornell Cooperative Extension North Country Regional Ag Team pasture walk and grazing program on June 14, 2022 (Cornell Cooperative Extension)"
+    }
+   ]
+  },
+  "ig:johnaeastmond": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "John Eastmond is the son of Andrew Eastmond; the two perform as a father-and-son music and teaching ministry (New Heart Ministries) (New Heart Ministries)"
     }
    ]
   },
@@ -1855,6 +2305,10 @@
     {
      "src": "highlights",
      "snippet": "Student Government President at SUNY Canton (2021-22)"
+    },
+    {
+     "src": "synopsis",
+     "snippet": "He was SUNY Canton's Student Government President in 2021-22 and a Chancellor's Award recipient"
     },
     {
      "src": "footprint",
@@ -1926,6 +2380,44 @@
     }
    ]
   },
+  "ig:joshuamcgrath": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "He helped prepare a Mary Poppins production in Madrid in July 2024 and was scheduled for makeup for a filming project in January 2025"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "He regularly shares Bible study resources and faith encouragement by message"
+    }
+   ]
+  },
+  "ig:josiahjmartin": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "His father is a pastor"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Served on the Christian Fellowship Academy yearbook staff in the 2015-16 school year, helping coordinate with teachers on class pictures in February 2016"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Served on the Christian Fellowship Academy yearbook staff in the 2015-16 school year, helping coordinate with teachers on class pictures in February 2016"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served on the Christian Fellowship Academy yearbook staff in the 2015-16 school year, helping coordinate with teachers on class pictures in February 2016"
+    }
+   ]
+  },
   "ig:jtmoulton": {
    "role": [
     {
@@ -1939,6 +2431,14 @@
     {
      "src": "footprint",
      "snippet": "Public profile lists him as Assistant Manager at Park Bros in Potsdam (LinkedIn)"
+    }
+   ]
+  },
+  "ig:juliefelicianosec": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Julie Feliciano is the founder of Aja Performance Media and is pursuing two Bachelor of Science majors at Saint Michael's College: Digital Media & Communications and Digital Marketing (Aja Performance Media)"
     }
    ]
   },
@@ -2019,12 +2519,22 @@
      "snippet": "Development Coordinator, North Country Public Radio"
     },
     {
-     "src": "footprint",
-     "snippet": "North Country Public Radio's staff directory lists her as Development Coordinator (NCPR, based at St"
+     "src": "synopsis",
+     "snippet": "Kayle McCormick, from Ogdensburg, New York, lives in Potsdam and works as Development Coordinator for North Country Public Radio while also running Kayle McCormick Photography"
     },
     {
      "src": "footprint",
-     "snippet": "Previously worked as a program manager for the North Area Health Education Center (Current)"
+     "snippet": "North Country Public Radio's staff directory lists her as Development Coordinator (NCPR, based at St"
+    }
+   ],
+   "action": [
+    {
+     "src": "synopsis",
+     "snippet": "Kayle McCormick, from Ogdensburg, New York, lives in Potsdam and works as Development Coordinator for North Country Public Radio while also running Kayle McCormick Photography"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Ran the girls 400m for Ogdensburg Free Academy at the Van Dusen Memorial in Ogdensburg, May 2015 (MileSplit)"
     }
    ]
   },
@@ -2084,6 +2594,14 @@
     }
    ]
   },
+  "ig:kylgot": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Works as an Area Manager in Potsdam, NY (ZipRecruiter)"
+    }
+   ]
+  },
   "ig:labellek14": {
    "role": [
     {
@@ -2106,9 +2624,51 @@
      "src": "footprint",
      "snippet": "Coordinated the Christian Fellowship Center youth ski program's photos for the 2018 yearbook (Email, Mar 2018)"
     }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Served on a yearbook staff in spring 2017"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Coached an Upward basketball team in winter 2016 and helped recruit coaches and helpers for the season in January 2016"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Helped organize a youth music covers project in spring-summer 2016; the group performed concerts, including a final concert on July 9, 2016"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Coached an Upward basketball team in winter 2016 and helped recruit coaches and helpers for the season in January 2016"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served on a yearbook staff in spring 2017"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Coordinated the Christian Fellowship Center youth ski program's photos for the 2018 yearbook (Email, Mar 2018)"
+    }
+   ]
+  },
+  "ig:lafaverspainting": {
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Had officially been part of LaFaver's Painting for 13 years as of the May 2021 NCSB profile, having grown up painting summers with his father, and took over ownership about five years before the profile (c"
+    }
    ]
   },
   "ig:liammillerlynch": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "At Potsdam High School, Miller-Lynch was a three-time All-Northern football selection, a team captain and Section X Sportsmanship Award winner, and a two-time Section X indoor track champion and NYSPHSAA State Championships qualifier…"
+    }
+   ],
    "action": [
     {
      "src": "footprint",
@@ -2125,6 +2685,10 @@
     {
      "src": "footprint",
      "snippet": "Music Teacher at Beaver River Central School; Substitute Teacher at Lowville Academy & Central School; Co-director of the Clarkson Golden Knotes; Counselor at Beaver Camp; Hostess at Jeb's Restaurant (Facebook)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served as Choral Director at Lowville Academy, leading its choir in the WPBS High School Holiday Concert in December 2024"
     }
    ],
    "service": [
@@ -2154,6 +2718,26 @@
     }
    ]
   },
+  "ig:luannbailey": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Runs Luann Bailey Photography part-time and painted a mural at Park Bros Coffee in Potsdam, New York; also volunteers as a creative arts pastor at her church in Vermont, Feb 2019 (Vermont Moms)"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Runs Luann Bailey Photography part-time and painted a mural at Park Bros Coffee in Potsdam, New York; also volunteers as a creative arts pastor at her church in Vermont, Feb 2019 (Vermont Moms)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Luann Bailey and her family regularly made dinner for families at the Ronald McDonald House, donated time at Anew Place, and donated photography services to help Vermont foster children with senior photos, according to Vermont Moms in…"
+    }
+   ]
+  },
   "ig:lydia_rose_martin": {
    "role": [
     {
@@ -2163,16 +2747,20 @@
     {
      "src": "footprint",
      "snippet": "Named to the SUNY Canton Dean’s List for Fall 2023 in Business Administration (SUNY Canton)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Named to the SUNY Canton Dean’s List for Fall 2022 as an undeclared student under her maiden name, Lydia Wangerin (SUNY Canton)"
     }
    ],
    "recurrence": [
     {
-     "src": "synopsis",
-     "snippet": "Member of a Potsdam-area family JD has known since 2015"
+     "src": "footprint",
+     "snippet": "Named to the SUNY Canton Dean’s List for Fall 2022 as an undeclared student under her maiden name, Lydia Wangerin (SUNY Canton)"
     },
     {
-     "src": "synopsis",
-     "snippet": "JD has known her since 2015"
+     "src": "footprint",
+     "snippet": "Named to the SUNY Canton Dean’s List for Spring 2023 (SUNY Canton)"
     }
    ]
   },
@@ -2242,6 +2830,44 @@
     }
    ]
   },
+  "ig:madstop136": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "From the Heart Cabinetry was founded by his father Richard in 1988 (Woodshop News)"
+    }
+   ]
+  },
+  "ig:malyssar_7": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Was taking an Organized Crime class in spring 2022 and said it was a good class (iMessage record)"
+    }
+   ]
+  },
+  "ig:marblehilldesigns": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "In late 2013 she organized a slideshow of Friday Program photos for the Christian Fellowship Academy Christmas Celebration night"
+    },
+    {
+     "src": "footprint",
+     "snippet": "In May 2014 she coordinated the grand-finale slideshow for Christian Fellowship Academy's Academy Night on May 16, 2014"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "In late 2013 she organized a slideshow of Friday Program photos for the Christian Fellowship Academy Christmas Celebration night"
+    },
+    {
+     "src": "footprint",
+     "snippet": "In May 2014 she coordinated the grand-finale slideshow for Christian Fellowship Academy's Academy Night on May 16, 2014"
+    }
+   ]
+  },
   "ig:mauramayer": {
    "role": [
     {
@@ -2257,6 +2883,16 @@
      "snippet": "She previously served as Patient Advocacy Manager at Canton-Potsdam Hospital from December 2021 to March 2023"
     }
    ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Served on a Volunteer Transportation Center committee (Volunteer Transportation Center)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Serves on the Volunteer Transportation Center's St"
+    }
+   ],
    "recurrence": [
     {
      "src": "footprint",
@@ -2269,6 +2905,54 @@
     {
      "src": "footprint",
      "snippet": "Lawrence Health identifies her as Patient Experience and Compliance Manager in a January 2024 caption from the Canton-Potsdam Hospital Regional Care Pavilion tour (North Country This Week · St"
+    }
+   ]
+  },
+  "ig:max_ferran06": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Was a Department of Energy intern, a Scholar Bowl captain, and is trilingual (Bold.org)"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Founded ClearThePath.org, a nonprofit offering free tutoring to teenagers from cluttered and chaotic homes, c"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Founded ClearThePath.org, a nonprofit offering free tutoring to teenagers from cluttered and chaotic homes, c"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Author of Blue Dominion, an 80,000-word dystopian novel in progress since 2021 (Bold.org)"
+    }
+   ]
+  },
+  "ig:meg.peddle": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Worked as a salesperson at Wally's Auto Group from July 2023; earlier worked as a Special Needs Teaching Assistant at BOCES (Apr 2022 - Jun 2023), a server and bartender at the Lobster House (Jun 2022 - Jun 2023), and a barista and…"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Worked as a salesperson at Wally's Auto Group from July 2023; earlier worked as a Special Needs Teaching Assistant at BOCES (Apr 2022 - Jun 2023), a server and bartender at the Lobster House (Jun 2022 - Jun 2023), and a barista and…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Worked as a salesperson at Wally's Auto Group from July 2023; earlier worked as a Special Needs Teaching Assistant at BOCES (Apr 2022 - Jun 2023), a server and bartender at the Lobster House (Jun 2022 - Jun 2023), and a barista and…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Worked as a salesperson at Wally's Auto Group from July 2023; earlier worked as a Special Needs Teaching Assistant at BOCES (Apr 2022 - Jun 2023), a server and bartender at the Lobster House (Jun 2022 - Jun 2023), and a barista and…"
     }
    ]
   },
@@ -2288,19 +2972,11 @@
     }
    ]
   },
-  "ig:megphill_": {
-   "role": [
-    {
-     "src": "highlights",
-     "snippet": "Deputy Director for Planning, Adirondack Park Agency"
-    },
-    {
-     "src": "synopsis",
-     "snippet": "Megan Phillips is the Deputy Director for Planning at the Adirondack Park Agency, based in Ray Brook, New York"
-    },
+  "ig:meggreg4": {
+   "action": [
     {
      "src": "footprint",
-     "snippet": "The Adirondack Park Agency lists her as Deputy Director for Planning in its official executive-staff directory (Adirondack Park Agency · LinkedIn)"
+     "snippet": "Married to Greg Lapinski; together they hosted a Christian Fellowship Center 'Canton Food & Fellowship Gathering' dinner for Canton locals at their home on September 23, 2012 (Christian Fellowship Center)"
     }
    ]
   },
@@ -2328,6 +3004,28 @@
     }
    ]
   },
+  "ig:midwifesunday": {
+   "role": [
+    {
+     "src": "highlights",
+     "snippet": "President, Rotary Club of Potsdam (2026-27)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Installed as 2026-27 president of the Rotary Club of Potsdam, Jun 2026 (Rotary Club of Potsdam)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "As Rotary Club of Potsdam president, presented the club's $200 donation to Helping Hands of Potsdam for its annual Thanksgiving food basket giveaway, Nov 2026 (Rotary Club of Potsdam)"
+    }
+   ],
+   "service": [
+    {
+     "src": "specialty",
+     "snippet": "Registered Nurse, Teaching"
+    }
+   ]
+  },
   "ig:morse_like_the_code": {
    "service": [
     {
@@ -2350,6 +3048,56 @@
      "src": "footprint",
      "snippet": "Sources: https://potsdam.meritpages.com/stories/Merrick-Sinclair-Earns-Spot-on-SUNY-Potsdam-Dean-s-List-/14785855; https://potsdam.meritpages.com/stories/Merrick-Sinclair-Earns-Spot-on-SUNY-Potsdam-Dean-s-List-/46325807"
     }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Co-led publicity and outreach for Legacy, a youth conference hosted by Christian Fellowship Center, in August-September 2015, working alongside his father; the role involved personally inviting youth and coordinating promotion to about…"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Helped lead and organize a youth Bible study at Christian Fellowship Center in Potsdam in spring 2013, including arranging announcement publicity for it; his brother Jamie advised on the study's teaching approach"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Took a class involving graphic and logo design in fall 2016, with homework designing logos (initially in Canva, then as paper sketches at the teacher's direction)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served on the Legacy Board in 2015, helping plan the Legacy youth conference, including choosing worship songs; the group had spent about $573 on the conference by mid-September 2015"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Helped lead and organize a youth Bible study at Christian Fellowship Center in Potsdam in spring 2013, including arranging announcement publicity for it; his brother Jamie advised on the study's teaching approach"
+    },
+    {
+     "src": "footprint",
+     "snippet": "In 2013-2014 he helped produce and run the Christian Fellowship Academy event slideshows, including operating the looping slideshow"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Co-led publicity and outreach for Legacy, a youth conference hosted by Christian Fellowship Center, in August-September 2015, working alongside his father; the role involved personally inviting youth and coordinating promotion to about…"
+    }
+   ]
+  },
+  "ig:mrstabolt": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Helped plan and coordinate special music for a Good Friday service at the Canton church in April 2019, including arranging rehearsals with singers (iMessage record)"
+    }
+   ]
+  },
+  "ig:nabil.o3": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Ran the 174th Attack Wing Runway 5K in Syracuse on August 2, 2025, finishing in 26:51 and listed as a runner from Potsdam, New York"
+    }
    ]
   },
   "ig:nahhhhhhh.hhh": {
@@ -2365,6 +3113,20 @@
     {
      "src": "footprint",
      "snippet": "Public profile lists Activities Coordinator at Thrive Wellness and Recovery, Inc"
+    }
+   ]
+  },
+  "ig:nancyhull9": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Performed in the Crane School of Music recital celebrating the music of Hermann Zilcher, organized by Professor Donald George at the Sara M"
+    }
+   ],
+   "service": [
+    {
+     "src": "specialty",
+     "snippet": "Piano, Teaching"
     }
    ]
   },
@@ -2412,6 +3174,14 @@
     }
    ]
   },
+  "ig:ol9a": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Serves as Director of Admissions at Awakening Christian Academy, a Christian school in Smithfield, Rhode Island"
+    }
+   ]
+  },
   "ig:oliviaa.rose.01": {
    "service": [
     {
@@ -2425,6 +3195,14 @@
     {
      "src": "footprint",
      "snippet": "Posted on June 9, 2026, that she is officially a college graduate and a teacher in New York State, with a Bachelor of Arts in Special Education and Elementary Education (Facebook)"
+    }
+   ]
+  },
+  "ig:oliviamiller9334": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Works as a teacher aide at Madison Elementary in the Massena Central School District, listed in the district's 2025-26 employee directory"
     }
    ]
   },
@@ -2453,6 +3231,34 @@
     {
      "src": "footprint",
      "snippet": "McGrath is Vice President of Regulatory Affairs at Nicholville Telephone Company in Nicholville, New York, and a SUNY Potsdam alumnus, Class of 1984; a SUNY Potsdam feature named him at the university's Economic Fusion event (SUNY Potsdam)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Was President of Nicholville Telephone Company, Inc"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Serves on SUNY Potsdam's Computer Science Alumni Board of Advisors and in 2020 forwarded student Emily Morse's resume toward the Air Force Research Laboratory internship she completed that summer (SUNY Potsdam)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "McGrath is Vice President of Regulatory Affairs at Nicholville Telephone Company in Nicholville, New York, and a SUNY Potsdam alumnus, Class of 1984; a SUNY Potsdam feature named him at the university's Economic Fusion event (SUNY Potsdam)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Serves on SUNY Potsdam's Computer Science Alumni Board of Advisors and in 2020 forwarded student Emily Morse's resume toward the Air Force Research Laboratory internship she completed that summer (SUNY Potsdam)"
+    }
+   ]
+  },
+  "ig:philip__dennis": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Lived in Madrid, New York, in September 2016, in a house where he hosted gatherings"
     }
    ]
   },
@@ -2471,6 +3277,14 @@
     {
      "src": "footprint",
      "snippet": "Legislative aide and session assistant with the New York State Senate; also a SUNY Potsdam tutor (Facebook)"
+    }
+   ]
+  },
+  "ig:ria.amo": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Serves as president of three student organizations at Albany College of Pharmacy and Health Sciences: the student chapter of the American College of Clinical Pharmacy, Lambda Kappa Sigma, and the current P3 PharmD class, Fall 2026…"
     }
    ]
   },
@@ -2514,6 +3328,20 @@
     }
    ]
   },
+  "ig:rileyymulligan": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Co-led a PARP Music and Art Night at Edna Louise Spear Elementary School in Port Jefferson, spring 2026 (Port Jefferson School District)"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Works as an art teacher at Edna Louise Spear Elementary School in Port Jefferson, New York"
+    }
+   ]
+  },
   "ig:ryanpdaniels": {
    "role": [
     {
@@ -2531,6 +3359,16 @@
    ]
   },
   "ig:sammace11": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Serves as Assistant Director of Budget and Planning at St"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Lawrence University's Safety Committee for 2026-2027, listed under his Assistant Director of Budget and Planning title"
+    }
+   ],
    "service": [
     {
      "src": "highlights",
@@ -2543,6 +3381,32 @@
     {
      "src": "footprint",
      "snippet": "SUNY Potsdam Athletics lists her as Volunteer Assistant Women's Lacrosse Coach (SUNY Potsdam Athletics)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Lawrence University's Safety Committee for 2026-2027, listed under his Assistant Director of Budget and Planning title"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Lawrence University's Safety Committee for 2026-2027, listed under his Assistant Director of Budget and Planning title"
+    }
+   ]
+  },
+  "ig:sarah.ellabb": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Ran the third leg on Potsdam High School's girls 4x400-meter relay team entered at the New York State Track & Field Championships on Jun 13-14, 2025 (Leone Timing and Results Services)"
+    }
+   ]
+  },
+  "ig:sarahchristinehaller": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Majored in Environmental Studies and minored in Therapeutic Recreation at SUNY Potsdam, where she was president of the environmental club (SUNY Potsdam Athletics)"
     }
    ]
   },
@@ -2561,6 +3425,14 @@
     {
      "src": "footprint",
      "snippet": "Still active with Viable Options into 2023, including a First Responder training in February 2023 (Email, Feb 2023)"
+    }
+   ]
+  },
+  "ig:sregan1717": {
+   "service": [
+    {
+     "src": "specialty",
+     "snippet": "Physical Therapist, Teaching"
     }
    ]
   },
@@ -2586,6 +3458,14 @@
     }
    ]
   },
+  "ig:stephanieadamss": {
+   "service": [
+    {
+     "src": "synopsis",
+     "snippet": "Stephanie Adams is a teacher from Endwell, New York, who attended SUNY Potsdam and St"
+    }
+   ]
+  },
   "ig:summerdorrphoto": {
    "role": [
     {
@@ -2601,12 +3481,38 @@
     {
      "src": "synopsis",
      "snippet": "She has taught as an adjunct instructor in English and Communication at SUNY Potsdam and hosted NCPR's Another Playlist"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Her film Young Monks was screened at the College English Conference hosted by Alfred State College, Oct 2025 (Alfred State College)"
     }
    ],
    "service": [
     {
      "src": "synopsis",
      "snippet": "She has taught as an adjunct instructor in English and Communication at SUNY Potsdam and hosted NCPR's Another Playlist"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Taught at North Country Community College in Saranac Lake, NY, before starting as Assistant Professor of English and Humanities at Alfred State College, 2023 (University of Alaska Fairbanks)"
+    },
+    {
+     "src": "specialty",
+     "snippet": "Photography, Teaching"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "NCPR announced her as host of Another Playlist (a Fridays 8–9pm music program), and its October 2011 report identifies her as writer and director of Dissection of an Olive, a film written, filmed, and produced in the Potsdam area that…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Taught at North Country Community College in Saranac Lake, NY, before starting as Assistant Professor of English and Humanities at Alfred State College, 2023 (University of Alaska Fairbanks)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Her film Young Monks was screened at the College English Conference hosted by Alfred State College, Oct 2025 (Alfred State College)"
     }
    ]
   },
@@ -2718,6 +3624,22 @@
     }
    ]
   },
+  "ig:wayne_brown_ii": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Founded Gather Markets, a platform matching CRA-eligible mortgage loans to bank buyers (Chrisman Commentary)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Launched GATHER in May 2026, an end-to-end platform matching CRA-eligible mortgage loans to bank buyers, through CRA Marketplace and Black Lake Digital Markets"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Launched GATHER, an end-to-end institutional platform for CRA-eligible mortgage assets, with CRA Marketplace and Black Lake Digital Markets, May 2026 (Bitwire)"
+    }
+   ]
+  },
   "ig:ysabellamcolbert": {
    "action": [
     {
@@ -2731,8 +3653,36 @@
    ],
    "recurrence": [
     {
-     "src": "synopsis",
-     "snippet": "Friend since 2017 through a Massena-area youth group"
+     "src": "footprint",
+     "snippet": "She attended Cross Current every Sunday, as of November 2016"
+    }
+   ]
+  },
+  "ct:lydia bartlett": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Named Director of Services for the Rhode Island State Right to Life Committee, Jun 2026 (Rhode Island Catholic)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Appeared as a guest on Life Matters TV on October 12, 2025 as Director of Services for Rhode Island Right to Life, explaining the committee's services and its 3,675 client visits in 2025 (Life Matters TV)"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Organized the Rhode Island State Right to Life Committee's bus trip to the March for Life in Washington, D.C., Jan 2026 (Rhode Island Catholic)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Appeared as a guest on Life Matters TV on October 12, 2025 as Director of Services for Rhode Island Right to Life, explaining the committee's services and its 3,675 client visits in 2025 (Life Matters TV)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Named Director of Services for the Rhode Island State Right to Life Committee, Jun 2026 (Rhode Island Catholic)"
     }
    ]
   },
@@ -2759,6 +3709,24 @@
     {
      "src": "footprint",
      "snippet": "Work history includes CAO and Chief Accounting Officer at Cardinal Financial Company, Chamber of Commerce Portfolio/Asset Manager at Global Chamber New York City, Head Corporate Sponsorship Finance Lead at Justin Financial Services,…"
+    },
+    {
+     "src": "specialty",
+     "snippet": "Preaching, Teaching"
+    }
+   ]
+  },
+  "ct:jonathan daniels": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "He served as coordinator for Anne and Nathan's wedding in June 2024"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "He served as coordinator for Anne and Nathan's wedding in June 2024"
     }
    ]
   },
@@ -2777,16 +3745,32 @@
     {
      "src": "footprint",
      "snippet": "Appointed by the Ogdensburg City School District Board of Education as a substitute teaching assistant for the 2019–2020 school year (Ogdensburg City School District)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Appointed as a substitute teaching assistant in the Ogdensburg City School District for the 2017-2018 school year, Aug 2017 (Ogdensburg City School District)"
     }
    ],
    "recurrence": [
     {
      "src": "footprint",
-     "snippet": "Appointed by the Ogdensburg City School District Board of Education as a substitute teaching assistant for the 2019–2020 school year (Ogdensburg City School District)"
+     "snippet": "Appointed as a substitute teaching assistant in the Ogdensburg City School District for the 2017-2018 school year, Aug 2017 (Ogdensburg City School District)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Appointed as a substitute teaching assistant in the Ogdensburg City School District for the 2017-2018 school year, Aug 2017 (Ogdensburg City School District)"
     },
     {
      "src": "footprint",
      "snippet": "Appointed by the Ogdensburg City School District Board of Education as a substitute teaching assistant for the 2019–2020 school year (Ogdensburg City School District)"
+    }
+   ]
+  },
+  "ct:michaela hosmer": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "She planned a wedding for the Saturday after Nov 26, 2021, staged as an engagement party turned surprise wedding"
     }
    ]
   },
@@ -2845,6 +3829,18 @@
      "snippet": "in physics from Montana State University, and previously served 12 years as president and CEO of the Adler Planetarium in Chicago and as vice provost of Utah State University"
     }
    ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Celebrated her investiture as Clarkson University's 19th president on October 24, 2025, and launched her Dear Larson, for Clarkson inauguration letters project (Clarkson University)"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Serves on the American Physical Society's Panel on Public Affairs for a term running January 1, 2024 to December 31, 2026 (American Physical Society)"
+    }
+   ],
    "recurrence": [
     {
      "src": "synopsis",
@@ -2896,6 +3892,34 @@
     }
    ]
   },
+  "ct:olivia brown": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "While a Clarkson biology student, Olivia Brown served on SUNY Potsdam professor Glenn Johnson's four-person field team tracking Blanding's turtles in the Lisbon, NY swamp as part of a US Fish & Wildlife / NYSDEC-funded habitat…"
+    }
+   ]
+  },
+  "ct:karle mccormick": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Works as a case manager and care coordinator in Ogdensburg, New York, listed in the national provider registry since April 2024"
+    }
+   ]
+  },
+  "ct:jonathan puglia": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Jonathan Puglia works in the coffee trade as a Store Manager and Coffee Roaster (AroundDeal)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Serves as Lead Pastor of Christian Fellowship Center's Moira church"
+    }
+   ]
+  },
   "ct:mike tomford": {
    "role": [
     {
@@ -2912,6 +3936,26 @@
     }
    ]
   },
+  "ct:brian patraw": {
+   "service": [
+    {
+     "src": "specialty",
+     "snippet": "Law Enforcement, Teaching"
+    }
+   ]
+  },
+  "ct:jack kessler": {
+   "recurrence": [
+    {
+     "src": "synopsis",
+     "snippet": "Jack Kessler attended Potsdam Central School and has run a car detailing business since 2023"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Detailing business was presented as operating since 2023 (iMessage record)"
+    }
+   ]
+  },
   "ct:elena trempe": {
    "service": [
     {
@@ -2921,6 +3965,14 @@
     {
      "src": "footprint",
      "snippet": "Helped the St"
+    }
+   ]
+  },
+  "ct:christine sutter": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Volunteered at Victoria Park during the London Olympic Games as a UConn study-abroad student, summer 2012 (UConn Today)"
     }
    ]
   },
@@ -2963,6 +4015,56 @@
     {
      "src": "footprint",
      "snippet": "A 2004 Police Chief directory identifies him as a Lieutenant with Wayne Township Police Department; New Jersey records later list him as Lieutenant First Class (2015) (TheOrg)"
+    }
+   ]
+  },
+  "ct:ryleigh combs": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Approved as a 1.0 FTE elementary teacher at Orchard School in South Burlington, Vermont, May 19, 2021 (South Burlington School District)"
+    }
+   ]
+  },
+  "ct:matthew tomford": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "LinkedIn lists him as Director of Sales at Jewett Automation, based in Wake Forest, North Carolina, with earlier work in Webster and Potsdam (LinkedIn)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Director of Sales at Jewett Automation since May 2026, after joining as a senior sales engineer in 2025; previously at Calvary Robotics in Webster for nearly nine years and managed Clarkson University’s Fitness Center in 2015 (LinkedIn)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Director of Sales at Jewett Automation since May 2026, after joining as a senior sales engineer in 2025; previously at Calvary Robotics in Webster for nearly nine years and managed Clarkson University’s Fitness Center in 2015 (LinkedIn)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Director of Sales at Jewett Automation since May 2026, after joining as a senior sales engineer in 2025; previously at Calvary Robotics in Webster for nearly nine years and managed Clarkson University’s Fitness Center in 2015 (LinkedIn)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Director of Sales at Jewett Automation since May 2026, after joining as a senior sales engineer in 2025; previously at Calvary Robotics in Webster for nearly nine years and managed Clarkson University’s Fitness Center in 2015 (LinkedIn)"
+    }
+   ]
+  },
+  "ct:savannah adams": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Worked as a teacher aide at St"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Appointed a substitute teacher, teacher assistant, and teacher aide at St"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Approved as a substitute aide, teacher assistant and teacher at St"
     }
    ]
   },
@@ -3032,6 +4134,18 @@
     }
    ]
   },
+  "ct:maggie lapinski": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Is a teacher in Kansas and a pancake-race winner (Kansas local coverage)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Taught at Cottonwood Intermediate School in Liberal, Kansas, 2017 (U.S"
+    }
+   ]
+  },
   "ct:david tomford": {
    "action": [
     {
@@ -3040,21 +4154,77 @@
     }
    ]
   },
+  "ct:dr kring": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Son Joseph Kring will graduate from Morristown Central School with 38 college credits and a 1410 SAT score, as President of the National Honor Society and Student Council, planning to attend Clarkson University or Rochester Institute of…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Serves as President of the Morristown Central School Board of Education, listed in the St"
+    }
+   ]
+  },
   "ct:susan buckley": {
    "role": [
     {
      "src": "highlights",
      "snippet": "Organizer, SUNY Canton Law Enforcement Day (2020)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Works as associate professor and department chair in Human Development at Binghamton University (Binghamton University)"
     }
    ],
    "service": [
     {
-     "src": "footprint",
-     "snippet": "Associate Professor of Practice at SUNY Canton, teaching in the college's Criminal Justice programs (SUNY Canton)"
+     "src": "synopsis",
+     "snippet": "Susan Buckley is an Associate Professor of Practice at SUNY Canton, teaching in the college's Criminal Justice programs"
+    },
+    {
+     "src": "synopsis",
+     "snippet": "She helped organize SUNY Canton's Law Enforcement Day in 2020"
     },
     {
      "src": "footprint",
-     "snippet": "She helped organize SUNY Canton's 10th annual Law Enforcement Day, a \"Resilience and Recovery\" program presented November 16, 2020, through the college's Center for Criminal Justice, Intelligence and Cybersecurity"
+     "snippet": "Associate Professor of Practice at SUNY Canton, teaching in the college's Criminal Justice programs (SUNY Canton)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Recognized in 2020 for 15 years of service at SUNY Canton as Associate Professor of Practice, Criminal Justice (SUNY Canton)"
+    }
+   ]
+  },
+  "ct:ana miller": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "PreKindergarten Teacher at Nightengale Elementary, Massena Central School District (Massena Central School District)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Ana Miller of Massena, NY was set to graduate from SUNY Potsdam in May 2023 with a Master of Science in Teaching degree in Childhood Education (Merit Pages)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Listed as a special education teacher at Madison Elementary in Massena for 2025-26, after previously being at Nightengale Elementary (Massena Central School District)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Ana Miller of Massena, NY was set to graduate from SUNY Potsdam in May 2023 with a Master of Science in Teaching degree in Childhood Education (Merit Pages)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Listed as a special education teacher at Madison Elementary in Massena for 2025-26, after previously being at Nightengale Elementary (Massena Central School District)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Began a leave of absence from her special education teaching role at Madison Elementary in Massena on February 23, 2026, scheduled to run through February 23, 2027"
     }
    ]
   },
@@ -3062,7 +4232,7 @@
    "role": [
     {
      "src": "footprint",
-     "snippet": "Ryan Dunphey, CEO of National Coffee Corp and The Bagelry, a CFC director, and owner of Cummings Market (JD)"
+     "snippet": "Ryan Dunphey, CEO of National Coffee Corp and The Bagelry, a CFC director, and owner of Cummings Market"
     }
    ],
    "service": [
@@ -3104,21 +4274,83 @@
     }
    ]
   },
+  "sf:alex-koberda": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Birthday falls around October 11, when he planned a birthday house party in Potsdam in 2025 (iMessage record)"
+    }
+   ]
+  },
+  "sf:alexis-sullivan": {
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Played four years of women's soccer and two years of women's basketball at SUNY Canton, starting all 14 soccer games she appeared in as a senior, Dec 2023 (SUNY Canton Athletics)"
+    }
+   ]
+  },
+  "sf:alicia-taillon": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "The Blue House launched B#2, a Japanese-influenced alter-ego menu concept (The Blue House)"
+    }
+   ]
+  },
   "sf:alisha-ohl": {
    "role": [
     {
      "src": "highlights",
      "snippet": "Program Director, Occupational Therapy; Formerly SUNY Downstate & NYC Dept"
+    },
+    {
+     "src": "footprint",
+     "snippet": "As director of Clarkson's Occupational Therapy program, quoted in the university's launch of a new scholarship initiative for Occupational Therapy and Physical Therapy students (Clarkson University)"
     }
    ],
    "service": [
     {
      "src": "synopsis",
      "snippet": "She previously served on the faculty at SUNY Downstate and as a senior occupational therapist and evaluator with the New York City Department of Education, and she has 14 refereed journal publications"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served on the dissertation committee at Seton Hall University for a doctoral study of the OT-SECC assessment, with the oral defense on Oct 28, 2026 (Seton Hall University)"
+    }
+   ]
+  },
+  "sf:alycia-miller-lynch": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Alycia Miller-Lynch served on the Potsdam Food Co-op board as Secretary (2005) and later as Board Vice-President (quoted in the Jan-Feb 2007 co-op newsletter on the store renovation) (Yumpu)"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Alycia Miller-Lynch served on the Potsdam Food Co-op board as Secretary (2005) and later as Board Vice-President (quoted in the Jan-Feb 2007 co-op newsletter on the store renovation) (Yumpu)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Alycia Miller-Lynch served on the Potsdam Food Co-op board as Secretary (2005) and later as Board Vice-President (quoted in the Jan-Feb 2007 co-op newsletter on the store renovation) (Yumpu)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Alycia Miller-Lynch served on the Potsdam Food Co-op board as Secretary (2005) and later as Board Vice-President (quoted in the Jan-Feb 2007 co-op newsletter on the store renovation) (Yumpu)"
     }
    ]
   },
   "sf:ann-parow-mackey": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "She coordinated food pantry delivery unloading volunteers for Christian Fellowship Center in Madrid during 2020-2021, recruiting helpers ahead of Wednesday truck deliveries"
+    }
+   ],
    "service": [
     {
      "src": "highlights",
@@ -3131,6 +4363,20 @@
     {
      "src": "synopsis",
      "snippet": "She is an independent sales consultant with Norwex and a former English teacher at Ogdensburg Free Academy and South Jefferson Central School"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "She coordinated food pantry delivery unloading volunteers for Christian Fellowship Center in Madrid during 2020-2021, recruiting helpers ahead of Wednesday truck deliveries"
+    },
+    {
+     "src": "footprint",
+     "snippet": "She coordinated food pantry delivery unloading volunteers for Christian Fellowship Center in Madrid during 2020-2021, recruiting helpers ahead of Wednesday truck deliveries"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Started as a teacher assistant at Sauquoit Valley Central School, Sep 2023 (Sauquoit Valley Central School District)"
     }
    ]
   },
@@ -3151,6 +4397,20 @@
    ]
   },
   "sf:annika-greco": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Works as Growth and Relationships Manager at Stewardship in Liverpool, England, under her married name Annika Greco Thompson (Diocese of Chester)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Worked as Relationship Manager (Philanthropy Services) at Stewardship, Sep 2024 (Civil Society)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Authored 'Would my bank manager know that I'm a Christian from looking at my statements?' for Stewardship, Jan 2026 (Stewardship)"
+    }
+   ],
    "service": [
     {
      "src": "highlights",
@@ -3163,6 +4423,20 @@
     {
      "src": "synopsis",
      "snippet": "She works as an executive assistant at Youth for Christ Lebanon and has taught Spanish at Lexington Christian Academy and English and Spanish at De la Gardiegymnasiet"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Worked as Relationship Manager (Philanthropy Services) at Stewardship, Sep 2024 (Civil Society)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Spoke as a panel guest at a charities careers formal at St John's College, Durham, in November 2025, appearing in her role as Growth and Relationships Manager at Stewardship"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Authored 'Would my bank manager know that I'm a Christian from looking at my statements?' for Stewardship, Jan 2026 (Stewardship)"
     }
    ]
   },
@@ -3179,6 +4453,16 @@
     {
      "src": "highlights",
      "snippet": "Chair, Interprofessional Education (IPE) Committee, Clarkson University"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Presented 'Navigating Tourette Syndrome in the School' to teachers and paraprofessionals at Kennedy Elementary School in February and September 2023"
+    },
+    {
+     "src": "specialty",
+     "snippet": "Occupational Therapist, Teaching"
     }
    ],
    "recurrence": [
@@ -3233,6 +4517,20 @@
     {
      "src": "footprint",
      "snippet": "Directs ATREC since 2020, a satellite of the New York State TRAID program at SUNY Plattsburgh (Clarkson University)"
+    }
+   ]
+  },
+  "sf:bob-blewett": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Bob Blewett mentored student Francisco Rodriguez-Tineo's summer 2018 CSTEP research internship, a project titled 'Economic viability of Food Stamps.' (St"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Chairman, Board of Assessment Review, Canton, NY, since 1991 (Prabook)"
     }
    ]
   },
@@ -3302,6 +4600,14 @@
     }
    ]
   },
+  "sf:carol-harris-huckle": {
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Clarkson University honored Carol Huckle with a Years of Service Recognition certificate for 30 years of service in July 2026"
+    }
+   ]
+  },
   "sf:charlie-sharon-sweet": {
    "role": [
     {
@@ -3315,6 +4621,18 @@
     {
      "src": "synopsis",
      "snippet": "She is the owner and CEO of Sweetime Clockworks, president and owner of Sweet Life Consulting, Inc., and president, CEO, and founder of Rock Solid Ministries"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Taught two mini-intensive workshops from his book Prophetic Soil at Redeeming Love Church's Prophetic ONE-DAY event, Jun 2026 (Redeeming Love Church)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Married to Sharon for 49 years, with four married children and thirteen grandchildren (Redeeming Love Church)"
     }
    ]
   },
@@ -3350,6 +4668,24 @@
      "src": "footprint",
      "snippet": "Physical therapy faculty member at Clarkson University with ABPTS board certification in geriatrics and a cardiopulmonary and exercise-science teaching focus (Clarkson University)"
     }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Serves on the guideline development group for the APTA Academy of Cardiovascular and Pulmonary Physical Therapy's clinical practice guideline for obstructive lung pathologies, from Oct 2025 (APTA Academy of Cardiovascular and Pulmonary…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "The APTA Academy guideline group he serves on for obstructive lung pathologies is in its appraisal phase, with completion scheduled for Fall 2026 (APTA Academy of Cardiovascular and Pulmonary Physical Therapy)"
+    }
+   ]
+  },
+  "sf:cody-benham": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Prepared a class speech on racism in January 2018, drawing on what his uncle, who worked in different countries, had taught him"
+    }
    ]
   },
   "sf:colin-mackey": {
@@ -3357,6 +4693,16 @@
     {
      "src": "synopsis",
      "snippet": "He works at SUNY Canton and has held finance and accounting roles including executive director of budget and finance and CFO at Mohawk Valley Community College, director of finance at SUNY Morrisville, director of administrative…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Works at Mohawk Valley Community College in Utica as Executive Director of Budget and Finance and Chief Financial Officer"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Bonaventure University and a Master of Science in Teaching, Elementary Education from SUNY Potsdam (Utica Phoenix)"
     }
    ]
   },
@@ -3385,6 +4731,18 @@
     {
      "src": "footprint",
      "snippet": "Firefighter with the Canton Fire Department since 2022 (Canton Fire Department)"
+    }
+   ]
+  },
+  "sf:dale-fournier": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Dale Fournier mentored 2025 Clarkson McNair Scholar Joshua Ashley, a Baruch University senior majoring in biology, in research on rib hyperostosis in DISH"
+    },
+    {
+     "src": "specialty",
+     "snippet": "Physical Therapist, Teaching"
     }
    ]
   },
@@ -3427,6 +4785,10 @@
     {
      "src": "synopsis",
      "snippet": "His work includes Latitude Bookkeeping Services, financial manager at After Hours Imaging, worship and administration roles at Plattsburgh House of Prayer, youth and worship pastor at Plattsburgh Church of the Nazarene, and math teacher…"
+    },
+    {
+     "src": "specialty",
+     "snippet": "Finance, Preaching, Teaching"
     }
    ],
    "recurrence": [
@@ -3500,6 +4862,28 @@
     }
    ]
   },
+  "sf:erin-dunham": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Played trumpet in the Medina Mustang Band, named Most Improved (brass) in 2017-2018 and Trumpet section leader for 2018-2019 (Orleans Hub)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Played trumpet in the Medina Mustang Band, named Most Improved (brass) in 2017-2018 and Trumpet section leader for 2018-2019 (Orleans Hub)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Played trumpet in the Medina Mustang Band, named Most Improved (brass) in 2017-2018 and Trumpet section leader for 2018-2019 (Orleans Hub)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Played trumpet in the Medina Mustang Band, named Most Improved (brass) in 2017-2018 and Trumpet section leader for 2018-2019 (Orleans Hub)"
+    }
+   ]
+  },
   "sf:ethan-hackett": {
    "role": [
     {
@@ -3535,6 +4919,10 @@
     {
      "src": "synopsis",
      "snippet": "Jaggs is an elementary school teacher with the Salmon River Central School District, also works with the Akwesasne Boys & Girls Club, and is a social media marketing manager at NOCO NY"
+    },
+    {
+     "src": "specialty",
+     "snippet": "Art, Teaching"
     }
    ]
   },
@@ -3557,6 +4945,18 @@
     {
      "src": "footprint",
      "snippet": "Lawrence University: inaugural President of the Ultimate Frisbee Team, Peterson Quantitative Resource Center mentor, IT Helpdesk technician, Pi Mu Epsilon member, and Wind Ensemble flute and piccolo player (St"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Lawrence University, Spring 2023, 'Playing Cribbage Using Artificial Intelligence,' mentored by Lisa Torrey (St"
+    }
+   ]
+  },
+  "sf:greg-lapinski": {
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Born on December 9, 1962; living in Canton, New York since 2014 (Nuwber)"
     }
    ]
   },
@@ -3652,6 +5052,28 @@
   },
   "sf:ian-bailey": {
    "action": [
+    {
+     "src": "footprint",
+     "snippet": "Founded Vivid Coffee Roasters in Burlington, Vermont, and was featured in an October 2026 interview about the company's sustainable coffee sourcing"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Launched the T.A.G"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Founded Vivid Coffee Roasters in Winooski, Vermont, in 2015, roasting at Scout & Co.; opened the Burlington café and roastery in November 2020 (Seven Days)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Founded Vivid Coffee Roasters in Winooski, Vermont, in 2015, roasting at Scout & Co.; opened the Burlington café and roastery in November 2020 (Seven Days)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Founded Vivid Coffee Roasters in Winooski, Vermont, in 2015, roasting at Scout & Co.; opened the Burlington café and roastery in November 2020 (Seven Days)"
+    },
     {
      "src": "footprint",
      "snippet": "Founded Vivid Coffee Roasters in Burlington, Vermont, and was featured in an October 2026 interview about the company's sustainable coffee sourcing"
@@ -3753,6 +5175,12 @@
      "snippet": "Clarkson University's PT Director of Clinical Education since September 2018; earned the ABPTS women's health specialist certification (2020) and CAPP-Pelvic certification (2021); founded You First Women's Health Physical Therapy…"
     }
    ],
+   "service": [
+    {
+     "src": "specialty",
+     "snippet": "Teaching, Fitness Coaching"
+    }
+   ],
    "recurrence": [
     {
      "src": "synopsis",
@@ -3780,6 +5208,68 @@
     }
    ]
   },
+  "sf:jared-thibodeau": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Sales Manager, Americas, at QED Technologies (precision optics), after five years at ZYGO (LinkedIn)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Sales Manager, Americas, at QED Technologies (precision optics), after five years at ZYGO (LinkedIn)"
+    }
+   ]
+  },
+  "sf:jdmeyers_": {
+   "role": [
+    {
+     "src": "synopsis",
+     "snippet": "JD Meyers is a Potsdam, New York native who works as an Administrative Coordinator at Clarkson University's Lewis School of Health Sciences while pursuing a Clarkson MBA"
+    },
+    {
+     "src": "synopsis",
+     "snippet": "in Criminal Justice, magna cum laude, in May 2022, followed by a Bachelor of Technology in Criminal Investigation, summa cum laude, in May 2023, with President's or Dean's List honors in all eight semesters"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Administrative Coordinator at Clarkson University's Lewis School of Health Sciences, supporting the Physical Therapy program; listed in the university staff directory with email jmeyers@clarkson.edu (Clarkson University)"
+    }
+   ],
+   "action": [
+    {
+     "src": "synopsis",
+     "snippet": "He owns JD Meyers Productions, the Potsdam photography, videography, and drone studio he founded in 2016 (DBA registered 2018), and has held an FAA Part 107 Remote Pilot Certificate since 2018"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Founded JD Meyers Productions in Potsdam in 2016 and registered the DBA in 2018; the studio reports 83+ projects completed, 74+ clients served, and 26 weddings photographed (JD Meyers Productions)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "highlights",
+     "snippet": "Owner, JD Meyers Productions (since 2016)"
+    },
+    {
+     "src": "synopsis",
+     "snippet": "He owns JD Meyers Productions, the Potsdam photography, videography, and drone studio he founded in 2016 (DBA registered 2018), and has held an FAA Part 107 Remote Pilot Certificate since 2018"
+    }
+   ]
+  },
+  "sf:jennifer-gallagher-moore": {
+   "role": [
+    {
+     "src": "synopsis",
+     "snippet": "Jennifer Gallagher Moore lives in Potsdam, New York, and is Director of Critical Care at Canton-Potsdam Hospital"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Director of Critical Care at Canton-Potsdam Hospital, credited as Jennifer Moore (AACN)"
+    }
+   ]
+  },
   "sf:jim-holt": {
    "role": [
     {
@@ -3793,6 +5283,16 @@
     {
      "src": "synopsis",
      "snippet": "He is Web Master, Designer, and Developer at Holt Marketing Labs and Lead Pastor at New Hope Community Church, where he previously served as Pastor and as Director of Youth and College Ministries"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Elected Lead Pastor of New Hope Community Church on Apr 11, 2015, by a vote of 55 to 1 after a year as an Elder, and formally installed Jul 11-12, 2015, during the church's 45th anniversary weekend (New Hope Community Church Annual…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Elected Lead Pastor of New Hope Community Church on Apr 11, 2015, by a vote of 55 to 1 after a year as an Elder, and formally installed Jul 11-12, 2015, during the church's 45th anniversary weekend (New Hope Community Church Annual…"
     }
    ]
   },
@@ -3808,11 +5308,35 @@
     }
    ]
   },
+  "sf:joe-charlebois": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Charlebois served as a team captain at the University of New Hampshire in his fourth year (2008-09), appearing in 127 career games with 3 goals and 24 assists (OurSports Central)"
+    }
+   ]
+  },
   "sf:joelle-kowalka": {
    "role": [
     {
      "src": "highlights",
      "snippet": "Work: Videographer/Assistant Editor, Samaritan's Purse; Videographer/Photographer, JoKo Media; Video Editor/VFX Compositor, Perfect Pitch Productions; Social Media Manager, Nomi Network; Videographer, Clarkson University"
+    }
+   ]
+  },
+  "sf:john-molinero": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Served as Student Discipleship Coordinator, 16 hours per week, at Hood Canal Community Church in Hoodsport, Washington, as of August 2020 (Hood Canal Community Church)"
+    }
+   ]
+  },
+  "sf:josiah-tabolt": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Manager of Operations at Corning Incorporated; previously a civil/mechanical engineer at Jade Stone Engineering and BCA Architects & Engineers (ZoomInfo)"
     }
    ]
   },
@@ -3853,6 +5377,12 @@
      "snippet": "Clarkson bio lists ABPTS board certification in orthopedics and an Upstream Rehabilitation orthopedic residency (2020), and prior work in Nashville as a clinician, clinic director, and clinical instructor in outpatient orthopedics;…"
     }
    ],
+   "service": [
+    {
+     "src": "specialty",
+     "snippet": "Physical Therapist, Teaching"
+    }
+   ],
    "recurrence": [
     {
      "src": "footprint",
@@ -3873,6 +5403,30 @@
     {
      "src": "footprint",
      "snippet": "Clarkson CV lists Seton Hall service as Director of Clinical Education and Assistant Professor (2011–2022) and earlier posts at Kean University and Union County College; joined Clarkson in 2023 as Clinical Assistant Professor and has…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Her Clarkson-hosted CV dates her Seton Hall University Director of Clinical Education role to 2011-2015, first as Instructor and then as Assistant Professor, with Assistant Professor continuing 2015-2022 (Clarkson University)"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Chairs Clarkson University's Occupational Therapy Department Simulation Committee and serves on its Professional Development Committee, 2023 to present, per her Clarkson-hosted CV (Clarkson University)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Held two Seton Hall University Opportunity Meets Innovation Challenge Grants in 2022-2023: $14,542.70 for pediatric assessment and intervention planning in special education settings, and $15,000 for interdisciplinary related services…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Her Clarkson-hosted CV dates her Seton Hall University Director of Clinical Education role to 2011-2015, first as Instructor and then as Assistant Professor, with Assistant Professor continuing 2015-2022 (Clarkson University)"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Chairs Clarkson University's Occupational Therapy Department Simulation Committee and serves on its Professional Development Committee, 2023 to present, per her Clarkson-hosted CV (Clarkson University)"
     }
    ],
    "recurrence": [
@@ -3887,6 +5441,14 @@
     {
      "src": "footprint",
      "snippet": "Runs the \"Kaptured by Kaylee\" photography business, booking sessions; posts on September 9, 12, and 29, 2026, weighed quitting her full-time job (Facebook)"
+    }
+   ]
+  },
+  "sf:kaylee-hartley": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Kaylee Hartley appears in SUNY Upstate (HSC@Syracuse) hospital payroll records in 2018 as a Teaching & Research Center Nurse (GovSalaries)"
     }
    ]
   },
@@ -3907,6 +5469,10 @@
     {
      "src": "synopsis",
      "snippet": "Kelsey Wilbur is a private violin and piano teacher based in Binghamton, New York"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Began music lessons at age nine, has taught private lessons for about ten years, and worked as a strings instructor for a homeschool children's music group; violin method combines Suzuki and String Builders (Musika Lessons)"
     }
    ],
    "correspondent": [
@@ -3935,6 +5501,16 @@
      "snippet": "He became chief information officer at Colgate University in January 2013 after 12 years at Clarkson, and is a charter member of the St"
     }
    ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Launched SLICFiber's #FiberOfHope pink-cable initiative with STL, donating $25 per new signup to local cancer charities, Feb 2026 (STL Tech)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "SLICFiber launched residential fiber-optic internet service in the Watertown area at the start of Mar 2026 and acquired Crown Point Telecom in Essex County (Government Technology)"
+    }
+   ],
    "recurrence": [
     {
      "src": "synopsis",
@@ -3955,6 +5531,20 @@
     {
      "src": "footprint",
      "snippet": "Led a study published in Methods and Protocols validating the GaitSIT virtual-reality walking-balance assessment in 29 healthy young adults across six sensory conditions"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Serves on the editorial board of Physical and Occupational Therapy in Geriatrics and is a member of the American Physical Therapy Association, the International Society for Posture and Gait Research, and the Society for Neuroscience"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served as faculty mentor for Clarkson University's Summer 2026 SDIP REU project integrating VR, IMUs and EEG with the GaitSIT walking-balance assessment (Clarkson University)"
+    },
+    {
+     "src": "specialty",
+     "snippet": "Teaching, Neuromuscular Physical Therapy"
     }
    ]
   },
@@ -3983,6 +5573,16 @@
     {
      "src": "synopsis",
      "snippet": "He previously chaired the Department of Athletic Training at Quinnipiac University, holds a PhD in cellular and molecular biology from the University of Vermont, and has served on the editorial board of the Journal of Athletic Training"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Announced as founding dean of Clarkson University's Lewis School of Health Sciences on October 19, 2020, after a nationwide search; previously chaired Athletic Training at Quinnipiac University (Clarkson University · GlobeNewswire)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Listed as a director of the New York State Association for Rural Health in its Rural Health Reimagined report, Jul 2025 (New York State Association for Rural Health)"
     }
    ]
   },
@@ -4025,6 +5625,40 @@
      "snippet": "Lisa Criscitello of Potsdam, New York, works in the New York State Assembly as a constituent liaison and legislative director in Assemblyman Mark Walczyk's office, which covers St"
     }
    ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "In October 2018 she led a one-time grassroots literature blitz in Canton for Mark Walczyk's Assembly campaign, recruiting volunteers and coordinating meeting points and routes"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Quoted by NCPR at a 2014 Potsdam campaign stop and named as a campaign volunteer in the Village of Clayton’s September 2022 minutes; a Potsdam police-reform document describes her as a local business owner (NCPR; Village of Clayton)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "She helped coordinate video and photo promotion for a Christian Fellowship Academy musical in 2019, including a planned WWNY TV7 submission and a North Country This Week promotion"
+    },
+    {
+     "src": "footprint",
+     "snippet": "In October 2018 she led a one-time grassroots literature blitz in Canton for Mark Walczyk's Assembly campaign, recruiting volunteers and coordinating meeting points and routes"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Quoted by NCPR at a 2014 Potsdam campaign stop and named as a campaign volunteer in the Village of Clayton’s September 2022 minutes; a Potsdam police-reform document describes her as a local business owner (NCPR; Village of Clayton)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "In October 2018 she led a one-time grassroots literature blitz in Canton for Mark Walczyk's Assembly campaign, recruiting volunteers and coordinating meeting points and routes"
+    },
+    {
+     "src": "footprint",
+     "snippet": "She helped coordinate video and photo promotion for a Christian Fellowship Academy musical in 2019, including a planned WWNY TV7 submission and a North Country This Week promotion"
+    }
+   ],
    "correspondent": [
     {
      "src": "footprint",
@@ -4036,7 +5670,21 @@
     }
    ]
   },
+  "sf:liz-wangerin": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Volunteered with the Legacy youth conference team in September 2015"
+    }
+   ]
+  },
   "sf:loni-hughes-recker": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "President of Cornell Cooperative Extension of St"
+    }
+   ],
    "service": [
     {
      "src": "highlights",
@@ -4045,6 +5693,18 @@
     {
      "src": "synopsis",
      "snippet": "She works as a private tutor"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Master Gardener volunteer with Cornell Cooperative Extension of St"
+    }
+   ]
+  },
+  "sf:luke-boyle": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Co-led a Tuesday 6 PM Bible study with Emanuel in fall 2020, meeting at 51 Market St Apt B in Potsdam and working through the book of Acts that semester (iMessage record)"
     }
    ]
   },
@@ -4053,6 +5713,66 @@
     {
      "src": "footprint",
      "snippet": "At SUNY Canton, served as vice president of the American Institute of Graphic Arts, won first place in Drawing and Painting in the Optic Appeal Art Show, and illustrated a children's book (SUNY)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "After graduating from SUNY Canton in 2014 with a Bachelor of Technology in Graphic Multimedia Design and a minor in Writing and Communications, Lydia Dale worked in Orlando, FL as the Guinness World Records Attractions Intellectual…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Began a three-year term on SUNY Canton's Graphic and Multimedia Design advisory board on Jun 1, 2018, listed as Intellectual Property Creative Coordinator for Guinness World Records Attractions (SUNY Canton)"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "After graduating from SUNY Canton in 2014 with a Bachelor of Technology in Graphic Multimedia Design and a minor in Writing and Communications, Lydia Dale worked in Orlando, FL as the Guinness World Records Attractions Intellectual…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Began a three-year term on SUNY Canton's Graphic and Multimedia Design advisory board on Jun 1, 2018, listed as Intellectual Property Creative Coordinator for Guinness World Records Attractions (SUNY Canton)"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Lydia Dale has worked as an Art Adjunct Instructor at SUNY Canton since August 2018, teaching Introductory Drawing at the college level, and lives in Watertown, NY, where she also runs public painting classes (Coroflot)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "After graduating from SUNY Canton in 2014 with a Bachelor of Technology in Graphic Multimedia Design and a minor in Writing and Communications, Lydia Dale worked in Orlando, FL as the Guinness World Records Attractions Intellectual…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "After graduating from SUNY Canton in 2014 with a Bachelor of Technology in Graphic Multimedia Design and a minor in Writing and Communications, Lydia Dale worked in Orlando, FL as the Guinness World Records Attractions Intellectual…"
+    }
+   ]
+  },
+  "sf:makiah-barber": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Took a leave of absence as a Massena Central School District teaching assistant, April 20 to June 30, 2026 (Massena Central School District)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Her Massena Central School District teaching-assistant assignment is listed as PSPK in the March 19, 2026 board personnel actions (4.files.edl.io)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Received final tenure as a Massena Central School District Teaching Assistant (junior high assignment), effective Nov 30, 2025 (Massena Central School District)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Received final tenure as a Massena Central School District Teaching Assistant (junior high assignment), effective Nov 30, 2025 (Massena Central School District)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Took a leave of absence as a Massena Central School District teaching assistant, April 20 to June 30, 2026 (Massena Central School District)"
     }
    ]
   },
@@ -4061,6 +5781,14 @@
     {
      "src": "footprint",
      "snippet": "Organized a Meal Train for Nick Waite and Molly Criscitello in Massena, New York (Meal Train)"
+    }
+   ]
+  },
+  "sf:martha-martin": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Co-founded Martin's Country Store (Martin's Country Store)"
     }
    ]
   },
@@ -4097,6 +5825,10 @@
     {
      "src": "footprint",
      "snippet": "Program Coordinator at the Seaway Valley Prevention Council, where she also serves as its Reality Check Coordinator (Seaway Valley Prevention Council)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Attended the \"Welcome Back Watertown\" school event at Watertown High School as a Program Coordinator alongside Sarah Martin, 2026 (Advancing Tobacco Free Communities)"
     }
    ]
   },
@@ -4160,6 +5892,38 @@
     }
    ]
   },
+  "sf:peter-johnson": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Served as Principal Investigator for Ombra LLC's $1,249,913 USAF SBIR Phase II 'Face1st' award, Jun 2024 (SBIR.gov)"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Helped with sound at practices for the Legacy youth conference worship team in September 2015"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Helped with sound at practices for the Legacy youth conference worship team in September 2015"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Served as Principal Investigator for Ombra LLC's $1,249,913 USAF SBIR Phase II 'Face1st' award, Jun 2024 (SBIR.gov)"
+    }
+   ]
+  },
+  "sf:rachel-kushner": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Served on the University of Michigan research team for the Boston Public Schools Universal Prekindergarten study, 2021 (University of Michigan Ford School)"
+    }
+   ]
+  },
   "sf:renee-dale": {
    "role": [
     {
@@ -4196,6 +5960,14 @@
     }
    ]
   },
+  "sf:renee-lia-de-voe": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Founded LUVA, a creative brand in the Kansas City metro area (VoyageKC Magazine)"
+    }
+   ]
+  },
   "sf:rina-nicole": {
    "role": [
     {
@@ -4212,15 +5984,31 @@
     }
    ]
   },
-  "sf:robert-castro": {
-   "role": [
+  "sf:rob-larrabee": {
+   "service": [
     {
-     "src": "highlights",
-     "snippet": "11 West — Front House Manager"
+     "src": "footprint",
+     "snippet": "Served on the St"
+    }
+   ]
+  },
+  "sf:robin-dipasquale": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Taught Comparative Primate Anatomy at the University at Buffalo for seven years before starting at Clarkson University in 2024"
     },
     {
-     "src": "synopsis",
-     "snippet": "He is a front house manager at 11 West"
+     "src": "footprint",
+     "snippet": "Teaches Human Anatomy I and II, Health Systems I: Global Health, and Neuroscience at Clarkson University (Clarkson University)"
+    }
+   ]
+  },
+  "sf:salako-gbenga-oladoyin": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Mentors young scholars through Michael Taiwo Scholarships in his free time"
     }
    ]
   },
@@ -4243,6 +6031,10 @@
     {
      "src": "synopsis",
      "snippet": "Board-certified in geriatrics since 2002, with emeritus status in 2022, she previously served on the physical therapy faculties at Utica University and Clarkson and has held roles including hospital clinic director and Director of…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Completed her APTA Fellowship in Higher Education Leadership capstone project on faculty development in teaching and learning for Clarkson's DPT program, Jul 2026 (APTA Academy of Education)"
     }
    ],
    "recurrence": [
@@ -4268,6 +6060,14 @@
     }
    ]
   },
+  "sf:shelleymae-bartlett": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Serves on the Ministry Leadership Team of Fresh Oil Ministries International, listed there as Prop"
+    }
+   ]
+  },
   "fdb:silas_smith": {
    "role": [
     {
@@ -4283,6 +6083,10 @@
     {
      "src": "footprint",
      "snippet": "Produced a music video for public television for the Orchestra of Northern New York's Young Artist Competition and organized group cover-song recordings (Email, Oct 2020)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Co-founded a Wednesday-evening Bible study in summer 2018 with Christian Tomford, meeting at Tomford's Potsdam apartment and working through the book of John"
     }
    ],
    "recurrence": [
@@ -4345,6 +6149,66 @@
     {
      "src": "synopsis",
      "snippet": "She is a branch manager at North Country Savings Bank and was educated at SUNY Canton and Madrid-Waddington High School"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Tasha Bernard holds the title Assistant Vice President at North Country Savings Bank (Datanyze)"
+    }
+   ]
+  },
+  "sf:thomas-quant": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Business Development Manager / Systems Engineer at Chimera Integrations, Potsdam, since August 2021; Associate's in Electro-Mechanical Technology from Alfred State College (Topline)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Founded Potsdam-based Alltech Integrations Corporation with two partners around 2008 and served as its Operations Manager, growing it from 3 to 18 employees by Jan 2014 (Locksmith Ledger)"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Founded Potsdam-based Alltech Integrations Corporation with two partners around 2008 and served as its Operations Manager, growing it from 3 to 18 employees by Jan 2014 (Locksmith Ledger)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Founded Potsdam-based Alltech Integrations Corporation with two partners around 2008 and served as its Operations Manager, growing it from 3 to 18 employees by Jan 2014 (Locksmith Ledger)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Founded Potsdam-based Alltech Integrations Corporation with two partners around 2008 and served as its Operations Manager, growing it from 3 to 18 employees by Jan 2014 (Locksmith Ledger)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Business Development Manager / Systems Engineer at Chimera Integrations, Potsdam, since August 2021; Associate's in Electro-Mechanical Technology from Alfred State College (Topline)"
+    }
+   ]
+  },
+  "sf:tim-lashomb": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Led worship in Madrid, Plattsburgh and Moira in June 2021 (iMessage record)"
+    }
+   ]
+  },
+  "sf:toni-ajayi": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Led a music video project in May and June 2020 with multiple participants, a Zoom planning meeting, and shoots including one at Ives Park, wrapping on June 8, 2020 (iMessage record)"
+    }
+   ]
+  },
+  "sf:toni-squires": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Works as a nurse manager at Canton-Potsdam Hospital (SignalHire)"
     }
    ]
   },
@@ -4353,6 +6217,30 @@
     {
      "src": "footprint",
      "snippet": "She was approved by the Gouverneur Central School District board as a returning substitute teacher for the 2026-27 school year"
+    }
+   ]
+  },
+  "sf:victoria-fitch": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Director of Stewardship at SUNY Potsdam since Jan 2020; earned a B.S"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Led the online campus tour for SUNY Potsdam's Reunion 2026, Jul 2026 (SUNY Potsdam)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Director of Stewardship at SUNY Potsdam since Jan 2020; earned a B.S"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Led the online campus tour for SUNY Potsdam's Reunion 2026, Jul 2026 (SUNY Potsdam)"
     }
    ]
   },
@@ -4406,6 +6294,10 @@
    "recurrence": [
     {
      "src": "footprint",
+     "snippet": "Served as Director of Safety and Security at Jefferson Community College in Watertown in 2018"
+    },
+    {
+     "src": "footprint",
      "snippet": "Clarkson University's 2025 Annual Security & Fire Safety Report names him Director of Campus Safety & Security on the university's Emergency Response Team, and Clarkson lists him as the point of contact for Campus Safety & Security on…"
     },
     {
@@ -4444,6 +6336,32 @@
      "src": "highlights",
      "snippet": "New England College — Vice-President for Academic Affairs"
     }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "As SUNY Canton president, he led the college into a partnership with Carthage Area Hospital's Rural Healthcare Employment and Advancement Program (RHEAP), named in a $5 million, 5-year state HELP grant, with SUNY Canton slated to…"
+    }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Serves on the boards of Claxton-Hepburn Medical Center, the St"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Joined the Merrimack College faculty in 1981; his 17 years there included Professor, Assistant to the Dean of Arts and Sciences, Chairman of the Chemistry Department, and Dean of Science and Engineering"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Became SUNY Canton's fourth President on July 1, 2014, after serving as Vice President for Academic Affairs at New England College from 1998 to 2005 and at Southern Polytechnic State University from 2005 (SUNY Canton)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Became SUNY Canton's fourth President on July 1, 2014, after serving as Vice President for Academic Affairs at New England College from 1998 to 2005 and at Southern Polytechnic State University from 2005 (SUNY Canton)"
+    }
    ]
   },
   "sf:ryan-blount": {
@@ -4452,6 +6370,34 @@
      "src": "synopsis",
      "snippet": "Ryan Blount is a chief warrant officer 2 in the brigade S1 shop of HHC, 27th Infantry Brigade Combat Team (New York Army National Guard)"
     }
+   ],
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Helped build the 27th Infantry Brigade Combat Team's sand table at Fort Irwin, Oct 2011 (DVIDS)"
+    }
+   ]
+  },
+  "sf:kayla-ervin": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Holds an Associate of Arts in General Studies from Columbia Southern University, completed 42A Human Resources training with the 369th Adjutant General Battalion at Fort Jackson and BLC at Eastover, SC, holds an active Secret security…"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Holds an Associate of Arts in General Studies from Columbia Southern University, completed 42A Human Resources training with the 369th Adjutant General Battalion at Fort Jackson and BLC at Eastover, SC, holds an active Secret security…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Holds an Associate of Arts in General Studies from Columbia Southern University, completed 42A Human Resources training with the 369th Adjutant General Battalion at Fort Jackson and BLC at Eastover, SC, holds an active Secret security…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Holds an Associate of Arts in General Studies from Columbia Southern University, completed 42A Human Resources training with the 369th Adjutant General Battalion at Fort Jackson and BLC at Eastover, SC, holds an active Secret security…"
+    }
    ]
   },
   "sf:kyle-davis": {
@@ -4459,6 +6405,10 @@
     {
      "src": "synopsis",
      "snippet": "Kyle Davis is a captain in HHC, 27th Infantry Brigade Combat Team (New York Army National Guard)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Took part in a nighttime land navigation exercise in Belém, Brazil on November 3, 2023 ahead of Exercise Southern Vanguard 24, serving as a captain with the 258th Field Artillery Regiment"
     }
    ]
   },
@@ -4477,15 +6427,53 @@
      "snippet": "Served as the 369th Sustainment Brigade's Sexual Assault Response Coordinator while deployed; 20 years of Army service as of 2023; from Buffalo, New York (DVIDS)"
     }
    ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Led a SHARP briefing for leaders at North Fort Hood, Texas on September 25, 2022, while serving as a Sergeant First Class with the 369th Sustainment Brigade"
+    }
+   ],
    "recurrence": [
+    {
+     "src": "synopsis",
+     "snippet": "Zalika Ajamu is a New York Army National Guard soldier promoted to Master Sergeant in March 2023 while deployed in Kuwait, with 20 years of Army service as of 2023"
+    },
     {
      "src": "footprint",
      "snippet": "Served as the 369th Sustainment Brigade's Sexual Assault Response Coordinator while deployed; 20 years of Army service as of 2023; from Buffalo, New York (DVIDS)"
     }
    ]
   },
+  "sf:evan-dimakas": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Served as a Captain and commanding officer of B Company, 182nd Infantry Regiment, Massachusetts National Guard, in Poptun, Guatemala, Jul 2019 (U.S"
+    }
+   ]
+  },
+  "sf:jennifer-meyer": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Worked as a long-term substitute teacher for Greece Central School District (Bold.pro)"
+    }
+   ]
+  },
+  "sf:cristian-ruiz-marquez": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Helped lead a Citizen Preparedness Corps training for the Town of Smithtown, Mar 23, 2026 (listed as Cristiam Ruiz Marquez) (Town of Smithtown)"
+    }
+   ]
+  },
   "sf:andrew-fox": {
    "action": [
+    {
+     "src": "synopsis",
+     "snippet": "The Fox Family Farm hosts the church's picnics and baptisms"
+    },
     {
      "src": "footprint",
      "snippet": "Organized the July 2018 U-Haul unload welcome for Eric Trelease’s return to the North Country at Christian Fellowship Center in Madrid (Email, Jul 2018)"
@@ -4493,6 +6481,12 @@
     {
      "src": "footprint",
      "snippet": "The Fox Family Farm hosts Christian Fellowship Center’s picnic and baptisms (Email, Aug 2021)"
+    }
+   ],
+   "service": [
+    {
+     "src": "synopsis",
+     "snippet": "Andrew Fox is part of Christian Fellowship Center and helped organize a welcome event there in July 2018"
     }
    ],
    "recurrence": [
@@ -4517,6 +6511,26 @@
    ]
   },
   "sf:jackie-card": {
+   "role": [
+    {
+     "src": "highlights",
+     "snippet": "Community Engagement Coordinator, GardenShare"
+    },
+    {
+     "src": "synopsis",
+     "snippet": "Jackie Card is the Community Engagement Coordinator at GardenShare in Canton, New York; she came to St"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Community Engagement Coordinator at GardenShare in Canton, New York; came to St"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "She coordinated Upward soccer operations at the church in early 2018"
+    }
+   ],
    "recurrence": [
     {
      "src": "footprint",
@@ -4535,6 +6549,26 @@
    ]
   },
   "sf:mark-cornett": {
+   "role": [
+    {
+     "src": "highlights",
+     "snippet": "Senior Sales Director, Precise Biometrics"
+    },
+    {
+     "src": "synopsis",
+     "snippet": "Mark Cornett is a Senior Sales Director at Precise Biometrics"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Senior Sales Director at Precise Biometrics; quoted in 2021 on Precise's YOUNiQ facial-recognition access agreement with Clarkson University's North Country Incubator in Potsdam (Biometric Update)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Joined Precise Biometrics in January 2017 when it acquired NexID Biometrics, where he had worked since 2011 helping to bring fingerprint spoof detection technology developed at Clarkson University to market"
+    }
+   ],
    "correspondent": [
     {
      "src": "footprint",
@@ -4547,6 +6581,34 @@
    ]
   },
   "sf:sarah-diederich": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Works as a Music Teacher at Lisbon Central School District, Lisbon, NY (Lisbon Central School District)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Serves on the Community Performance Series Advisory Board at SUNY Potsdam for the Fall 2026 season, listed in the series program as a 2002 graduate with a 2008 master's degree"
+    },
+    {
+     "src": "specialty",
+     "snippet": "Music, Teaching"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Serves on the Community Performance Series Advisory Board at SUNY Potsdam for the Fall 2026 season, listed in the series program as a 2002 graduate with a 2008 master's degree"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Serves on the Community Performance Series Advisory Board at SUNY Potsdam for the Fall 2026 season, listed in the series program as a 2002 graduate with a 2008 master's degree"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Serves on the Community Performance Series Advisory Board at SUNY Potsdam for the Fall 2026 season, listed in the series program as a 2002 graduate with a 2008 master's degree"
+    }
+   ],
    "correspondent": [
     {
      "src": "footprint",
@@ -4583,10 +6645,26 @@
    ]
   },
   "sf:debbie-flack": {
+   "role": [
+    {
+     "src": "footprint",
+     "snippet": "Received SUNY Canton's President's Meritorious Service Award in 2026, jointly with Sandy Walker (SUNY Canton)"
+    }
+   ],
    "service": [
+    {
+     "src": "synopsis",
+     "snippet": "Debbie Flack is part of Christian Fellowship Center; she served on the ACC publicity team in 2019"
+    },
     {
      "src": "footprint",
      "snippet": "Served on the ACC publicity team in 2019 (Email, 2019)"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Earned SUNY Canton Part-Time Honors repeatedly as a part-time student, most recently for the Spring 2026 semester (Merit Pages)"
     }
    ],
    "correspondent": [
@@ -4597,30 +6675,6 @@
     {
      "src": "footprint",
      "snippet": "Served on the ACC publicity team in 2019 (Email, 2019)"
-    }
-   ]
-  },
-  "sf:damaris-duarte": {
-   "correspondent": [
-    {
-     "src": "footprint",
-     "snippet": "Applicant on the GoBe International 2025 missions-trip application thread (Email, 2024)"
-    },
-    {
-     "src": "footprint",
-     "snippet": "Applicant on the GoBe International 2025 missions-trip application thread (Email, 2024)"
-    }
-   ]
-  },
-  "sf:kathy-whiteford": {
-   "correspondent": [
-    {
-     "src": "footprint",
-     "snippet": "Correspondent on Christmas threads in 2015, in JD’s earliest email era (Email, 2015)"
-    },
-    {
-     "src": "footprint",
-     "snippet": "Correspondent on Christmas threads in 2015, in JD’s earliest email era (Email, 2015)"
     }
    ]
   },
@@ -4666,18 +6720,6 @@
     }
    ]
   },
-  "sf:lydia-wangerin": {
-   "correspondent": [
-    {
-     "src": "footprint",
-     "snippet": "Christian Fellowship Academy cast member in 2018; one of a Wangerin sibling set with Ina Wangerin and Gabe Wangerin (Email, Dec 2019)"
-    },
-    {
-     "src": "footprint",
-     "snippet": "Christian Fellowship Academy cast member in 2018; one of a Wangerin sibling set with Ina Wangerin and Gabe Wangerin (Email, Dec 2019)"
-    }
-   ]
-  },
   "sf:hannah-whiteford": {
    "correspondent": [
     {
@@ -4715,22 +6757,16 @@
    ]
   },
   "sf:janice-dane": {
-   "correspondent": [
+   "service": [
     {
-     "src": "footprint",
-     "snippet": "Dane’ of the Christian Fellowship Academy yearbook staff, corresponding 2017–2019 (Email, 2019)"
-    },
-    {
-     "src": "footprint",
-     "snippet": "Dane’ of the Christian Fellowship Academy yearbook staff, corresponding 2017–2019 (Email, 2019)"
+     "src": "synopsis",
+     "snippet": "Janice Dane is part of Christian Fellowship Center and helped with design and the yearbook at Christian Fellowship Academy around 2017"
     }
-   ]
-  },
-  "sf:jai-dane": {
+   ],
    "correspondent": [
     {
      "src": "footprint",
-     "snippet": "Provided design and iMovie help in the Christian Fellowship Academy orbit in 2017 (Email, 2017)"
+     "snippet": "Dane’ of the Christian Fellowship Academy yearbook staff, corresponding 2017–2019 (Email, 2019)"
     },
     {
      "src": "footprint",
@@ -4741,8 +6777,8 @@
   "sf:theresa-smith": {
    "service": [
     {
-     "src": "footprint",
-     "snippet": "Served on the ACC publicity team in 2019 (Email, 2019)"
+     "src": "synopsis",
+     "snippet": "Theresa Smith served on the ACC publicity team in 2019"
     }
    ],
    "correspondent": [
@@ -4815,6 +6851,178 @@
      "snippet": "Daughter of Eric Trelease and Jennifer Trelease; lived in Türkiye with her family in 2015, where her parents were finding a school for her (Email, Aug 2015)"
     }
    ]
+  },
+  "sf:raegan-grant": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Served as an adult volunteer and chaperone on a Girl Scouts trip to the Galapagos Islands, Jul 2024 (Girl Scouts of NYPENN Pathways)"
+    }
+   ]
+  },
+  "sf:eli-larson": {
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Became a Resident Assistant at SUNY Canton and launched the spiritual club Axios, which hosts worship nights in the Kingston Theater (SUNY Canton)"
+    }
+   ]
+  },
+  "sf:erik-lamay": {
+   "recurrence": [
+    {
+     "src": "context",
+     "snippet": "Worked together briefly at Ogdensburg International Airport; JD still runs into him regularly at the SUNY Potsdam fitness gym"
+    }
+   ]
+  },
+  "sf:zachary-dean": {
+   "role": [
+    {
+     "src": "synopsis",
+     "snippet": "CPT Zachary Dean commands Headquarters and Headquarters Company (HHC), 27th Infantry Brigade Combat Team, New York Army National Guard"
+    }
+   ]
+  },
+  "ct:azlyn richardson": {
+   "role": [
+    {
+     "src": "synopsis",
+     "snippet": "Azlyn Richardson is a Clarkson University student who works in Clarkson athletics game-day operations, as In-Game Promotions & Marketing Manager and at the Cheel Arena box office"
+    },
+    {
+     "src": "footprint",
+     "snippet": "In-Game Promotions & Marketing Manager at Clarkson University since August 2026 (LinkedIn)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Serves as Social Media & Marketing Coordinator on the leadership team of Jones Hockey Development in Potsdam, New York"
+    }
+   ]
+  },
+  "sf:janelle-evans": {
+   "role": [
+    {
+     "src": "synopsis",
+     "snippet": "Janelle Evans, of Bethune, Saskatchewan, is a senior forward and alternate captain on the Clarkson University women's hockey team"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Forward, #17, and alternate captain for the Clarkson University women's hockey team in her senior season, 2026-27 (Elite Prospects)"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Won the faceoff that set up Kennedy Sisson's game-winning goal in Clarkson's 2-1 win over Yale, Nov 13, 2026 (Clarkson University Athletics)"
+    }
+   ]
+  },
+  "sf:kaitlyn-mallette": {
+   "service": [
+    {
+     "src": "footprint",
+     "snippet": "Has one sister, Grace Mallette, a preschool teacher; her mother helps her grandfather operate his apple orchard (Clarkson University Athletics)"
+    },
+    {
+     "src": "specialty",
+     "snippet": "Ice Hockey, Teaching"
+    }
+   ]
+  },
+  "sf:steve-evans": {
+   "role": [
+    {
+     "src": "synopsis",
+     "snippet": "He is a former security supervisor at Canton-Potsdam Hospital, where he and Blake Burr were the two supervisors reporting to Security Director Wayne Lougheed"
+    }
+   ]
+  },
+  "sf:cassandra-fernandez": {
+   "role": [
+    {
+     "src": "synopsis",
+     "snippet": "Cassandra Fernandez is a captain in the New York Army National Guard and the officer in charge of the S1 section at Headquarters and Headquarters Company, 427th Brigade Support Battalion, in Syracuse"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Deputy brigade S1 and battalion S1 since February 2024; enlisted as a human resources specialist in 2014 and commissioned through the AMEDD Basic Officer Leader Course in 2018 (LinkedIn profile)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "State Medical Readiness Officer, August 2021 to September 2022; earlier roles include Casualty Affairs Coordinator and Education Services Officer (LinkedIn profile)"
+    }
+   ],
+   "action": [
+    {
+     "src": "footprint",
+     "snippet": "Led a Yin Yoga and Reiki session at Salt City Holistic Health in June 2025 (Tora Movement)"
+    }
+   ],
+   "service": [
+    {
+     "src": "synopsis",
+     "snippet": "She lives in the Syracuse area and teaches yoga at Salt City Holistic Health, where she leads Slow Flow classes and a monthly Yin with Reiki session; she completed her 200-hour yoga teacher training at Jai Yoga School and is a Reiki…"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Yoga teacher at Salt City Holistic Health in Syracuse; completed 200-hour teacher training at Jai Yoga School by November 2024 (Salt City Holistic Health; Yoga Alliance)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Teaches Slow Flow Yoga twice a week at Salt City Holistic Health in Syracuse, on Tuesdays at 6 PM and Sundays at 10 AM"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "footprint",
+     "snippet": "Deputy brigade S1 and battalion S1 since February 2024; enlisted as a human resources specialist in 2014 and commissioned through the AMEDD Basic Officer Leader Course in 2018 (LinkedIn profile)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Deputy brigade S1 and battalion S1 since February 2024; enlisted as a human resources specialist in 2014 and commissioned through the AMEDD Basic Officer Leader Course in 2018 (LinkedIn profile)"
+    },
+    {
+     "src": "footprint",
+     "snippet": "State Medical Readiness Officer, August 2021 to September 2022; earlier roles include Casualty Affairs Coordinator and Education Services Officer (LinkedIn profile)"
+    }
+   ]
+  },
+  "sf:michelle-tolar": {
+   "role": [
+    {
+     "src": "highlights",
+     "snippet": "Assistant Principal (7th Grade), Haltom Middle School — Birdville ISD"
+    },
+    {
+     "src": "synopsis",
+     "snippet": "Michelle Tolar is the 7th-grade assistant principal at Haltom Middle School in Birdville ISD in Haltom City, Texas, and lives in Bedford, Texas"
+    },
+    {
+     "src": "synopsis",
+     "snippet": "She previously served as assistant principal at the Academy at C"
+    }
+   ],
+   "service": [
+    {
+     "src": "synopsis",
+     "snippet": "Thomas Elementary in Birdville, after advanced academics, teaching, and assessment roles in Hurst-Euless-Bedford ISD and four years of teaching in Fairfax County, Virginia"
+    },
+    {
+     "src": "synopsis",
+     "snippet": "Her professional profile lists a bachelor's degree from Clarkson University, a Master of Teaching from SUNY Potsdam, and master's and doctoral degrees from Lamar University; she is a member of the Alpha Delta Kappa sorority in Potsdam"
+    },
+    {
+     "src": "footprint",
+     "snippet": "Worked in Hurst-Euless-Bedford ISD from 2005 to 2018 as an advanced academics specialist, a teacher, and an assessment facilitator, after serving as a fourth-grade team lead in Fairfax County Public Schools in Virginia from 2002 to…"
+    }
+   ],
+   "recurrence": [
+    {
+     "src": "synopsis",
+     "snippet": "Thomas Elementary in Birdville, after advanced academics, teaching, and assessment roles in Hurst-Euless-Bedford ISD and four years of teaching in Fairfax County, Virginia"
+    }
+   ]
   }
  },
  "questions": [
@@ -4822,7 +7030,7 @@
    "id": "cancel",
    "text": "Who in this group is most likely to cancel plans last minute?",
    "source": "document starter",
-   "evidence_status": "No on-file evidence base: 0 of 727 profiles contain any canceling, no-show, or rescheduling language. No honest behavioral category can be built for this question yet — it can only be run after observations are logged."
+   "evidence_status": "No on-file evidence base: 2 of 728 profiles contain any canceling, no-show, or rescheduling language. No honest behavioral category can be built for this question yet — it can only be run after observations are logged."
   },
   {
    "id": "volunteer",
@@ -4834,7 +7042,7 @@
    "id": "bill",
    "text": "Who would split a bill without tracking every dollar?",
    "source": "document starter",
-   "evidence_status": "No on-file evidence base: 0 of 727 profiles contain any bill-splitting or money-handling behavior language. The directory records what people do publicly, not how they handle a check."
+   "evidence_status": "No on-file evidence base: 1 of 728 profiles contain any bill-splitting or money-handling behavior language. The directory records what people do publicly, not how they handle a check."
   }
  ],
  "pools": [
@@ -5093,7 +7301,6 @@
     "ig:megan.furner",
     "ig:meganrconverse",
     "ig:meggreg4",
-    "ig:megphill_",
     "ig:melody_maurer",
     "ig:mercy.maurer",
     "ig:micahmcculley_",
@@ -5146,7 +7353,6 @@
     "ig:savannah2416",
     "ig:si3rragrace",
     "ig:sierra_damon",
-    "ig:slaminsam22",
     "ig:sphip_06",
     "ig:spurgeonfiddle",
     "ig:sregan1717",
@@ -5243,7 +7449,6 @@
     "ct:paige alves",
     "ct:julia andryuk",
     "ct:justin daniels",
-    "ct:debbie swyka",
     "ct:sarah pederson",
     "ct:david hartman",
     "ct:andrew wiseman",
@@ -5267,7 +7472,6 @@
     "ct:william dunphey",
     "ct:katelyn tomford",
     "sf:gabby-olivia",
-    "sf:aaron-cote",
     "sf:acacia-white",
     "sf:alan-k-daniels",
     "sf:alex-koberda",
@@ -5295,7 +7499,6 @@
     "sf:benjamin-emmanuel",
     "sf:benjamin-horner",
     "sf:beth-randall",
-    "sf:betty-cryderman-parlow",
     "sf:bob-blewett",
     "sf:bob-dale",
     "sf:brayden-amo",
@@ -5312,9 +7515,7 @@
     "sf:catherine-m-thomas",
     "sf:cathy-boyle",
     "sf:charlie-sharon-sweet",
-    "sf:chelsea-mg",
     "sf:christa-scott",
-    "sf:christine-johnson",
     "sf:christine-sinicropi-anderson",
     "sf:christopher-towler",
     "sf:cj-tomford",
@@ -5333,9 +7534,7 @@
     "sf:deanna-colbert-dennis",
     "sf:devon-sutton",
     "sf:dianalyn-martin",
-    "sf:donald-colbert",
     "sf:eliza-sullivan",
-    "sf:elizabeth-marquez",
     "sf:ellen-m-miller",
     "sf:elliot-martin",
     "sf:emily-baxter",
@@ -5447,7 +7646,6 @@
     "sf:morgan-arquette",
     "sf:morgan-williams",
     "sf:nanette-yervasi-holt",
-    "sf:natalie-wilson",
     "sf:nicole-lee-haverstock",
     "sf:nina-criscitello",
     "sf:noah-michael",
@@ -5466,7 +7664,6 @@
     "sf:richard-gilchrist",
     "sf:rina-nicole",
     "sf:rob-larrabee",
-    "sf:robert-castro",
     "sf:robin-dipasquale",
     "sf:rohallah-hakimvand",
     "sf:rumbidzai-mushamba",
@@ -5506,7 +7703,6 @@
     "sf:whitney-verbeck",
     "sf:willow-rosemarie",
     "sf:zvi-szafran",
-    "sf:jdmeyers_",
     "sf:ticia-cudjoe",
     "sf:kathleen-delage",
     "sf:ryan-blount",
@@ -5532,7 +7728,6 @@
     "sf:jennifer-meyer",
     "sf:christopher-pagan",
     "sf:raymond-persons",
-    "sf:ellison-pertuz",
     "sf:cristian-ruiz-marquez",
     "sf:nadia-thomas",
     "sf:daniel-todhunter",
@@ -5547,17 +7742,14 @@
     "sf:kayla-watkins",
     "sf:nelson-dane",
     "sf:debbie-flack",
-    "sf:damaris-duarte",
     "sf:kathy-whiteford",
     "sf:conor-miller-lynch",
     "sf:carol-fox",
     "sf:julie-cardinal",
-    "sf:lydia-wangerin",
     "sf:hannah-whiteford",
     "sf:liana-sinclair",
     "sf:danica-dunphey",
     "sf:janice-dane",
-    "sf:jai-dane",
     "sf:theresa-smith",
     "sf:julianna-smith",
     "sf:stephen-blackwood-smith",
@@ -5571,7 +7763,24 @@
     "sf:rosie-hoover",
     "sf:brianna-brothers",
     "sf:raegan-grant",
-    "sf:sam-rusaw"
+    "sf:sam-rusaw",
+    "sf:eli-larson",
+    "sf:nicholas-oddey",
+    "sf:erik-lamay",
+    "sf:matthew-merria",
+    "sf:zachary-dean",
+    "ct:azlyn richardson",
+    "sf:janelle-evans",
+    "sf:jenna-smellie",
+    "sf:raedyn-spademan",
+    "sf:isa-goettl",
+    "sf:kaitlyn-mallette",
+    "sf:breanne-sapp",
+    "sf:steve-evans",
+    "sf:cassandra-fernandez",
+    "sf:michelle-tolar",
+    "sf:caleb-froats",
+    "ct:gabriel wangerin"
    ]
   },
   {
@@ -5581,17 +7790,62 @@
    "basis": "requested pool — not a directory group",
    "supported": false,
    "members": [],
-   "unsupported_reason": "The directory carries no pickup soccer & frisbee group and no crew roster. Only 4 profiles mention soccer or frisbee at all, and they are mentions, not a roster (a 2015-era peer, an SLU frisbee-team president now in New Haven, a farmer who lists frisbee as a specialty, a youth-soccer email thread). The actual roster lives in JD's separate attendance tracker, which is not part of the baked dossier. A pool this method cannot define is recorded as unsupported rather than faked.",
+   "unsupported_reason": "The directory carries no pickup soccer & frisbee group and no crew roster. Only 14 profiles mention soccer or frisbee at all, and they are mentions, not a roster (a 2015-era peer, an SLU frisbee-team president now in New Haven, a farmer who lists frisbee as a specialty, a youth-soccer email thread). The actual roster lives in JD's separate attendance tracker, which is not part of the baked dossier. A pool this method cannot define is recorded as unsupported rather than faked.",
    "mention_only_members": [
+    {
+     "key": "ig:brian.m.zehr",
+     "name": "Brian M. Zehr",
+     "snippet": "Appointed girls' modified soccer coach at Lowville Academy for the fall 2025-26 season, approved August 11, 2025"
+    },
     {
      "key": "ig:john_zufall",
      "name": "John Zufall",
      "snippet": "Farmer, Ultimate Frisbee"
     },
     {
+     "key": "ig:m_atkinson03",
+     "name": "Mary Atkinson",
+     "snippet": "Has children of school age, for whom she explored scheduled paid school pickups in March 2022 (iMessage record)"
+    },
+    {
+     "key": "ig:max_ferran06",
+     "name": "Max Ferran",
+     "snippet": ""
+    },
+    {
+     "key": "ig:nevaeh_phillips",
+     "name": "Nevaeh Phillips",
+     "snippet": "She played soccer and softball"
+    },
+    {
+     "key": "ig:sarah.ellabb",
+     "name": "Sarah El-Labban",
+     "snippet": "Section X Athlete of Distinction — Girls Soccer (Potsdam)"
+    },
+    {
+     "key": "ct:emilee mcadoo",
+     "name": "Emilee McAdoo",
+     "snippet": "Emilee McAdoo worked at the Canton Bagelry during 2019-2021, coordinating morning transport pickups of shoeboxes and cambros bound for Potsdam"
+    },
+    {
      "key": "ct:colby criscitello",
      "name": "Colby Criscitello",
      "snippet": "His family's home was a regular gathering spot for the group after summer frisbee"
+    },
+    {
+     "key": "ct:susan buckley",
+     "name": "Susan Buckley",
+     "snippet": "Honored with a Make-A-Difference award by SUNY Canton women's soccer seniors on Faculty Appreciation Day, September 19, 2017, as a Criminal Investigation professor (SUNY Canton Athletics)"
+    },
+    {
+     "key": "sf:alexis-sullivan",
+     "name": "Alexis Sullivan",
+     "snippet": "Played four years of women's soccer and two years of women's basketball at SUNY Canton, starting all 14 soccer games she appeared in as a senior, Dec 2023 (SUNY Canton Athletics)"
+    },
+    {
+     "key": "sf:emma-kormanyos",
+     "name": "Emma Kormanyos",
+     "snippet": "Played soccer in fall 2016, with games and return trips from soccer affecting her evening availability"
     },
     {
      "key": "sf:grace cicchinelli",
@@ -5602,6 +7856,11 @@
      "key": "sf:jackie-card",
      "name": "Jackie Card",
      "snippet": "Recurring correspondent on Card family and youth soccer threads in the Christian Fellowship Center orbit, 2016–2019 (Email, 2019)"
+    },
+    {
+     "key": "sf:breanne-sapp",
+     "name": "Breanne Sapp",
+     "snippet": "Potsdam Central School Class of 2015; her senior profile in the Sandstoner 2015 yearbook lists Basketball 1,2,3,4, Soccer 1,2,3,4, Key Club 3,4, Student Council 2,3,4, and Varsity Club 2,3,4 (Sandstoner 2015)"
     }
    ]
   },
@@ -5611,108 +7870,7 @@
    "definition": "Everyone whose profile carries the CFC group — the directory's largest church community.",
    "basis": "group: CFC",
    "supported": true,
-   "members": [
-    "ig:_lanie_brown",
-    "ig:aaronjdaniels",
-    "ig:abbydaniels03",
-    "ig:adhope2006",
-    "ig:aidantruth",
-    "ig:amotwinsmom",
-    "ig:anastasia_g_daniels",
-    "ig:annabellerose.07",
-    "ig:annecatherina7",
-    "ig:ariannamason91",
-    "ig:benlevendusky",
-    "ig:briettapaladin",
-    "ig:bronwynpaladin",
-    "ig:cadencolbert",
-    "ig:carina_gilchrist",
-    "ig:carolinaxxmedina",
-    "ig:cathie_deschaine",
-    "ig:cloutlord_420",
-    "ig:criscitello_riley",
-    "ig:danielzufall",
-    "ig:daniveteree",
-    "ig:darlenesinclair3643",
-    "ig:david.tulloch.10",
-    "ig:davidzufall",
-    "ig:desknaebel",
-    "ig:doriejreiter",
-    "ig:dpaladin",
-    "ig:drewspov_",
-    "ig:eli.e.thomas",
-    "ig:elisameyers",
-    "ig:elizabeth.deschaine",
-    "ig:elizabethadaniels",
-    "ig:elliecriscitello",
-    "ig:ethan_j_bates",
-    "ig:evan_dennis_",
-    "ig:gabepaladin",
-    "ig:haashaus",
-    "ig:heathergamue",
-    "ig:heatherjdowling",
-    "ig:hennykv",
-    "ig:hopiek_09",
-    "ig:inawangerin",
-    "ig:jamesondunphey",
-    "ig:jamesphilipm",
-    "ig:jamiesinclair",
-    "ig:jeevesgreen",
-    "ig:jjcyph",
-    "ig:joetherockboyle",
-    "ig:john_zufall",
-    "ig:johnaeastmond",
-    "ig:johnmeyers_sr",
-    "ig:joshuamcgrath",
-    "ig:josiahjmartin",
-    "ig:jtmoulton",
-    "ig:kdusky",
-    "ig:laelcard",
-    "ig:lafaverspainting",
-    "ig:lydia_rose_martin",
-    "ig:m.bsouth02",
-    "ig:maggienjones_",
-    "ig:magzta89",
-    "ig:marblehilldesigns",
-    "ig:margaretnordberg",
-    "ig:megan.furner",
-    "ig:meggreg4",
-    "ig:melody_maurer",
-    "ig:morse_like_the_code",
-    "ig:mr_writers_block",
-    "ig:mrstabolt",
-    "ig:ms_dior.gor",
-    "ig:philip__dennis",
-    "ig:philipwangerin",
-    "ig:reneeockrin",
-    "ig:richardsinclair",
-    "ig:rosalie_page_smith",
-    "ig:ryanpdaniels",
-    "ig:spurgeonfiddle",
-    "ig:stefaniiabulakh",
-    "ig:taswyka",
-    "ig:tcriscitello",
-    "ig:teri_thebatemom",
-    "ig:the_nonsters",
-    "ig:tom_nate_ford",
-    "ig:vinnyvetere",
-    "ig:wholehearted_wife",
-    "ct:ben hull",
-    "ct:mike tomford",
-    "ct:alexis donnely",
-    "ct:katie mcgrath",
-    "ct:william dunphey",
-    "fdb:baxter_brown",
-    "sf:betty-cryderman-parlow",
-    "sf:colin-mackey",
-    "sf:deanna-colbert-dennis",
-    "fdb:esther_brown",
-    "sf:hudson-brown",
-    "sf:indira-quintana-lala",
-    "sf:joe-n-lydia-moore",
-    "sf:josiah-tabolt",
-    "sf:susan-blewett"
-   ]
+   "members": []
   },
   {
    "id": "clarkson-group",
@@ -5802,7 +7960,11 @@
     "sf:tammy-monroe",
     "sf:victor-njoku",
     "sf:wesley-hissong",
-    "sf:jdmeyers_"
+    "sf:janelle-evans",
+    "sf:jenna-smellie",
+    "sf:raedyn-spademan",
+    "sf:isa-goettl",
+    "sf:kaitlyn-mallette"
    ]
   },
   {
@@ -5816,29 +7978,46 @@
     "ig:cyrusking.47",
     "ig:delany._.durant",
     "ig:em_anuel_xa",
+    "ig:joshcparker_",
+    "ig:labellek14",
+    "ig:midwifesunday",
+    "ig:mr_writers_block",
     "ig:ms_dior.gor",
     "ig:nikki.sew",
     "ct:sarah darabon",
     "ct:emma gravlin",
     "ct:mark wentworth",
+    "ct:dr kring",
+    "sf:alisha-ohl",
     "sf:ashleigh-graveline",
     "sf:carol-harris-huckle",
+    "sf:christopher-towler",
     "sf:connor-caldwell",
     "sf:corbin-ladison",
+    "sf:dale-fournier",
     "sf:frederick-laud-amoah-darko-jr",
     "sf:hunter-woodrow",
     "sf:ilene-lashomb",
     "sf:ilene-rose",
+    "sf:jdmeyers_",
+    "sf:kwadwo-appiah-kubi",
+    "sf:lennart-johns",
     "sf:matthew-volz",
-    "sf:wesley-hissong"
+    "sf:robin-dipasquale",
+    "sf:samantha-marocco",
+    "sf:tammy-monroe",
+    "sf:wesley-hissong",
+    "sf:mark-cornett",
+    "sf:eleora-trelease",
+    "ct:azlyn richardson"
    ]
   }
  ],
  "pool_options": {
   "groups": [
    {
-    "name": "CFC",
-    "n": 100,
+    "name": "Christian Fellowship Center",
+    "n": 131,
     "keys": [
      "ig:_lanie_brown",
      "ig:aaronjdaniels",
@@ -5856,6 +8035,7 @@
      "ig:cadencolbert",
      "ig:carina_gilchrist",
      "ig:carolinaxxmedina",
+     "ig:catchandtrelease",
      "ig:cathie_deschaine",
      "ig:cloutlord_420",
      "ig:criscitello_riley",
@@ -5875,6 +8055,7 @@
      "ig:elliecriscitello",
      "ig:ethan_j_bates",
      "ig:evan_dennis_",
+     "ig:furious_myles",
      "ig:gabepaladin",
      "ig:haashaus",
      "ig:heathergamue",
@@ -5887,6 +8068,7 @@
      "ig:jamiesinclair",
      "ig:jeevesgreen",
      "ig:jjcyph",
+     "ig:jocelynrose04",
      "ig:joetherockboyle",
      "ig:john_zufall",
      "ig:johnaeastmond",
@@ -5895,6 +8077,8 @@
      "ig:josiahjmartin",
      "ig:jtmoulton",
      "ig:kdusky",
+     "ig:kevindaniels7",
+     "ig:kylepmoulton",
      "ig:laelcard",
      "ig:lafaverspainting",
      "ig:lydia_rose_martin",
@@ -5903,9 +8087,11 @@
      "ig:magzta89",
      "ig:marblehilldesigns",
      "ig:margaretnordberg",
+     "ig:marissa989",
      "ig:megan.furner",
      "ig:meggreg4",
      "ig:melody_maurer",
+     "ig:michelledaniels9",
      "ig:morse_like_the_code",
      "ig:mr_writers_block",
      "ig:mrstabolt",
@@ -5923,15 +8109,30 @@
      "ig:teri_thebatemom",
      "ig:the_nonsters",
      "ig:tom_nate_ford",
+     "ig:trentondaniels4",
      "ig:vinnyvetere",
      "ig:wholehearted_wife",
      "ct:ben hull",
+     "ct:libby thomas",
+     "ct:susan brown",
+     "ct:jonathan puglia",
      "ct:mike tomford",
      "ct:alexis donnely",
+     "ct:andrew haas",
+     "ct:colby criscitello",
+     "ct:justin daniels",
+     "ct:maggie lapinski",
+     "ct:megan daniels",
      "ct:katie mcgrath",
+     "ct:david tomford",
+     "ct:julie mcormond",
+     "ct:tim parker",
+     "ct:maggie thibodeau",
      "ct:william dunphey",
+     "sf:alan-k-daniels",
+     "sf:ann-parow-mackey",
+     "fdb:b._ryan_dunphey",
      "fdb:baxter_brown",
-     "sf:betty-cryderman-parlow",
      "sf:colin-mackey",
      "sf:deanna-colbert-dennis",
      "fdb:esther_brown",
@@ -5939,7 +8140,16 @@
      "sf:indira-quintana-lala",
      "sf:joe-n-lydia-moore",
      "sf:josiah-tabolt",
-     "sf:susan-blewett"
+     "sf:susan-blewett",
+     "sf:andrew-fox",
+     "sf:jackie-card",
+     "sf:sarah-diederich",
+     "sf:debbie-flack",
+     "sf:carol-fox",
+     "sf:danica-dunphey",
+     "sf:janice-dane",
+     "sf:stephen-blackwood-smith",
+     "sf:eleora-trelease"
     ]
    },
    {
@@ -6049,8 +8259,109 @@
     ]
    },
    {
+    "name": "Rochester Regional Health",
+    "n": 95,
+    "keys": [
+     "ig:abbystiles_",
+     "ig:acole313",
+     "ig:ally.sabre",
+     "ig:aspecthammy_",
+     "ig:cameramancory",
+     "ig:cornbrain",
+     "ig:daniel__manor",
+     "ig:daniellecaskinett",
+     "ig:elizabeth.deschaine",
+     "ig:emiliealbertt",
+     "ig:emma_bortnick5",
+     "ig:goodrowolivia",
+     "ig:gracyn_elizabeth",
+     "ig:hannahkhughes_",
+     "ig:hopiek_09",
+     "ig:hpuglia12",
+     "ig:jazmine_albin",
+     "ig:jordynbrothers5",
+     "ig:kalbelleau",
+     "ig:katelynmatthews10",
+     "ig:katie_marie162",
+     "ig:kaylemmccormick",
+     "ig:kourtneyypeets",
+     "ig:labellek14",
+     "ig:lynzeelou",
+     "ig:m_atkinson03",
+     "ig:mauramayer",
+     "ig:meg.peddle",
+     "ig:nat.waterman",
+     "ig:peyt0nsheehan",
+     "ig:ramseyclary",
+     "ig:ria.amo",
+     "ig:sregan1717",
+     "ig:syd.collins11",
+     "ig:zoeytaylor018",
+     "ct:danielle guimond",
+     "ct:ben hull",
+     "ct:corey laprad",
+     "ct:danny witkop",
+     "ct:brian patraw",
+     "ct:mike coventry",
+     "ct:danny wangerin",
+     "ct:christine sutter",
+     "ct:wayne lougheed",
+     "ct:danielle mcpherson",
+     "ct:brad ingram",
+     "ct:jessica braman",
+     "ct:blake burr",
+     "ct:sarah pederson",
+     "ct:kathy eggleson",
+     "ct:tim gault",
+     "ct:dr kring",
+     "sf:acacia-white",
+     "sf:alexis-sullivan",
+     "sf:amber-erwin",
+     "sf:ashley-lafay",
+     "sf:ashley-stdenis",
+     "sf:brittany-disalvo",
+     "sf:brittany-fountain-sharlow",
+     "sf:christine-sinicropi-anderson",
+     "sf:cora-capozzi",
+     "sf:courtney-cabaniss",
+     "sf:ellen-m-miller",
+     "sf:emily-kendall",
+     "sf:emily-ward",
+     "sf:emily-zimmer",
+     "sf:heather-marie",
+     "sf:jackie-shampine",
+     "sf:jaime-bicknell",
+     "sf:jennifer-gallagher-moore",
+     "sf:jillian-chapman",
+     "sf:joe-charlebois",
+     "sf:judson-foote",
+     "sf:julie-rose-lashomb",
+     "sf:katelynne-kulp",
+     "sf:katie-wolstenholme",
+     "sf:krysten-emily",
+     "sf:kyle-prescott",
+     "fdb:lacey_matott",
+     "sf:lexi-kennedy-labombard",
+     "sf:mackenzie-leigh",
+     "sf:maddie-morgan",
+     "sf:marissa-carl",
+     "sf:megan-eddy",
+     "sf:mel-zeallor",
+     "sf:michelle-chartier",
+     "sf:michelle-shirley",
+     "sf:morgan-arquette",
+     "sf:nicole-lee-haverstock",
+     "sf:savannah-durant",
+     "sf:toni-squires",
+     "sf:victoria lucas",
+     "sf:peyton-mussaw",
+     "sf:raegan-grant",
+     "sf:steve-evans"
+    ]
+   },
+   {
     "name": "SUNY Canton",
-    "n": 92,
+    "n": 94,
     "keys": [
      "ig:aaronjdaniels",
      "ig:abbystiles_",
@@ -6103,6 +8414,7 @@
      "ct:ethan ryan",
      "ct:meg howard",
      "ct:jessica braman",
+     "ct:justin daniels",
      "ct:sarah pederson",
      "ct:david hartman",
      "ct:samarah martin",
@@ -6130,6 +8442,7 @@
      "sf:isreal-tyler",
      "sf:jackie-shampine",
      "sf:james-harmer",
+     "sf:jdmeyers_",
      "sf:jennifer-gallagher-moore",
      "sf:jessica-osypiewski",
      "sf:joshua-dsouza",
@@ -6148,7 +8461,7 @@
    },
    {
     "name": "Clarkson University",
-    "n": 81,
+    "n": 86,
     "keys": [
      "ig:aidantruth",
      "ig:brendan.bombard_19",
@@ -6231,102 +8544,37 @@
      "sf:tammy-monroe",
      "sf:victor-njoku",
      "sf:wesley-hissong",
-     "sf:jdmeyers_"
-    ]
-   },
-   {
-    "name": "Rochester Regional Health",
-    "n": 71,
-    "keys": [
-     "ig:abbystiles_",
-     "ig:ally.sabre",
-     "ig:aspecthammy_",
-     "ig:cameramancory",
-     "ig:cornbrain",
-     "ig:daniel__manor",
-     "ig:daniellecaskinett",
-     "ig:elizabeth.deschaine",
-     "ig:emiliealbertt",
-     "ig:emma_bortnick5",
-     "ig:goodrowolivia",
-     "ig:hpuglia12",
-     "ig:jazmine_albin",
-     "ig:jordynbrothers5",
-     "ig:kalbelleau",
-     "ig:katelynmatthews10",
-     "ig:katie_marie162",
-     "ig:kaylemmccormick",
-     "ig:kourtneyypeets",
-     "ig:labellek14",
-     "ig:lynzeelou",
-     "ig:m_atkinson03",
-     "ig:mauramayer",
-     "ig:nat.waterman",
-     "ig:peyt0nsheehan",
-     "ig:ramseyclary",
-     "ig:sregan1717",
-     "ig:syd.collins11",
-     "ig:zoeytaylor018",
-     "ct:danielle guimond",
-     "ct:ben hull",
-     "ct:danny wangerin",
-     "ct:christine sutter",
-     "ct:wayne lougheed",
-     "ct:jessica braman",
-     "ct:blake burr",
-     "ct:sarah pederson",
-     "ct:kathy eggleson",
-     "sf:acacia-white",
-     "sf:alexis-sullivan",
-     "sf:amber-erwin",
-     "sf:ashley-lafay",
-     "sf:ashley-stdenis",
-     "sf:brittany-disalvo",
-     "sf:brittany-fountain-sharlow",
-     "sf:christine-sinicropi-anderson",
-     "sf:cora-capozzi",
-     "sf:courtney-cabaniss",
-     "sf:ellen-m-miller",
-     "sf:emily-kendall",
-     "sf:emily-ward",
-     "sf:emily-zimmer",
-     "sf:jackie-shampine",
-     "sf:joe-charlebois",
-     "sf:judson-foote",
-     "sf:julie-rose-lashomb",
-     "sf:katelynne-kulp",
-     "sf:katie-wolstenholme",
-     "sf:krysten-emily",
-     "sf:kyle-prescott",
-     "fdb:lacey_matott",
-     "sf:lexi-kennedy-labombard",
-     "sf:mackenzie-leigh",
-     "sf:maddie-morgan",
-     "sf:mel-zeallor",
-     "sf:michelle-chartier",
-     "sf:michelle-shirley",
-     "sf:morgan-arquette",
-     "sf:nicole-lee-haverstock",
-     "sf:savannah-durant",
-     "sf:victoria lucas"
+     "sf:janelle-evans",
+     "sf:jenna-smellie",
+     "sf:raedyn-spademan",
+     "sf:isa-goettl",
+     "sf:kaitlyn-mallette"
     ]
    },
    {
     "name": "U.S. Army",
-    "n": 46,
+    "n": 55,
     "keys": [
+     "ig:alexfornyassembly_",
      "ig:alli.potter17",
      "ig:askinnerusa",
      "ig:daddy_cheesebutt",
      "ig:ethan_j_bates",
      "ig:gab20n",
+     "ig:hannahllbanana",
+     "ig:jake_seguin",
      "ig:jazmynkyara",
      "ig:madi_kerr_",
      "ig:pmurphy_00",
      "ig:walczykmark",
+     "ct:justin estep",
+     "ct:natalie southworth",
+     "ct:irvin otero",
      "ct:andrew wiseman",
      "sf:courtney letiecq",
      "sf:jamal-moses",
+     "sf:jdmeyers_",
+     "sf:jeremy-taylor",
      "sf:willow-rosemarie",
      "sf:ticia-cudjoe",
      "sf:kathleen-delage",
@@ -6353,103 +8601,25 @@
      "sf:jennifer-meyer",
      "sf:christopher-pagan",
      "sf:raymond-persons",
-     "sf:ellison-pertuz",
      "sf:cristian-ruiz-marquez",
      "sf:nadia-thomas",
      "sf:daniel-todhunter",
      "sf:brenden-vanhorn",
      "sf:katherine-whitson",
      "sf:ian-wilson",
-     "sf:shannon-zych"
+     "sf:shannon-zych",
+     "sf:zachary-dean",
+     "sf:cassandra-fernandez"
     ]
    },
    {
-    "name": "27th IBCT",
-    "n": 35,
-    "keys": [
-     "ig:alexfornyassembly_",
-     "ct:natalie southworth",
-     "sf:ticia-cudjoe",
-     "sf:kathleen-delage",
-     "sf:ryan-blount",
-     "sf:kayla-ervin",
-     "sf:kyle-davis",
-     "sf:antolik",
-     "sf:wisdom",
-     "sf:adepegba",
-     "sf:murray",
-     "sf:zalika-ajamu",
-     "sf:ian-blunt",
-     "sf:taylynn-britton",
-     "sf:bartlomiej-brodzki",
-     "sf:tyreese-brown",
-     "sf:shania-clayton",
-     "sf:ian-conner",
-     "sf:nicholas-dailey",
-     "sf:evan-dimakas",
-     "sf:joann-duclos",
-     "sf:alexander-hacker",
-     "sf:matthew-hazen",
-     "sf:jordyn-hill",
-     "sf:jennifer-meyer",
-     "sf:christopher-pagan",
-     "sf:raymond-persons",
-     "sf:ellison-pertuz",
-     "sf:cristian-ruiz-marquez",
-     "sf:nadia-thomas",
-     "sf:daniel-todhunter",
-     "sf:brenden-vanhorn",
-     "sf:katherine-whitson",
-     "sf:ian-wilson",
-     "sf:shannon-zych"
-    ]
-   },
-   {
-    "name": "HHC 27th IBCT",
-    "n": 33,
-    "keys": [
-     "sf:ticia-cudjoe",
-     "sf:kathleen-delage",
-     "sf:ryan-blount",
-     "sf:kayla-ervin",
-     "sf:kyle-davis",
-     "sf:antolik",
-     "sf:wisdom",
-     "sf:adepegba",
-     "sf:murray",
-     "sf:zalika-ajamu",
-     "sf:ian-blunt",
-     "sf:taylynn-britton",
-     "sf:bartlomiej-brodzki",
-     "sf:tyreese-brown",
-     "sf:shania-clayton",
-     "sf:ian-conner",
-     "sf:nicholas-dailey",
-     "sf:evan-dimakas",
-     "sf:joann-duclos",
-     "sf:alexander-hacker",
-     "sf:matthew-hazen",
-     "sf:jordyn-hill",
-     "sf:jennifer-meyer",
-     "sf:christopher-pagan",
-     "sf:raymond-persons",
-     "sf:ellison-pertuz",
-     "sf:cristian-ruiz-marquez",
-     "sf:nadia-thomas",
-     "sf:daniel-todhunter",
-     "sf:brenden-vanhorn",
-     "sf:katherine-whitson",
-     "sf:ian-wilson",
-     "sf:shannon-zych"
-    ]
-   },
-   {
-    "name": "NTC",
-    "n": 27,
+    "name": "New Testament Church",
+    "n": 38,
     "keys": [
      "ig:alex_conn504",
      "ig:ariannamason91",
      "ig:cadencolbert",
+     "ig:cashhyyy",
      "ig:ceciliesmith2025",
      "ig:chelsea__mcgrath",
      "ig:cierrahitchman",
@@ -6459,21 +8629,113 @@
      "ig:janelc8",
      "ig:jeevesgreen",
      "ig:jennakesner",
+     "ig:jessicahurlbut",
      "ig:joshua_white3",
      "ig:josiahbounce",
      "ig:judder_budder",
      "ig:mark.it5",
+     "ig:micahmcculley_",
      "ig:noah_adams24",
      "ig:oliviamiller9334",
      "ig:philip__dennis",
      "ig:tom_nate_ford",
      "ig:ysabellamcolbert",
      "ct:justin cardinal",
+     "ct:julia tomford",
+     "ct:jason sweet",
+     "ct:savannah adams",
      "ct:david tomford",
      "ct:ana miller",
+     "sf:gabby-olivia",
      "sf:emma-kormanyos",
      "sf:gregory-hurlbut",
-     "sf:heather-ramsdell"
+     "sf:heather-ramsdell",
+     "sf:lindsey-elaine",
+     "sf:julie-cardinal",
+     "sf:brianna-brothers",
+     "sf:sam-rusaw"
+    ]
+   },
+   {
+    "name": "27th IBCT",
+    "n": 36,
+    "keys": [
+     "ig:alexfornyassembly_",
+     "ct:natalie southworth",
+     "sf:jdmeyers_",
+     "sf:ticia-cudjoe",
+     "sf:kathleen-delage",
+     "sf:ryan-blount",
+     "sf:kayla-ervin",
+     "sf:kyle-davis",
+     "sf:antolik",
+     "sf:wisdom",
+     "sf:adepegba",
+     "sf:murray",
+     "sf:zalika-ajamu",
+     "sf:ian-blunt",
+     "sf:taylynn-britton",
+     "sf:bartlomiej-brodzki",
+     "sf:tyreese-brown",
+     "sf:shania-clayton",
+     "sf:ian-conner",
+     "sf:nicholas-dailey",
+     "sf:evan-dimakas",
+     "sf:joann-duclos",
+     "sf:alexander-hacker",
+     "sf:matthew-hazen",
+     "sf:jordyn-hill",
+     "sf:jennifer-meyer",
+     "sf:christopher-pagan",
+     "sf:raymond-persons",
+     "sf:cristian-ruiz-marquez",
+     "sf:nadia-thomas",
+     "sf:daniel-todhunter",
+     "sf:brenden-vanhorn",
+     "sf:katherine-whitson",
+     "sf:ian-wilson",
+     "sf:shannon-zych",
+     "sf:zachary-dean"
+    ]
+   },
+   {
+    "name": "HHC 27th IBCT",
+    "n": 34,
+    "keys": [
+     "sf:jdmeyers_",
+     "sf:ticia-cudjoe",
+     "sf:kathleen-delage",
+     "sf:ryan-blount",
+     "sf:kayla-ervin",
+     "sf:kyle-davis",
+     "sf:antolik",
+     "sf:wisdom",
+     "sf:adepegba",
+     "sf:murray",
+     "sf:zalika-ajamu",
+     "sf:ian-blunt",
+     "sf:taylynn-britton",
+     "sf:bartlomiej-brodzki",
+     "sf:tyreese-brown",
+     "sf:shania-clayton",
+     "sf:ian-conner",
+     "sf:nicholas-dailey",
+     "sf:evan-dimakas",
+     "sf:joann-duclos",
+     "sf:alexander-hacker",
+     "sf:matthew-hazen",
+     "sf:jordyn-hill",
+     "sf:jennifer-meyer",
+     "sf:christopher-pagan",
+     "sf:raymond-persons",
+     "sf:cristian-ruiz-marquez",
+     "sf:nadia-thomas",
+     "sf:daniel-todhunter",
+     "sf:brenden-vanhorn",
+     "sf:katherine-whitson",
+     "sf:ian-wilson",
+     "sf:shannon-zych",
+     "sf:zachary-dean"
     ]
    },
    {
@@ -6506,30 +8768,59 @@
     ]
    },
    {
-    "name": "St. Lawrence University",
-    "n": 16,
+    "name": "Army National Guard",
+    "n": 22,
     "keys": [
-     "ig:courtney_delosh",
-     "ig:delany._.durant",
-     "ig:hulton2moulton",
-     "ig:jjcyph",
-     "ig:katrina.cutler",
-     "ig:kylepmoulton",
-     "ig:liammillerlynch",
-     "ct:ben hull",
-     "ct:brooke larrabee",
-     "ct:elena trempe",
-     "ct:grace ockrin",
-     "sf:bob-blewett",
-     "sf:chelsea-mg",
-     "sf:emma turell",
-     "sf:grace cicchinelli",
-     "sf:rob-larrabee"
+     "ig:alexfornyassembly_",
+     "ig:ethan_j_bates",
+     "ig:hannahllbanana",
+     "ig:jake_seguin",
+     "ct:justin estep",
+     "sf:courtney letiecq",
+     "sf:jdmeyers_",
+     "sf:ticia-cudjoe",
+     "sf:kathleen-delage",
+     "sf:ryan-blount",
+     "sf:kayla-ervin",
+     "sf:kyle-davis",
+     "sf:antolik",
+     "sf:wisdom",
+     "sf:adepegba",
+     "sf:zalika-ajamu",
+     "sf:jordyn-hill",
+     "sf:jennifer-meyer",
+     "sf:christopher-pagan",
+     "sf:ian-wilson",
+     "sf:zachary-dean",
+     "sf:cassandra-fernandez"
+    ]
+   },
+   {
+    "name": "Lewis School",
+    "n": 17,
+    "keys": [
+     "ct:richard tacchino",
+     "sf:alisha-ohl",
+     "sf:ashleigh-graveline",
+     "sf:beth-randall",
+     "sf:brittany-disalvo",
+     "sf:christopher-towler",
+     "sf:dale-fournier",
+     "sf:david-disalvo",
+     "sf:heather-shattuck",
+     "sf:jaime-bicknell",
+     "sf:kara-ferguson",
+     "sf:karen-hoover",
+     "sf:kwadwo-appiah-kubi",
+     "sf:lennart-johns",
+     "sf:robin-dipasquale",
+     "sf:samantha-marocco",
+     "sf:tammy-monroe"
     ]
    },
    {
     "name": "FAMILY",
-    "n": 15,
+    "n": 16,
     "keys": [
      "ig:_cathaccino_",
      "ig:cloutlord_420",
@@ -6543,15 +8834,39 @@
      "ig:tcriscitello",
      "ct:emily criscitello",
      "ct:colby criscitello",
+     "sf:jdmeyers_",
      "sf:lisa-criscitello",
      "sf:maria-tallo",
      "sf:molly-criscitello"
     ]
    },
    {
-    "name": "CFA",
-    "n": 14,
+    "name": "St. Lawrence University",
+    "n": 16,
     "keys": [
+     "ig:chelsea__mcgrath",
+     "ig:courtney_delosh",
+     "ig:delany._.durant",
+     "ig:hulton2moulton",
+     "ig:jjcyph",
+     "ig:katrina.cutler",
+     "ig:kylepmoulton",
+     "ig:liammillerlynch",
+     "ct:ben hull",
+     "ct:brooke larrabee",
+     "ct:elena trempe",
+     "ct:grace ockrin",
+     "sf:bob-blewett",
+     "sf:emma turell",
+     "sf:grace cicchinelli",
+     "sf:rob-larrabee"
+    ]
+   },
+   {
+    "name": "Christian Fellowship Academy",
+    "n": 15,
+    "keys": [
+     "ig:briettapaladin",
      "ig:bronwynpaladin",
      "ig:criscitello_riley",
      "ig:darlenesinclair3643",
@@ -6569,57 +8884,87 @@
     ]
    },
    {
-    "name": "Clarkson Security",
-    "n": 9,
+    "name": "U.S. Air Force",
+    "n": 10,
     "keys": [
-     "ig:brendan.bombard_19",
-     "ct:sarah darabon",
-     "ct:emma gravlin",
-     "sf:carol-harris-huckle",
+     "ig:lochlan_bower",
+     "ig:outrageouslyloved",
+     "ct:mark dehoff",
+     "ct:ben hull",
      "sf:connor-caldwell",
-     "sf:corbin-ladison",
-     "sf:hunter-woodrow",
-     "sf:matthew-volz",
-     "sf:wesley-hissong"
+     "sf:grace-lapointe",
+     "sf:kevin-lynch",
+     "sf:peter-johnson",
+     "sf:ryan-blount",
+     "sf:antolik"
     ]
    },
    {
-    "name": "MUTUAL FRIENDS",
-    "n": 4,
+    "name": "S1",
+    "n": 6,
     "keys": [
-     "ig:emilywangerin",
-     "ig:johnnny_martinnn_",
-     "ig:mercy.maurer",
-     "sf:whitney-verbeck"
+     "sf:ticia-cudjoe",
+     "sf:kathleen-delage",
+     "sf:ryan-blount",
+     "sf:kayla-ervin",
+     "sf:murray",
+     "sf:cassandra-fernandez"
     ]
    },
    {
-    "name": "WORK",
-    "n": 4,
+    "name": "Air National Guard",
+    "n": 3,
     "keys": [
-     "ig:elizabeth.deschaine",
-     "ig:evan_dennis_",
-     "ig:hopiek_09",
-     "ig:taswyka"
+     "sf:grace-lapointe",
+     "sf:ryan-blount",
+     "sf:antolik"
+    ]
+   },
+   {
+    "name": "St. Lawrence County Sheriff's Office",
+    "n": 2,
+    "keys": [
+     "sf:matthew-merria",
+     "sf:breanne-sapp"
+    ]
+   },
+   {
+    "name": "U.S. Air Force ROTC",
+    "n": 2,
+    "keys": [
+     "ig:delany._.durant",
+     "ct:mark dehoff"
+    ]
+   },
+   {
+    "name": "U.S. Navy",
+    "n": 2,
+    "keys": [
+     "sf:jeremy-taylor",
+     "sf:victoria lucas"
     ]
    }
   ],
   "churches": [
    {
-    "name": "CFC",
-    "n": 74,
+    "name": "Christian Fellowship Center",
+    "n": 116,
     "keys": [
      "ig:_lanie_brown",
      "ig:aaronjdaniels",
+     "ig:abbydaniels03",
      "ig:adhope2006",
+     "ig:aidantruth",
      "ig:amotwinsmom",
      "ig:anastasia_g_daniels",
      "ig:annabellerose.07",
      "ig:annecatherina7",
+     "ig:ariannamason91",
      "ig:benlevendusky",
      "ig:briettapaladin",
      "ig:bronwynpaladin",
      "ig:carina_gilchrist",
+     "ig:catchandtrelease",
      "ig:cathie_deschaine",
      "ig:criscitello_riley",
      "ig:danielzufall",
@@ -6632,108 +8977,163 @@
      "ig:dpaladin",
      "ig:elisameyers",
      "ig:elliecriscitello",
+     "ig:evan_dennis_",
+     "ig:furious_myles",
      "ig:gabepaladin",
      "ig:haashaus",
      "ig:heathergamue",
      "ig:heatherjdowling",
      "ig:hennykv",
+     "ig:hopiek_09",
      "ig:inawangerin",
      "ig:jamesondunphey",
      "ig:jamesphilipm",
      "ig:jamiesinclair",
+     "ig:jeevesgreen",
+     "ig:jjcyph",
+     "ig:jocelynrose04",
      "ig:joetherockboyle",
      "ig:john_zufall",
      "ig:johnaeastmond",
      "ig:johnmeyers_sr",
      "ig:joshuamcgrath",
      "ig:kdusky",
+     "ig:kevindaniels7",
+     "ig:kylepmoulton",
+     "ig:laelcard",
      "ig:lafaverspainting",
      "ig:lydia_rose_martin",
+     "ig:m.bsouth02",
      "ig:maggienjones_",
      "ig:magzta89",
      "ig:marblehilldesigns",
      "ig:margaretnordberg",
+     "ig:marissa989",
+     "ig:megan.furner",
      "ig:meggreg4",
      "ig:melody_maurer",
+     "ig:michelledaniels9",
      "ig:morse_like_the_code",
      "ig:mr_writers_block",
      "ig:mrstabolt",
      "ig:ms_dior.gor",
+     "ig:philipwangerin",
      "ig:reneeockrin",
      "ig:richardsinclair",
      "ig:rosalie_page_smith",
+     "ig:ryanpdaniels",
      "ig:spurgeonfiddle",
      "ig:stefaniiabulakh",
+     "ig:taswyka",
      "ig:tcriscitello",
      "ig:teri_thebatemom",
      "ig:the_nonsters",
+     "ig:trentondaniels4",
      "ig:vinnyvetere",
      "ig:wholehearted_wife",
      "ct:ben hull",
+     "ct:libby thomas",
+     "ct:susan brown",
+     "ct:jonathan puglia",
      "ct:mike tomford",
      "ct:alexis donnely",
+     "ct:andrew haas",
+     "ct:justin daniels",
+     "ct:maggie lapinski",
+     "ct:megan daniels",
      "ct:katie mcgrath",
+     "ct:david tomford",
+     "ct:julie mcormond",
+     "ct:tim parker",
+     "ct:maggie thibodeau",
      "ct:william dunphey",
+     "sf:alan-k-daniels",
+     "sf:ann-parow-mackey",
+     "fdb:b._ryan_dunphey",
      "fdb:baxter_brown",
-     "sf:betty-cryderman-parlow",
      "sf:deanna-colbert-dennis",
      "fdb:esther_brown",
      "sf:hudson-brown",
      "sf:indira-quintana-lala",
      "sf:josiah-tabolt",
      "sf:susan-blewett",
-     "sf:carol-fox"
+     "sf:andrew-fox",
+     "sf:jackie-card",
+     "sf:sarah-diederich",
+     "sf:debbie-flack",
+     "sf:carol-fox",
+     "sf:danica-dunphey",
+     "sf:janice-dane",
+     "sf:stephen-blackwood-smith",
+     "sf:eleora-trelease"
     ]
    },
    {
-    "name": "NTC",
-    "n": 24,
+    "name": "New Testament Church",
+    "n": 36,
     "keys": [
      "ig:alex_conn504",
      "ig:ariannamason91",
      "ig:cadencolbert",
+     "ig:cashhyyy",
      "ig:ceciliesmith2025",
      "ig:chelsea__mcgrath",
      "ig:cierrahitchman",
+     "ig:eli.e.thomas",
      "ig:gabi_paige",
      "ig:isaiahreiter",
      "ig:janelc8",
      "ig:jennakesner",
+     "ig:jessicahurlbut",
      "ig:joshua_white3",
      "ig:josiahbounce",
      "ig:judder_budder",
      "ig:mark.it5",
+     "ig:micahmcculley_",
      "ig:noah_adams24",
      "ig:oliviamiller9334",
      "ig:philip__dennis",
      "ig:ysabellamcolbert",
      "ct:justin cardinal",
+     "ct:julia tomford",
+     "ct:jason sweet",
+     "ct:savannah adams",
      "ct:david tomford",
      "ct:ana miller",
+     "sf:gabby-olivia",
      "sf:emma-kormanyos",
      "sf:gregory-hurlbut",
-     "sf:heather-ramsdell"
+     "sf:heather-ramsdell",
+     "sf:lindsey-elaine",
+     "sf:julie-cardinal",
+     "sf:brianna-brothers",
+     "sf:sam-rusaw"
     ]
    },
    {
-    "name": "Calvary Baptist",
-    "n": 6,
+    "name": "Calvary Baptist Church",
+    "n": 10,
     "keys": [
      "ig:philipwangerin",
+     "ct:justin estep",
      "ct:destiny ingram",
      "ct:brad ingram",
      "fdb:amber_ingram",
+     "sf:jdmeyers_",
      "sf:jeremy-taylor",
-     "sf:kim-sisk"
+     "sf:kim-sisk",
+     "sf:kathy-whiteford",
+     "sf:hannah-whiteford"
     ]
    }
   ],
   "companies": [
    {
     "name": "Rochester Regional Health",
-    "n": 73,
+    "n": 95,
     "keys": [
      "ig:abbystiles_",
+     "ig:acole313",
      "ig:ally.sabre",
      "ig:aspecthammy_",
      "ig:cameramancory",
@@ -6744,6 +9144,9 @@
      "ig:emiliealbertt",
      "ig:emma_bortnick5",
      "ig:goodrowolivia",
+     "ig:gracyn_elizabeth",
+     "ig:hannahkhughes_",
+     "ig:hopiek_09",
      "ig:hpuglia12",
      "ig:jazmine_albin",
      "ig:jordynbrothers5",
@@ -6756,21 +9159,30 @@
      "ig:lynzeelou",
      "ig:m_atkinson03",
      "ig:mauramayer",
+     "ig:meg.peddle",
      "ig:nat.waterman",
      "ig:peyt0nsheehan",
      "ig:ramseyclary",
+     "ig:ria.amo",
      "ig:sregan1717",
      "ig:syd.collins11",
      "ig:zoeytaylor018",
      "ct:danielle guimond",
      "ct:ben hull",
+     "ct:corey laprad",
+     "ct:danny witkop",
+     "ct:brian patraw",
+     "ct:mike coventry",
      "ct:danny wangerin",
      "ct:christine sutter",
      "ct:wayne lougheed",
+     "ct:danielle mcpherson",
+     "ct:brad ingram",
      "ct:jessica braman",
      "ct:blake burr",
      "ct:sarah pederson",
      "ct:kathy eggleson",
+     "ct:tim gault",
      "ct:dr kring",
      "sf:acacia-white",
      "sf:alexis-sullivan",
@@ -6786,8 +9198,11 @@
      "sf:emily-kendall",
      "sf:emily-ward",
      "sf:emily-zimmer",
+     "sf:heather-marie",
      "sf:jackie-shampine",
      "sf:jaime-bicknell",
+     "sf:jennifer-gallagher-moore",
+     "sf:jillian-chapman",
      "sf:joe-charlebois",
      "sf:judson-foote",
      "sf:julie-rose-lashomb",
@@ -6799,30 +9214,45 @@
      "sf:lexi-kennedy-labombard",
      "sf:mackenzie-leigh",
      "sf:maddie-morgan",
+     "sf:marissa-carl",
+     "sf:megan-eddy",
      "sf:mel-zeallor",
      "sf:michelle-chartier",
      "sf:michelle-shirley",
      "sf:morgan-arquette",
      "sf:nicole-lee-haverstock",
      "sf:savannah-durant",
-     "sf:victoria lucas"
+     "sf:toni-squires",
+     "sf:victoria lucas",
+     "sf:peyton-mussaw",
+     "sf:raegan-grant",
+     "sf:steve-evans"
     ]
    },
    {
     "name": "U.S. Army",
-    "n": 45,
+    "n": 55,
     "keys": [
+     "ig:alexfornyassembly_",
      "ig:alli.potter17",
      "ig:askinnerusa",
      "ig:daddy_cheesebutt",
+     "ig:ethan_j_bates",
      "ig:gab20n",
+     "ig:hannahllbanana",
+     "ig:jake_seguin",
      "ig:jazmynkyara",
      "ig:madi_kerr_",
      "ig:pmurphy_00",
      "ig:walczykmark",
+     "ct:justin estep",
+     "ct:natalie southworth",
+     "ct:irvin otero",
      "ct:andrew wiseman",
      "sf:courtney letiecq",
      "sf:jamal-moses",
+     "sf:jdmeyers_",
+     "sf:jeremy-taylor",
      "sf:willow-rosemarie",
      "sf:ticia-cudjoe",
      "sf:kathleen-delage",
@@ -6849,19 +9279,62 @@
      "sf:jennifer-meyer",
      "sf:christopher-pagan",
      "sf:raymond-persons",
-     "sf:ellison-pertuz",
      "sf:cristian-ruiz-marquez",
      "sf:nadia-thomas",
      "sf:daniel-todhunter",
      "sf:brenden-vanhorn",
      "sf:katherine-whitson",
      "sf:ian-wilson",
-     "sf:shannon-zych"
+     "sf:shannon-zych",
+     "sf:zachary-dean",
+     "sf:cassandra-fernandez"
+    ]
+   },
+   {
+    "name": "Clarkson University",
+    "n": 36,
+    "keys": [
+     "ig:brendan.bombard_19",
+     "ig:cyrusking.47",
+     "ig:delany._.durant",
+     "ig:em_anuel_xa",
+     "ig:joshcparker_",
+     "ig:labellek14",
+     "ig:midwifesunday",
+     "ig:mr_writers_block",
+     "ig:ms_dior.gor",
+     "ig:nikki.sew",
+     "ct:sarah darabon",
+     "ct:emma gravlin",
+     "ct:mark wentworth",
+     "ct:dr kring",
+     "sf:alisha-ohl",
+     "sf:ashleigh-graveline",
+     "sf:carol-harris-huckle",
+     "sf:christopher-towler",
+     "sf:connor-caldwell",
+     "sf:corbin-ladison",
+     "sf:dale-fournier",
+     "sf:frederick-laud-amoah-darko-jr",
+     "sf:hunter-woodrow",
+     "sf:ilene-lashomb",
+     "sf:ilene-rose",
+     "sf:jdmeyers_",
+     "sf:kwadwo-appiah-kubi",
+     "sf:lennart-johns",
+     "sf:matthew-volz",
+     "sf:robin-dipasquale",
+     "sf:samantha-marocco",
+     "sf:tammy-monroe",
+     "sf:wesley-hissong",
+     "sf:mark-cornett",
+     "sf:eleora-trelease",
+     "ct:azlyn richardson"
     ]
    },
    {
     "name": "Park Bros.",
-    "n": 29,
+    "n": 36,
     "keys": [
      "ig:_cathaccino_",
      "ig:big_dawg_j",
@@ -6876,51 +9349,62 @@
      "ig:emijent",
      "ig:ethan_j_bates",
      "ig:evan_dennis_",
+     "ig:frannie_anniee",
+     "ig:gabeockrin",
      "ig:gabepaladin",
      "ig:hopiek_09",
      "ig:jtmoulton",
      "ig:katrina.cutler",
+     "ig:luannbailey",
+     "ig:maliahwright",
      "ig:mckinley.22",
      "ig:mercy.maurer",
      "ig:molliiwhitee",
      "ig:t.fetterley",
+     "ig:the.ndrx",
      "ig:tom_nate_ford",
      "ct:megan davis",
      "ct:emilee mcadoo",
      "ct:william dunphey",
      "sf:asher-cragg",
+     "fdb:b._ryan_dunphey",
      "sf:matthew-cote",
      "sf:whitney-verbeck",
+     "sf:nicholas-matott",
      "sf:rosie-hoover"
     ]
    },
    {
-    "name": "Clarkson University",
-    "n": 19,
+    "name": "Army National Guard",
+    "n": 23,
     "keys": [
-     "ig:brendan.bombard_19",
-     "ig:cyrusking.47",
-     "ig:delany._.durant",
-     "ig:em_anuel_xa",
-     "ig:ms_dior.gor",
-     "ig:nikki.sew",
-     "ct:sarah darabon",
-     "ct:emma gravlin",
-     "ct:mark wentworth",
-     "sf:ashleigh-graveline",
-     "sf:carol-harris-huckle",
-     "sf:connor-caldwell",
-     "sf:corbin-ladison",
-     "sf:frederick-laud-amoah-darko-jr",
-     "sf:hunter-woodrow",
-     "sf:ilene-lashomb",
-     "sf:ilene-rose",
-     "sf:matthew-volz",
-     "sf:wesley-hissong"
+     "ig:alexfornyassembly_",
+     "ig:ethan_j_bates",
+     "ig:hannahllbanana",
+     "ig:jake_seguin",
+     "ct:justin estep",
+     "sf:courtney letiecq",
+     "sf:jdmeyers_",
+     "sf:ticia-cudjoe",
+     "sf:kathleen-delage",
+     "sf:ryan-blount",
+     "sf:kayla-ervin",
+     "sf:kyle-davis",
+     "sf:antolik",
+     "sf:wisdom",
+     "sf:adepegba",
+     "sf:murray",
+     "sf:zalika-ajamu",
+     "sf:jordyn-hill",
+     "sf:jennifer-meyer",
+     "sf:christopher-pagan",
+     "sf:ian-wilson",
+     "sf:zachary-dean",
+     "sf:cassandra-fernandez"
     ]
    },
    {
-    "name": "CFC",
+    "name": "Christian Fellowship Center",
     "n": 10,
     "keys": [
      "ig:abbydaniels03",
@@ -6936,9 +9420,38 @@
     ]
    },
    {
-    "name": "SUNY Canton",
-    "n": 5,
+    "name": "U.S. Air Force",
+    "n": 10,
     "keys": [
+     "ig:lochlan_bower",
+     "ig:outrageouslyloved",
+     "ct:mark dehoff",
+     "ct:ben hull",
+     "sf:connor-caldwell",
+     "sf:grace-lapointe",
+     "sf:kevin-lynch",
+     "sf:peter-johnson",
+     "sf:ryan-blount",
+     "sf:antolik"
+    ]
+   },
+   {
+    "name": "New York State Police",
+    "n": 6,
+    "keys": [
+     "ig:dawsonwiegandt",
+     "ig:ejb1203",
+     "ig:kale_hitchman",
+     "ct:joe mastro",
+     "sf:noah-michael",
+     "sf:rob-larrabee"
+    ]
+   },
+   {
+    "name": "SUNY Canton",
+    "n": 6,
+    "keys": [
+     "ig:colleendcheney",
      "ig:m.not.a.lobster",
      "ig:mayaatchan",
      "ct:susan buckley",
@@ -6947,14 +9460,35 @@
     ]
    },
    {
-    "name": "roch",
+    "name": "SUNY Potsdam",
     "n": 5,
     "keys": [
-     "ig:hannahkhughes_",
-     "ig:meg.peddle",
-     "sf:heather-marie",
-     "sf:marissa-carl",
-     "sf:megan-eddy"
+     "ig:joetherockboyle",
+     "ig:livparker5",
+     "ig:mr_writers_block",
+     "sf:kyle-prescott",
+     "sf:victoria-fitch"
+    ]
+   },
+   {
+    "name": "St. Lawrence County Sheriff's Office",
+    "n": 5,
+    "keys": [
+     "ig:dawsonwiegandt",
+     "ig:kylgot",
+     "ct:bryan noble",
+     "sf:matthew-merria",
+     "sf:breanne-sapp"
+    ]
+   },
+   {
+    "name": "From the Heart Cabinetry",
+    "n": 4,
+    "keys": [
+     "ig:cloutlord_420",
+     "ig:madstop136",
+     "ig:tcriscitello",
+     "ct:emily criscitello"
     ]
    },
    {
@@ -6968,13 +9502,32 @@
     ]
    },
    {
-    "name": "SUNY Potsdam",
+    "name": "Massena Central School District",
     "n": 4,
     "keys": [
-     "ig:joetherockboyle",
-     "ig:livparker5",
-     "ig:mr_writers_block",
-     "sf:kyle-prescott"
+     "ig:ceciliesmith2025",
+     "ig:gabi_paige",
+     "ig:oliviamiller9334",
+     "ct:ana miller"
+    ]
+   },
+   {
+    "name": "Seaway Valley Prevention Council",
+    "n": 4,
+    "keys": [
+     "ig:delany._.durant",
+     "ig:marissa.k19",
+     "ct:brooke larrabee",
+     "sf:morgan-arquette"
+    ]
+   },
+   {
+    "name": "Air National Guard",
+    "n": 3,
+    "keys": [
+     "sf:grace-lapointe",
+     "sf:ryan-blount",
+     "sf:antolik"
     ]
    },
    {
@@ -6996,30 +9549,12 @@
     ]
    },
    {
-    "name": "Army National Guard",
-    "n": 3,
-    "keys": [
-     "ig:ethan_j_bates",
-     "ig:hannahllbanana",
-     "ig:jake_seguin"
-    ]
-   },
-   {
     "name": "Beaver Camp",
     "n": 3,
     "keys": [
      "ig:brian.m.zehr",
      "ig:liz.zehr",
      "sf:christa-scott"
-    ]
-   },
-   {
-    "name": "From the Heart Cabinetry",
-    "n": 3,
-    "keys": [
-     "ig:cloutlord_420",
-     "ig:tcriscitello",
-     "ct:emily criscitello"
     ]
    },
    {
@@ -7032,48 +9567,30 @@
     ]
    },
    {
-    "name": "NY",
+    "name": "Ogdensburg International Airport - OGS",
     "n": 3,
     "keys": [
-     "sf:acacia-white",
-     "sf:pete-molinero",
-     "sf:renee-dale"
+     "ig:sammace11",
+     "ct:jon mart",
+     "sf:jim-wing"
     ]
    },
    {
-    "name": "New York State Police",
+    "name": "Salmon River Central School District",
     "n": 3,
     "keys": [
-     "ig:ejb1203",
-     "sf:noah-michael",
-     "sf:rob-larrabee"
+     "ig:cashhyyy",
+     "sf:ashleigh-graveline",
+     "sf:g-c-jaggs"
     ]
    },
    {
-    "name": "Seaway Valley Prevention Council",
+    "name": "St. Lawrence University",
     "n": 3,
     "keys": [
-     "ig:delany._.durant",
-     "ig:marissa.k19",
-     "ct:brooke larrabee"
-    ]
-   },
-   {
-    "name": "St. Lawrence County Sheriff's Office",
-    "n": 3,
-    "keys": [
-     "ig:dawsonwiegandt",
-     "ig:kylgot",
-     "ct:bryan noble"
-    ]
-   },
-   {
-    "name": "U.S. Air Force",
-    "n": 3,
-    "keys": [
-     "ct:ben hull",
-     "sf:connor-caldwell",
-     "sf:kevin-lynch"
+     "ig:jjcyph",
+     "ct:jason sweet",
+     "sf:bob-blewett"
     ]
    }
   ]
@@ -7094,304 +9611,60 @@
   "funnel": [
    {
     "stage": "Pool — CFC group",
-    "n": 100,
-    "keys": [
-     "ig:_lanie_brown",
-     "ig:aaronjdaniels",
-     "ig:abbydaniels03",
-     "ig:adhope2006",
-     "ig:aidantruth",
-     "ig:amotwinsmom",
-     "ig:anastasia_g_daniels",
-     "ig:annabellerose.07",
-     "ig:annecatherina7",
-     "ig:ariannamason91",
-     "ig:benlevendusky",
-     "ig:briettapaladin",
-     "ig:bronwynpaladin",
-     "ig:cadencolbert",
-     "ig:carina_gilchrist",
-     "ig:carolinaxxmedina",
-     "ig:cathie_deschaine",
-     "ig:cloutlord_420",
-     "ig:criscitello_riley",
-     "ig:danielzufall",
-     "ig:daniveteree",
-     "ig:darlenesinclair3643",
-     "ig:david.tulloch.10",
-     "ig:davidzufall",
-     "ig:desknaebel",
-     "ig:doriejreiter",
-     "ig:dpaladin",
-     "ig:drewspov_",
-     "ig:eli.e.thomas",
-     "ig:elisameyers",
-     "ig:elizabeth.deschaine",
-     "ig:elizabethadaniels",
-     "ig:elliecriscitello",
-     "ig:ethan_j_bates",
-     "ig:evan_dennis_",
-     "ig:gabepaladin",
-     "ig:haashaus",
-     "ig:heathergamue",
-     "ig:heatherjdowling",
-     "ig:hennykv",
-     "ig:hopiek_09",
-     "ig:inawangerin",
-     "ig:jamesondunphey",
-     "ig:jamesphilipm",
-     "ig:jamiesinclair",
-     "ig:jeevesgreen",
-     "ig:jjcyph",
-     "ig:joetherockboyle",
-     "ig:john_zufall",
-     "ig:johnaeastmond",
-     "ig:johnmeyers_sr",
-     "ig:joshuamcgrath",
-     "ig:josiahjmartin",
-     "ig:jtmoulton",
-     "ig:kdusky",
-     "ig:laelcard",
-     "ig:lafaverspainting",
-     "ig:lydia_rose_martin",
-     "ig:m.bsouth02",
-     "ig:maggienjones_",
-     "ig:magzta89",
-     "ig:marblehilldesigns",
-     "ig:margaretnordberg",
-     "ig:megan.furner",
-     "ig:meggreg4",
-     "ig:melody_maurer",
-     "ig:morse_like_the_code",
-     "ig:mr_writers_block",
-     "ig:mrstabolt",
-     "ig:ms_dior.gor",
-     "ig:philip__dennis",
-     "ig:philipwangerin",
-     "ig:reneeockrin",
-     "ig:richardsinclair",
-     "ig:rosalie_page_smith",
-     "ig:ryanpdaniels",
-     "ig:spurgeonfiddle",
-     "ig:stefaniiabulakh",
-     "ig:taswyka",
-     "ig:tcriscitello",
-     "ig:teri_thebatemom",
-     "ig:the_nonsters",
-     "ig:tom_nate_ford",
-     "ig:vinnyvetere",
-     "ig:wholehearted_wife",
-     "ct:ben hull",
-     "ct:mike tomford",
-     "ct:alexis donnely",
-     "ct:katie mcgrath",
-     "ct:william dunphey",
-     "fdb:baxter_brown",
-     "sf:betty-cryderman-parlow",
-     "sf:colin-mackey",
-     "sf:deanna-colbert-dennis",
-     "fdb:esther_brown",
-     "sf:hudson-brown",
-     "sf:indira-quintana-lala",
-     "sf:joe-n-lydia-moore",
-     "sf:josiah-tabolt",
-     "sf:susan-blewett"
-    ]
+    "n": 0,
+    "keys": []
    },
    {
     "stage": "After: Holds a leadership or logistics role",
-    "n": 28,
-    "keys": [
-     "ig:aaronjdaniels",
-     "ig:amotwinsmom",
-     "ig:anastasia_g_daniels",
-     "ig:benlevendusky",
-     "ig:bronwynpaladin",
-     "ig:daniveteree",
-     "ig:david.tulloch.10",
-     "ig:davidzufall",
-     "ig:dpaladin",
-     "ig:gabepaladin",
-     "ig:jamesphilipm",
-     "ig:jamiesinclair",
-     "ig:jeevesgreen",
-     "ig:jjcyph",
-     "ig:jtmoulton",
-     "ig:kdusky",
-     "ig:lydia_rose_martin",
-     "ig:megan.furner",
-     "ig:melody_maurer",
-     "ig:mr_writers_block",
-     "ig:richardsinclair",
-     "ig:ryanpdaniels",
-     "ig:tom_nate_ford",
-     "ct:ben hull",
-     "ct:mike tomford",
-     "ct:alexis donnely",
-     "ct:william dunphey",
-     "sf:colin-mackey"
-    ]
+    "n": 0,
+    "keys": []
    },
    {
     "stage": "After: Has organized or run a specific activity",
-    "n": 4,
-    "keys": [
-     "ig:anastasia_g_daniels",
-     "ig:benlevendusky",
-     "ig:gabepaladin",
-     "ig:jamiesinclair"
-    ]
+    "n": 0,
+    "keys": []
    },
    {
     "stage": "After: Shows up repeatedly, over time",
-    "n": 2,
-    "keys": [
-     "ig:anastasia_g_daniels",
-     "ig:jamiesinclair"
-    ]
+    "n": 0,
+    "keys": []
    }
   ],
   "base_rates": {
    "role": {
-    "n": 28,
-    "pct": 28.0,
+    "n": 0,
+    "pct": 0,
     "barely_narrows": false
    },
    "action": {
-    "n": 7,
-    "pct": 7.0,
+    "n": 0,
+    "pct": 0,
     "barely_narrows": false
    },
    "recurrence": {
-    "n": 16,
-    "pct": 16.0,
+    "n": 0,
+    "pct": 0,
     "barely_narrows": false
    },
    "service": {
-    "n": 14,
-    "pct": 14.0,
+    "n": 0,
+    "pct": 0,
     "barely_narrows": false
    },
    "hosts": {
     "n": 0,
-    "pct": 0.0,
+    "pct": 0,
     "barely_narrows": false
    },
    "correspondent": {
-    "n": 4,
-    "pct": 4.0,
+    "n": 0,
+    "pct": 0,
     "barely_narrows": false
    }
   },
   "shortlist_label": "A shortlist, not a conclusion",
-  "shortlist": [
-   {
-    "key": "ig:jamiesinclair",
-    "name": "Jamie Sinclair",
-    "observations": 6,
-    "contexts": 2,
-    "grade": "Probable",
-    "evidence": {
-     "role": [
-      {
-       "src": "highlights",
-       "snippet": "Pastor, Christian Fellowship Center (ordained 2015)"
-      },
-      {
-       "src": "highlights",
-       "snippet": "Lead Pastor, Christian Fellowship Center, Canton"
-      },
-      {
-       "src": "synopsis",
-       "snippet": "Jamie Sinclair serves as Lead Pastor at Christian Fellowship Center in Canton, New York"
-      }
-     ],
-     "action": [
-      {
-       "src": "highlights",
-       "snippet": "Led CFC Canton launch (2016)"
-      },
-      {
-       "src": "synopsis",
-       "snippet": "He was appointed to lead the Canton congregation when it launched weekly services in May 2016"
-      }
-     ],
-     "recurrence": [
-      {
-       "src": "synopsis",
-       "snippet": "He was ordained as a Christian Fellowship Center pastor in November 2015, after four years serving as the center's college-ministry leader"
-      },
-      {
-       "src": "synopsis",
-       "snippet": "He was appointed to lead the Canton congregation when it launched weekly services in May 2016"
-      }
-     ]
-    },
-    "presence_note": null,
-    "falsifier": "One observation that would overturn this placement: Jamie repeatedly declining, or handing off, exactly this kind of unglamorous task when it arises in this pool's setting.",
-    "scope": "Covers only the on-file observations listed, in this pool's context. It is a claim about recorded habits, never about character, motive, or identity."
-   },
-   {
-    "key": "ig:anastasia_g_daniels",
-    "name": "Anastasia Daniels",
-    "observations": 4,
-    "contexts": 2,
-    "grade": "Probable",
-    "evidence": {
-     "role": [
-      {
-       "src": "highlights",
-       "snippet": "Coordinator, CFC Potsdam Youth Group"
-      },
-      {
-       "src": "highlights",
-       "snippet": "Coordinator, CFC Worship Nights"
-      },
-      {
-       "src": "highlights",
-       "snippet": "Youth Group coordinator, Christian Fellowship Center Potsdam (2024)"
-      }
-     ],
-     "action": [
-      {
-       "src": "synopsis",
-       "snippet": "She served as coordinator for Christian Fellowship Center's weekly youth group in Potsdam in 2024 and for a CFC Potsdam Worship Night in August 2023"
-      }
-     ],
-     "recurrence": [
-      {
-       "src": "synopsis",
-       "snippet": "She served as coordinator for Christian Fellowship Center's weekly youth group in Potsdam in 2024 and for a CFC Potsdam Worship Night in August 2023"
-      }
-     ]
-    },
-    "presence_note": null,
-    "falsifier": "One observation that would overturn this placement: Anastasia repeatedly declining, or handing off, exactly this kind of unglamorous task when it arises in this pool's setting.",
-    "scope": "Covers only the on-file observations listed, in this pool's context. It is a claim about recorded habits, never about character, motive, or identity."
-   }
-  ],
-  "prediction": {
-   "id": "sp-pred-1",
-   "registered": "2026-10-27",
-   "registered_by": "Luna (engine seed, under JD's method document)",
-   "event": "Next CFC Canton Sunday gathering",
-   "event_date": "2026-11-01",
-   "question_id": "volunteer",
-   "question": "Who would be the first to volunteer for the hard job?",
-   "pool_id": "cfc",
-   "predicted_key": "ig:jamiesinclair",
-   "predicted_name": "Jamie Sinclair",
-   "predicted_text": "If a last-minute help need is called out at the next CFC Canton Sunday gathering (setup, coverage, teardown, or a gap in a rota), Jamie Sinclair will step in personally among the first — not delegate it — and take one of the unglamorous tasks.",
-   "basis": [
-    "Shortlist survivor: passes all three pre-registered categories (role, action, recurrence) in the CFC pool funnel, 100 -> 28 -> 4 -> 2.",
-    "6 distinct on-file observations across 2 contexts — the most of any shortlist member still in the area (members on file as having left are excluded from the pick, not from the list).",
-    "Pastor, Christian Fellowship Center (ordained 2015)",
-    "Led CFC Canton launch (2016)",
-    "He was ordained as a Christian Fellowship Center pastor in November 2015, after four years serving as the center's college-ministry leader"
-   ],
-   "status": "PENDING OUTCOME",
-   "note": "A shortlist is not a conclusion: this prediction is the check the method demands. Mark the outcome in the Prediction tracker after the event."
-  },
+  "shortlist": [],
+  "prediction": null,
   "honesty_notes": [
    "Substitution, stated plainly: the brief's default pool (pickup soccer & frisbee crew) cannot be defined from the dossier — see the pool's unsupported note — and the brief's default question (cancel plans last minute) has zero on-file behavioral observations in the entire directory. Under the fallback rule, the experiment runs where the data can support it: the CFC pool and the volunteer question.",
    "Evidence here is the public and email record on file (roles, footprints, threads) — not JD's private observation, and not attendance data. A role is evidence of carrying responsibility, not proof of volunteering.",
