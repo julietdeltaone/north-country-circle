@@ -4,6 +4,22 @@
  "suggestions": [],
  "auto_apply": [
   {
+   "key": "john_zufall",
+   "display": "John Zufall",
+   "field": "specialty",
+   "value": "Farming",
+   "conf": 62,
+   "id": "pf-4277618216"
+  },
+  {
+   "key": "max_ferran06",
+   "display": "Max Ferran",
+   "field": "companies",
+   "value": "U.S. Army",
+   "conf": 74,
+   "id": "pf-800d1ddbda"
+  },
+  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
