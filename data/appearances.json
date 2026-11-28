@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1567,
+  "total": 1569,
   "dated": 85,
-  "undated": 1482,
-  "placed": 1411,
+  "undated": 1484,
+  "placed": 1413,
   "unplaced": 156,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -16108,6 +16108,18 @@
   {
    "di": 613,
    "display": "Rumbidzai Mushamba",
+   "text": "Co-authored \"Spatial Visualization Gains by Mode in Lower-PSVT:R First-Year Engineers,\" presented at the ASEE 2026 conference, Jun 2026 (University of Cincinnati)",
+   "source": "University of Cincinnati",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 613,
+   "display": "Rumbidzai Mushamba",
    "text": "Educated at Harare Institute of Technology and Mtshabezi High School (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -16895,6 +16907,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 685,
+   "display": "Sarah Diederich",
+   "text": "Received Lisbon Central School District's Noble Knight recognition for leadership in the music curriculum, Nov 2026 (Lisbon Central School District)",
+   "source": "Lisbon Central School District",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.7247,-75.3183",
+   "place": "Lisbon",
    "place_src": "text"
   },
   {
