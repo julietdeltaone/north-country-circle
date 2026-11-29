@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1621,
+  "total": 1629,
   "dated": 84,
-  "undated": 1537,
-  "placed": 1461,
+  "undated": 1545,
+  "placed": 1469,
   "unplaced": 160,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -2195,6 +2195,18 @@
    "fresh": false,
    "pid": "44.7472,-74.9900",
    "place": "Norwood, NY",
+   "place_src": "text"
+  },
+  {
+   "di": 433,
+   "display": "Ashleigh Graveline",
+   "text": "Ashleigh Graveline has served as Vice Chair of Clarkson University's Faculty Senate since 2023, in addition to her Faculty Senate terms noted on file. (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
    "place_src": "text"
   },
   {
@@ -5440,6 +5452,18 @@
   {
    "di": 475,
    "display": "Dale Fournier",
+   "text": "Dale Fournier teaches human anatomy in PT 505, human physiology in PT 515, and the physical therapy research series PT 608, PT 618, and PT 648 at Clarkson University. (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 475,
+   "display": "Dale Fournier",
    "text": "Doctoral work in Cheryle Séguin's lab at Western University produced a 2023 Arthritis Research & Therapy study linking DISH calcification progression to stiffness and axial pain (Western University · Clarkson University)",
    "source": "Western University · Clarkson University",
    "url": "",
@@ -6329,6 +6353,30 @@
    "di": 711,
    "display": "Eli Larson",
    "text": "Became a Resident Assistant at SUNY Canton and launched the spiritual club Axios, which hosts worship nights in the Kingston Theater (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 711,
+   "display": "Eli Larson",
+   "text": "Eli Larson said while at SUNY Canton that he wanted to stay in St. Lawrence County after college. (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 711,
+   "display": "Eli Larson",
+   "text": "Eli Larson's father is a mechanical engineer, whose advice that automation is the way of the future influenced his choice to study Mechatronics Technology at SUNY Canton. (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
    "published": "",
@@ -11716,6 +11764,18 @@
   {
    "di": 547,
    "display": "Karen Hoover",
+   "text": "Karen Hoover's current Clarkson University title is Clinical Associate Professor in the Lewis School of Health Sciences, the rank she was promoted to after joining Clarkson in 2023 as a Clinical Assistant Professor of Occupational Therapy. (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 547,
+   "display": "Karen Hoover",
    "text": "Prepared woodcut prints and monotypes for a Potsdam Public Library art show, Sep 2019 (Courier-Observer)",
    "source": "Courier-Observer",
    "url": "",
@@ -14870,6 +14930,18 @@
    "place_src": "text"
   },
   {
+   "di": 592,
+   "display": "Nanette Yervasi Holt",
+   "text": "Nanette Holt was appointed a High School Afterschool Tutoring Instructor at Gouverneur Central School District for the 2023-2024 school year, paid $30 per hour through ARP funding. (Gouverneur Central School District)",
+   "source": "Gouverneur Central School District",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.3369,-75.4658",
+   "place": "Gouverneur",
+   "place_src": "text"
+  },
+  {
    "di": 265,
    "display": "Natalie Waterman",
    "text": "From La Fargeville, NY; Clarkson University Presidential Scholar (Spring 2024) majoring in biomolecular science. Earlier named a WWNY Academic All-Star at LaFargeville Central School, where she was valedictorian-equivalent, student council president, and a volunteer EMT.",
@@ -16432,6 +16504,18 @@
   {
    "di": 611,
    "display": "Robin DiPasquale",
+   "text": "At Clarkson, Robin DiPasquale also serves as research advisor for the PT Critical Inquiry II, III, and IV courses (PT642, PT652, PT662), in addition to her anatomy and global health teaching. (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 611,
+   "display": "Robin DiPasquale",
    "text": "Co-authored a 2024 report on the 2024 field campaign at Susani - Gramurada de la Jupani in Romania, published in Ziridava. Studia Archaeologica (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
@@ -16493,6 +16577,18 @@
    "di": 611,
    "display": "Robin DiPasquale",
    "text": "Named Top Graduate Anthropology Student by the College of Arts and Sciences at the University of Indianapolis, 2015 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 611,
+   "display": "Robin DiPasquale",
+   "text": "Robin DiPasquale published her earlier scholarly work, including the Susani excavation reports and a 2017 forensic taphonomy chapter, under the name Robin Quataert. (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
    "published": "",
