@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1647,
+  "total": 1648,
   "dated": 84,
-  "undated": 1563,
-  "placed": 1484,
+  "undated": 1564,
+  "placed": 1485,
   "unplaced": 163,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -3263,6 +3263,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "St. Lawrence University",
+   "place_src": "text"
+  },
+  {
+   "di": 446,
+   "display": "Bob Blewett",
+   "text": "Bob Blewett taught Financial Peace University at Christian Fellowship Center Potsdam from September 11 to December 11, 2012, with classes on Tuesday evenings at 7pm. (Christian Fellowship Center)",
+   "source": "Christian Fellowship Center",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
    "place_src": "text"
   },
   {
