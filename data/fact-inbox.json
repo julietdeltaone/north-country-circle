@@ -7653,6 +7653,10 @@
    "name": "fdb:baxter_brown",
    "pattern": "milestone",
    "source": "Northern Illinois University",
+   "state": {
+    "at": "2026-11-29T02:31:49.024Z",
+    "status": "read"
+   },
    "url": "https://niuarts.com/tag/string-chamber-music/"
   },
   {
@@ -7666,6 +7670,10 @@
    "name": "sf:emily-elliott",
    "pattern": "milestone",
    "source": "Gouverneur Central School District",
+   "state": {
+    "at": "2026-11-29T02:31:49.685Z",
+    "status": "read"
+   },
    "url": "https://www.gcsk12.org/boe/2023_2024/06_17_24/6_17_24_final_agenda.pdf"
   },
   {
@@ -7679,6 +7687,10 @@
    "name": "sf:pete-molinero",
    "pattern": "new_credential",
    "source": "Huntington University",
+   "state": {
+    "at": "2026-11-29T02:31:50.240Z",
+    "status": "read"
+   },
    "url": "https://www.huntington.edu/news/huntington-university-honors-presidential-scholars"
   },
   {
@@ -7692,6 +7704,10 @@
    "name": "johnmeyers_sr",
    "pattern": "milestone",
    "source": "Taxi Zero (his own business site)",
+   "state": {
+    "at": "2026-11-29T02:31:47.691Z",
+    "status": "read"
+   },
    "url": "https://txizero.com/towns/gouverneur-ny-taxi/"
   }
  ],
