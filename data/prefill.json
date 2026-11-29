@@ -4,28 +4,12 @@
  "suggestions": [],
  "auto_apply": [
   {
-   "key": "the_harpist",
-   "display": "Shannon Boyle",
-   "field": "specialty",
-   "value": "Teaching",
-   "conf": 62,
-   "id": "pf-61f0ab2820"
-  },
-  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
    "value": "Army National Guard",
    "conf": 100,
    "id": "pf-76ead40583"
-  },
-  {
-   "key": "sf:nicholas-oddey",
-   "display": "Nicholas Oddey",
-   "field": "specialty",
-   "value": "Teaching",
-   "conf": 90,
-   "id": "pf-a837c4325f"
   }
  ],
  "shelved": [
@@ -52,7 +36,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 14,
+   "tentative_floor": 15,
    "shelved": 2,
    "corroboration": 1
   },
@@ -63,6 +47,16 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-a4c989c515",
+    "key": "cashhyyy",
+    "display": "Cashlynn Colbert",
+    "field": "location_on_file",
+    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
