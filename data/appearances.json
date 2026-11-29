@@ -1,11 +1,11 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1584,
+  "total": 1608,
   "dated": 84,
-  "undated": 1500,
-  "placed": 1428,
-  "unplaced": 156,
+  "undated": 1524,
+  "placed": 1449,
+  "unplaced": 159,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 40,
@@ -2668,6 +2668,42 @@
   {
    "di": 439,
    "display": "Baxter Brown",
+   "text": "Baxter Brown is a violist on the Kishwaukee Symphony Orchestra roster. (Kishwaukee Symphony Orchestra)",
+   "source": "Kishwaukee Symphony Orchestra",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 439,
+   "display": "Baxter Brown",
+   "text": "Baxter Brown is the violist of the Katamata Quartet (Graduate quartet 2028), which performed Haydn's Quartet Op. 74 No. 2 in F Major at the NIU String Chamber Music Recital on November 13, 2026. (Nov. 13 – String Chamber Music Recital | NIU Arts Blog (string chamber music archive))",
+   "source": "",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 439,
+   "display": "Baxter Brown",
+   "text": "Baxter Brown played viola in the NIU Philharmonic Orchestra roster for its September 27, 2024 '¡Vamos!' Latino Heritage Month concert at Boutell Memorial Concert Hall. (NIU Philharmonic Orchestra: ¡Vamos! — September 27, 2024 | NIU Arts Blog)",
+   "source": "NIU Philharmonic Orchestra: ¡Vamos! — September 27, 2024 | NIU Arts Blog",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 439,
+   "display": "Baxter Brown",
    "text": "Baxter Brown plays viola in the Kishwaukee Symphony Orchestra. (Kishwaukee Symphony Orchestra)",
    "source": "Kishwaukee Symphony Orchestra",
    "url": "",
@@ -3528,6 +3564,18 @@
    "pid": "35.7915,-78.7811",
    "place": "Cary, NC",
    "place_src": "profile"
+  },
+  {
+   "di": 451,
+   "display": "Brittany DiSalvo",
+   "text": "Brittany DiSalvo's Clarkson University office is listed as 3212 Clarkson Hall (CU Box 5883) in her role as Clinical Associate Professor of Occupational Therapy. (Clarkson University Organization Chart)",
+   "source": "Clarkson University Organization Chart",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
   },
   {
    "di": 451,
@@ -4864,6 +4912,30 @@
   {
    "di": 468,
    "display": "Colin Mackey",
+   "text": "As Mohawk Valley Community College's Executive Director of Budget and Finance and Chief Financial Officer, Colin Mackey serves as the college's senior financial strategist and fiduciary leader, reports to the President, and sits on the President's Cabinet, and he previously served as Acting Director of Student Accounts at SUNY Canton (Utica Phoenix). (Utica Phoenix)",
+   "source": "Utica Phoenix",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 468,
+   "display": "Colin Mackey",
+   "text": "Colin Mackey previously held the role of Acting Director of Student Accounts at SUNY Canton before his finance roles at SUNY Morrisville and Mohawk Valley Community College (Utica Phoenix). (Utica Phoenix)",
+   "source": "Utica Phoenix",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 468,
+   "display": "Colin Mackey",
    "text": "Educated at Norwood-Norfolk Central School (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -4896,6 +4968,18 @@
    "pid": "43.0019,-75.2731",
    "place": "Sauquoit, New York",
    "place_src": "text"
+  },
+  {
+   "di": 468,
+   "display": "Colin Mackey",
+   "text": "On September 21, 2026, Colin Mackey co-presented Mohawk Valley Community College's Vice President Spotlight to its Board of Trustees, covering year-end financial reconciliation and stronger financial reporting, and reported the college's financial position as of August 31, 2026 (Mohawk Valley Community College). (Mohawk Valley Community College)",
+   "source": "Mohawk Valley Community College",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.0019,-75.2731",
+   "place": "Sauquoit, NY",
+   "place_src": "profile"
   },
   {
    "di": 468,
@@ -5250,6 +5334,18 @@
    "display": "Courtney Letiecq",
    "text": "Graduated from Altmar-Parish-Williamstown (APW) in the Class of 2024, with honors (APW Central School District)",
    "source": "APW Central School District",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 675,
+   "display": "Cristian Ruiz-Marquez",
+   "text": "At the March 23, 2026 Citizen Preparedness Corps training in Smithtown, Cristian Ruiz-Marquez (listed as Cristiam Ruiz Marquez) held the rank of Sergeant First Class in the New York National Guard team leading the session for more than 70 residents. (Town of Smithtown)",
+   "source": "Town of Smithtown",
    "url": "",
    "published": "",
    "fresh": false,
@@ -5820,6 +5916,30 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 688,
+   "display": "Debbie Flack",
+   "text": "Debbie Flack of Ogdensburg is a nontraditional SUNY Canton student who returned to college later in life after getting married and having children, and she has seven grandchildren. (SUNY Canton (People Like Me))",
+   "source": "",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6942,-75.4863",
+   "place": "Ogdensburg",
+   "place_src": "text"
+  },
+  {
+   "di": 688,
+   "display": "Debbie Flack",
+   "text": "Debbie Flack said she hopes one or more of her seven grandchildren will consider SUNY Canton. (SUNY Canton (People Like Me))",
+   "source": "",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
   },
   {
    "di": 688,
@@ -9688,6 +9808,18 @@
   {
    "di": 718,
    "display": "Jenna Smellie",
+   "text": "Jenna Smellie was listed as Clarkson's #20 forward in the November 7, 2026 game at Union in Schenectady, recording no goals, assists, or shots in Clarkson's 6-2 win. (Clarkson University Athletics (official box score))",
+   "source": "",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 718,
+   "display": "Jenna Smellie",
    "text": "Listed as #20 for Clarkson in the October 9, 2026 game vs St. Lawrence in Potsdam and the October 17, 2026 game vs Franklin Pierce in Potsdam, with 0 goals, 0 assists, and 0 shots in each (St. Lawrence University Athletics)",
    "source": "St. Lawrence University Athletics",
    "url": "",
@@ -10840,6 +10972,18 @@
   {
    "di": 542,
    "display": "Judith Tomford",
+   "text": "Judith Tomford, St. James School's Academic Intervention Service teacher in Gouverneur since 2020, enjoys cooking, reading, and gardening in addition to spending time with her two granddaughters (St. James School). (St. James School)",
+   "source": "St. James School",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.3369,-75.4658",
+   "place": "Gouverneur",
+   "place_src": "text"
+  },
+  {
+   "di": 542,
+   "display": "Judith Tomford",
    "text": "Lives in Gouverneur, New York; hometown Rochester, New York (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -11243,6 +11387,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 721,
+   "display": "Kaitlyn Mallette",
+   "text": "In the 2026-27 season through Clarkson's 20 games (last game November 28, 2026 vs Syracuse), Kaitlyn Mallette (#11) has played 20 games with 1 goal, 0 assists, 1 point, 19 shots, a .053 shooting percentage, a +12 rating, 3 penalties for 6 minutes, and 8 blocked shots. (2026-27 Women's Hockey Cumulative Statistics | Clarkson University Athletics)",
+   "source": "2026-27 Women's Hockey Cumulative Statistics | Clarkson University Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.0481,-76.1474",
+   "place": "Syracuse",
    "place_src": "text"
   },
   {
@@ -13132,6 +13288,18 @@
   {
    "di": 569,
    "display": "Luke Boyle",
+   "text": "Luke Boyle's Edelman Financial Engines registration lists Potsdam, New York as his branch office location. (SEC / FINRA IAPD)",
+   "source": "SEC / FINRA IAPD",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, New York",
+   "place_src": "text"
+  },
+  {
+   "di": 569,
+   "display": "Luke Boyle",
    "text": "Passed the Securities Industry Essentials exam on Jan 6, 2023, the Series 7TO General Securities Representative exam on Apr 4, 2023, and the Series 66 Uniform Combined State Law exam on Jul 15, 2023 (SEC / FINRA IAPD)",
    "source": "SEC / FINRA IAPD",
    "url": "",
@@ -14980,6 +15148,30 @@
   {
    "di": 596,
    "display": "Owen Kennedy",
+   "text": "Owen Kennedy was the highlighted agent on Empire Real Estate Firm's 'Just Sold' announcement for the two-family home at 1075 Pleasant Street, Schenectady, NY 12303, posted August 17, 2026. (Instagram — Empire Real Estate Firm)",
+   "source": "Instagram — Empire Real Estate Firm",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 596,
+   "display": "Owen Kennedy",
+   "text": "Owen Kennedy's three September 2026 Schenectady listings with Empire Real Estate Firm — 27 Steuben Street, 912 Strong Street, and 800 Emmett Street — had all moved to pending (under contract) status by September 29, 2026. (Instagram — Ryan J Mattison / Empire Real Estate Firm)",
+   "source": "Instagram — Ryan J Mattison / Empire Real Estate Firm",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 596,
+   "display": "Owen Kennedy",
    "text": "Profile bio describes him as a dad, husband, and realtor helping folks survive the rate ride (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -16384,6 +16576,18 @@
   {
    "di": 652,
    "display": "Ryan Blount",
+   "text": "Ryan Blount competed for the National Guard's 2022 All Guard Endurance Team at the DEKAFIT competition in Austin, Texas, on January 15, 2022, as a sergeant first class with the 427th Brigade Support Battalion, one of nine New York Army National Guard soldiers among 140 competitors from 35 states and two territories (DVIDS). (DVIDS)",
+   "source": "DVIDS",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.1064,-76.2177",
+   "place": "Liverpool, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 652,
+   "display": "Ryan Blount",
    "text": "Ryan Blount is a resident of Liverpool, New York. (New York Division of Military and Naval Affairs)",
    "source": "New York Division of Military and Naval Affairs",
    "url": "",
@@ -16864,7 +17068,31 @@
   {
    "di": 615,
    "display": "Samantha Marocco",
+   "text": "Samantha Marocco has served as a manuscript reviewer for the Journal of Physical Therapy Education since 2024, alongside her reviewer roles for the Journal of Clinical Education in Physical Therapy and the Journal of Allied Health (Clarkson University). (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 615,
+   "display": "Samantha Marocco",
    "text": "Samantha Marocco is completing a Fellowship in Higher Education Leadership through the American Physical Therapy Association. (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 615,
+   "display": "Samantha Marocco",
+   "text": "Samantha Marocco took on three additional Clarkson University Doctor of Physical Therapy committee roles in 2025, chairing the DPT Student Progression Committee from March 2025 and joining both the DPT Research Committee in 2025 and the DPT Curriculum Committee in March 2025 (Clarkson University). (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
    "published": "",
@@ -17063,6 +17291,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 685,
+   "display": "Sarah Diederich",
+   "text": "Lisbon Central School's November 2026 Noble Knight citation for music teacher Sarah Diederich specifies that she led colleagues at a professional development day on weaving the Portrait of a Graduate into the music curriculum, gave her students a showcase at the 2026 NYSSMA Zone 5 Area All-State Festival, and tutors students with after-school academic support beyond the music classroom (Lisbon Central School District). (Lisbon Central School District)",
+   "source": "Lisbon Central School District",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.7247,-75.3183",
+   "place": "Lisbon",
    "place_src": "text"
   },
   {
@@ -18496,6 +18736,18 @@
   {
    "di": 643,
    "display": "Victor Njoku",
+   "text": "Victor Njoku delivered his first department seminar in Clarkson University's Darie Biochemistry and Proteomics Laboratories in December 2025. (Darie Research Group News (Clarkson University))",
+   "source": "",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 643,
+   "display": "Victor Njoku",
    "text": "Won the Overall Best Presenter Award in the Graduate Category at the 2026 NOBCChE conference for his breast-cancer serum proteomics presentation (LinkedIn)",
    "source": "LinkedIn",
    "url": "",
@@ -18504,6 +18756,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 644,
+   "display": "Victoria Fitch",
+   "text": "As SUNY Potsdam's Director of Stewardship, Victoria Fitch (hockinvt@potsdam.edu) stewards donor gifts to follow donor intent and is the staff contact for Raymond Legacy Society events and recognition (SUNY Potsdam). (SUNY Potsdam)",
+   "source": "SUNY Potsdam",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
   },
   {
    "di": 644,
@@ -18540,6 +18804,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 644,
+   "display": "Victoria Fitch",
+   "text": "Victoria Fitch took part in SUNY Potsdam's dedication of the Shusda Classroom in Carson Hall on Friday, October 11, where she is pictured speaking with alumna Sandra Wagoner Shusda '71 during the naming ceremony (SUNY Potsdam). (SUNY Potsdam)",
+   "source": "SUNY Potsdam",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
   },
   {
    "di": 645,
@@ -19013,6 +19289,18 @@
    "di": 649,
    "display": "Zvi Szafran",
    "text": "Spoke as SUNY Canton president at the college's ASAP|ACE program celebration, 2026 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 649,
+   "display": "Zvi Szafran",
+   "text": "Under President Zvi Szafran, SUNY Canton's Bridge to a Million drive is a multi-year commitment to sustain $1 million or more in scholarships annually for the next four years, after the college awarded more than $840,000 in scholarship aid in 2026, its most in history. (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
    "published": "",
