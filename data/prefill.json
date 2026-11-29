@@ -4,6 +4,14 @@
  "suggestions": [],
  "auto_apply": [
   {
+   "key": "the_harpist",
+   "display": "Shannon Boyle",
+   "field": "specialty",
+   "value": "Teaching",
+   "conf": 62,
+   "id": "pf-61f0ab2820"
+  },
+  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
@@ -12,12 +20,12 @@
    "id": "pf-76ead40583"
   },
   {
-   "key": "sf:eli-larson",
-   "display": "Eli Larson",
+   "key": "sf:nicholas-oddey",
+   "display": "Nicholas Oddey",
    "field": "specialty",
-   "value": "Engineering",
+   "value": "Teaching",
    "conf": 90,
-   "id": "pf-9e72e282ea"
+   "id": "pf-a837c4325f"
   }
  ],
  "shelved": [
