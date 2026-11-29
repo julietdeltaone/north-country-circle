@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1582,
+  "total": 1584,
   "dated": 84,
-  "undated": 1498,
-  "placed": 1426,
+  "undated": 1500,
+  "placed": 1428,
   "unplaced": 156,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -6713,6 +6713,18 @@
    "di": 490,
    "display": "Emma Turell",
    "text": "Joined St. Lawrence University as Circulation and Reserves Assistant (Temp) at Launders Science Library, her entry-level role before rising to Library Assistant V (St. Lawrence University)",
+   "source": "St. Lawrence University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "St. Lawrence University",
+   "place_src": "text"
+  },
+  {
+   "di": 490,
+   "display": "Emma Turell",
+   "text": "Was presented her St. Lawrence University degree by her mother, Sarah Gates, Associate Professor of English, at Commencement 2016 (St. Lawrence University)",
    "source": "St. Lawrence University",
    "url": "",
    "published": "",
@@ -15192,6 +15204,18 @@
    "pid": "42.0987,-75.9180",
    "place": "Binghamton, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 599,
+   "display": "Pete Molinero",
+   "text": "Competed as an amateur disc golfer listed from Lacey, Washington, finishing tied 11th in MA2 at the Cherryland Timber Falls NADGT event, Oct-Nov 2020 (PDGA)",
+   "source": "PDGA",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "38.9072,-77.0369",
+   "place": "Washington",
+   "place_src": "text"
   },
   {
    "di": 599,
