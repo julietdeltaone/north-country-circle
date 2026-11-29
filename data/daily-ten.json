@@ -1,500 +1,416 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-28",
  "checked": [
   {
-   "name": "ria.amo",
-   "display": "Ria Amo"
+   "name": "sf:kenna-leigh",
+   "display": "Kenna Leigh"
   },
   {
-   "name": "em_anuel_xa",
-   "display": "Emmanuel Atindama"
+   "name": "ct:danielle guimond",
+   "display": "Danielle Guimond"
   },
   {
-   "name": "nabil.o3",
-   "display": "Nabil El-labban"
+   "name": "alex_conn504",
+   "display": "Alexandra Colbert"
   },
   {
-   "name": "josiahbounce",
-   "display": "Josiah McGrath"
+   "name": "ct:mark wentworth",
+   "display": "Mark Wentworth"
   },
   {
-   "name": "m.bsouth02",
-   "display": "Maddie Barton"
+   "name": "ct:corey laprad",
+   "display": "Corey Laprad"
   },
   {
-   "name": "sf:anne-shaver",
-   "display": "Anne Shaver"
+   "name": "lena_musiienko",
+   "display": "Olena Musiienko"
   },
   {
-   "name": "krlap315",
-   "display": "Katie Lapinski"
+   "name": "jartib",
+   "display": "Jared T"
   },
   {
-   "name": "oliviarorybrown",
-   "display": "Olivia Briggs"
+   "name": "jamesondunphey",
+   "display": "Jameson Dunphey"
   },
   {
-   "name": "vinnyvetere",
-   "display": "Vinny Vetere"
+   "name": "sf:luke-boyle",
+   "display": "Luke Boyle"
   },
   {
-   "name": "the_nonsters",
-   "display": "Debra Criscitello"
+   "name": "sf:isa-goettl",
+   "display": "Isa Goettl"
   },
   {
-   "name": "johnaeastmond",
-   "display": "John Eastmond"
+   "name": "gracyn_elizabeth",
+   "display": "Gracyn Denny"
   },
   {
-   "name": "jonah_black01",
-   "display": "Jonah Black"
+   "name": "sf:hudson-brown",
+   "display": "Hudson Brown"
   },
   {
-   "name": "emijent",
-   "display": "Emily R. Jent"
+   "name": "sf:emma turell",
+   "display": "Emma Turell"
   },
   {
-   "name": "gabepaladin",
-   "display": "Gabe Paladin"
+   "name": "sf:daniel-todhunter",
+   "display": "Daniel Todhunter"
   },
   {
-   "name": "nikki.sew",
-   "display": "Nicole Seward"
+   "name": "ct:brad ingram",
+   "display": "Brad Ingram"
   },
   {
-   "name": "joshuamcgrath",
-   "display": "Josh McGrath"
+   "name": "sf:ujuu-tate",
+   "display": "Ujuu Tate"
   },
   {
-   "name": "jjcyph",
-   "display": "Jon Cyphers"
+   "name": "sf:skyler-trumble",
+   "display": "Skyler Trumble"
   },
   {
-   "name": "katerina_islost",
-   "display": "Katerina Cavellos"
+   "name": "sf:jacob-bellucci",
+   "display": "Jacob Bellucci"
   },
   {
-   "name": "sf:kathy-whiteford",
-   "display": "Kathy Whiteford"
+   "name": "sf:morgan-williams",
+   "display": "Morgan Williams"
   },
   {
-   "name": "elisedeuel",
-   "display": "Elise Deuel"
+   "name": "sf:rob-larrabee",
+   "display": "Rob Larrabee"
   },
   {
-   "name": "askinnerusa",
-   "display": "Aeriel Skinner"
+   "name": "sf:emily-elliott",
+   "display": "Emily Elliott"
   },
   {
-   "name": "noah_adams24",
-   "display": "Noah Adams"
+   "name": "sf:emily-baxter",
+   "display": "Emily Baxter"
   },
   {
-   "name": "dragon.n.hobbes",
-   "display": "Shannon Brown"
+   "name": "heatherjdowling",
+   "display": "Heather Dowling"
   },
   {
-   "name": "sf:zvi-szafran",
-   "display": "Zvi Szafran"
+   "name": "kaitance.jenks19",
+   "display": "Katie Jenks"
   },
   {
-   "name": "levi_white90",
-   "display": "Levi White"
+   "name": "ct:karle mccormick",
+   "display": "Karle McCormick"
   },
   {
-   "name": "sf:calvin-brown",
-   "display": "Calvin Brown"
+   "name": "sf:ashlin-elliott",
+   "display": "Ashlin Elliott"
   },
   {
-   "name": "vivian_de_voe",
-   "display": "Vivian De Voe"
+   "name": "fdb:baxter_brown",
+   "display": "Baxter Brown"
   },
   {
-   "name": "ariannarider",
-   "display": "Arianna Rider"
+   "name": "mdknaebel",
+   "display": "Mike Knaebel"
   },
   {
-   "name": "inawangerin",
-   "display": "Ina Wangerin"
+   "name": "ct:jonathan puglia",
+   "display": "Jonathan Puglia"
   },
   {
-   "name": "jordynbrothers5",
-   "display": "Jordyn Brothers"
+   "name": "sf:beth-randall",
+   "display": "Beth Randall"
   },
   {
-   "name": "liz.zehr",
-   "display": "Elizabeth Kelly Zehr"
+   "name": "sf:jacinta-gomes",
+   "display": "Jacinta Gomes"
   },
   {
-   "name": "ethan_j_bates",
-   "display": "Ethan Bates"
+   "name": "sf:stephen-blackwood-smith",
+   "display": "Stephen Blackwood Smith"
   },
   {
-   "name": "sf:kim-sisk",
-   "display": "Kim Sisk"
+   "name": "ambikab.09",
+   "display": "Ambika Banavara"
   },
   {
-   "name": "sf:nicole-lee-haverstock",
-   "display": "Nicole Lee Haverstock"
+   "name": "sf:rachael-marshall",
+   "display": "Rachael Marshall"
   },
   {
-   "name": "mercy.maurer",
-   "display": "Mercy Maurer"
+   "name": "ct:julia sinclair",
+   "display": "Julia Sinclair"
   },
   {
-   "name": "norahpease",
-   "display": "Norah Pease"
+   "name": "sf:dale-fournier",
+   "display": "Dale Fournier"
   },
   {
-   "name": "summerdorrphoto",
-   "display": "Summer Dorr"
+   "name": "marissa989",
+   "display": "Marissa Wood"
   },
   {
-   "name": "sf:julie-rose-lashomb",
-   "display": "Julie Rose LaShomb"
+   "name": "sf:eliza-sullivan",
+   "display": "Eliza Sullivan"
   },
   {
-   "name": "ariannamason91",
-   "display": "Arianna Mason"
+   "name": "sf:adepegba",
+   "display": "Ray Adepegba"
   },
   {
-   "name": "sf:deanna-colbert-dennis",
-   "display": "Deanna Colbert Dennis"
+   "name": "ct:andrew wiseman",
+   "display": "Andrew Wiseman"
   },
   {
-   "name": "katrina.cutler",
-   "display": "Katrina Lee Cutler"
+   "name": "ct:jonathan daniels",
+   "display": "Jonathan Daniels"
   },
   {
-   "name": "sf:erica-arnold",
-   "display": "Erica Arnold"
+   "name": "brocktulley",
+   "display": "Brock Tulley"
   },
   {
-   "name": "_lanie_brown",
-   "display": "Elena Brown"
+   "name": "sf:grace-martin",
+   "display": "Grace Martin"
   },
   {
-   "name": "cashhyyy",
-   "display": "Cashlynn Colbert"
+   "name": "ct:maggie lapinski",
+   "display": "Maggie Lapinski"
   },
   {
-   "name": "charlie_garrelts",
-   "display": "Charlie Garrelts"
+   "name": "sf:asher-cragg",
+   "display": "Asher Cragg"
   },
   {
-   "name": "jalesturkishdelights",
-   "display": "Jale -"
+   "name": "sf:ashleigh-graveline",
+   "display": "Ashleigh Graveline"
   },
   {
-   "name": "gab20n",
-   "display": "Gabriela Melendez"
+   "name": "sf:lisa-criscitello",
+   "display": "Lisa Criscitello"
   },
   {
-   "name": "oliviasandra04",
-   "display": "Olivia Smith"
+   "name": "_cathaccino_",
+   "display": "Catherine Green"
   },
   {
-   "name": "mauramayer",
-   "display": "Maura Mayer"
+   "name": "instabellaphoebe",
+   "display": "Isabella Phoebe"
   },
   {
-   "name": "carolinaxxmedina",
-   "display": "Carolina Medina"
+   "name": "sf:toni-squires",
+   "display": "Toni Squires"
   },
   {
-   "name": "sf:sandie-waite-colbert",
-   "display": "Sandie Waite Colbert"
+   "name": "isaiahreiter",
+   "display": "Isaiah Reiter"
   },
   {
-   "name": "alexfornyassembly_",
-   "display": "Alex Hammond"
+   "name": "sf:courtney-cabaniss",
+   "display": "Courtney Cabaniss"
   },
   {
-   "name": "johnnny_martinnn_",
-   "display": "Johnny Martin"
+   "name": "sf:charlie-sharon-sweet",
+   "display": "Charlie-Sharon Sweet"
   },
   {
-   "name": "sf:jordyn-hill",
-   "display": "Jordyn Hill"
+   "name": "sf:joelle-kowalka",
+   "display": "Joelle Kowalka"
   },
   {
-   "name": "katiie.huestis",
-   "display": "Katie Huestis"
+   "name": "sf:peter-michael",
+   "display": "Peter Michael"
   },
   {
-   "name": "joetherockboyle",
-   "display": "Joseph Boyle"
+   "name": "sf:connor-caldwell",
+   "display": "Connor Caldwell"
   },
   {
-   "name": "kdusky",
-   "display": "Keila Levendusky"
+   "name": "sf:kaitlyn-mallette",
+   "display": "Kaitlyn Mallette"
   },
   {
-   "name": "acole313",
-   "display": "Allison Cole"
+   "name": "sf:carol-fox",
+   "display": "Carol Fox"
   },
   {
-   "name": "rosalie_page_smith",
-   "display": "Rosalie Smith"
+   "name": "sf:jim-wing",
+   "display": "Jim Wing"
   },
   {
-   "name": "sf:avery-charleson",
-   "display": "Avery Charleson"
+   "name": "sf:patrick-tombs",
+   "display": "Patrick Tombs"
   },
   {
-   "name": "meggreg4",
-   "display": "Meg Lapinski"
+   "name": "sf:alex-koberda",
+   "display": "Alex Koberda"
   },
   {
-   "name": "libbycriscitello",
-   "display": "Libby Criscitello"
+   "name": "sf:kayleigh-clary",
+   "display": "Kayleigh Clary"
   },
   {
-   "name": "haashaus",
-   "display": "Jen Haas"
+   "name": "ct:sarah darabon",
+   "display": "Sarah Darabon"
   },
   {
-   "name": "boylemarky",
-   "display": "Mark Joseph Boyle"
+   "name": "sf:maddie-morgan",
+   "display": "Maddie Morgan"
   },
   {
-   "name": "jennakesner",
-   "display": "Jenna White"
+   "name": "margaretnordberg",
+   "display": "Margaret Nordberg"
   },
   {
-   "name": "sf:katherine-whitson",
-   "display": "Katherine Whitson"
+   "name": "sf:joseph-baxter",
+   "display": "Joseph Baxter"
   },
   {
-   "name": "caelin.ramsay",
-   "display": "Caelin Ramsay"
+   "name": "sf:kaylee-gilbert",
+   "display": "Kaylee Gilbert"
   },
   {
-   "name": "sf:krysten-emily",
-   "display": "Krysten Emily"
+   "name": "cadencolbert",
+   "display": "Caden Colbert"
   },
   {
-   "name": "callindsey",
-   "display": "Caleb Lindsey"
+   "name": "sf:pete-molinero",
+   "display": "Pete Molinero"
   },
   {
-   "name": "walczykmark",
-   "display": "Mark C Walczyk"
+   "name": "sf:caleb-dollinger",
+   "display": "Caleb Dollinger"
   },
   {
-   "name": "sf:theresa-smith",
-   "display": "Theresa Smith"
+   "name": "ct:katelyn tomford",
+   "display": "Katelyn Tomford"
   },
   {
-   "name": "sf:richard-gilchrist",
-   "display": "Richard Gilchrist"
+   "name": "ct:mike tomford",
+   "display": "Mike Tomford"
   },
   {
-   "name": "sf:alan-k-daniels",
-   "display": "Alan K Daniels"
+   "name": "sf:mel-zeallor",
+   "display": "Mel Zeallor"
   },
   {
-   "name": "labellek14",
-   "display": "Katie LaBelle"
+   "name": "ct:ethan ryan",
+   "display": "Ethan Ryan"
   },
   {
-   "name": "courtney_delosh",
-   "display": "Courtney Delosh"
+   "name": "ct:michaela hosmer",
+   "display": "Michaela Hosmer"
   }
  ],
  "filed": [
   {
-   "name": "ria.amo",
-   "display": "Ria Amo",
+   "name": "sf:raedyn-spademan",
+   "display": "Raedyn Spademan",
    "facts": [
     {
-     "text": "Earned second place in the P2 GPA awards as a BS Pharm Sciences, PharmD student at Albany College of Pharmacy and Health Sciences, Fall 2026",
-     "source": "Albany College of Pharmacy and Health Sciences",
-     "url": "https://www.acphs.edu/news/students-recognized-for-academic-and-character-excellence/",
+     "text": "Scored a goal and recorded an assist in Clarkson's 5-0 win over Syracuse, Nov 28, 2026",
+     "source": "Clarkson University Athletics",
+     "url": "https://clarksonathletics.com/news/2026/11/28/womens-hockey-knights-11-28-vs-syracuse.aspx",
      "novelty": "new",
-     "published": "2026-11-23",
-     "fresh": true
-    },
-    {
-     "text": "Serves as president of three student organizations at Albany College of Pharmacy and Health Sciences: the student chapter of the American College of Clinical Pharmacy, Lambda Kappa Sigma, and the current P3 PharmD class, Fall 2026",
-     "source": "Albany College of Pharmacy and Health Sciences",
-     "url": "https://www.acphs.edu/news/students-recognized-for-academic-and-character-excellence/",
-     "novelty": "expands",
-     "published": "2026-11-23",
-     "fresh": true
-    },
-    {
-     "text": "One of three students honored with an endowed alumni award for character, leadership, and community commitment at Albany College of Pharmacy and Health Sciences, Fall 2026",
-     "source": "Albany College of Pharmacy and Health Sciences",
-     "url": "https://www.acphs.edu/news/students-recognized-for-academic-and-character-excellence/",
-     "novelty": "new",
-     "published": "2026-11-23",
+     "published": "2026-11-28",
      "fresh": true
     }
    ]
   },
   {
-   "name": "alexfornyassembly_",
-   "display": "Alex Hammond",
+   "name": "sf:janelle-evans",
+   "display": "Janelle Evans",
    "facts": [
     {
-     "text": "Working in partnership with Cornell's Service to Service program to add fellowships dedicated to members of the New York Army National Guard, Nov 2025, building on his master's capstone recommending a National Guard-SUNY partnership to improve recruitment",
-     "source": "Cornell Chronicle",
-     "url": "https://news.cornell.edu/stories/2025/11/program-supports-service-members-transition-public-service",
+     "text": "Recorded an assist on Abby Richardson's goal in Clarkson's 5-0 win over Syracuse, Nov 28, 2026",
+     "source": "Syracuse University Athletics",
+     "url": "https://cuse.com:443/news/2026/11/28/ice-hockey-ava-drabyk-stands-tall-as-orange-fall-at-no-6-clarkson",
      "novelty": "new",
-     "published": "2025-11-10",
-     "fresh": false
+     "published": "2026-11-28",
+     "fresh": true
     }
    ]
   },
   {
-   "name": "askinnerusa",
-   "display": "Aeriel Skinner",
+   "name": "sf:isa-goettl",
+   "display": "Isa Goettl",
    "facts": [
     {
-     "text": "Was the 2018 USA Shooting National Champion in women's trap, and won gold at the 2022 CAT Games, securing Team USA an Olympic quota in women's trap for the Paris 2024 Olympic Games",
-     "source": "NRA Shooting Sports Journal",
-     "url": "https://www.ssusa.org/content/what-s-in-your-range-bag-aeriel-skinner/",
+     "text": "Helped set up Clarkson's fourth goal with a zone-keeping deflection in the 5-0 win over Syracuse, Nov 28, 2026",
+     "source": "Clarkson University Athletics",
+     "url": "https://clarksonathletics.com/news/2026/11/28/womens-hockey-knights-11-28-vs-syracuse.aspx",
      "novelty": "new",
-     "published": "",
-     "fresh": false
-    },
-    {
-     "text": "Placed fifth in the 2024 Olympic Trials, earning a spot on the U.S. Women's National Bunker Team; previously worked as a club assistant at Camanche Hills Hunting Preserve in Ione, California",
-     "source": "The Outdoor Wire",
-     "url": "http://www.theoutdoorwire.com/releases/9e95ffab-56c0-41da-807d-61a38b74636b",
-     "novelty": "new",
-     "published": "",
-     "fresh": false
-    },
-    {
-     "text": "Earned U.S. Distinguished International Shooter Badge #530 in 2019, winning gold in Trap Women at the 2019 World Cup Final in Al Ain, UAE, and finishing 2019 ranked fourth in the world in that event",
-     "source": "Civilian Marksmanship Program",
-     "url": "https://vloutdoormedia.com/eight-usa-athletes-earned-international-distinguished-badges-in-2019/",
-     "novelty": "new",
-     "published": "",
-     "fresh": false
+     "published": "2026-11-28",
+     "fresh": true
     }
    ]
   },
   {
-   "name": "sf:zvi-szafran",
-   "display": "Zvi Szafran",
+   "name": "sf:caleb-froats",
+   "display": "Caleb Froats",
    "facts": [
     {
-     "text": "Became SUNY Canton's fourth President on July 1, 2014, after serving as Vice President for Academic Affairs at New England College from 1998 to 2005 and at Southern Polytechnic State University from 2005",
-     "source": "SUNY Canton",
-     "url": "https://www.canton.edu/about/leadership.html",
-     "novelty": "expands",
-     "published": "",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "em_anuel_xa",
-   "display": "Emmanuel Atindama",
-   "facts": [
-    {
-     "text": "Taught a data science class at the University of Toledo, reported Feb 2025",
-     "source": "UToledo News",
-     "url": "https://news.utoledo.edu/index.php/02_12_2025/new-data-science-school-invites-collaboration-innovation-in-rapidly-growing-field",
-     "novelty": "expands",
-     "published": "2025-02-12",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "jjcyph",
-   "display": "Jon Cyphers",
-   "facts": [
-    {
-     "text": "Placed seventh in men's javelin for St. Lawrence University at the Rochester Spring Invitational, Apr 7, 2012, with a season-best mark of 144-2",
-     "source": "MileSplit",
-     "url": "https://ny.milesplit.com/meets/114572-rochester-spring-invitational-2012/teams/14752",
-     "novelty": "new",
-     "published": "",
-     "fresh": false
-    },
-    {
-     "text": "Placed seventh in men's javelin at the University of Rochester Alumni Invitational, Apr 9, 2011, as a St. Lawrence sophomore, with a mark of 142' 1\"",
-     "source": "TFRRS",
-     "url": "https://www.tfrrs.org/results/21233/1318857/Univ_of_Rochester_Alumni_Invitational/-Javelin",
-     "novelty": "new",
-     "published": "",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "carolinaxxmedina",
-   "display": "Carolina Medina",
-   "facts": [
-    {
-     "text": "Sang with the Crane Chorus in the Candlelight Concert at SUNY Potsdam, Dec 4, 2016",
+     "text": "Played the Judge in the Crane Opera Ensemble's production of Gilbert and Sullivan's 'Trial by Jury,' Nov 13-15, 2026",
      "source": "SUNY Potsdam",
-     "url": "https://www.potsdam.edu/sites/default/files/20161204Candlelight.pdf",
+     "url": "https://potsdam.meritpages.com/news/first-look--crane-opera-ensemble-presents-a-double-bill-of-gossip--chaos---missed-connections/63179",
      "novelty": "new",
-     "published": "",
-     "fresh": false
-    },
+     "published": "2026-11-10",
+     "fresh": true
+    }
+   ]
+  },
+  {
+   "name": "fdb:baxter_brown",
+   "display": "Baxter Brown",
+   "facts": [
     {
-     "text": "Sang with the Potsdam Community Chorus at SUNY Potsdam's Crane School of Music, Nov 18, 2018",
-     "source": "SUNY Potsdam",
-     "url": "http://potsdam.edu/sites/default/files/20181118PCC.pdf",
+     "text": "Performed as violist with the Katamata Quartet in Northern Illinois University's String Chamber Music Recital, Nov 13, 2026",
+     "source": "Northern Illinois University",
+     "url": "https://niuarts.com/tag/string-chamber-music/",
      "novelty": "new",
-     "published": "",
+     "published": "2026-10-29",
      "fresh": false
     }
    ]
   },
   {
-   "name": "joshuamcgrath",
-   "display": "Josh McGrath",
+   "name": "sf:emily-elliott",
+   "display": "Emily Elliott",
    "facts": [
     {
-     "text": "Co-hosts The Ardent Pursuit podcast with Andrew Haas, aimed at equipping single men to initiate romantic relationships that lead towards flourishing marriages",
-     "source": "The Podcast App",
-     "url": "https://podcast.app/the-ardent-pursuit-p6987033",
+     "text": "Appointed as a speech provider for Gouverneur Central School District's summer 2024 preschool and school-aged programs and kindergarten screening, Jun 2024",
+     "source": "Gouverneur Central School District",
+     "url": "https://www.gcsk12.org/boe/2023_2024/06_17_24/6_17_24_final_agenda.pdf",
      "novelty": "expands",
+     "published": "2024-06-17",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "sf:pete-molinero",
+   "display": "Pete Molinero",
+   "facts": [
+    {
+     "text": "Awarded a Huntington University Presidential Scholarship of $7,000 and an additional Colloquium Scholarship of $1,500, Feb 2007",
+     "source": "Huntington University",
+     "url": "https://www.huntington.edu/news/huntington-university-honors-presidential-scholars",
+     "novelty": "new",
+     "published": "2007-02-08",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "grace.serene",
+   "display": "Grace Serene",
+   "facts": [
+    {
+     "text": "Performed with Wiley at Dee's Country Cocktail Lounge in Nashville, May 16, 2026",
+     "source": "Nashville Scene",
+     "url": "https://preview.mailerlite.io/preview/2076830/emails/186900955239810505",
+     "novelty": "new",
      "published": "",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "elliecriscitello",
-   "display": "Ellie Criscitello",
-   "facts": [
-    {
-     "text": "Watercolor notecards of Park Bros sold at Park Bros in Potsdam, credited to local artist Ellie Criscitello, May 2025",
-     "source": "Park Bros. Bagels and Coffee",
-     "url": "https://www.instagram.com/p/DKCbs42Otlt/",
-     "novelty": "new",
-     "published": "2025-05-24",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "sf:charlie-sharon-sweet",
-   "display": "Charlie-Sharon Sweet",
-   "facts": [
-    {
-     "text": "Taught two mini-intensive workshops from his book Prophetic Soil at Redeeming Love Church's Prophetic ONE-DAY event, Jun 2026",
-     "source": "Redeeming Love Church",
-     "url": "https://www.instagram.com/p/DZI-3jpmbzO/",
-     "novelty": "new",
-     "published": "2026-06-03",
-     "fresh": false
-    },
-    {
-     "text": "Guest minister with Sharon Sweet at Christian Center Church of Rostraver, Mar 27 and 29, 2026",
-     "source": "Christian Center Church",
-     "url": "https://www.instagram.com/p/DWZTfjIks1E/",
-     "novelty": "new",
-     "published": "2026-03-27",
      "fresh": false
     }
    ]
@@ -507,44 +423,44 @@
  },
  "next_up": [
   {
-   "name": "alli.potter17",
-   "display": "Alli Potter"
+   "name": "sierra_damon",
+   "display": "Sierra Damon"
   },
   {
-   "name": "ally.sabre",
-   "display": "Allyssa Sabre"
+   "name": "ct:james fortunato",
+   "display": "James Fortunato"
   },
   {
-   "name": "andrea247_",
-   "display": "Andrea Vetere"
+   "name": "sf:kevin-lynch",
+   "display": "Kevin Lynch"
   },
   {
-   "name": "sf:ashley-lafay",
-   "display": "Ashley LaFay"
+   "name": "sf:alycia-miller-lynch",
+   "display": "Alycia Miller-Lynch"
   },
   {
-   "name": "ct:blake amo",
-   "display": "Blake Amo"
+   "name": "sf:karen-hoover",
+   "display": "Karen Hoover"
   },
   {
-   "name": "brianna.hammond",
-   "display": "Brianna Hammond"
+   "name": "sf:ashley-stdenis",
+   "display": "Ashley StDenis"
   },
   {
-   "name": "ms_dior.gor",
-   "display": "Chidiogor Ofodum"
+   "name": "sf:colin-mackey",
+   "display": "Colin Mackey"
   },
   {
-   "name": "sf:christa-scott",
-   "display": "Christa Scott"
+   "name": "sf:ellen-m-miller",
+   "display": "Ellen M Miller"
   },
   {
-   "name": "danielzufall",
-   "display": "Daniel Zufall"
+   "name": "jazmynkyara",
+   "display": "Jazmyn Villnave"
   },
   {
-   "name": "daniveteree",
-   "display": "Danielle Vetere"
+   "name": "sf:willow-rosemarie",
+   "display": "Willow Edwards"
   }
  ],
  "unchecked_remaining": 0,
@@ -554,8 +470,33 @@
   "d90": 0,
   "older": 0,
   "never": 0,
-  "oldest": "2026-11-22"
+  "oldest": "2026-11-24"
  },
- "hot": [],
- "note": "PM run (second of the day, twice-daily cadence); 75 from the 2026-11-22 tier. 17 bullets across 10 people, each parent-verified on its source page and read back in the Sheet exactly once: Ria Amo [FRESH x3, ACPHS pub. 2026-11-23: second place, P2 GPA awards; president of three student organizations (ACCP student chapter, Lambda Kappa Sigma, P3 PharmD class); one of three endowed alumni award honorees], Alex Hammond [new: Cornell Service to Service partnership on NY Army National Guard fellowships, building on his capstone's National Guard-SUNY recommendation, Nov 2025], Aeriel Skinner [new x3: 2018 national title + 2022 CAT Games gold / Paris 2024 quota; 2024 Olympic Trials fifth + Bunker Team + Camanche Hills club-assistant job; Distinguished International Shooter Badge #530, 2019], Zvi Szafran [expands: SUNY Canton presidency start dated July 1, 2014, with New England College 1998-2005 and Southern Polytechnic from 2005], Emmanuel Atindama [expands: taught a data science class at the University of Toledo, Feb 2025], Jon Cyphers [new x2: seventh in javelin at the Rochester Spring Invitational, Apr 2012, 144-2; seventh at the Rochester Alumni Invitational, Apr 2011, 142' 1\"], Carolina Medina [new x2: Crane Chorus Candlelight Concert, Dec 2016; Potsdam Community Chorus, Nov 2018], Josh McGrath [expands: co-hosts The Ardent Pursuit with Andrew Haas], plus compounding-lane filings Ellie Criscitello [new: watercolor notecards of Park Bros sold at the shop, May 2025] and Charlie-Sharon Sweet [new x2: Prophetic Soil workshops at Redeeming Love Church, Jun 2026; guest minister at Christian Center Church of Rostraver, Mar 2026]. Fresh sweep: none found beyond the Ria Amo rotation find (dedicated Nov 6-27 sweep \u2014 every other in-window directory item was already filed, incl. the Nov 24 Goettl/Spademan/Tebo goals, or known-role only: Walczyk re-election, Mayer GenoWell story). Hot list empty (no filed fact published Nov 26-27). Parent verification demoted or dropped: Szafran's May 2026 commencement conferral (known-role only, logged), Cyphers's Songwriters Night listing (FindGlocal aggregator page), McGrath's children's-book review detail (forum review, trivial), Joseph Boyle's Consejero letter (a parent's Facebook post of the letter, not the school's own page), and Avery Charleson's on-file Spring 2025 President's List claim could not be confirmed \u2014 her name is absent from SUNY Canton's official Spring 2025 honors page as opened this run (0 matches); her Fall 2025 and Spring 2026 Part-Time Honors are on the official pages and already on file. Nothing was changed on her record. Logged, not filed and not candidated under the Nov 4 rule: Katie LaBelle's Rochester Regional Health phlebotomist offer (her own Facebook post of the letter only), Maura Mayer's Q2 2026 Team Member of the Quarter (aggregator mirror of the employer's post only), Atindama's Dec 2025 CMC Statistician role (his own website only), Elizabeth Zehr's Lowville chorus role (her own Q&A), Gabe Paladin's Bridge City items (aggregator + own posts), and Charlie Sweet's Firehouse Revival photos (photo match only, no name in the posts). 8 candidates added to Research Command (ledger 765: identity holds for Elise Deuel, Olivia Smith, Jale, and Johnny Martin; sensitive family hold for Levi White; failed-verification records for Vivian De Voe and Jordyn Hill; one compounding-lane likely find for Merrick Sinclair). 2 JD console filing points reconciled into changes.json. Photo leads flagged by JD still unharvested: Christine Sutter, Emily Criscitello, Jale -, Joann Duclos, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Hettel, Max Ferran, Megan Converse. Lane: 5 compounded; 3 new facts filed; 1 candidate; 2 corrections flagged; 2 loop closures; 15 discards. Inbox: 16 appended; 4 suppressed (read pattern / near-duplicate)."
+ "hot": [
+  {
+   "name": "sf:raedyn-spademan",
+   "display": "Raedyn Spademan",
+   "text": "Scored a goal and recorded an assist in Clarkson's 5-0 win over Syracuse, Nov 28, 2026",
+   "source": "Clarkson University Athletics",
+   "url": "https://clarksonathletics.com/news/2026/11/28/womens-hockey-knights-11-28-vs-syracuse.aspx",
+   "published": "2026-11-28"
+  },
+  {
+   "name": "sf:janelle-evans",
+   "display": "Janelle Evans",
+   "text": "Recorded an assist on Abby Richardson's goal in Clarkson's 5-0 win over Syracuse, Nov 28, 2026",
+   "source": "Syracuse University Athletics",
+   "url": "https://cuse.com:443/news/2026/11/28/ice-hockey-ava-drabyk-stands-tall-as-orange-fall-at-no-6-clarkson",
+   "published": "2026-11-28"
+  },
+  {
+   "name": "sf:isa-goettl",
+   "display": "Isa Goettl",
+   "text": "Helped set up Clarkson's fourth goal with a zone-keeping deflection in the 5-0 win over Syracuse, Nov 28, 2026",
+   "source": "Clarkson University Athletics",
+   "url": "https://clarksonathletics.com/news/2026/11/28/womens-hockey-knights-11-28-vs-syracuse.aspx",
+   "published": "2026-11-28"
+  }
+ ],
+ "note": "PM run (second of the day, twice-daily cadence); 75 from the 2026-11-23 tier (52) and 2026-11-24 tier (23). 8 bullets across 8 people, each parent-verified on its source page and read back in the Sheet exactly once: 4 fresh winners from today's Clarkson-Syracuse game and the Crane opera (Spademan, Evans, Goettl, Froats), rotation filings Brown, Elliott, and Molinero, and compounding-lane filing Serene. The morning run's bookkeeping was completed in this run: its 75 checks and 6 filings (Mushamba, Diederich, Miller-Lynch, Matthews, Fern, Ofodum) are recorded in the state and change log; its fresh sweep found nothing current. Fresh sweep otherwise: in-window directory items were already filed or known-role only. Hot list: the three Nov 28 game facts. Logged, not filed and not candidated under the Nov 4 rule: Toni Squires (a Feb 2026 absence listing does not confirm continued College Council service), Kaitlyn Mallette (rolling stat-line update, no new event), Ashleigh Graveline (AOTA poster could not be shown to be a new event separate from the filed Heuvelton presentation), Lisa Criscitello correction (her record's 'Assemblyman Walczyk's office' wording is stale \u2014 he has been a State Senator since Jan 2023 \u2014 but no source confirms her current employer, so nothing was filed), Patrick Murphy ROTC item from the morning run (the opened page's quote could not be captured word for word, so it fails the source-link rule), Julia Andryuk NEAA item (aggregator draft only), and Jon Cyphers's first-full-length-record teaser (his own post only, never opened). 10 candidates added to Research Command (ledger 791); 20 of JD's console 'file' decision points reconciled into changes.json (2039 entries). Photo leads flagged by JD still unharvested: Jale, Jon Cyphers, Kayla Hettel, Max Ferran, Megan Converse, Emily Criscitello, Christine Sutter, Katelyn Tomford, Joe Charlebois, Joann Duclos. Coverage 727/727; unchecked_remaining 0; freshness d7 727, oldest 2026-11-24. Lane: 5 compounded; 1 new fact filed; 1 candidate; 1 correction flagged; 6 loop closures; 15 discards. Inbox: 4 appended; 5 suppressed (read pattern / near-duplicate)."
 }
