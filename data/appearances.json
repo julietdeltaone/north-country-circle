@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1649,
+  "total": 1656,
   "dated": 80,
-  "undated": 1569,
-  "placed": 1486,
+  "undated": 1576,
+  "placed": 1493,
   "unplaced": 163,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -8248,6 +8248,42 @@
   {
    "di": 508,
    "display": "Heather Shattuck",
+   "text": "Heather Shattuck is a Clinical Associate Professor of Physical Therapy at Clarkson University. (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 508,
+   "display": "Heather Shattuck",
+   "text": "Heather Shattuck serves on Clarkson University's Curricular and Academic Policy Committee. (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 508,
+   "display": "Heather Shattuck",
+   "text": "Heather Shattuck's research interests at Clarkson University include the early identification of children with developmental delay. (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 508,
+   "display": "Heather Shattuck",
    "text": "Practices clinically at North Coast Physical Therapy, with specialty certification in pediatric physical therapy (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
@@ -9016,6 +9052,18 @@
   {
    "di": 515,
    "display": "Isabelle Westerman",
+   "text": "Isabelle Westerman is listed as a member of the WOMB Initiative's Doula Collective. (WOMB Initiative)",
+   "source": "WOMB Initiative",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.0408,-71.9547",
+   "place": "Pike, NH",
+   "place_src": "profile"
+  },
+  {
+   "di": 515,
+   "display": "Isabelle Westerman",
    "text": "Lives in Pike, New Hampshire; hometown Corinth, New York (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -9180,6 +9228,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 525,
+   "display": "JD Meyers",
+   "text": "JD Meyers is listed on Clarkson University's Lewis School of Health Sciences faculty and staff page as Administrative Coordinator with office phone 315/268-4462. (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
   },
   {
    "di": 517,
@@ -9432,6 +9492,30 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam",
    "place_src": "text"
+  },
+  {
+   "di": 519,
+   "display": "Jacob Bellucci",
+   "text": "Jacob Bellucci grew up in an EMS family — his mother, step-father and sister are still active participants in the local volunteer rescue squad, and his sister works alongside him at E5 Support Services. (E5 Support Services)",
+   "source": "E5 Support Services",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "41.7606,-88.3201",
+   "place": "Aurora, IL",
+   "place_src": "profile"
+  },
+  {
+   "di": 519,
+   "display": "Jacob Bellucci",
+   "text": "Jacob Bellucci plans to continue his education and one day become a trauma surgeon. (E5 Support Services)",
+   "source": "E5 Support Services",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "41.7606,-88.3201",
+   "place": "Aurora, IL",
+   "place_src": "profile"
   },
   {
    "di": 519,
