@@ -20,7 +20,7 @@ var WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbwZli1Dv07iWBpR3Oz4jD4
 /* App version — one number shared by both apps (Contacts Pro + explorer); scheme
    and changelog live in VERSION.md at the repo root. MAJOR = design era
    (3 = Clear glass), MINOR = feature batch, PATCH = fixes and small tweaks. */
-var APP_VERSION = '4.30.0';
+var APP_VERSION = '4.31.0';
 
 /* ---- Clear glass theme: mode x gradient scheme (V3.0.0) ----
    The boot script in the HTML head sets data-mode / data-scheme on
@@ -868,7 +868,7 @@ function poolLoad(){
 }
 function poolSave(){ try{ localStorage.setItem(POOL_KEY, JSON.stringify(POOL.log.slice(0, 60))); }catch(x){} }
 function poolName(id){ var di = (typeof diFromId === 'function') ? diFromId(id) : null; var e = (di != null && typeof D !== 'undefined' && D) ? D.directory[di] : null; return e ? dispName(e) : id; }
-var POOL_LABELS = { companies:'Organizations', universities:'Universities', churches:'Churches', phone:'Phone', email:'Email', city:'Location', tier:'Level', relationship:'Relationship', known_since:'Years Known', audit_dismissed:'Audit verdict', skills:'Skills', specialty:'Skills', groups:'Groups', council_staged:'Council decision', primary_photo:'Key photo', photo_order:'Photo order', photo_hidden:'Hidden photos', photo_review:'Photo review', photo_bad_reason:'Photo flag reason', display:'Name', display_name:'Name', first_name:'First name', last_name:'Last name', also_known_as:'Also known as', rank:'Rank', degrees:'Degrees', public_footprint:'Footprint', files:'Files', synopsis:'Synopsis', lima_charlie_notes:'Contact Log notes', merged_into:'Merged into', review_flag:'Review flag', last_contact:'Last known contact', last_contact_online:'Contact online', events:'Timeline', research_review:'Research candidate decision', inbox_state:'Fact Inbox state' };
+var POOL_LABELS = { companies:'Organizations', universities:'Universities', churches:'Churches', phone:'Phone', email:'Email', city:'Location', tier:'Level', relationship:'Relationship', known_since:'Years Known', audit_dismissed:'Audit verdict', skills:'Skills', specialty:'Skills', groups:'Groups', council_staged:'Council decision', primary_photo:'Key photo', photo_order:'Photo order', photo_hidden:'Hidden photos', photo_review:'Photo review', photo_bad_reason:'Photo flag reason', favorite:'Favorite', display:'Name', display_name:'Name', first_name:'First name', last_name:'Last name', also_known_as:'Also known as', rank:'Rank', degrees:'Degrees', public_footprint:'Footprint', files:'Files', synopsis:'Synopsis', lima_charlie_notes:'Contact Log notes', merged_into:'Merged into', review_flag:'Review flag', last_contact:'Last known contact', last_contact_online:'Contact online', events:'Timeline', research_review:'Research candidate decision', inbox_state:'Fact Inbox state' };
 function poolFieldLabel(k){ return POOL_LABELS[k] || String(k).replace(/_/g, ' '); }
 function poolValSummary(k, v){
   v = String(v == null ? '' : v);
@@ -1042,6 +1042,17 @@ function setField(di, k, v){
   var p = {}; p[k] = v;
   UNDO.suspend = true; try{ queuePatch(di, p); } finally { UNDO.suspend = false; }
   UNDO.lastKind = 'text';
+}
+/* Favorites (V4.31.0, JD 2026-11-29): one star per person. The
+   `favorite` profile field ("1" or empty) rides the exact same
+   outbox/Sheet path as every other field (setField -> queuePatch),
+   so a star set anywhere — profile hero, People list, the Audit
+   Favorites pass — survives syncs and shows on every device. */
+function favIs(e){ return String(gv(e, 'favorite') || '').trim() === '1'; }
+function favSet(di, on){ var e = D.directory[di]; if(!e) return; setField(di, 'favorite', on ? '1' : ''); }
+function favCount(){ var n = 0; D.directory.forEach(function(e){ if(liveEntry(e) && favIs(e)) n++; }); return n; }
+function favStarSVG(s, on){
+  return '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="' + (on ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + IC.star + '</svg>';
 }
 function outKick(){
   clearTimeout(OUT.timer);
@@ -3095,6 +3106,7 @@ function pvQuickKeep(e){
   if(q === 'coworkers') return tagList(gv(e, 'companies')).some(function(c){ return /clarkson/i.test(c); }) || personGroups(e).indexOf('The Lewis School') >= 0;
   if(q === 'military') return personGroups(e).some(function(g){ return /army|national guard|military|air force|marine|navy/i.test(g); }) || /military/i.test(String(gv(e, 'relationship') || ''));
   if(q === 'missingphone') return !gv(e, 'phone');
+  if(q === 'favorites') return favIs(e);
   return true;
 }
 function viewPeople(v){
@@ -3113,7 +3125,7 @@ function viewPeople(v){
     '<div class="side">' + M.N + ' people · ' + M.withPhone + ' with a phone · ' + M.withPlace + ' with a place<br><a class="lnk" href="#/merge">Merge Studio</a> · <a class="lnk" href="#/danger">Danger Zone</a></div></div>' +
     '<div class="pv-toolbar">' +
     '<label class="pv-search"><span aria-hidden="true">⌕</span><input id="pq" type="search" placeholder="Name, place, workplace, school or skill" value="' + esc(f.q) + '" autocomplete="off"></label>' +
-    '<div class="pv-seg" role="group" aria-label="Quick filters">' + qbtn('all', 'All') + qbtn('family', 'Family') + qbtn('coworkers', 'Coworkers') + qbtn('military', 'Military') + qbtn('missingphone', 'Missing phone') + '</div>' +
+    '<div class="pv-seg" role="group" aria-label="Quick filters">' + qbtn('all', 'All') + qbtn('family', 'Family') + qbtn('coworkers', 'Coworkers') + qbtn('military', 'Military') + qbtn('favorites', 'Favorites') + qbtn('missingphone', 'Missing phone') + '</div>' +
     '<div class="pv-seg" role="group" aria-label="People view"><button type="button" data-act="pplview" data-v="list"' + (f.view === 'list' ? ' class="on"' : '') + '>List</button><button type="button" data-act="pplview" data-v="recent"' + (f.view === 'recent' ? ' class="on"' : '') + '>By last contact</button><button type="button" data-act="pplview" data-v="timeline"' + (f.view === 'timeline' ? ' class="on"' : '') + '>Timeline</button></div>' +
     '<span class="sp"></span>' +
     '<span class="pv-count-line" id="pcount"></span>' +
@@ -3299,7 +3311,7 @@ var PTCELL = {
        found window (nfBadgeForDi — keyed to filed/added dates). */
     var av = avatar(e, 'sm'), t = tierOf(e);
     if(t === 'vetted' || t === 'partner' || t === 'associate') av = av.replace('class="av ', 'class="av ring-conn ');
-    return '<div class="cname-in">' + av + '<span class="pn"><b>' + esc(dispName(e)) + '</b>' + milBadge(e) + nfDotForDi(di) + '</span></div>';
+    return '<div class="cname-in">' + av + '<span class="pn"><b>' + esc(dispName(e)) + '</b>' + milBadge(e) + nfDotForDi(di) + (favIs(e) ? '<span class="ptfav" title="Favorite">' + favStarSVG(13, true) + '</span>' : '') + '</span></div>';
   },
   work: function(e){ var o = ptFirstOrg(e, 'work'); return o.length ? '<span class="clip" title="' + esc(o.join(', ')) + '">' + esc(o[0]) + (o.length > 1 ? ' <span class="pdim">+' + (o.length - 1) + '</span>' : '') + '</span>' : '<span class="pdim">—</span>'; },
   school: function(e){ var o = ptFirstOrg(e, 'school'); return o.length ? '<span class="clip" title="' + esc(o.join(', ')) + '">' + esc(o[0]) + (o.length > 1 ? ' <span class="pdim">+' + (o.length - 1) + '</span>' : '') + '</span>' : '<span class="pdim">—</span>'; },
@@ -4226,7 +4238,7 @@ function heroHTML(di){
   var hotE = hotForDi(di);
   var sc = scoreFor(di), pres = profileSections(di);
   return '<div class="ih-id">' + (ph ? '' : avatar(e, 'xl')) +
-    '<div class="ih-main"><h1 class="display" data-act="secedit" data-sec="identity" title="Tap to edit the name">' + esc(dispName(e)) + milBadge(e) + '<span class="hcue">' + ic('edit', 15) + '</span></h1>' +
+    '<div class="ih-main"><h1 class="display" data-act="secedit" data-sec="identity" title="Tap to edit the name">' + esc(dispName(e)) + milBadge(e) + '<span class="hcue">' + ic('edit', 15) + '</span><button type="button" class="fav-star' + (favIs(e) ? ' on' : '') + '" data-act="favtoggle" data-di="' + di + '" aria-pressed="' + (favIs(e) ? 'true' : 'false') + '" title="' + (favIs(e) ? 'Favorited — tap to remove' : 'Add to Favorites') + '">' + favStarSVG(21, favIs(e)) + '</button></h1>' +
     (nfb ? '<div class="ih-nf">' + nfb + '</div>' : '') +
     (meta ? '<div class="ih-meta">' + meta + '</div>' : '') +
     ((ds || cs) ? '<div class="hrow">' + ds + cs + '</div>' : '') +
@@ -16367,7 +16379,7 @@ var AUD_MODES = [
   { k:'lima',   l:'Contact Log' },
   { k:'photos', l:'Photo Audit' }
 ];
-function audMode(){ var m = S.audit && S.audit.mode; return m === 'lima' || m === 'photos' || m === 'years' || m === 'prefill' || m === 'cat' ? m : 'cards'; }
+function audMode(){ var m = S.audit && S.audit.mode; return m === 'lima' || m === 'photos' || m === 'years' || m === 'prefill' || m === 'cat' || m === 'favpass' ? m : 'cards'; }
 /* Daily goal (Duolingo pattern, minus the nagging): fills today vs a
    goal JD sets himself, persisted per calendar day. */
 function audDay(){
@@ -16502,6 +16514,10 @@ function audModeBarHTML(){
     pfLoad();
     var pn = PF ? pfRows().counts.pending : 0;
     return '<div class="aud-modebar"><span><b>' + pn + '</b> inferred value' + (pn === 1 ? '' : 's') + ' waiting</span><span class="sp"></span><span class="dim">Deny is remembered</span></div>';
+  }
+  if(m === 'favpass'){
+    var fs = favState();
+    return '<div class="aud-modebar"><span><b>' + Math.min(fs.i + 1, fs.q.length) + '</b> of <b>' + fs.q.length + '</b></span><span><b>' + favCount() + '</b> favorites so far</span><span class="sp"></span><span class="dim">Keys: F favorite &amp; next &middot; S or &rarr; skip &middot; &larr; back &middot; Esc exits</span></div>';
   }
   if(m === 'photos'){
     phLoad();
@@ -16976,6 +16992,76 @@ function ykKeysInit(){
       var hits = items.filter(function(it){ return it.v > 0 && it.l.toLowerCase().indexOf(k.toLowerCase()) === 0; });
       if(hits.length){ var cur = hits.findIndex(function(it){ return it.v === st.m; }); set(hits[(cur + 1) % hits.length].v); ykRender(); ev.preventDefault(); }
     }
+  });
+}
+
+/* ============================================================
+   Favorites pass (V4.31.0, JD 2026-11-29): a ONE-TIME Audit lane
+   that walks every live profile once, full-focus, one at a time —
+   Favorite or Skip, keyboard-first (F / S / arrows). Favoriting
+   writes the same `favorite` field as the profile star (favSet).
+   When the last profile is passed, the pass stamps
+   ncc_favpass_done in local storage and the lane removes itself
+   from the Audit home for good (viewAudit also refuses to reopen
+   the mode once the stamp exists). Skipped = simply not favorited;
+   there is no per-person record of the pass itself.
+   ============================================================ */
+var FAVP = null;
+function favPassDone(){ return store('ncc_favpass_done') === '1'; }
+function favQueue(){
+  var q = [];
+  D.directory.forEach(function(e, di){ if(liveEntry(e)) q.push(di); });
+  q.sort(function(a, b){ return dispName(D.directory[a]).localeCompare(dispName(D.directory[b])); });
+  return q;
+}
+function favState(){
+  if(!FAVP) FAVP = { q: favQueue(), i: 0 };
+  return FAVP;
+}
+function favPhotoHTML(e){
+  var idx = phIndex(); if(!idx) return '';
+  var p = idx[dispName(e)]; if(!p || !p.photo_url) return '';
+  if(phReview()[String(p.name).toLowerCase()] === 'rejected') return '';
+  var f0 = phFrameFor(p.name, p), url = f0.url || p.photo_url;
+  return '<img class="favp-photo" src="' + esc(url) + '" alt="" onerror="phImgErr(this)">';
+}
+function favRender(){
+  var w = $('#favwrap'); if(!w) return;
+  var st = favState();
+  if(!st.q.length){ w.innerHTML = '<div class="aud-caught"><h3>Nobody in the directory</h3></div>'; return; }
+  if(st.i >= st.q.length){
+    if(!favPassDone()) store('ncc_favpass_done', '1');
+    w.innerHTML = '<div class="aud-caught">' + ic('check', 26) + '<h3>Favorites pass complete</h3><p><span class="ahn-s">' + favCount() + '</span> favorites. The pass is done — it won\'t appear again. Your favorites live in People &rarr; Favorites and as a star on each profile.</p><p><button type="button" class="btn primary" data-act="audmode" data-m="cards">Back to Audit</button></p></div>';
+    return;
+  }
+  var di = st.q[st.i], e = D.directory[di], on = favIs(e);
+  var ctx = [cap(gv(e, 'relationship')), ptHandle(e) ? '@' + ptHandle(e) : '', ptLocVal(e)].filter(Boolean).join(' · ');
+  var photo = favPhotoHTML(e);
+  w.innerHTML = '<div class="favp">' +
+    '<div class="yk-head">' + (photo || avatar(e, 'lg')) + '<div class="yk-who"><button type="button" class="aud-name yk-name" data-act="audopen" data-di="' + di + '">' + esc(dispName(e)) + '</button>' + (on ? '<span class="ptfav" title="Favorite">' + favStarSVG(16, true) + '</span>' : '') +
+    (ctx ? '<p class="dim yk-cur">' + esc(ctx) + '</p>' : '') +
+    '<p class="dim yk-prog">Person <span class="ahn-s">' + (st.i + 1) + '</span> / ' + st.q.length + ' &middot; <span class="ahn-s">' + favCount() + '</span> favorites so far</p></div></div>' +
+    '<div class="yk-foot"><button type="button" class="btn ghost" data-act="favpass-back"' + (st.i ? '' : ' disabled') + '>&larr; Back</button>' +
+    '<button type="button" class="btn ghost" data-act="favpass-skip">Skip (S)</button>' +
+    '<button type="button" class="btn primary" data-act="favpass-fav">' + (on ? 'Favorited — next (F)' : 'Favorite (F)') + '</button>' +
+    '<span class="dim yk-keys">F favorite &amp; next &middot; S or &rarr; skip &middot; &larr; back &middot; Esc exits</span></div></div>';
+  audPaintModeBar();
+}
+function favAdvance(){ var st = favState(); st.i++; favRender(); }
+function favFav(){ var st = favState(); if(st.i >= st.q.length) return; favSet(st.q[st.i], true); favAdvance(); }
+function favBack(){ var st = favState(); if(st.i > 0) st.i--; favRender(); }
+function favKeysInit(){
+  if(window.__favKeys) return; window.__favKeys = true;
+  document.addEventListener('keydown', function(ev){
+    if(S.route.name !== 'audit' || !S.audit || audMode() !== 'favpass') return;
+    if(document.body.classList.contains('sheet-open')) return;
+    var t = ev.target; if(t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+    var st = favState(); if(st.i >= st.q.length) return;
+    var k = ev.key;
+    if(k === 'f' || k === 'F'){ if(!ev.metaKey && !ev.ctrlKey){ favFav(); ev.preventDefault(); } }
+    else if(k === 'ArrowRight' || ((k === 's' || k === 'S') && !ev.metaKey && !ev.ctrlKey)){ favAdvance(); ev.preventDefault(); }
+    else if(k === 'ArrowLeft'){ favBack(); ev.preventDefault(); }
+    else if(k === 'Escape'){ audSetMode('cards'); ev.preventDefault(); }
   });
 }
 
@@ -17502,7 +17588,8 @@ function viewAudit(v){
   /* The Save Pool strip is painted synchronously by keepAnchor/render
      paths — left empty it fills a beat later when the outbox ticks,
      and everything under it jumps (the verdict-click jump, JD Oct 29). */
-  if(['cards', 'lima', 'photos', 'years', 'prefill', 'cat'].indexOf(S.audit.mode) < 0) S.audit.mode = 'cards';
+  if(['cards', 'lima', 'photos', 'years', 'prefill', 'cat', 'favpass'].indexOf(S.audit.mode) < 0) S.audit.mode = 'cards';
+  if(S.audit.mode === 'favpass' && favPassDone()) S.audit.mode = 'cards';   /* V4.31.0: the one-time Favorites pass never reopens once completed */
   if(S.audit._paceIv){ clearInterval(S.audit._paceIv); S.audit._paceIv = null; }
   if(!S.audit.shown) audDealMode();
   var m = audMode();
@@ -17520,9 +17607,10 @@ function viewAudit(v){
     audV4PanelsHTML() +
     '<div id="audpool" class="audpool"></div>' +
     (m === 'years' ? '' : '<button type="button" class="aud-ykstrip" data-act="audmode" data-m="years">' + ic('calendar', 15) + '<span class="aud-ykstrip-t"><b>Years Known</b></span><span class="sp"></span><span class="aud-ykstrip-n">' + ykMissN + ' missing a year</span><span class="aud-ykstrip-go">Open &rarr;</span></button>') +
+    (m === 'favpass' || favPassDone() ? '' : '<button type="button" class="aud-ykstrip" data-act="audmode" data-m="favpass">' + ic('star', 15) + '<span class="aud-ykstrip-t"><b>Favorites pass</b><small>One quick pass through everyone — star the favorites</small></span><span class="sp"></span><span class="aud-ykstrip-n">' + people().length + ' people</span><span class="aud-ykstrip-go">Open &rarr;</span></button>') +
     (m === 'rapid'
       ? '<div class="aud-stage-wrap"><div class="aud-stack" id="audstack"><div class="aud-peek p2"></div><div class="aud-peek p1"></div><div class="aud-grid aud-stage" id="audgrid"></div></div></div>'
-      : m === 'lima' ? '<div id="lcwrap"></div>' : m === 'photos' ? '<div id="phawrap"></div>' : m === 'years' ? '<div id="ykwrap"></div>' : m === 'prefill' ? '<div id="pfwrap"></div>' : '<div class="aud-grid" id="audgrid"></div>') +
+      : m === 'lima' ? '<div id="lcwrap"></div>' : m === 'photos' ? '<div id="phawrap"></div>' : m === 'years' ? '<div id="ykwrap"></div>' : m === 'prefill' ? '<div id="pfwrap"></div>' : m === 'favpass' ? '<div id="favwrap"></div>' : '<div class="aud-grid" id="audgrid"></div>') +
     '<div id="audempty"></div>' +
     '<div class="aud-toast" id="audtoast" hidden role="status"></div></div>';
   var grid = $('#audgrid');
@@ -17531,6 +17619,7 @@ function viewAudit(v){
   else if(m === 'prefill'){ pfLoad(); pfRender(); }
   else if(m === 'photos'){ phaRender(); }
   else if(m === 'years'){ if(!YK) ykLoad(); ykKeysInit(); ykRender(); }
+  else if(m === 'favpass'){ favKeysInit(); favRender(); }
   else if(S.audit.blitzDone){
     grid.innerHTML = '<div class="aud-caught aud-blitzsum"><h3>Blitz over</h3>' +
       '<p class="aud-blitzstats"><b>' + S.audit.blitzDone.fills + '</b> fills · best streak <b>' + S.audit.blitzDone.best + '</b> · <b>' + (S.audit.blitzDone.fills / 2).toFixed(1) + '</b> per minute</p>' +
@@ -18073,6 +18162,10 @@ function onClick(ev){
     case 'yksave': ykSave(); break;
     case 'ykskip': ykAdvance(); break;
     case 'ykrestart': YK = null; ykLoad(); ykRender(); break;
+    case 'favtoggle': { var fdi = curDi(el); if(fdi != null && D.directory[fdi]){ favSet(fdi, !favIs(D.directory[fdi])); if(S.route.name === 'profile') repaintTop(); } break; }
+    case 'favpass-fav': favFav(); break;
+    case 'favpass-skip': favAdvance(); break;
+    case 'favpass-back': favBack(); break;
     case 'ykmode': { var ym = el.getAttribute('data-m'); if(ym && ym !== YK_MODE){ YK_MODE = ym; store('ncc_yk_mode', ym); YK = null; ykLoad(); } ykRender(); break; }
     case 'netfs': netToggleFS(); break;
     case 'netlegend': { var lg = $('#netlegend'); if(lg){ var lgo = lg.classList.toggle('open'); el.setAttribute('aria-expanded', lgo ? 'true' : 'false'); } break; }
@@ -21375,7 +21468,7 @@ var SB_MFIELDS = ['first_name', 'last_name', 'display_name', 'relationship', 're
   'highlights', 'achievements', 'also_known_as', 'chips', 'degrees', 'waivers', 'mentions', 'shared_interests', 'sources',
   'synopsis', 'public_footprint', 'lima_charlie_notes', 'events', 'files', 'family',
   'openness', 'conscientiousness', 'extraversion', 'agreeableness', 'neuroticism', 'ego',
-  'audit', 'review_flag', 'audit_dismissed', 'photo_review', 'photo_bad_reason', 'primary_photo', 'photo_order', 'photo_hidden', 'conn_phases'];
+  'audit', 'review_flag', 'audit_dismissed', 'photo_review', 'photo_bad_reason', 'primary_photo', 'photo_order', 'photo_hidden', 'conn_phases', 'favorite'];
 var SB_M_UNION = { specialty:1, interests:1, churches:1, companies:1, universities:1, groups:1, close_add:1, close_hide:1, highlights:1, achievements:1, also_known_as:1, chips:1, degrees:1, waivers:1 };
 var SB_M_APPEND = { synopsis:1, public_footprint:1 };
 var SB_M_JSON = { events:1, files:1, family:1 };
