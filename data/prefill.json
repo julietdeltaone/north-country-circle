@@ -4,14 +4,6 @@
  "suggestions": [],
  "auto_apply": [
   {
-   "key": "sf:heather-shattuck",
-   "display": "Heather Shattuck",
-   "field": "specialty",
-   "value": "Teaching",
-   "conf": 90,
-   "id": "pf-7fce62bef2"
-  },
-  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
