@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1571,
+  "total": 1582,
   "dated": 84,
-  "undated": 1487,
-  "placed": 1415,
+  "undated": 1498,
+  "placed": 1426,
   "unplaced": 156,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -1420,6 +1420,18 @@
   {
    "di": 424,
    "display": "Alisha Ohl",
+   "text": "Clarkson's scholarship initiative for occupational therapy and physical therapy students offers qualified incoming students $20,000 to $25,500 in total support (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 424,
+   "display": "Alisha Ohl",
    "text": "Co-author of a 2020 Open Journal of Occupational Therapy study surveying occupational therapy services provided for adults with autism spectrum disorder (Open Journal of Occupational Therapy)",
    "source": "Open Journal of Occupational Therapy",
    "url": "",
@@ -1481,6 +1493,30 @@
    "di": 424,
    "display": "Alisha Ohl",
    "text": "Earlier clinical roles include occupational therapist at the Darwin D. Smith School of Tompkins-Seneca-Tioga BOCES in Ithaca (2004–2005) and per-diem occupational therapist at the Comprehensive Center for Rehabilitation in New York (2005–2006) (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 424,
+   "display": "Alisha Ohl",
+   "text": "Earned her Ph.D. in occupational therapy from New York University in 2012 and her M.S. (2004) and B.S. (2003) in occupational therapy from Ithaca College (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 424,
+   "display": "Alisha Ohl",
+   "text": "Has been a licensed occupational therapist for over 20 years, with 8 years providing related services to children and youth with disabilities and 12 years in academia (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
    "published": "",
@@ -2656,6 +2692,18 @@
   {
    "di": 439,
    "display": "Baxter Brown",
+   "text": "His full name is Richard 'Baxter' Brown (Northern Illinois University)",
+   "source": "Northern Illinois University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 439,
+   "display": "Baxter Brown",
    "text": "Listed as a 2019 Midwest Young Artists Conservatory graduate entering Wheaton College for viola performance (Midwest Young Artists Conservatory)",
    "source": "Midwest Young Artists Conservatory",
    "url": "",
@@ -2681,6 +2729,18 @@
    "di": 439,
    "display": "Baxter Brown",
    "text": "Played viola in the Northern Illinois University Philharmonic Orchestra's '¡Vamos!: A Latino Heritage Month Concert' on September 27, 2024, at Boutell Memorial Concert Hall (Northern Illinois University)",
+   "source": "Northern Illinois University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 439,
+   "display": "Baxter Brown",
+   "text": "Received an honorable mention with the BOG Trio at the NIU School of Music Chamber Ensemble Competition, Apr 5, 2025 (Northern Illinois University)",
    "source": "Northern Illinois University",
    "url": "",
    "published": "",
@@ -3856,7 +3916,55 @@
   {
    "di": 726,
    "display": "Caleb Froats",
+   "text": "Earned Dean's List honors at The College of Saint Rose for Spring 2024 while majoring in Music Industry (Merit Pages)",
+   "source": "Merit Pages",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 726,
+   "display": "Caleb Froats",
+   "text": "From Waddington, New York, and a Madrid-Waddington Central School Class of 2022 summa cum laude graduate (Madrid-Waddington Central School)",
+   "source": "Madrid-Waddington Central School",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.8639,-75.2043",
+   "place": "Waddington, New York",
+   "place_src": "text"
+  },
+  {
+   "di": 726,
+   "display": "Caleb Froats",
+   "text": "Named to SUNY Potsdam's President's List for Spring 2025 and Spring 2026 and to its Dean's List for Fall 2025 (SUNY Potsdam Merit Pages)",
+   "source": "SUNY Potsdam Merit Pages",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 726,
+   "display": "Caleb Froats",
    "text": "Received the Jordan Walker Award for vocal performance in SUNY Potsdam's 2026 Departmental Scholars, Merit & Honors Awards (SUNY Potsdam)",
+   "source": "SUNY Potsdam",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 726,
+   "display": "Caleb Froats",
+   "text": "Sang the Judge in the Middlesex cast of the Crane Opera Ensemble's Trial by Jury, Nov 2026 (SUNY Potsdam)",
    "source": "SUNY Potsdam",
    "url": "",
    "published": "",
@@ -4236,6 +4344,18 @@
    "pid": "26.9597,-80.1164",
    "place": "Tequesta, FL",
    "place_src": "profile"
+  },
+  {
+   "di": 461,
+   "display": "Charlie-Sharon Sweet",
+   "text": "Featured speakers at the Pause Conference 2026 at Firehouse Revival in Federal Way, Washington, Nov 6-8, 2026 (Firehouse Revival)",
+   "source": "Firehouse Revival",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "38.9072,-77.0369",
+   "place": "Washington",
+   "place_src": "text"
   },
   {
    "di": 461,
@@ -14495,6 +14615,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 687,
+   "display": "Nelson Dane",
+   "text": "His full name is Nelson Bruce Dane, of Madrid, New York (Clarkson University Merit Pages)",
+   "source": "Clarkson University Merit Pages",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid, New York",
    "place_src": "text"
   },
   {
