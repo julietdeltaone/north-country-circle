@@ -4,14 +4,6 @@
  "suggestions": [],
  "auto_apply": [
   {
-   "key": "sf:bob-blewett",
-   "display": "Bob Blewett",
-   "field": "groups",
-   "value": "Christian Fellowship Center",
-   "conf": 100,
-   "id": "pf-77db74c515"
-  },
-  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
