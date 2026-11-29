@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1608,
+  "total": 1610,
   "dated": 84,
-  "undated": 1524,
-  "placed": 1449,
+  "undated": 1526,
+  "placed": 1451,
   "unplaced": 159,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -6124,6 +6124,18 @@
   {
    "di": 480,
    "display": "Dianalyn Martin",
+   "text": "Dianalyn Martin's fuller name is Dianalyn Finn Martin, the name Cornell's College of Veterinary Medicine used for the passerby who stopped to help the injured bear cub on Route 3 on July 27, 2019 and provided the photo of the scene. (Cornell University College of Veterinary Medicine)",
+   "source": "Cornell University College of Veterinary Medicine",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "40.8398,-73.0437",
+   "place": "Farmingville, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 480,
+   "display": "Dianalyn Martin",
    "text": "Educated at Suffolk County Community College and Centereach High School (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -6216,6 +6228,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 702,
+   "display": "Eleora Trelease",
+   "text": "Eleora Trelease was homeschooled in Potsdam and received Northern New York Community Foundation scholarship support in 2025 to help with her post-secondary studies. (Northern New York Community Foundation)",
+   "source": "Northern New York Community Foundation",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
+   "place_src": "text"
   },
   {
    "di": 702,
