@@ -20753,6 +20753,138 @@
    "fields": {},
    "published": "2024-01-16",
    "novelty": "new"
+  },
+  {
+   "name": "sf:marissa-carl",
+   "display": "Marissa Carl",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "An Eastgate Funeral obituary for Susan Carl, who died June 20, 2026 in Bismarck, North Dakota, names Marissa Carl among her five grandchildren and Brian and Karen Carl of Potsdam among the family.",
+   "file_text": "Step-grandmother Susan Carl died on Jun 20, 2026",
+   "source": "Eastgate Funeral & Cremation Services",
+   "url": "https://www.eastgatefuneral.com/obituaries/susan-carl",
+   "quote": "Susie had five grandchildren including Logan and Wyatt Morrison, Alena and Marissa Carl, and Lochlan Morrison.",
+   "anchors": [
+    "Her parents Brian and Karen Carl of Potsdam are named on the page",
+    "Marissa Carl is named among the grandchildren"
+   ],
+   "missing_gate": "This is about Marissa's family, so I always check with you first.",
+   "confidence": 88,
+   "confidence_parts": {
+    "identity": 45,
+    "source": 25,
+    "detail": 18
+   },
+   "fields": {},
+   "published": "2026-06-20",
+   "novelty": "new",
+   "id": "lr-20261129-sf-marissa-carl-step-grandmother-susan-carl-died-on",
+   "run_date": "2026-11-29"
+  },
+  {
+   "name": "ct:colby criscitello",
+   "display": "Colby Criscitello",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "The Ocoee Adventure Center website in Tennessee carries rafting articles with the byline Colby Criscitello, dated from 2019 to February 2023.",
+   "file_text": "Wrote rafting articles for Ocoee Adventure Center, 2019\u20132023",
+   "source": "Ocoee Adventure Center",
+   "url": "https://ocoeeadventurecenter.com/category/rapids/",
+   "quote": "by Colby Criscitello | Feb 11, 2023",
+   "anchors": [
+    "Colby Criscitello is his full name on file"
+   ],
+   "missing_gate": "The page names a Colby Criscitello, but nothing on it ties him to Potsdam.",
+   "confidence": 44,
+   "confidence_parts": {
+    "identity": 14,
+    "source": 18,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new",
+   "id": "lr-20261129-ct-colby-criscitello-wrote-rafting-articles-for-ocoee-adv",
+   "run_date": "2026-11-29"
+  },
+  {
+   "name": "ct:james fortunato",
+   "display": "James Fortunato",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Ohio University's forensic chemistry page lists a James Fortunato among past winners of its Tong Scholarship, in both 2022 and 2023.",
+   "file_text": "Won the Tong Scholarship for forensic chemistry at Ohio University, 2022 and 2023",
+   "source": "Ohio University",
+   "url": "https://www.ohio.edu/cas/chemistry/undergraduate/forensic-chemistry/about",
+   "quote": "2023 James Fortunato, Makayla Young",
+   "anchors": [
+    "James Fortunato is his full name on file"
+   ],
+   "missing_gate": "The page names a James Fortunato, but nothing on it ties him to Potsdam or any fact on file.",
+   "confidence": 53,
+   "confidence_parts": {
+    "identity": 13,
+    "source": 25,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new",
+   "id": "lr-20261129-ct-james-fortunato-won-the-tong-scholarship-for-forensi",
+   "run_date": "2026-11-29"
+  },
+  {
+   "name": "ct:justin cardinal",
+   "display": "Justin Cardinal",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "A research worker reported a Massena Schine Theater post dated October 24, 2026 naming Justin Cardinal as board treasurer of the theater restoration project, but the post's own words could not be read back on the page.",
+   "file_text": "Named board treasurer of the Massena Schine Theater restoration project, Oct 2026",
+   "source": "Massena Schine Theater",
+   "url": "",
+   "quote": "",
+   "anchors": [
+    "Massena is his town on file",
+    "He is treasurer of the Massena Arts and Theater Association on file"
+   ],
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 50,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 5,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "expands",
+   "id": "lr-20261129-ct-justin-cardinal-named-board-treasurer-of-the-massena",
+   "run_date": "2026-11-29"
+  },
+  {
+   "name": "sf:matthew-cote",
+   "display": "Matthew Cote",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "Therapist listings show a Matthew Cote, LMFT in Massachusetts with a Master of Science in Clinical Psychology from Capella University. The schools and state do not match the ones on file here, so this looks like a different person.",
+   "file_text": "Practices as a licensed marriage and family therapist in Massachusetts",
+   "source": "Rula",
+   "url": "",
+   "quote": "",
+   "anchors": [
+    "Matthew Cote is his full name on file"
+   ],
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 28,
+   "confidence_parts": {
+    "identity": 5,
+    "source": 13,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new",
+   "id": "lr-20261129-sf-matthew-cote-practices-as-a-licensed-marriage-and",
+   "run_date": "2026-11-29"
   }
  ]
 }
