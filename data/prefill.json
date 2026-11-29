@@ -4,28 +4,12 @@
  "suggestions": [],
  "auto_apply": [
   {
-   "key": "max_ferran06",
-   "display": "Max Ferran",
-   "field": "groups",
-   "value": "U.S. Army",
-   "conf": 100,
-   "id": "pf-6ea1f6bb8e"
-  },
-  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
    "value": "Army National Guard",
    "conf": 100,
    "id": "pf-76ead40583"
-  },
-  {
-   "key": "sf:janelle-evans",
-   "display": "Janelle Evans",
-   "field": "universities",
-   "value": "Syracuse University",
-   "conf": 74,
-   "id": "pf-1b06a4d734"
   }
  ],
  "shelved": [
@@ -52,7 +36,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 14,
+   "tentative_floor": 15,
    "shelved": 2,
    "corroboration": 1
   },
@@ -63,6 +47,16 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-a4c989c515",
+    "key": "cashhyyy",
+    "display": "Cashlynn Colbert",
+    "field": "location_on_file",
+    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
