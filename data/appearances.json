@@ -1,52 +1,52 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1577,
-  "dated": 85,
-  "undated": 1492,
-  "placed": 1421,
+  "total": 1571,
+  "dated": 84,
+  "undated": 1487,
+  "placed": 1415,
   "unplaced": 156,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 35,
-  "brief_standalone": 51,
+  "brief_attached": 40,
+  "brief_standalone": 45,
   "brief_unresolved": 1
  },
  "items": [
   {
-   "di": 284,
-   "display": "Ria Amo",
-   "text": "Earned second place in the P2 GPA awards as a BS Pharm Sciences, PharmD student at Albany College of Pharmacy and Health Sciences, Fall 2026",
-   "source": "Albany College of Pharmacy and Health Sciences",
-   "url": "https://www.acphs.edu/news/students-recognized-for-academic-and-character-excellence/",
-   "published": "2026-11-23",
+   "di": 719,
+   "display": "Raedyn Spademan",
+   "text": "Scored a goal and recorded an assist in Clarkson's 5-0 win over Syracuse, Nov 28, 2026 (Clarkson University Athletics)",
+   "source": "Clarkson University Athletics",
+   "url": "https://clarksonathletics.com/news/2026/11/28/womens-hockey-knights-11-28-vs-syracuse.aspx",
+   "published": "2026-11-28",
    "fresh": true,
-   "pid": "42.6526,-73.7562",
-   "place": "Albany",
+   "pid": "43.0481,-76.1474",
+   "place": "Syracuse",
    "place_src": "text"
   },
   {
-   "di": 284,
-   "display": "Ria Amo",
-   "text": "Serves as president of three student organizations at Albany College of Pharmacy and Health Sciences: the student chapter of the American College of Clinical Pharmacy, Lambda Kappa Sigma, and the current P3 PharmD class, Fall 2026",
-   "source": "Albany College of Pharmacy and Health Sciences",
-   "url": "https://www.acphs.edu/news/students-recognized-for-academic-and-character-excellence/",
-   "published": "2026-11-23",
+   "di": 717,
+   "display": "Janelle Evans",
+   "text": "Recorded an assist on Abby Richardson's goal in Clarkson's 5-0 win over Syracuse, Nov 28, 2026 (Syracuse University Athletics)",
+   "source": "Syracuse University Athletics",
+   "url": "https://cuse.com:443/news/2026/11/28/ice-hockey-ava-drabyk-stands-tall-as-orange-fall-at-no-6-clarkson",
+   "published": "2026-11-28",
    "fresh": true,
-   "pid": "42.6526,-73.7562",
-   "place": "Albany",
+   "pid": "43.0481,-76.1474",
+   "place": "Syracuse",
    "place_src": "text"
   },
   {
-   "di": 284,
-   "display": "Ria Amo",
-   "text": "One of three students honored with an endowed alumni award for character, leadership, and community commitment at Albany College of Pharmacy and Health Sciences, Fall 2026",
-   "source": "Albany College of Pharmacy and Health Sciences",
-   "url": "https://www.acphs.edu/news/students-recognized-for-academic-and-character-excellence/",
-   "published": "2026-11-23",
+   "di": 720,
+   "display": "Isa Goettl",
+   "text": "Helped set up Clarkson's fourth goal with a zone-keeping deflection in the 5-0 win over Syracuse, Nov 28, 2026 (Clarkson University Athletics)",
+   "source": "Clarkson University Athletics",
+   "url": "https://clarksonathletics.com/news/2026/11/28/womens-hockey-knights-11-28-vs-syracuse.aspx",
+   "published": "2026-11-28",
    "fresh": true,
-   "pid": "42.6526,-73.7562",
-   "place": "Albany",
+   "pid": "43.0481,-76.1474",
+   "place": "Syracuse",
    "place_src": "text"
   },
   {
@@ -132,6 +132,18 @@
    "pid": "44.5956,-75.1691",
    "place": "Canton, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 726,
+   "display": "Caleb Froats",
+   "text": "Played the Judge in the Crane Opera Ensemble's production of Gilbert and Sullivan's 'Trial by Jury,' Nov 13-15, 2026 (SUNY Potsdam)",
+   "source": "SUNY Potsdam",
+   "url": "https://potsdam.meritpages.com/news/first-look--crane-opera-ensemble-presents-a-double-bill-of-gossip--chaos---missed-connections/63179",
+   "published": "2026-11-10",
+   "fresh": true,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
   },
   {
    "di": 212,
@@ -240,6 +252,18 @@
    "pid": "44.6995,-73.4529",
    "place": "Plattsburgh",
    "place_src": "text"
+  },
+  {
+   "di": 439,
+   "display": "Baxter Brown",
+   "text": "Performed as violist with the Katamata Quartet in Northern Illinois University's String Chamber Music Recital, Nov 13, 2026 (Northern Illinois University)",
+   "source": "Northern Illinois University",
+   "url": "https://niuarts.com/tag/string-chamber-music/",
+   "published": "2026-10-29",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 719,
@@ -362,18 +386,6 @@
    "place_src": "text"
   },
   {
-   "di": 461,
-   "display": "Charlie-Sharon Sweet",
-   "text": "Taught two mini-intensive workshops from his book Prophetic Soil at Redeeming Love Church's Prophetic ONE-DAY event, Jun 2026 (Redeeming Love Church)",
-   "source": "Redeeming Love Church",
-   "url": "https://www.instagram.com/p/DZI-3jpmbzO/",
-   "published": "2026-06-03",
-   "fresh": false,
-   "pid": "26.9597,-80.1164",
-   "place": "Tequesta, FL",
-   "place_src": "profile"
-  },
-  {
    "di": 266,
    "display": "Nevaeh Phillips",
    "text": "Won the Texas UIL 6A Division II state championship with Katy High School, May 30, 2026",
@@ -422,18 +434,6 @@
    "place_src": ""
   },
   {
-   "di": 461,
-   "display": "Charlie-Sharon Sweet",
-   "text": "Guest minister with Sharon Sweet at Christian Center Church of Rostraver, Mar 27 and 29, 2026 (Christian Center Church)",
-   "source": "Christian Center Church",
-   "url": "https://www.instagram.com/p/DWZTfjIks1E/",
-   "published": "2026-03-27",
-   "fresh": false,
-   "pid": "26.9597,-80.1164",
-   "place": "Tequesta, FL",
-   "place_src": "profile"
-  },
-  {
    "di": 466,
    "display": "Cody Benham",
    "text": "Finished 3rd in the General division at the PBC Disc Golf Mini Glow Night in Watertown, New York, Mar 18, 2026, shooting even par (UDisc)",
@@ -468,18 +468,6 @@
    "pid": "",
    "place": "",
    "place_src": ""
-  },
-  {
-   "di": 12,
-   "display": "Alex Hammond",
-   "text": "Working in partnership with Cornell's Service to Service program to add fellowships dedicated to members of the New York Army National Guard, Nov 2025, building on his master's capstone recommending a National Guard-SUNY partnership to improve recruitment",
-   "source": "Cornell Chronicle",
-   "url": "https://news.cornell.edu/stories/2025/11/program-supports-service-members-transition-public-service",
-   "published": "2025-11-10",
-   "fresh": false,
-   "pid": "44.8639,-75.2043",
-   "place": "Waddington, NY",
-   "place_src": "profile"
   },
   {
    "di": 164,
@@ -540,30 +528,6 @@
    "pid": "",
    "place": "",
    "place_src": ""
-  },
-  {
-   "di": 107,
-   "display": "Ellie Criscitello",
-   "text": "Watercolor notecards of Park Bros sold at Park Bros in Potsdam, credited to local artist Ellie Criscitello, May 2025",
-   "source": "Park Bros. Bagels and Coffee",
-   "url": "https://www.instagram.com/p/DKCbs42Otlt/",
-   "published": "2025-05-24",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam",
-   "place_src": "text"
-  },
-  {
-   "di": 108,
-   "display": "Emmanuel Atindama",
-   "text": "Taught a data science class at the University of Toledo, reported Feb 2025",
-   "source": "UToledo News",
-   "url": "https://news.utoledo.edu/index.php/02_12_2025/new-data-science-school-invites-collaboration-innovation-in-rapidly-growing-field",
-   "published": "2025-02-12",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
   },
   {
    "di": 582,
@@ -647,6 +611,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 485,
+   "display": "Emily Elliott",
+   "text": "Appointed as a speech provider for Gouverneur Central School District's summer 2024 preschool and school-aged programs and kindergarten screening, Jun 2024 (Gouverneur Central School District)",
+   "source": "Gouverneur Central School District",
+   "url": "https://www.gcsk12.org/boe/2023_2024/06_17_24/6_17_24_final_agenda.pdf",
+   "published": "2024-06-17",
+   "fresh": false,
+   "pid": "44.3369,-75.4658",
+   "place": "Gouverneur",
    "place_src": "text"
   },
   {
@@ -1032,6 +1008,18 @@
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
    "place_src": "text"
+  },
+  {
+   "di": 599,
+   "display": "Pete Molinero",
+   "text": "Awarded a Huntington University Presidential Scholarship of $7,000 and an additional Colloquium Scholarship of $1,500, Feb 2007 (Huntington University)",
+   "source": "Huntington University",
+   "url": "https://www.huntington.edu/news/huntington-university-honors-presidential-scholars",
+   "published": "2007-02-08",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 419,
@@ -2692,18 +2680,6 @@
   {
    "di": 439,
    "display": "Baxter Brown",
-   "text": "Performed as violist with the Katamata Quartet in Northern Illinois University's String Chamber Music Recital, Nov 13, 2026 (Northern Illinois University)",
-   "source": "Northern Illinois University",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
-  },
-  {
-   "di": 439,
-   "display": "Baxter Brown",
    "text": "Played viola in the Northern Illinois University Philharmonic Orchestra's '¡Vamos!: A Latino Heritage Month Concert' on September 27, 2024, at Boutell Memorial Concert Hall (Northern Illinois University)",
    "source": "Northern Illinois University",
    "url": "",
@@ -3880,18 +3856,6 @@
   {
    "di": 726,
    "display": "Caleb Froats",
-   "text": "Played the Judge in the Crane Opera Ensemble's production of Gilbert and Sullivan's 'Trial by Jury,' Nov 13-15, 2026 (SUNY Potsdam)",
-   "source": "SUNY Potsdam",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "SUNY Potsdam",
-   "place_src": "text"
-  },
-  {
-   "di": 726,
-   "display": "Caleb Froats",
    "text": "Received the Jordan Walker Award for vocal performance in SUNY Potsdam's 2026 Departmental Scholars, Merit & Honors Awards (SUNY Potsdam)",
    "source": "SUNY Potsdam",
    "url": "",
@@ -4288,6 +4252,18 @@
   {
    "di": 461,
    "display": "Charlie-Sharon Sweet",
+   "text": "Guest minister with Sharon Sweet at Christian Center Church of Rostraver, Mar 27 and 29, 2026 (Christian Center Church)",
+   "source": "Christian Center Church",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "26.9597,-80.1164",
+   "place": "Tequesta, FL",
+   "place_src": "profile"
+  },
+  {
+   "di": 461,
+   "display": "Charlie-Sharon Sweet",
    "text": "Joined the staff of Mt. Zion Ministries Church in Utica, NY in 1991, serving as church administrator, executive pastor, and elder (Redeeming Love Church)",
    "source": "Redeeming Love Church",
    "url": "",
@@ -4356,6 +4332,18 @@
    "pid": "26.9597,-80.1164",
    "place": "Tequesta",
    "place_src": "text"
+  },
+  {
+   "di": 461,
+   "display": "Charlie-Sharon Sweet",
+   "text": "Taught two mini-intensive workshops from his book Prophetic Soil at Redeeming Love Church's Prophetic ONE-DAY event, Jun 2026 (Redeeming Love Church)",
+   "source": "Redeeming Love Church",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "26.9597,-80.1164",
+   "place": "Tequesta, FL",
+   "place_src": "profile"
   },
   {
    "di": 461,
@@ -6366,18 +6354,6 @@
    "display": "Emily Elliott",
    "text": "An Emily Murphy is registered (NPI, since September 2022) as a speech-language pathologist practicing at Gouverneur Central School, 111 Gleason St, Gouverneur, NY (NPI Number Lookup)",
    "source": "NPI Number Lookup",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "44.3369,-75.4658",
-   "place": "Gouverneur",
-   "place_src": "text"
-  },
-  {
-   "di": 485,
-   "display": "Emily Elliott",
-   "text": "Appointed as a speech provider for Gouverneur Central School District's summer 2024 preschool and school-aged programs and kindergarten screening, Jun 2024 (Gouverneur Central School District)",
-   "source": "Gouverneur Central School District",
    "url": "",
    "published": "",
    "fresh": false,
@@ -8428,18 +8404,6 @@
   {
    "di": 720,
    "display": "Isa Goettl",
-   "text": "Helped set up Clarkson's fourth goal with a zone-keeping deflection in the 5-0 win over Syracuse, Nov 28, 2026 (Clarkson University Athletics)",
-   "source": "Clarkson University Athletics",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "43.0481,-76.1474",
-   "place": "Syracuse",
-   "place_src": "text"
-  },
-  {
-   "di": 720,
-   "display": "Isa Goettl",
    "text": "In two seasons at Bemidji State, played all 73 games and recorded 13 goals and 20 assists; her 18 points (seven goals, 11 assists) in 2025-26 ranked third on the team (Clarkson University Athletics)",
    "source": "Clarkson University Athletics",
    "url": "",
@@ -9408,18 +9372,6 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
-  },
-  {
-   "di": 717,
-   "display": "Janelle Evans",
-   "text": "Recorded an assist on Abby Richardson's goal in Clarkson's 5-0 win over Syracuse, Nov 28, 2026 (Syracuse University Athletics)",
-   "source": "Syracuse University Athletics",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "43.0481,-76.1474",
-   "place": "Syracuse",
-   "place_src": "text"
   },
   {
    "di": 717,
@@ -15112,18 +15064,6 @@
   {
    "di": 599,
    "display": "Pete Molinero",
-   "text": "Awarded a Huntington University Presidential Scholarship of $7,000 and an additional Colloquium Scholarship of $1,500, Feb 2007 (Huntington University)",
-   "source": "Huntington University",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
-  },
-  {
-   "di": 599,
-   "display": "Pete Molinero",
    "text": "Created the website and logo for the Jules of Life Foundation through Laterna Studio (Jules of Life Foundation)",
    "source": "Jules of Life Foundation",
    "url": "",
@@ -15575,18 +15515,6 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
-   "place_src": "text"
-  },
-  {
-   "di": 719,
-   "display": "Raedyn Spademan",
-   "text": "Scored a goal and recorded an assist in Clarkson's 5-0 win over Syracuse, Nov 28, 2026 (Clarkson University Athletics)",
-   "source": "Clarkson University Athletics",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "43.0481,-76.1474",
-   "place": "Syracuse",
    "place_src": "text"
   },
   {
