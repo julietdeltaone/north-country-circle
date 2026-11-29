@@ -70,5 +70,38 @@
   "evidence": "MAYBE — professional profile: LinkedIn self-linked from his on-file GitHub (github.com/NelsonDane, Clarkson computer-engineering graduate) — stronger than a name-only match, but no usable portrait was retrieved (ChatGPT rerun item 27).",
   "staged": "2026-11-27",
   "origin": "chatgpt-rerun"
+ },
+ {
+  "person": "Liam Miller-Lynch",
+  "person_id": "liammillerlynch",
+  "image_url": "photos/liam-miller-lynch-slu.jpg",
+  "source_page": "https://saintsathletics.com/images/2026/8/25/44_Liam_Miller-Lynch.jpg?width=80&quality=90",
+  "evidence": "CONFIRMED — official St. Lawrence University roster headshot: the Saints’ roster photo file is named for him (44_Liam_Miller-Lynch) and shows him in the #44 St. Lawrence jersey, matching his 2026 roster line on file. Found by the Nov 28 recheck; pixels pulled and viewed Nov 29. His photo on file now is a small casual snapshot — this is his official headshot.",
+  "note": "Recheck batch 1 (Nov 28, 2026): a confirmed photo is already on file, so this waits here as an upgrade candidate — your call whether it replaces the current one.",
+  "upgrade": true,
+  "staged": "2026-11-29",
+  "origin": "recheck-2026-11-28"
+ },
+ {
+  "person": "Ellie Jent",
+  "person_id": "ellie.jent",
+  "image_url": "photos/ellie-jent-jceo.jpg",
+  "source_page": "https://images.squarespace-cdn.com/content/v1/5bcf4a428dfc8cfa17f24ff3/a7804936-f53d-4310-ad95-7c1a3b6ee65e/Ellie.jpg",
+  "evidence": "LIKELY — JCEO leadership page: this portrait sits directly above her name and title on the JCEO site (the recheck’s placement match). Found by the Nov 28 recheck; pixels pulled and viewed Nov 29. Her photo on file now is a small 150×150 casual shot — this is a full-size professional headshot.",
+  "note": "Recheck batch 1 (Nov 28, 2026): a confirmed photo is already on file, so this waits here as an upgrade candidate — your call whether it replaces the current one.",
+  "upgrade": true,
+  "staged": "2026-11-29",
+  "origin": "recheck-2026-11-28"
+ },
+ {
+  "person": "Charlie-Sharon Sweet",
+  "person_id": "sf:charlie-sharon-sweet",
+  "image_url": null,
+  "source_page": "https://www.redeeminglovechurch.org/leadership",
+  "evidence": "LIKELY — Redeeming Love Church leadership page: a photo heads the “Pastor Charlie & Sharon Sweet — Apostolic Elder” section of the page. The page still points at the image file (chalrie.jpg), but that file currently returns 404 on the church’s own server, so the pixels could not be pulled for this card — the page is the lead. Found by the Nov 28 recheck; re-checked Nov 29.",
+  "note": "Recheck batch 1 (Nov 28, 2026): a confirmed photo is already on file, so this waits here as an upgrade candidate — your call whether it replaces the current one.",
+  "upgrade": true,
+  "staged": "2026-11-29",
+  "origin": "recheck-2026-11-28"
  }
 ]
