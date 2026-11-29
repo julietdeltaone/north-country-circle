@@ -7883,8 +7883,16 @@
    "source_page": "https://www.canton.edu/president/bio.html",
    "status": "confirmed",
    "type": "staff headshot"
+  },
+  {
+   "evidence": "No photo on file. Recheck Nov 28, 2026 worked the seed lanes: his GitHub avatar (github.com/NelsonDane) was downloaded and looked at directly — it is a generated green identicon, not a photo of a person, and was rejected. No LinkedIn or Clarkson photo could be retrieved (his LinkedIn is self-linked from his GitHub; the portrait is walled off — that lead is staged in the decision queue). He remains an open photo gap.",
+   "name": "Nelson Dane",
+   "photo_url": null,
+   "source_page": "https://github.com/NelsonDane",
+   "status": "no_photo",
+   "type": null
   }
  ],
- "total": 704,
- "updated": "2026-11-27"
+ "total": 705,
+ "updated": "2026-11-29"
 }
