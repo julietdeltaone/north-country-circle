@@ -1,11 +1,11 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1641,
+  "total": 1647,
   "dated": 84,
-  "undated": 1557,
-  "placed": 1479,
-  "unplaced": 162,
+  "undated": 1563,
+  "placed": 1484,
+  "unplaced": 163,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 40,
@@ -4216,6 +4216,18 @@
   {
    "di": 457,
    "display": "Caroline Willis",
+   "text": "Caroline Willis was still serving as an assistant coach for the SUNY Potsdam women's lacrosse team when the Bears opened their 2020 season. (SUNY Potsdam Athletics)",
+   "source": "SUNY Potsdam Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 457,
+   "display": "Caroline Willis",
    "text": "Caroline Willis's parents are Stephen and Jackie Milwicz. (Potsdam Bears Athletics)",
    "source": "Potsdam Bears Athletics",
    "url": "",
@@ -5232,6 +5244,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 470,
+   "display": "Cora Capozzi",
+   "text": "Cora Capozzi was commended for her academic excellence by Seaway Tech instructor Richelle Cisco at the Rotary luncheon honoring her as the Rotary Club of Potsdam's BOCES Student of the Month for October. (Rotary Club of Potsdam)",
+   "source": "Rotary Club of Potsdam",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
+   "place_src": "text"
   },
   {
    "di": 470,
@@ -7360,6 +7384,18 @@
   {
    "di": 667,
    "display": "Evan Dimakas",
+   "text": "On July 15, 2019, in Poptun, Guatemala, Captain Evan Dimakas led infantryman Spc. Eugene Bromberg in the oath of reenlistment as his commanding officer. (U.S. Army)",
+   "source": "U.S. Army",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 667,
+   "display": "Evan Dimakas",
    "text": "Served as a Captain and commanding officer of B Company, 182nd Infantry Regiment, Massachusetts National Guard, in Poptun, Guatemala, Jul 2019 (U.S. Army)",
    "source": "U.S. Army",
    "url": "",
@@ -7944,6 +7980,18 @@
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
    "place_src": "text"
+  },
+  {
+   "di": 505,
+   "display": "Haley Quinlan Keough",
+   "text": "Haley Quinlan married Brandon Keough on July 9, 2022, in Ithaca, New York. (Zola)",
+   "source": "Zola",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.0994,-77.4422",
+   "place": "Fairport, NY",
+   "place_src": "profile"
   },
   {
    "di": 505,
@@ -15700,6 +15748,18 @@
   {
    "di": 599,
    "display": "Pete Molinero",
+   "text": "As an incoming Huntington University student in 2007, Pete Molinero planned to pursue a digital media arts degree, with a career goal of doing professional 3D design and animation in the entertainment industry and additional interests in website design and PHP internet coding (Huntington University). (Huntington University)",
+   "source": "Huntington University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 599,
+   "display": "Pete Molinero",
    "text": "Competed as an amateur disc golfer listed from Lacey, Washington, finishing tied 11th in MA2 at the Cherryland Timber Falls NADGT event, Oct-Nov 2020 (PDGA)",
    "source": "PDGA",
    "url": "",
@@ -16307,6 +16367,18 @@
    "fresh": false,
    "pid": "44.3369,-75.4658",
    "place": "Gouverneur, New York",
+   "place_src": "text"
+  },
+  {
+   "di": 606,
+   "display": "Renee Dale",
+   "text": "Renee Dale resides in Gouverneur with her husband while serving as Art Director at St. James School. (St. James School)",
+   "source": "St. James School",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.3369,-75.4658",
+   "place": "Gouverneur",
    "place_src": "text"
   },
   {
