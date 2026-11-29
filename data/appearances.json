@@ -1,11 +1,11 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1629,
+  "total": 1641,
   "dated": 84,
-  "undated": 1545,
-  "placed": 1469,
-  "unplaced": 160,
+  "undated": 1557,
+  "placed": 1479,
+  "unplaced": 162,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 40,
@@ -1324,6 +1324,18 @@
   {
    "di": 423,
    "display": "Alicia Taillon",
+   "text": "After the May 2023 fire at The Blue House, three GoFundMe campaigns had already raised more than $10,000 to support the restaurant. (North Country Public Radio)",
+   "source": "North Country Public Radio",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 423,
+   "display": "Alicia Taillon",
    "text": "Co-owner of The Blue House in Madrid with her husband Josh Taillon; the restaurant opened in January 2021 after demolition began in November 2019 (The Blue House)",
    "source": "The Blue House",
    "url": "",
@@ -1812,6 +1824,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 428,
+   "display": "Ann Parow Mackey",
+   "text": "Ann Parow Mackey was appointed as a teacher assistant at Sauquoit Valley Central School for a four-year probationary period commencing September 1, 2023 and expiring September 1, 2027. (Sauquoit Valley Central School District)",
+   "source": "Sauquoit Valley Central School District",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.0019,-75.2731",
+   "place": "Sauquoit",
+   "place_src": "text"
   },
   {
    "di": 428,
@@ -3029,6 +3053,30 @@
    "di": 445,
    "display": "Beth Randall",
    "text": "Authored a 2018 article in the Journal of Occupational Therapy, Schools, & Early Intervention (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 445,
+   "display": "Beth Randall",
+   "text": "Beth Randall worked as an occupational therapist at CARE Resources in Baltimore, Maryland, from 2000 to 2002, early in her career. (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 445,
+   "display": "Beth Randall",
+   "text": "Beth Randall worked as an occupational therapist for Northern Adirondack Central School's Integrated Pre-Kindergarten Program in Ellenburg Depot from 2016 to 2020. (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
    "published": "",
@@ -6113,6 +6161,30 @@
    "di": 479,
    "display": "Devon Sutton",
    "text": "Applied for and was awarded a $50,000 FuzeHub Manufacturing Grant in 2018 to install powder-coating equipment in Damon Hall for LC Drives (FuzeHub)",
+   "source": "FuzeHub",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 479,
+   "display": "Devon Sutton",
+   "text": "Devon Sutton said he believed LC Drives' FuzeHub-supported manufacturing advances made all the difference in the company's ability to attract the $15 million Series A investment from Koch Engineered Solutions. (FuzeHub)",
+   "source": "FuzeHub",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 479,
+   "display": "Devon Sutton",
+   "text": "Devon Sutton, as LC Drives' Director of Strategic Operations, said he expected LC Drives to reach 300 employees and $100 million in sales within five years. (FuzeHub)",
    "source": "FuzeHub",
    "url": "",
    "published": "",
@@ -14008,6 +14080,18 @@
   {
    "di": 578,
    "display": "Marissa Carl",
+   "text": "Marissa Carl's research interests at Boston University's PAMLab were bilingualism and multilingualism, second language acquisition, and phonology, including the relationship between phonetics and multilingualism and the languages Spanish, Dutch, and Chinese. (Boston University)",
+   "source": "Boston University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "29.7604,-95.3698",
+   "place": "Houston, TX",
+   "place_src": "profile"
+  },
+  {
+   "di": 578,
+   "display": "Marissa Carl",
    "text": "Marissa Chelan Carl earned a Bachelor of Arts from Mount Holyoke College in 2023, graduating magna cum laude. (Mount Holyoke College)",
    "source": "Mount Holyoke College",
    "url": "",
@@ -15196,6 +15280,18 @@
   {
    "di": 712,
    "display": "Nicholas Oddey",
+   "text": "Nicholas Oddey's favorite class at SUNY Canton was Law Enforcement Communications, taught by his favorite professor, Alan Mulkin. (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 712,
+   "display": "Nicholas Oddey",
    "text": "Stated career goal while at SUNY Canton: become a New York State Trooper and eventually work his way up to detective (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
@@ -15940,6 +16036,18 @@
   {
    "di": 604,
    "display": "Rachel Kushner",
+   "text": "Rachel Kushner's Boston Universal Prekindergarten research at the University of Michigan was mentored by Christina Weiland of the School of Education, and she co-authored the work with Paola Guerrero and Christina Weiland. (University of Michigan LSA UROP)",
+   "source": "University of Michigan LSA UROP",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "42.2808,-83.7430",
+   "place": "Ann Arbor, MI",
+   "place_src": "profile"
+  },
+  {
+   "di": 604,
+   "display": "Rachel Kushner",
    "text": "Served on the University of Michigan research team for the Boston Public Schools Universal Prekindergarten study, 2021 (University of Michigan Ford School)",
    "source": "University of Michigan Ford School",
    "url": "",
@@ -16240,6 +16348,18 @@
   {
    "di": 607,
    "display": "Renee Lia De Voe",
+   "text": "Through LUVA, Renee Lia De Voe is preparing to release fashion pieces and merchandise alongside digital products, a quarterly magazine, and LUVA Society, a creative community where members connect, collaborate, and grow together. (VoyageKC Magazine)",
+   "source": "VoyageKC Magazine",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "39.0997,-94.5786",
+   "place": "Kansas City, MO",
+   "place_src": "profile"
+  },
+  {
+   "di": 607,
+   "display": "Renee Lia De Voe",
    "text": "Was the dancer in Grace Church's Easter intro film, discussed on the GC Collaborative podcast episode of April 1, 2023, including her comments on the power of dance in worship (GC Collaborative Podcast)",
    "source": "GC Collaborative Podcast",
    "url": "",
@@ -16427,6 +16547,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "St. Lawrence University",
+   "place_src": "text"
+  },
+  {
+   "di": 610,
+   "display": "Rob Larrabee",
+   "text": "Rob Larrabee performed the Star Spangled Banner and provided musical entertainment as a Canton Fire Department firefighter at the department's 150th anniversary celebration on September 14th. (Canton Fire & Rescue)",
+   "source": "Canton Fire & Rescue",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton",
    "place_src": "text"
   },
   {
@@ -18504,6 +18636,18 @@
    "pid": "44.7472,-74.9900",
    "place": "Norwood, New York",
    "place_src": "text"
+  },
+  {
+   "di": 633,
+   "display": "Thomas Quant",
+   "text": "Thomas Quant was one of the hires Chimera Integrations founder Casey White made while White was working from an RV traveling in the west during the pandemic. (SDM Magazine)",
+   "source": "SDM Magazine",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.7472,-74.9900",
+   "place": "Norwood, NY",
+   "place_src": "profile"
   },
   {
    "di": 650,
