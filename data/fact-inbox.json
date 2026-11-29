@@ -7641,6 +7641,58 @@
    "pattern": "correction",
    "source": "Lee University",
    "url": "https://www.leeuniversity.edu/testimonials/bronwyn-paladin/"
+  },
+  {
+   "anchor": "Northern Illinois University \u00b7 viola",
+   "batch": "PM run + compounding lane \u2014 Nov 28, 2026",
+   "display": "Baxter Brown",
+   "fact": "Performed as violist with the Katamata Quartet in Northern Illinois University's String Chamber Music Recital, Nov 13, 2026",
+   "id": "fi-20261128-fdb-baxter-brown-performed-as-violist-wit",
+   "key": "fdb:baxter_brown",
+   "learned": "2026-11-28",
+   "name": "fdb:baxter_brown",
+   "pattern": "milestone",
+   "source": "Northern Illinois University",
+   "url": "https://niuarts.com/tag/string-chamber-music/"
+  },
+  {
+   "anchor": "Gouverneur Central School District \u00b7 speech",
+   "batch": "PM run + compounding lane \u2014 Nov 28, 2026",
+   "display": "Emily Elliott",
+   "fact": "Appointed as a speech provider for Gouverneur Central School District's summer 2024 preschool and school-aged programs and kindergarten screening, Jun 2024",
+   "id": "fi-20261128-sf-emily-elliott-appointed-as-a-speech-pr",
+   "key": "sf:emily-elliott",
+   "learned": "2026-11-28",
+   "name": "sf:emily-elliott",
+   "pattern": "milestone",
+   "source": "Gouverneur Central School District",
+   "url": "https://www.gcsk12.org/boe/2023_2024/06_17_24/6_17_24_final_agenda.pdf"
+  },
+  {
+   "anchor": "Huntington University \u00b7 Potsdam, NY",
+   "batch": "PM run + compounding lane \u2014 Nov 28, 2026",
+   "display": "Pete Molinero",
+   "fact": "Awarded a Huntington University Presidential Scholarship of $7,000 and an additional Colloquium Scholarship of $1,500, Feb 2007",
+   "id": "fi-20261128-sf-pete-molinero-awarded-a-huntington-uni",
+   "key": "sf:pete-molinero",
+   "learned": "2026-11-28",
+   "name": "sf:pete-molinero",
+   "pattern": "new_credential",
+   "source": "Huntington University",
+   "url": "https://www.huntington.edu/news/huntington-university-honors-presidential-scholars"
+  },
+  {
+   "anchor": "Taxi Zero \u00b7 Potsdam, NY",
+   "batch": "PM run + compounding lane \u2014 Nov 28, 2026",
+   "display": "John Meyers",
+   "fact": "Taxi Zero published a Gouverneur service page with flat fares and a new booking number, 315-262-0444, Nov 2026",
+   "id": "fi-20261128-johnmeyers-sr-taxi-zero-published-a-go",
+   "key": "johnmeyers_sr",
+   "learned": "2026-11-28",
+   "name": "johnmeyers_sr",
+   "pattern": "milestone",
+   "source": "Taxi Zero (his own business site)",
+   "url": "https://txizero.com/towns/gouverneur-ny-taxi/"
   }
  ],
  "patterns": {
@@ -7651,6 +7703,6 @@
   "new_credential": "New credential",
   "title_change": "Title change"
  },
- "updated": "2026-11-24",
+ "updated": "2026-11-28",
  "version": 1
 }
