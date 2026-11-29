@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -20591,6 +20591,167 @@
    },
    "fields": {},
    "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261128-gabe-paladin-bridge-city-church-pittsburgh-internship",
+   "name": "ig:gabepaladin",
+   "display": "Gabe Paladin",
+   "run_date": "2026-11-28",
+   "run_label": "Recheck batch 1",
+   "category": "verification",
+   "claim": "Bandsintown event text says he is interning at Bridge City Church in Pittsburgh in 2026, held a Nov 8, 2026 worship night there sharing Behold Him songs, and plans to help plant a church in the Nashville area in 2027. Separate snippets give earlier albums (King of Kings 2021, Heart of Praise 2023, i choose you 2025) and the full name Gabriel Sinclair Paladin.",
+   "file_text": "Interning at Bridge City Church in Pittsburgh in 2026; held a worship night there on Nov 8, 2026 sharing songs from Behold Him; plans to help plant a church in the Nashville area in 2027. Earlier albums: King of Kings (2021), Heart of Praise (2023), i choose you (2025). Full name: Gabriel Sinclair Paladin.",
+   "source": "Bandsintown",
+   "url": "https://www.bandsintown.com/e/109039221-gabe-paladin-at-bridge-city-church-white-oak",
+   "anchors": [
+    "Behold Him album released Oct 30, 2026 \u2014 on file",
+    "College Ministry Pastor at Christian Fellowship Center \u2014 on file"
+   ],
+   "quote": "I wanted to get a night to share some of the songs from my new album",
+   "missing_gate": "This rests on search snippets only \u2014 the page itself could not be opened (the browser hit its rate limit), and a move away from Christian Fellowship Center is too big a change to file on a snippet. It needs the page opened and read first.",
+   "confidence": 61,
+   "confidence_parts": {
+    "identity": 38,
+    "source": 8,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261128-ellie-jent-climate-task-force-chair-title",
+   "name": "ig:ellie.jent",
+   "display": "Ellie Jent",
+   "run_date": "2026-11-28",
+   "run_label": "Recheck batch 1",
+   "category": "conflict",
+   "claim": "Her Plattsburgh Sunrise Rotary bio (Oct 30, 2026) styles her \"Chair\" of the City of Plattsburgh Climate Task Force.",
+   "file_text": "Chair of the City of Plattsburgh Climate Task Force (per her Sunrise Rotary bio, Oct 2026), replacing the Co-President title on file from Mar 2026",
+   "source": "Plattsburgh Sunrise Rotary",
+   "url": "https://www.plattsburghsunriserotary.org/bulletin/View/5e15f9ca-b45e-4844-95f1-266968b38ab4",
+   "anchors": [
+    "Co-President of the City of Plattsburgh Climate Task Force, Mar 2026 \u2014 on file",
+    "Plattsburgh Zoning Board of Appeals and Friends of the North Country board seats \u2014 on file"
+   ],
+   "quote": "I currently serve on the City of Plattsburgh Zoning Board of Appeals, the Board of Directors for Friends of the North Country, and as the Chair for the City of Plattsburgh Climate Task Force.",
+   "missing_gate": "Her own bio says Chair; the record says Co-President (Mar 2026, Sun Community News). It could be a title change during 2026 or loose wording in her bio \u2014 only you can say which title the record should carry.",
+   "confidence": 90,
+   "confidence_parts": {
+    "identity": 48,
+    "source": 26,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "2026-10-30",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261128-kale-hitchman-suny-canton-2010-engineering-science",
+   "name": "ig:kale_hitchman",
+   "display": "Kale Hitchman",
+   "run_date": "2026-11-28",
+   "run_label": "Recheck batch 1",
+   "category": "identity",
+   "claim": "OpenGovPay lists Division of State Police employment records 2017-2024 and $123,837 pay in 2022. A SUNY Canton magazine names a Kale C. Hitchman as a 2010 Engineering Science graduate and award winner; the middle initial matches the payroll record but identity with the trooper is unproven. No troop or station assignment found anywhere.",
+   "file_text": "Graduated from SUNY Canton in 2010 with an Engineering Science degree (only if the graduate is him)",
+   "source": "OpenGovPay",
+   "url": "https://opengovpay.com/ny/kale-hitchman-c/124721043",
+   "anchors": [
+    "NYSP trooper \u2014 on file",
+    "Community lunch visit at Colton-Pierrepont Central School, Nov 2026 \u2014 on file"
+   ],
+   "quote": "Public records show eight employment records for Kale Hitchman with Division of State Police in New York State - 2017\u20132024",
+   "missing_gate": "A payroll aggregator plus a matching middle initial is not proof the SUNY Canton graduate is your trooper \u2014 identity is yours to verify. The pay figure stays off the record either way.",
+   "confidence": 42,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 10,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261128-nelson-dane-vcrypt-financial-devops-claim",
+   "name": "sf:nelson-dane",
+   "display": "Nelson Dane",
+   "run_date": "2026-11-28",
+   "run_label": "Recheck batch 1",
+   "category": "source",
+   "claim": "DeepEnrich lists him as a DevOps Engineer at VCRYPT Financial in Potsdam, NY with 1+ years of experience. No corroboration in any other lane.",
+   "file_text": "DevOps Engineer at VCRYPT Financial in Potsdam, NY (single aggregator claim, uncorroborated)",
+   "source": "DeepEnrich",
+   "url": "https://deepenrich.com/profile/73e6/nelson-dane-00116ium8",
+   "anchors": [
+    "Works as a professional software engineer (his own GitHub) \u2014 on file",
+    "No employer named \u2014 on file"
+   ],
+   "quote": "DevOps Engineer at VCRYPT Financial",
+   "missing_gate": "One aggregator with nothing behind it \u2014 that never gets filed as fact on its own. File it only if you know the company or the job yourself.",
+   "confidence": 48,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 6,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261128-kaitlyn-mallette-updated-season-line-nov-26",
+   "name": "sf:kaitlyn-mallette",
+   "display": "Kaitlyn Mallette",
+   "run_date": "2026-11-28",
+   "run_label": "Recheck batch 1",
+   "category": "verification",
+   "claim": "Women\u2019s College Hockey lists her updated line through Nov 26, 2026: 18 games, 1 goal, 0 assists, 17 shots, +11.",
+   "file_text": "Through Nov 26, 2026: 18 games played, 1 goal, 0 assists, 17 shots, +11 (Women\u2019s College Hockey)",
+   "source": "Women\u2019s College Hockey",
+   "url": "https://womenscollege.hockey/teams/clarkson",
+   "anchors": [
+    "1 goal and 1 point in 16 games through Nov 14, 2026 (Clarkson Athletics) \u2014 on file"
+   ],
+   "quote": "Kaitlyn Mallette D \u00b7 So | 18 | 1 | 0 | 1 | 0.06 | 17 | 6 | 0 | 0 | 0 | 11",
+   "missing_gate": "The page itself could not be opened before the browser hit its rate limit, so the newer line rests on the search result alone. It needs the page re-opened and read before the record changes.",
+   "confidence": 66,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 10,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "2026-11-26",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261128-jordyn-brothers-fall-2023-deans-list",
+   "name": "ig:jordynbrothers5",
+   "display": "Jordyn Brothers",
+   "run_date": "2026-11-28",
+   "run_label": "Recheck batch 1",
+   "category": "verification",
+   "claim": "A second SUNY Potsdam Dean\u2019s List, for Fall 2023, appears in Merit listings (Jan 16, 2024).",
+   "file_text": "SUNY Potsdam Dean\u2019s List, Fall 2023",
+   "source": "SUNY Potsdam Merit Pages",
+   "url": "https://potsdam.meritpages.com/stories/Jordyn-Brothers-Earns-Spot-on-SUNY-Potsdam-Dean-s-List/124266034",
+   "anchors": [
+    "Dean\u2019s List Spring 2023 \u2014 on file",
+    "BA Psychology, May 2024 \u2014 on file"
+   ],
+   "quote": "Jordyn Brothers Earns Spot on SUNY Potsdam Dean\u2019s List (Fall 2023 listing)",
+   "missing_gate": "The listing itself was not opened (the browser hit its rate limit), so this rests on the listing title alone until it is re-opened and read.",
+   "confidence": 66,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 12,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "2024-01-16",
    "novelty": "new"
   }
  ]
