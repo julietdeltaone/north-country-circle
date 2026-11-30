@@ -7709,6 +7709,32 @@
     "status": "read"
    },
    "url": "https://txizero.com/towns/gouverneur-ny-taxi/"
+  },
+  {
+   "anchor": "Clarkson University \u00b7 Campus Safety & Security",
+   "batch": "PM run + compounding lane \u2014 Nov 29, 2026",
+   "display": "Carol Harris Huckle",
+   "fact": "Carol Harris Huckle serves as Assistant to the Director of Campus Safety & Security at Clarkson University",
+   "id": "fi-20261129-carol-harris-huckle-carol-harris-huckle-serv",
+   "key": "sf:carol-harris-huckle",
+   "learned": "2026-11-29",
+   "name": "sf:carol-harris-huckle",
+   "pattern": "title_change",
+   "source": "Clarkson University",
+   "url": "https://www.clarkson.edu/organizational-chart?field_first_name_value=&field_last_name_value=Huckle&field_title_value=&dept_id=All"
+  },
+  {
+   "anchor": "New Hope Community Church \u00b7 Potsdam",
+   "batch": "PM run + compounding lane \u2014 Nov 29, 2026",
+   "display": "Jim Holt",
+   "fact": "Jim Holt is no longer listed as pastor of New Hope Community Church in Potsdam; SUNY Potsdam's spiritual groups directory now names Aaron Reardon as its pastor",
+   "id": "fi-20261129-jim-holt-jim-holt-is-no-longer-li",
+   "key": "sf:jim-holt",
+   "learned": "2026-11-29",
+   "name": "sf:jim-holt",
+   "pattern": "correction",
+   "source": "SUNY Potsdam",
+   "url": "https://www.potsdam.edu/media/986/download?attachment"
   }
  ],
  "patterns": {
@@ -7719,6 +7745,6 @@
   "new_credential": "New credential",
   "title_change": "Title change"
  },
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "version": 1
 }
