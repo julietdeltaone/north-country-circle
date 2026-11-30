@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1656,
+  "total": 1658,
   "dated": 80,
-  "undated": 1576,
-  "placed": 1493,
+  "undated": 1578,
+  "placed": 1495,
   "unplaced": 163,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -4199,6 +4199,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, New York",
+   "place_src": "text"
+  },
+  {
+   "di": 456,
+   "display": "Carol Harris Huckle",
+   "text": "Serves as Assistant to the Director of Campus Safety & Security at Clarkson University (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
    "place_src": "text"
   },
   {
@@ -10727,6 +10739,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, New York",
+   "place_src": "text"
+  },
+  {
+   "di": 533,
+   "display": "Jim Holt",
+   "text": "No longer listed as pastor of New Hope Community Church in Potsdam; SUNY Potsdam's spiritual groups directory now names Aaron Reardon as its pastor (SUNY Potsdam)",
+   "source": "SUNY Potsdam",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
    "place_src": "text"
   },
   {
