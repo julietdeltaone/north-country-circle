@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -20939,6 +20939,165 @@
    "novelty": "new",
    "id": "lr-20261129-eli-larson-played-for-fort-hays-state-in-ncaa-d",
    "run_date": "2026-11-29"
+  },
+  {
+   "name": "sf:nicholas-matott",
+   "display": "Nicholas Matott",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Nicholas Matott, in grade 11 running for Potsdam, finished 68th in the Varsity Boys 5000 Meter Run at the Beaver River Invitational on October 4, 2010, in 24:24.93. This comes from MileSplit NY's official results for the meet.",
+   "file_text": "Ran varsity cross country for Potsdam as a junior, finishing the 5000m in 24:24.93 at the Beaver River Invitational, Oct 2010",
+   "source": "MileSplit NY",
+   "url": "https://ny.milesplit.com/meets/74332-beaver-river-invitational-2010/results/135377/raw",
+   "quote": "68 Nicholas Matott           11 Potsdam                    24:24.93    65",
+   "anchors": [
+    "Potsdam High School (on his record; the results list his team as Potsdam)"
+   ],
+   "missing_gate": "The results tie him to Potsdam High School only; nothing else on the page matches what is on his record.",
+   "confidence": 68,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 23,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2010-10-04",
+   "novelty": "new",
+   "id": "lr-20261130-nicholas-matott-ran-varsity-cross-country-for-potsda",
+   "run_date": "2026-11-30"
+  },
+  {
+   "name": "sf:josiah-tabolt",
+   "display": "Josiah Tabolt",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Josiah Tabolt is listed as a Civil Engineering Technology student in SUNY Poly's CTC 312 (Microstation) student examples for Spring 2007, with a rendered drawing of an older barn he chose for the class project. This comes from SUNY Polytechnic Institute's course page.",
+   "file_text": "Studied Civil Engineering Technology at SUNY IT; his CTC 312 Microstation class project, a rendered drawing of an older barn, was featured in the Spring 2007 student examples",
+   "source": "SUNY Polytechnic Institute",
+   "url": "https://people.sunypoly.edu/~barans/classes/ctc312/examples07.html",
+   "quote": "Josiah Tabolt (Civil Engr. Technology)",
+   "anchors": [
+    "SUNY IT (on his record; the page is hosted at SUNY Poly, SUNY IT's successor)"
+   ],
+   "missing_gate": "The page ties him to SUNY IT only; nothing else on it matches what is on his record.",
+   "confidence": 52,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 20,
+    "detail": 7
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new",
+   "id": "lr-20261130-josiah-tabolt-studied-civil-engineering-technology",
+   "run_date": "2026-11-30"
+  },
+  {
+   "name": "sf:lindsey-elaine",
+   "display": "Lindsey Elaine",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Lindsey Casler was a SUNY Potsdam women's basketball player from Oneida, NY, majoring in Childhood/Early Child Education, named to the SUNYAC Commissioner's Academic Honor Roll for 2016-17. This comes from SUNY Potsdam Athletics' honor roll announcement.",
+   "file_text": "Played women's basketball at SUNY Potsdam and was named to the SUNYAC Commissioner's Academic Honor Roll for 2016-17 as a Childhood/Early Child Education major from Oneida, NY",
+   "source": "SUNY Potsdam Athletics",
+   "url": "https://potsdambears.com/news/2017/6/21/wih-102-suny-potsdam-athletes-named-to-sunyac-commissioners-honor-roll.aspx",
+   "quote": "Lindsey Casler | Jr. | Women's Basketball | Childhood/Early Child Ed | Oneida, N.Y.",
+   "anchors": [
+    "SUNY Potsdam (her university on file)",
+    "The Casler name matches her Facebook handle on file; Oneida sits next to her hometown Durhamville, NY"
+   ],
+   "missing_gate": "The list ties her to SUNY Potsdam only; the Casler name comes from her Facebook handle, not from the page.",
+   "confidence": 62,
+   "confidence_parts": {
+    "identity": 32,
+    "source": 25,
+    "detail": 5
+   },
+   "fields": {},
+   "published": "2017-06-21",
+   "novelty": "new",
+   "id": "lr-20261130-lindsey-elaine-played-women-s-basketball-at-suny-po",
+   "run_date": "2026-11-30"
+  },
+  {
+   "name": "sf:shelleymae-bartlett",
+   "display": "Shelleymae Bartlett",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Shelleymae Bartlett was appointed a substitute teacher and teacher aide, pending security clearance, by the Brasher Falls Central School District on December 18, 2013. This comes from the district's own board minutes.",
+   "file_text": "Appointed as a substitute teacher and teacher aide by the Brasher Falls Central School District, Dec 2013",
+   "source": "Brasher Falls Central School District",
+   "url": "https://1.cdn.edl.io/R6OBXu2GT1DczLypFRveZCMTOfts6RY7BtPSO7xkwEwfH8vH.pdf",
+   "quote": "Shelleymae Bartlett, as substitute teacher, and teacher aide, pending security clearance",
+   "anchors": [
+    "Her full name, which is uncommon",
+    "Brasher Falls is in St. Lawrence County"
+   ],
+   "missing_gate": "The minutes give her full name and a local school district, but nothing else on them matches what is on her record.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 25,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2013-12-18",
+   "novelty": "new",
+   "id": "lr-20261130-shelleymae-bartlett-appointed-as-a-substitute-teacher-an",
+   "run_date": "2026-11-30"
+  },
+  {
+   "name": "sf:jennifer-gallagher-moore",
+   "display": "Jennifer Gallagher Moore",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "A Facebook post by a Jennifer Moore shows an admission letter from the MGH Institute of Health Professions offering admission to its Executive Doctor of Nursing Practice program for the Fall 2026 entry term, dated June 23, 2026.",
+   "file_text": "Admitted to the Executive Doctor of Nursing Practice program at the MGH Institute of Health Professions for Fall 2026",
+   "source": "Facebook",
+   "url": "",
+   "quote": "",
+   "anchors": [
+    "Nursing and critical care career (her record: Director of Critical Care at Canton-Potsdam Hospital)"
+   ],
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 38,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 8,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2026-06-23",
+   "novelty": "new",
+   "id": "lr-20261130-jennifer-gallagher-moore-admitted-to-the-executive-doctor-of-",
+   "run_date": "2026-11-30"
+  },
+  {
+   "name": "sf:jillian-chapman",
+   "display": "Jillian Chapman",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "An Instagram account posted graduation photos on May 17, 2025, with commenters congratulating Jillian on completing PA school and calling her a new PA, which would match the Daemen University physician assistant program on her record.",
+   "file_text": "Graduated from physician assistant school, May 2025",
+   "source": "Instagram",
+   "url": "",
+   "quote": "",
+   "anchors": [
+    "Her name",
+    "Physician assistant study matching the Daemen University PA program on her record"
+   ],
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 10,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "2025-05-17",
+   "novelty": "new",
+   "id": "lr-20261130-jillian-chapman-graduated-from-physician-assistant-s",
+   "run_date": "2026-11-30"
   }
  ]
 }
