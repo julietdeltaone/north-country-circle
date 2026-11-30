@@ -7721,6 +7721,10 @@
    "name": "sf:carol-harris-huckle",
    "pattern": "title_change",
    "source": "Clarkson University",
+   "state": {
+    "at": "2026-11-30T02:57:59.751Z",
+    "status": "read"
+   },
    "url": "https://www.clarkson.edu/organizational-chart?field_first_name_value=&field_last_name_value=Huckle&field_title_value=&dept_id=All"
   },
   {
@@ -7734,6 +7738,10 @@
    "name": "sf:jim-holt",
    "pattern": "correction",
    "source": "SUNY Potsdam",
+   "state": {
+    "at": "2026-11-30T02:58:12.325Z",
+    "status": "read"
+   },
    "url": "https://www.potsdam.edu/media/986/download?attachment"
   }
  ],
