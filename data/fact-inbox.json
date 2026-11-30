@@ -7202,6 +7202,10 @@
    "name": "ct:joe mastro",
    "pattern": "milestone",
    "source": "SUNY Canton",
+   "state": {
+    "at": "2026-11-30T20:28:29.904Z",
+    "status": "read"
+   },
    "url": "https://www.canton.edu/news/2023/academy.php"
   },
   {
@@ -7351,6 +7355,10 @@
    "name": "ol9a",
    "pattern": "milestone",
    "source": "Bridgewater State University",
+   "state": {
+    "at": "2026-11-30T20:28:25.255Z",
+    "status": "read"
+   },
    "url": "https://www.bridgew.edu/the-university/bridgewater-magazine/spring2021/leading-by-example"
   },
   {
@@ -7364,6 +7372,10 @@
    "name": "caroline.lafountain",
    "pattern": "milestone",
    "source": "SUNY Potsdam Athletics",
+   "state": {
+    "at": "2026-11-30T20:28:26.822Z",
+    "status": "read"
+   },
    "url": "https://potsdambears.com/sports/womens-basketball/roster/caroline-lafountain/8121"
   },
   {
@@ -7445,6 +7457,10 @@
    "name": "ig:ria.amo",
    "pattern": "new_credential",
    "source": "Albany College of Pharmacy and Health Sciences",
+   "state": {
+    "at": "2026-11-30T20:27:43.762Z",
+    "status": "read"
+   },
    "url": "https://www.acphs.edu/news/students-recognized-for-academic-and-character-excellence/"
   },
   {
@@ -7458,6 +7474,10 @@
    "name": "ig:alexfornyassembly_",
    "pattern": "milestone",
    "source": "Cornell Chronicle",
+   "state": {
+    "at": "2026-11-30T20:27:48.341Z",
+    "status": "read"
+   },
    "url": "https://news.cornell.edu/stories/2025/11/program-supports-service-members-transition-public-service"
   },
   {
@@ -7471,6 +7491,10 @@
    "name": "ig:askinnerusa",
    "pattern": "milestone",
    "source": "NRA Shooting Sports Journal",
+   "state": {
+    "at": "2026-11-30T20:27:50.612Z",
+    "status": "read"
+   },
    "url": "https://www.ssusa.org/content/what-s-in-your-range-bag-aeriel-skinner/"
   },
   {
@@ -7484,6 +7508,10 @@
    "name": "ig:askinnerusa",
    "pattern": "milestone",
    "source": "The Outdoor Wire",
+   "state": {
+    "at": "2026-11-30T20:27:50.612Z",
+    "status": "read"
+   },
    "url": "http://www.theoutdoorwire.com/releases/9e95ffab-56c0-41da-807d-61a38b74636b"
   },
   {
@@ -7497,6 +7525,10 @@
    "name": "ig:askinnerusa",
    "pattern": "new_credential",
    "source": "Civilian Marksmanship Program",
+   "state": {
+    "at": "2026-11-30T20:27:50.612Z",
+    "status": "read"
+   },
    "url": "https://vloutdoormedia.com/eight-usa-athletes-earned-international-distinguished-badges-in-2019/"
   },
   {
@@ -7510,6 +7542,10 @@
    "name": "ig:em_anuel_xa",
    "pattern": "milestone",
    "source": "UToledo News",
+   "state": {
+    "at": "2026-11-30T20:27:53.316Z",
+    "status": "read"
+   },
    "url": "https://news.utoledo.edu/index.php/02_12_2025/new-data-science-school-invites-collaboration-innovation-in-rapidly-growing-field"
   },
   {
@@ -7523,6 +7559,10 @@
    "name": "ig:jjcyph",
    "pattern": "milestone",
    "source": "MileSplit",
+   "state": {
+    "at": "2026-11-30T20:27:54.535Z",
+    "status": "read"
+   },
    "url": "https://ny.milesplit.com/meets/114572-rochester-spring-invitational-2012/teams/14752"
   },
   {
@@ -7536,6 +7576,10 @@
    "name": "ig:carolinaxxmedina",
    "pattern": "milestone",
    "source": "SUNY Potsdam",
+   "state": {
+    "at": "2026-11-30T20:27:55.989Z",
+    "status": "read"
+   },
    "url": "https://www.potsdam.edu/sites/default/files/20161204Candlelight.pdf"
   },
   {
@@ -7549,6 +7593,10 @@
    "name": "ig:carolinaxxmedina",
    "pattern": "milestone",
    "source": "SUNY Potsdam",
+   "state": {
+    "at": "2026-11-30T20:27:55.989Z",
+    "status": "read"
+   },
    "url": "http://potsdam.edu/sites/default/files/20181118PCC.pdf"
   },
   {
@@ -7562,6 +7610,10 @@
    "name": "ig:joshuamcgrath",
    "pattern": "milestone",
    "source": "The Podcast App",
+   "state": {
+    "at": "2026-11-30T20:27:57.981Z",
+    "status": "read"
+   },
    "url": "https://podcast.app/the-ardent-pursuit-p6987033"
   },
   {
@@ -7575,6 +7627,10 @@
    "name": "ig:elliecriscitello",
    "pattern": "milestone",
    "source": "Park Bros. Bagels and Coffee",
+   "state": {
+    "at": "2026-11-30T20:28:04.404Z",
+    "status": "read"
+   },
    "url": "https://www.instagram.com/p/DKCbs42Otlt/"
   },
   {
@@ -7588,6 +7644,10 @@
    "name": "sf:charlie-sharon-sweet",
    "pattern": "milestone",
    "source": "Redeeming Love Church",
+   "state": {
+    "at": "2026-11-30T20:28:05.056Z",
+    "status": "read"
+   },
    "url": "https://www.instagram.com/p/DZI-3jpmbzO/"
   },
   {
@@ -7601,6 +7661,10 @@
    "name": "sf:charlie-sharon-sweet",
    "pattern": "milestone",
    "source": "Christian Center Church",
+   "state": {
+    "at": "2026-11-30T20:28:05.056Z",
+    "status": "read"
+   },
    "url": "https://www.instagram.com/p/DWZTfjIks1E/"
   },
   {
@@ -7614,6 +7678,10 @@
    "name": "ig:mr_writers_block",
    "pattern": "employer_change",
    "source": "GovSalaries",
+   "state": {
+    "at": "2026-11-30T20:28:08.149Z",
+    "status": "read"
+   },
    "url": "https://govsalaries.com/salaries/NY/edwards-knox-central-schools?page=6"
   },
   {
@@ -7627,6 +7695,10 @@
    "name": "ig:elliecriscitello",
    "pattern": "correction",
    "source": "SUNY Potsdam",
+   "state": {
+    "at": "2026-11-30T20:28:04.404Z",
+    "status": "read"
+   },
    "url": "https://www.potsdam.edu/academics/AAS/depts/engl/EllieCriscitello"
   },
   {
@@ -7640,6 +7712,10 @@
    "name": "ig:bronwynpaladin",
    "pattern": "correction",
    "source": "Lee University",
+   "state": {
+    "at": "2026-11-30T20:28:18.362Z",
+    "status": "read"
+   },
    "url": "https://www.leeuniversity.edu/testimonials/bronwyn-paladin/"
   },
   {
@@ -7755,6 +7831,10 @@
    "name": "sf:megan-eddy",
    "pattern": "new_credential",
    "source": "SUNY Canton",
+   "state": {
+    "at": "2026-11-30T20:27:37.024Z",
+    "status": "read"
+   },
    "url": "https://www.canton.edu/news/2023/honorss23.php"
   },
   {
@@ -7768,6 +7848,10 @@
    "name": "ct:brian hanlin",
    "pattern": "milestone",
    "source": "Jefferson County Sheriff's Office",
+   "state": {
+    "at": "2026-11-30T20:27:42.634Z",
+    "status": "read"
+   },
    "url": "https://www.facebook.com/JeffCoSheriffNY/posts/pfbid0QZkrh9jXBPtQxKYLJLQrUEibzJr7aqPagjXgXqCfLfv9Zsw7YtbAPhCwGFnd1bDVl"
   }
  ],
