@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1663,
+  "total": 1664,
   "dated": 80,
-  "undated": 1583,
-  "placed": 1500,
+  "undated": 1584,
+  "placed": 1501,
   "unplaced": 163,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -9264,6 +9264,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 525,
+   "display": "JD Meyers",
+   "text": "Promoted to Sergeant (E-5) in the New York Army National Guard, effective Nov 6, 2026; serves with Headquarters Company, 427th Brigade Support Battalion (North Country Now)",
+   "source": "North Country Now",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 517,
