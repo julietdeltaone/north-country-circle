@@ -4,6 +4,14 @@
  "suggestions": [],
  "auto_apply": [
   {
+   "key": "kale_hitchman",
+   "display": "Kale Hitchman",
+   "field": "universities",
+   "value": "SUNY Canton",
+   "conf": 74,
+   "id": "pf-3735fea92d"
+  },
+  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
