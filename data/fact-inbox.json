@@ -7743,6 +7743,32 @@
     "status": "read"
    },
    "url": "https://www.potsdam.edu/media/986/download?attachment"
+  },
+  {
+   "anchor": "SUNY Canton \u00b7 Nursing",
+   "batch": "AM run \u2014 Nov 30, 2026",
+   "display": "Megan Eddy",
+   "fact": "Megan Eddy was named to SUNY Canton's President's List for the Spring 2023 semester as a Bachelor of Science in Nursing student",
+   "id": "fi-20261130-megan-eddy-megan-eddy-was-named-to-",
+   "key": "sf:megan-eddy",
+   "learned": "2026-11-30",
+   "name": "sf:megan-eddy",
+   "pattern": "new_credential",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2023/honorss23.php"
+  },
+  {
+   "anchor": "Jefferson County Sheriff's Office \u00b7 Deputy",
+   "batch": "AM run \u2014 Nov 30, 2026",
+   "display": "Brian Hanlin",
+   "fact": "Brian Hanlin received a Law Enforcement Certificate of Commendation at American Legion Post 61's Law & Order Night in April 2025, as a Jefferson County Sheriff's Department deputy alongside Deputy Nolan Drake",
+   "id": "fi-20261130-brian-hanlin-brian-hanlin-received-a-",
+   "key": "ct:brian hanlin",
+   "learned": "2026-11-30",
+   "name": "ct:brian hanlin",
+   "pattern": "milestone",
+   "source": "Jefferson County Sheriff's Office",
+   "url": "https://www.facebook.com/JeffCoSheriffNY/posts/pfbid0QZkrh9jXBPtQxKYLJLQrUEibzJr7aqPagjXgXqCfLfv9Zsw7YtbAPhCwGFnd1bDVl"
   }
  ],
  "patterns": {
@@ -7753,6 +7779,6 @@
   "new_credential": "New credential",
   "title_change": "Title change"
  },
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "version": 1
 }
