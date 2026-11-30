@@ -20885,6 +20885,60 @@
    "novelty": "new",
    "id": "lr-20261129-sf-matthew-cote-practices-as-a-licensed-marriage-and",
    "run_date": "2026-11-29"
+  },
+  {
+   "name": "sf:stephanie-elisa",
+   "display": "Stephanie Elisa",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Stephanie Gonzalez Riedel supports the eduMRIsim MRI simulator project at Eindhoven University of Technology, a project running 2023-2027. This comes from the university's own project page.",
+   "file_text": "Supports the eduMRIsim MRI simulator project at Eindhoven University of Technology, a project running 2023\u20132027",
+   "source": "Eindhoven University of Technology",
+   "url": "https://www.tue.nl/en/research/research-groups/eaisi/eaisi-business-operations/eindhoven-medtech-innovation-center/projects/edumrisim-project",
+   "quote": "Projectleader: Marcel Breeuwer | Supported by: Stephanie Gonzalez Riedel",
+   "anchors": [
+    "Utrecht, Netherlands is on her record",
+    "Stephanie is her first name on file"
+   ],
+   "missing_gate": "The page names a Stephanie Gonzalez Riedel in the Netherlands, but nothing on it ties her to Groningen or the University of Groningen.",
+   "confidence": 52,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 25,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new",
+   "id": "lr-20261129-stephanie-elisa-supports-the-edumrisim-mri-simulator",
+   "run_date": "2026-11-29"
+  },
+  {
+   "name": "sf:eli-larson",
+   "display": "Eli Larson",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "A basketball scouting site says Eli Larson played for Fort Hays State in NCAA Division II during the 2025-26 season. Fort Hays State's own site shows those same season numbers belong to Eli Lawson of Bennington, Kansas, a different player.",
+   "file_text": "Played for Fort Hays State in NCAA Division II during the 2025-26 season",
+   "source": "ScoutBasketball",
+   "url": "",
+   "quote": "",
+   "anchors": [
+    "SUNY Canton playing history on file",
+    "Greenville, New York hometown on file"
+   ],
+   "missing_gate": "I checked this and it did not hold up, so I want you to decide nothing on it; it is here so the miss stays visible.",
+   "confidence": 15,
+   "confidence_parts": {
+    "identity": 5,
+    "source": 5,
+    "detail": 5
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new",
+   "id": "lr-20261129-eli-larson-played-for-fort-hays-state-in-ncaa-d",
+   "run_date": "2026-11-29"
   }
  ]
 }
