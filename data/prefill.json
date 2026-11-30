@@ -4,6 +4,14 @@
  "suggestions": [],
  "auto_apply": [
   {
+   "key": "sf:jim-holt",
+   "display": "Jim Holt",
+   "field": "universities",
+   "value": "SUNY Potsdam",
+   "conf": 92,
+   "id": "pf-31336c555a"
+  },
+  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
