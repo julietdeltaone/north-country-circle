@@ -1,16 +1,8 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-11-29",
  "count": 0,
  "suggestions": [],
  "auto_apply": [
-  {
-   "key": "kale_hitchman",
-   "display": "Kale Hitchman",
-   "field": "universities",
-   "value": "SUNY Canton",
-   "conf": 74,
-   "id": "pf-3735fea92d"
-  },
   {
    "key": "sf:murray",
    "display": "Murray",
@@ -55,6 +47,16 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-a4c989c515",
+    "key": "cashhyyy",
+    "display": "Cashlynn Colbert",
+    "field": "location_on_file",
+    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
@@ -145,16 +147,6 @@
     "display": "Philip Wangerin",
     "field": "location_on_file",
     "value": "Canton, NY",
-    "rules": [
-     "tentative_floor"
-    ]
-   },
-   {
-    "id": "pf-5b6da55f7a",
-    "key": "ct:susan buckley",
-    "display": "Susan Buckley",
-    "field": "location_on_file",
-    "value": "Potsdam, NY",
     "rules": [
      "tentative_floor"
     ]
