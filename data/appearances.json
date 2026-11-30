@@ -1,54 +1,18 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1664,
-  "dated": 80,
-  "undated": 1584,
-  "placed": 1501,
-  "unplaced": 163,
+  "total": 1666,
+  "dated": 79,
+  "undated": 1587,
+  "placed": 1502,
+  "unplaced": 164,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 36,
-  "brief_standalone": 45,
+  "brief_attached": 34,
+  "brief_standalone": 46,
   "brief_unresolved": 1
  },
  "items": [
-  {
-   "di": 719,
-   "display": "Raedyn Spademan",
-   "text": "Scored a goal and recorded an assist in Clarkson's 5-0 win over Syracuse, Nov 28, 2026 (Clarkson University Athletics)",
-   "source": "Clarkson University Athletics",
-   "url": "https://clarksonathletics.com/news/2026/11/28/womens-hockey-knights-11-28-vs-syracuse.aspx",
-   "published": "2026-11-28",
-   "fresh": true,
-   "pid": "43.0481,-76.1474",
-   "place": "Syracuse",
-   "place_src": "text"
-  },
-  {
-   "di": 717,
-   "display": "Janelle Evans",
-   "text": "Recorded an assist on Abby Richardson's goal in Clarkson's 5-0 win over Syracuse, Nov 28, 2026 (Syracuse University Athletics)",
-   "source": "Syracuse University Athletics",
-   "url": "https://cuse.com:443/news/2026/11/28/ice-hockey-ava-drabyk-stands-tall-as-orange-fall-at-no-6-clarkson",
-   "published": "2026-11-28",
-   "fresh": true,
-   "pid": "43.0481,-76.1474",
-   "place": "Syracuse",
-   "place_src": "text"
-  },
-  {
-   "di": 720,
-   "display": "Isa Goettl",
-   "text": "Helped set up Clarkson's fourth goal with a zone-keeping deflection in the 5-0 win over Syracuse, Nov 28, 2026 (Clarkson University Athletics)",
-   "source": "Clarkson University Athletics",
-   "url": "https://clarksonathletics.com/news/2026/11/28/womens-hockey-knights-11-28-vs-syracuse.aspx",
-   "published": "2026-11-28",
-   "fresh": true,
-   "pid": "43.0481,-76.1474",
-   "place": "Syracuse",
-   "place_src": "text"
-  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -506,6 +470,18 @@
    "place_src": ""
   },
   {
+   "di": 366,
+   "display": "Brian Hanlin",
+   "text": "Received a Law Enforcement Certificate of Commendation at American Legion Post 61's Law & Order Night, Apr 2025, as a Jefferson County Sheriff's Department deputy alongside Deputy Nolan Drake",
+   "source": "Jefferson County Sheriff's Office",
+   "url": "https://www.facebook.com/JeffCoSheriffNY/posts/pfbid0QZkrh9jXBPtQxKYLJLQrUEibzJr7aqPagjXgXqCfLfv9Zsw7YtbAPhCwGFnd1bDVl",
+   "published": "2025-04-29",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
    "di": 582,
    "display": "Megan Eddy",
    "text": "Named to SUNY Canton's Dean's List for Fall 2024 as a Bachelor of Science in Nursing student (SUNY Canton)",
@@ -660,6 +636,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 582,
+   "display": "Megan Eddy",
+   "text": "Named to SUNY Canton's President's List for the Spring 2023 semester as a Bachelor of Science in Nursing student (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2023/honorss23.php",
+   "published": "2023-06-16",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
   },
   {
    "di": 499,
@@ -8992,6 +8980,18 @@
   {
    "di": 720,
    "display": "Isa Goettl",
+   "text": "Helped set up Clarkson's fourth goal with a zone-keeping deflection in the 5-0 win over Syracuse, Nov 28, 2026 (Clarkson University Athletics)",
+   "source": "Clarkson University Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.0481,-76.1474",
+   "place": "Syracuse",
+   "place_src": "text"
+  },
+  {
+   "di": 720,
+   "display": "Isa Goettl",
    "text": "In two seasons at Bemidji State, played all 73 games and recorded 13 goals and 20 assists; her 18 points (seven goals, 11 assists) in 2025-26 ranked third on the team (Clarkson University Athletics)",
    "source": "Clarkson University Athletics",
    "url": "",
@@ -10056,6 +10056,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 717,
+   "display": "Janelle Evans",
+   "text": "Recorded an assist on Abby Richardson's goal in Clarkson's 5-0 win over Syracuse, Nov 28, 2026 (Syracuse University Athletics)",
+   "source": "Syracuse University Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.0481,-76.1474",
+   "place": "Syracuse",
+   "place_src": "text"
   },
   {
    "di": 717,
@@ -16427,6 +16439,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 719,
+   "display": "Raedyn Spademan",
+   "text": "Scored a goal and recorded an assist in Clarkson's 5-0 win over Syracuse, Nov 28, 2026 (Clarkson University Athletics)",
+   "source": "Clarkson University Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.0481,-76.1474",
+   "place": "Syracuse",
    "place_src": "text"
   },
   {
