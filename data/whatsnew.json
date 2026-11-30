@@ -5,6 +5,22 @@
   {
    "date": "2026-11-29",
    "kind": "filed",
+   "display": "Carol Harris Huckle",
+   "text": "Serves as Assistant to the Director of Campus Safety & Security at Clarkson University",
+   "source": "Clarkson University",
+   "url": "https://www.clarkson.edu/organizational-chart?field_first_name_value=&field_last_name_value=Huckle&field_title_value=&dept_id=All"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "filed",
+   "display": "Jim Holt",
+   "text": "No longer listed as pastor of New Hope Community Church in Potsdam; SUNY Potsdam's spiritual groups directory now names Aaron Reardon as its pastor",
+   "source": "SUNY Potsdam",
+   "url": "https://www.potsdam.edu/media/986/download?attachment"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "filed",
    "display": "Catherine Green",
    "text": "Online contact (2026-11-28, iMessage): exchanged messages — commented 'Getting those sales' in the Familia group thread and loved a message there about watching late to skip commercials",
    "source": "iMessage Contacts Report",
@@ -2385,22 +2401,6 @@
    "text": "Sold her Penn Hills home and bought a smaller two-bedroom ranch near her oldest son, c. 2018",
    "source": "USDAProperties",
    "url": "https://usdaproperties.com/property/agents/748365/"
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "filed",
-   "display": "Max Ferran",
-   "text": "Founded ClearThePath.org, a nonprofit offering free tutoring to teenagers from cluttered and chaotic homes, c. 2024",
-   "source": "Bold.org",
-   "url": "http://bold.org/students/max-ferran/"
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "filed",
-   "display": "Max Ferran",
-   "text": "Author of Blue Dominion, an 80,000-word dystopian novel in progress since 2021",
-   "source": "Bold.org",
-   "url": "http://bold.org/students/max-ferran/"
   }
  ]
 }
