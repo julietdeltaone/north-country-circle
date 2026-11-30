@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1666,
+  "total": 1672,
   "dated": 79,
-  "undated": 1587,
-  "placed": 1502,
+  "undated": 1593,
+  "placed": 1508,
   "unplaced": 164,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -10324,6 +10324,18 @@
   {
    "di": 526,
    "display": "Jennifer Gallagher Moore",
+   "text": "Admitted to the Executive Doctor of Nursing Practice program at the MGH Institute of Health Professions for Fall 2026 (Facebook)",
+   "source": "Facebook",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 526,
+   "display": "Jennifer Gallagher Moore",
    "text": "Director of Critical Care at Canton-Potsdam Hospital, credited as Jennifer Moore (AACN)",
    "source": "AACN",
    "url": "",
@@ -10680,6 +10692,18 @@
    "pid": "44.9281,-74.8919",
    "place": "Massena",
    "place_src": "text"
+  },
+  {
+   "di": 532,
+   "display": "Jillian Chapman",
+   "text": "Graduated from physician assistant school, May 2025 (Instagram)",
+   "source": "Instagram",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "39.0639,-108.5506",
+   "place": "Grand Junction, CO",
+   "place_src": "profile"
   },
   {
    "di": 532,
@@ -11370,6 +11394,18 @@
    "display": "Josiah Tabolt",
    "text": "Manager of Operations at Corning Incorporated; previously a civil/mechanical engineer at Jade Stone Engineering and BCA Architects & Engineers (ZoomInfo)",
    "source": "ZoomInfo",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.6169,-75.3608",
+   "place": "Lyons Falls, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 541,
+   "display": "Josiah Tabolt",
+   "text": "Studied Civil Engineering Technology at SUNY IT; his CTC 312 Microstation class project, a rendered drawing of an older barn, was featured in the Spring 2007 student examples (SUNY Polytechnic Institute)",
+   "source": "SUNY Polytechnic Institute",
    "url": "",
    "published": "",
    "fresh": false,
@@ -13379,6 +13415,18 @@
    "fresh": false,
    "pid": "42.4793,-71.1523",
    "place": "Woburn",
+   "place_src": "text"
+  },
+  {
+   "di": 564,
+   "display": "Lindsey Elaine",
+   "text": "Played women's basketball at SUNY Potsdam and was named to the SUNYAC Commissioner's Academic Honor Roll for 2016-17 as a Childhood/Early Child Education major from Oneida, NY (SUNY Potsdam Athletics)",
+   "source": "SUNY Potsdam Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
    "place_src": "text"
   },
   {
@@ -15467,6 +15515,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 703,
+   "display": "Nicholas Matott",
+   "text": "Ran varsity cross country for Potsdam as a junior, finishing the 5000m in 24:24.93 at the Beaver River Invitational, Oct 2010 (MileSplit NY)",
+   "source": "MileSplit NY",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
    "place_src": "text"
   },
   {
@@ -18204,6 +18264,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 622,
+   "display": "Shelleymae Bartlett",
+   "text": "Appointed as a substitute teacher and teacher aide by the Brasher Falls Central School District, Dec 2013 (Brasher Falls Central School District)",
+   "source": "Brasher Falls Central School District",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.8097,-74.7758",
+   "place": "Brasher Falls",
+   "place_src": "text"
   },
   {
    "di": 622,
