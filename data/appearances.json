@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1658,
+  "total": 1663,
   "dated": 80,
-  "undated": 1578,
-  "placed": 1495,
+  "undated": 1583,
+  "placed": 1500,
   "unplaced": 163,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -6568,6 +6568,18 @@
   {
    "di": 711,
    "display": "Eli Larson",
+   "text": "Played for Fort Hays State in NCAA Division II during the 2025-26 season (ScoutBasketball)",
+   "source": "ScoutBasketball",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "42.4156,-74.0208",
+   "place": "Greenville, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 711,
+   "display": "Eli Larson",
    "text": "Recorded career highs of 31 points and 17 rebounds at Buffalo State on Feb 7, 2025 (SUNY Canton Athletics)",
    "source": "SUNY Canton Athletics",
    "url": "",
@@ -11882,6 +11894,18 @@
    "place_src": "text"
   },
   {
+   "di": 721,
+   "display": "Kaitlyn Mallette",
+   "text": "Through Nov 26, 2026: 18 games played, 1 goal, 0 assists, 17 shots, +11 (Women’s College Hockey) (Women’s College Hockey)",
+   "source": "Women’s College Hockey",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 546,
    "display": "Kara Ferguson",
    "text": "Clarkson bio lists ABPTS board certification in orthopedics and an Upstream Rehabilitation orthopedic residency (2020), and prior work in Nashville as a clinician, clinic director, and clinical instructor in outpatient orthopedics; office 2011 Clarkson Hall (Clarkson University)",
@@ -14270,6 +14294,18 @@
    "place_src": "profile"
   },
   {
+   "di": 578,
+   "display": "Marissa Carl",
+   "text": "Step-grandmother Susan Carl died on Jun 20, 2026 (Eastgate Funeral & Cremation Services)",
+   "source": "Eastgate Funeral & Cremation Services",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "29.7604,-95.3698",
+   "place": "Houston, TX",
+   "place_src": "profile"
+  },
+  {
    "di": 684,
    "display": "Mark Cornett",
    "text": "Joined Precise Biometrics in January 2017 when it acquired NexID Biometrics, where he had worked since 2011 helping to bring fingerprint spoof detection technology developed at Clarkson University to market. (Goode Intelligence)",
@@ -15239,6 +15275,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "canton",
+   "place_src": "text"
+  },
+  {
+   "di": 687,
+   "display": "Nelson Dane",
+   "text": "DevOps Engineer at VCRYPT Financial in Potsdam, NY (single aggregator claim, uncorroborated) (DeepEnrich)",
+   "source": "DeepEnrich",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
    "place_src": "text"
   },
   {
@@ -18474,6 +18522,18 @@
    "display": "Stephanie Elisa",
    "text": "Lives in Utrecht; hometown Groningen (Facebook)",
    "source": "Facebook",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "52.0907,5.1214",
+   "place": "Utrecht",
+   "place_src": "profile"
+  },
+  {
+   "di": 627,
+   "display": "Stephanie Elisa",
+   "text": "Supports the eduMRIsim MRI simulator project at Eindhoven University of Technology, a project running 2023–2027 (Eindhoven University of Technology)",
+   "source": "Eindhoven University of Technology",
    "url": "",
    "published": "",
    "fresh": false,
