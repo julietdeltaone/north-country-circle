@@ -155,6 +155,14 @@
    "url": "https://www.paddlestats.net/result/CANTON/2018"
   },
   {
+   "date": "2026-12-01",
+   "kind": "filed",
+   "display": "Shari Smith",
+   "text": "Contact — Fort Drum Testing Center, AFOQT test day (9:00 AM start, done ~11:30 AM)",
+   "source": "JD note",
+   "url": ""
+  },
+  {
    "date": "2026-11-30",
    "kind": "filed",
    "display": "Jaime Bicknell",
@@ -2393,14 +2401,6 @@
    "text": "Online contact (2026-11-20, iMessage): exchanged messages",
    "source": "iMessage Contacts Report",
    "url": ""
-  },
-  {
-   "date": "2026-11-21",
-   "kind": "filed",
-   "display": "Raedyn Spademan",
-   "text": "Scored an empty-net goal in Clarkson's 3-1 win over Princeton, Nov 20, 2026",
-   "source": "ECAC Hockey",
-   "url": "https://ecachockey.com/news/2026/11/21/womens-ice-hockey-womens-weekend-wraparound-11-17-11-22.aspx"
   }
  ]
 }
