@@ -10,62 +10,6 @@
    "value": "Army National Guard",
    "conf": 100,
    "id": "pf-76ead40583"
-  },
-  {
-   "key": "sf:ashley-sweeney",
-   "display": "Ashley Sweeney",
-   "field": "years_known",
-   "value": "2026",
-   "conf": 95,
-   "id": "pf-ff4d73cb79"
-  },
-  {
-   "key": "sf:olaolu-olugbenle",
-   "display": "Olaolu Olugbenle",
-   "field": "years_known",
-   "value": "2025",
-   "conf": 95,
-   "id": "pf-14b4919362"
-  },
-  {
-   "key": "sf:chris-carter",
-   "display": "Chris Carter",
-   "field": "years_known",
-   "value": "2025",
-   "conf": 95,
-   "id": "pf-84d7d67ff7"
-  },
-  {
-   "key": "sf:martha-kitui",
-   "display": "Martha Kitui",
-   "field": "years_known",
-   "value": "2025",
-   "conf": 95,
-   "id": "pf-c2eedd6d78"
-  },
-  {
-   "key": "sf:owen-compani",
-   "display": "Owen Compani",
-   "field": "years_known",
-   "value": "2025",
-   "conf": 95,
-   "id": "pf-ded134b5d3"
-  },
-  {
-   "key": "sf:carson-smith",
-   "display": "Carson Smith",
-   "field": "years_known",
-   "value": "2022",
-   "conf": 95,
-   "id": "pf-b01caca9ee"
-  },
-  {
-   "key": "sf:patrick-wilbur",
-   "display": "Patrick Wilbur",
-   "field": "years_known",
-   "value": "2021",
-   "conf": 95,
-   "id": "pf-edede09447"
   }
  ],
  "shelved": [
@@ -103,16 +47,6 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
-    "rules": [
-     "tentative_floor"
-    ]
-   },
-   {
-    "id": "pf-a4c989c515",
-    "key": "cashhyyy",
-    "display": "Cashlynn Colbert",
-    "field": "location_on_file",
-    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
@@ -203,6 +137,16 @@
     "display": "Philip Wangerin",
     "field": "location_on_file",
     "value": "Canton, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-5b6da55f7a",
+    "key": "ct:susan buckley",
+    "display": "Susan Buckley",
+    "field": "location_on_file",
+    "value": "Potsdam, NY",
     "rules": [
      "tentative_floor"
     ]
