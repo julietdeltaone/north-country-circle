@@ -20,7 +20,7 @@ var WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbwZli1Dv07iWBpR3Oz4jD4
 /* App version — one number shared by both apps (Contacts Pro + explorer); scheme
    and changelog live in VERSION.md at the repo root. MAJOR = design era
    (3 = Clear glass), MINOR = feature batch, PATCH = fixes and small tweaks. */
-var APP_VERSION = '4.31.0';
+var APP_VERSION = '4.31.1';
 
 /* ---- Clear glass theme: mode x gradient scheme (V3.0.0) ----
    The boot script in the HTML head sets data-mode / data-scheme on
@@ -690,6 +690,11 @@ function diFromId(id){
   id = decodeURIComponent(id || '');
   if(PK2I[id] != null) return PK2I[id];
   if(PK2I['ig:' + id.toLowerCase()] != null) return PK2I['ig:' + id.toLowerCase()];
+  /* Safety net (V4.31.1): a bare directory index in the hash — older
+     builds emitted #/p/<index> from a few Overview/Live Records cards —
+     resolves against the loaded directory instead of dead-ending on
+     "That profile is not here." Keys stay canonical: PK2I above wins. */
+  if(/^\d+$/.test(id)){ var n = parseInt(id, 10); if(typeof D !== 'undefined' && D && n >= 0 && n < D.directory.length) return n; }
   return null;
 }
 /* the people the directory lists: same rule v5 used for its list, minus anything deleted or merged away */
@@ -8632,7 +8637,7 @@ function hmHeroStatsHTML(){
     var rc = da == null ? 'r2' : da <= 1 ? 'r0' : da <= 7 ? 'r1' : 'r2';
     var ago = da == null ? '' : da === 0 ? 'today' : da === 1 ? '1 day ago' : da + ' days ago';
     return '<div class="gm-hs-hero ' + cls + '"><span class="gm-hs-k">' + label + '</span>' +
-      '<a class="gm-hs-name" href="#/p/' + L.di + '">' + esc(L.name) + '</a>' +
+      '<a class="gm-hs-name" href="#/p/' + encodeURIComponent(personId(D.directory[L.di])) + '">' + esc(L.name) + '</a>' +
       '<span class="gm-hs-meta ' + rc + '"><i></i>' + fmtD(L.date) + (ago ? ' · ' + ago : '') + '</span></div>';
   }
   /* V4.27.0 (JD 2026-11-28): the in-person people as an Apple
@@ -8653,7 +8658,7 @@ function hmHeroStatsHTML(){
     return '<span class="gm-bub-ini" style="--tc:' + tierCol(D.directory[p.di]) + '">' + esc(ini) + '</span>';
   }
   function bubHTML(p){
-    return '<a class="gm-bub' + (p.in7 ? ' w7' : '') + '" href="#/p/' + p.di + '" aria-label="' + esc(p.name) + ' — in person ' + fmtD(p.last) + '">' + bubFace(p) +
+    return '<a class="gm-bub' + (p.in7 ? ' w7' : '') + '" href="#/p/' + encodeURIComponent(personId(D.directory[p.di])) + '" aria-label="' + esc(p.name) + ' — in person ' + fmtD(p.last) + '">' + bubFace(p) +
       '<span class="gm-bub-tip"><b>' + esc(p.name) + '</b><span>In person &middot; ' + fmtD(p.last) + '</span></span></a>';
   }
   var dtOk = (typeof DT !== 'undefined' && DT && DT.freshness);
@@ -12284,7 +12289,7 @@ function lrTodayHTML(){
     var alsoHTML = (also && also.length) ? '<div class="lr-fc-also"><span class="lr-fc-also-k">Attached to this card</span>' + also.map(function(a){
       return '<p class="lr-fc-also-line">' + esc(a.text || '') + (a.url ? ' <a class="lnk" href="' + esc(a.url) + '" target="_blank" rel="noopener">' + esc(a.source || 'source') + '</a>' : (a.source ? ' <span>(' + esc(a.source) + ')</span>' : '')) + '</p>';
     }).join('') + '</div>' : '';
-    return '<div class="pv-card lr-fc">' + lrDateBadge(fc.published, 'Published') + '<div class="lr-fc-main"><div class="chead">' + (di != null ? afAvatarHTML({ name: display || name }, di, 'md') : '') + '<span class="who">' + (di != null ? '<a class="lnk" href="#/p/' + di + '">' + esc(display || name) + '</a>' : esc(display || name)) + '</span>' + v4ChipAbout() +
+    return '<div class="pv-card lr-fc">' + lrDateBadge(fc.published, 'Published') + '<div class="lr-fc-main"><div class="chead">' + (di != null ? afAvatarHTML({ name: display || name }, di, 'md') : '') + '<span class="who">' + (di != null ? '<a class="lnk" href="#/p/' + encodeURIComponent(personId(D.directory[di])) + '">' + esc(display || name) + '</a>' : esc(display || name)) + '</span>' + v4ChipAbout() +
       (st ? '<span class="pv-chip mut">' + V4_TIER_LABEL[st.tier] + ' \u00b7 ' + st.score + '/100 \u00b7 ' + V4_BAND_LABEL[st.band] + '</span>' : '') + '</div>' +
       '<p class="pv-fact">' + esc(fc.text || '') + '</p>' + alsoHTML +
       (dates ? '<div class="pv-dates">' + dates + '</div>' : '') +
