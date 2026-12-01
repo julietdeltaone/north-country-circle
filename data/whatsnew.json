@@ -3,6 +3,110 @@
  "count": 300,
  "items": [
   {
+   "date": "2026-12-01",
+   "kind": "filed",
+   "display": "Owen Compani",
+   "text": "Awarded the $2,000 Bill and Kay Davies Scholarship by the National Catholic Committee on Scouting, Jul 2024",
+   "source": "The Evangelist",
+   "url": "https://evangelist.org/news/2024/jul/17/a-true-servant-leader/"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "filed",
+   "display": "Owen Compani",
+   "text": "Elected to membership into The Honor Society of Phi Kappa Phi at Clarkson University",
+   "source": "Phi Kappa Phi",
+   "url": "https://phikappaphi.meritpages.com/stories/Owen-Compani-Elected-to-Membership-into-The-Honor-Society-of-Phi-Kappa-Phi/182399861"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "filed",
+   "display": "Olaolu Olugbenle",
+   "text": "Developed a MATLAB application at Clarkson University that helps scientists simulate how spot patterns form in fruit flies, cutting a 900-cell tissue simulation from 1 hour 40 minutes to 20 minutes",
+   "source": "Clarkson University",
+   "url": "https://www.clarkson.edu/news-events/clarkson-graduate-student-develops-tool-help-scientists-simulate-biological-patterns"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "filed",
+   "display": "Kourtney Peets",
+   "text": "Named to SUNY Canton's President's List for Spring 2021 as an Individual Studies student",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2021/honorss21.php"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "filed",
+   "display": "Hannah Holt",
+   "text": "Presented the session 'Get Your Classroom Poppin' with Boba: Unpacking Ions, Ionic Compounds, and Chemical Reactions through Hands-On Labs' at the NSTA National Conference in Philadelphia, Mar 2025",
+   "source": "National Science Teaching Association",
+   "url": "https://my.nsta.org/conferences/sessions.aspx?id=2025PHI&strand=Resilience in Teaching and Learning&topic=Chemistry&type=&grade=&keyword=&day=0"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "filed",
+   "display": "Nanette Yervasi Holt",
+   "text": "Appointed an Online Summer School Tutor for Potsdam at $19 per hour by Jefferson-Lewis BOCES, Jun 2017",
+   "source": "Jefferson-Lewis BOCES",
+   "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/82639/Bd_Minutes_June_21_2017_.pdf"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "filed",
+   "display": "Sunday Wright Smith",
+   "text": "Attended midwifery school at the University of Indianapolis",
+   "source": "New York Midwives",
+   "url": "https://newyorkmidwives.org/leadership/"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "filed",
+   "display": "Lawrence Kring",
+   "text": "Affiliated with Claxton Hepburn Medical Center in addition to Canton Potsdam Hospital, Nov 2026",
+   "source": "WebMD",
+   "url": "https://doctor.webmd.com/doctor/lawrence-kring-iii-35d87985-1650-4243-aaaa-5092106bfc1d-overview"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "filed",
+   "display": "Eric Criscitello",
+   "text": "From the Heart Cabinetry advertised for a Cabinet Maker and CNC Operator in Potsdam, Nov 2026",
+   "source": "Go Tradesmen",
+   "url": "https://gotradesmen.com/job/cabinet-maker-and-cnc-operator-2/"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "filed",
+   "display": "Sam Mace",
+   "text": "Returned as assistant coach for the SUNY Potsdam women's lacrosse team, Mar 2022",
+   "source": "SUNY Potsdam Athletics",
+   "url": "https://potsdambears.com/news/2022/3/3/wlaxoreview030322.aspx"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "filed",
+   "display": "Mallory Greene",
+   "text": "Received the Elizabeth 'Betsy' Burgan Northrop Class of 1961 Scholarship at SUNY Potsdam's Education Honors Convocation, May 2024",
+   "source": "SUNY Potsdam",
+   "url": "https://view.publitas.com/47848/1912232/pdfs/30de926b-b20c-4416-b64e-1f25071344dd.pdf?response-content-disposition=attachment%3B"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "filed",
+   "display": "Mallory Greene",
+   "text": "Received the Carbary Scholarship at SUNY Potsdam's Education Honors Convocation, May 2024",
+   "source": "SUNY Potsdam",
+   "url": "https://view.publitas.com/47848/1912232/pdfs/30de926b-b20c-4416-b64e-1f25071344dd.pdf?response-content-disposition=attachment%3B"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "filed",
+   "display": "Bree Rogers",
+   "text": "Paddled on the winning Canton Jr. High FFA team at Canton Canoe Weekend, May 2018",
+   "source": "PaddleStats",
+   "url": "https://www.paddlestats.net/result/CANTON/2018"
+  },
+  {
    "date": "2026-11-30",
    "kind": "filed",
    "display": "Jaime Bicknell",
@@ -2297,110 +2401,6 @@
    "text": "Primary photo filed",
    "source": "Photos on File",
    "url": "https://www.potsdam.edu/sites/default/files/SOEPSSummer17.PDF"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "filed",
-   "display": "Megan Eddy",
-   "text": "Earned Dean's List honors at SUNY Canton for the Spring 2024 semester as a Bachelor of Science in Nursing student",
-   "source": "SUNY Canton",
-   "url": "https://canton.edu/news/2024/honors-spring24.php"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "filed",
-   "display": "Sam Mace",
-   "text": "Named to the SUNYAC Commissioner's Academic Honor Roll for 2016-17 as a freshman SUNY Potsdam women's lacrosse player from Canton, New York, listed with a Mathematics major",
-   "source": "SUNY Potsdam Athletics",
-   "url": "https://potsdambears.com/story.aspx?filename=wih-102-suny-potsdam-athletes-named-to-sunyac-commissioners-honor-roll&file_date=6-21-2017"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "filed",
-   "display": "Sam Mace",
-   "text": "Named to the SUNYAC Commissioner's Academic Honor Roll for 2019-20 as a senior SUNY Potsdam women's lacrosse player from Canton, New York, listed with a Business major",
-   "source": "SUNY Potsdam Athletics",
-   "url": "https://potsdambears.com/story.aspx?filename=general-121-potsdam-athletes-named-to-sunyac-commissioners-honor-roll&file_date=6%2F17%2F2020"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "filed",
-   "display": "Sam Mace",
-   "text": "Serves as St. Lawrence University's contact for questions about its capital budgeting process and capital budget requests",
-   "source": "St. Lawrence University",
-   "url": "https://www.stlawu.edu/offices/finance-office/capital-instructions"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "filed",
-   "display": "Kevin Daniels",
-   "text": "The Kevin Daniels Agency was listed among the supporters whose underwriting made Cornell Cooperative Extension of St. Lawrence County's manure-pit rescue training for first responders possible in Apr 2025",
-   "source": "Cornell Cooperative Extension of St. Lawrence County",
-   "url": "https://stlawrence.cce.cornell.edu/resources/2025-annual-report"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "filed",
-   "display": "Susan Buckley",
-   "text": "Named as a Criminal Investigation Associate Professor at SUNY Canton in Jul 2012",
-   "source": "SUNY Canton",
-   "url": "http://readme.readmedia.com/SUNY-Canton-Criminal-Investigation-Major-Eli-Max-of-Freeport-N-Y-11520-Wins-Wins-Award-From-SUNY-Police/4511157/print"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "filed",
-   "display": "Conor Miller-Lynch",
-   "text": "Competed for Clarkson University in the men's 400 metres at the St. Lawrence University Twilight meet, finishing ninth in 59.88",
-   "source": "TFRRS",
-   "url": "https://www.tfrrs.org/results/78028/m/St_Lawrence_University_Intercollegiate_Athletics_Twilight_M"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "filed",
-   "display": "Sarah Diederich",
-   "text": "Earned a further SUNY Potsdam credential in 2025",
-   "source": "SUNY Potsdam",
-   "url": ""
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "filed",
-   "display": "Tim Parker",
-   "text": "Has served as a Global Finance Team Deacon at Christian Fellowship Center since fall 2024",
-   "source": "Christian Fellowship Center",
-   "url": ""
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "filed",
-   "display": "Rachel Kushner",
-   "text": "Named a Blue Ribbon Winner at the University of Michigan UROP Summer 2020 Symposium for her Boston Universal Prekindergarten research",
-   "source": "University of Michigan LSA UROP",
-   "url": "https://lsa.umich.edu/urop/symposium/symposium-archive/2020-symposia/2020-summer-symposium-blue-ribbon-winners.html"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "filed",
-   "display": "Natalie Southworth",
-   "text": "Named to the Franklin-Essex-Hamilton BOCES North Franklin Educational Center honor roll for 2021-22 Quarter 2 in Early Childhood Education",
-   "source": "Franklin-Essex-Hamilton BOCES",
-   "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/1898483/21-22_Q2_NFEC_honor_roll.pdf"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "filed",
-   "display": "Maddy Cusworth",
-   "text": "Named to SUNY Canton's Dean's List for Spring 2024 as an Individual Studies student",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2024/honors-fall23.php"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "filed",
-   "display": "Maddy Cusworth",
-   "text": "Named to SUNY Canton's Dean's List for Fall 2023 as an Individual Studies student",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2024/honors-fall23.php"
   }
  ]
 }
