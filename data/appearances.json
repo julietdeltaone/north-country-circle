@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1702,
+  "total": 1708,
   "dated": 82,
-  "undated": 1620,
-  "placed": 1528,
+  "undated": 1626,
+  "placed": 1534,
   "unplaced": 174,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -1972,6 +1972,18 @@
   {
    "di": 431,
    "display": "Annika Greco",
+   "text": "Authored 'What connects Thanksgiving, Black Friday, and Giving Tuesday?' for Seen & Unseen, Nov 2026 (Seen & Unseen)",
+   "source": "Seen & Unseen",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "53.4084,-2.9916",
+   "place": "Liverpool, England",
+   "place_src": "profile"
+  },
+  {
+   "di": 431,
+   "display": "Annika Greco",
    "text": "Authored 'Would my bank manager know that I'm a Christian from looking at my statements?' for Stewardship, Jan 2026 (Stewardship)",
    "source": "Stewardship",
    "url": "",
@@ -2502,6 +2514,18 @@
    "display": "Ashley Sweeney",
    "text": "Director of Clarkson Ignite at Clarkson University (LinkedIn)",
    "source": "LinkedIn",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 728,
+   "display": "Ashley Sweeney",
+   "text": "Graduated from Clarkson University in 2015 and earned an MBA there in 2019 (Clarkson University blog)",
+   "source": "Clarkson University blog",
    "url": "",
    "published": "",
    "fresh": false,
@@ -4391,6 +4415,18 @@
    "fresh": false,
    "pid": "44.3290,-74.1313",
    "place": "Saranac Lake",
+   "place_src": "text"
+  },
+  {
+   "di": 733,
+   "display": "Carson Smith",
+   "text": "Graduated from SUNY Canton's Construction Technology: Management program, May 2022 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
    "place_src": "text"
   },
   {
@@ -14618,6 +14654,18 @@
    "place_src": "text"
   },
   {
+   "di": 731,
+   "display": "Martha Kitui",
+   "text": "Listed on the IETF 127 attendance roster with a Clarkson University affiliation (IETF Datatracker)",
+   "source": "IETF Datatracker",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
    "di": 579,
    "display": "Martha Martin",
    "text": "Co-founded Martin's Country Store (Martin's Country Store)",
@@ -15928,6 +15976,18 @@
   {
    "di": 729,
    "display": "Olaolu Olugbenle",
+   "text": "Graduated from Clarkson University with a BS in Electrical and Computer Engineering, May 2025 (ORCID)",
+   "source": "ORCID",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 729,
+   "display": "Olaolu Olugbenle",
    "text": "PhD student in the Astronautics and Robotics Laboratory (ASTRO Lab) at York University (ASTRO Lab)",
    "source": "ASTRO Lab",
    "url": "",
@@ -16002,6 +16062,18 @@
    "display": "Owen Compani",
    "text": "Named a Presidential Scholar at Clarkson University for the Spring 2025 and Fall 2025 semesters (Merit Pages)",
    "source": "Merit Pages",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 732,
+   "display": "Owen Compani",
+   "text": "Passed the New York State EMT-B exam, Jan 2026; serves with CUEMS, Clarkson's student EMS squad (Clarkson University blog)",
+   "source": "Clarkson University blog",
    "url": "",
    "published": "",
    "fresh": false,
