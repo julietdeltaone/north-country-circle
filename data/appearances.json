@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1672,
-  "dated": 79,
-  "undated": 1593,
-  "placed": 1508,
-  "unplaced": 164,
+  "total": 1674,
+  "dated": 80,
+  "undated": 1594,
+  "placed": 1511,
+  "unplaced": 163,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 34,
-  "brief_standalone": 46,
+  "brief_attached": 36,
+  "brief_standalone": 45,
   "brief_unresolved": 1
  },
  "items": [
@@ -314,6 +314,18 @@
    "place_src": "profile"
   },
   {
+   "di": 520,
+   "display": "Jaime Bicknell",
+   "text": "Oversaw international clinical placements for four Clarkson DPT students in Switzerland and Italy, spring 2026 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "https://diy.clarkson.edu/apply-to-clarkson/global-learning-local-impact-clarkson-dpt-students-train-abroad/",
+   "published": "2026-07-02",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
    "di": 97,
    "display": "Ethan Flamand",
    "text": "Named a Presidential Scholar at Clarkson University for the Spring 2026 semester, as a senior majoring in Engineering and Management from Ware",
@@ -372,6 +384,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 466,
+   "display": "Cody Benham",
+   "text": "Finished 14th in MA1 at the Pfrommer Woods Meltdown in Williamson, New York, on Mar 28, 2026, shooting +14 (96) (PDGA)",
+   "source": "PDGA",
+   "url": "https://www.pdga.com/tour/event/99624",
+   "published": "2026-03-28",
+   "fresh": false,
+   "pid": "43.9747,-75.9107",
+   "place": "Watertown, NY",
+   "place_src": "profile"
   },
   {
    "di": 466,
@@ -464,18 +488,6 @@
    "source": "Frontiers in Education",
    "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1578370/full",
    "published": "2025-06-17",
-   "fresh": false,
-   "pid": "",
-   "place": "",
-   "place_src": ""
-  },
-  {
-   "di": 366,
-   "display": "Brian Hanlin",
-   "text": "Received a Law Enforcement Certificate of Commendation at American Legion Post 61's Law & Order Night, Apr 2025, as a Jefferson County Sheriff's Department deputy alongside Deputy Nolan Drake",
-   "source": "Jefferson County Sheriff's Office",
-   "url": "https://www.facebook.com/JeffCoSheriffNY/posts/pfbid0QZkrh9jXBPtQxKYLJLQrUEibzJr7aqPagjXgXqCfLfv9Zsw7YtbAPhCwGFnd1bDVl",
-   "published": "2025-04-29",
    "fresh": false,
    "pid": "",
    "place": "",
@@ -636,18 +648,6 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
-  },
-  {
-   "di": 582,
-   "display": "Megan Eddy",
-   "text": "Named to SUNY Canton's President's List for the Spring 2023 semester as a Bachelor of Science in Nursing student (SUNY Canton)",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2023/honorss23.php",
-   "published": "2023-06-16",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
-   "place_src": "text"
   },
   {
    "di": 499,
@@ -912,6 +912,18 @@
    "pid": "44.5531,-74.9394",
    "place": "Colton, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 634,
+   "display": "Tim Lashomb",
+   "text": "Named to SUNY Canton's Dean's List for the Fall 2017 semester as a Mechanical Engineering Technology student from Ogdensburg (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2018/honorsf17.php",
+   "published": "2018-01-11",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
   },
   {
    "di": 276,
@@ -14633,6 +14645,18 @@
    "di": 582,
    "display": "Megan Eddy",
    "text": "Graduated in Nursing from SUNY Canton, May 2025 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 582,
+   "display": "Megan Eddy",
+   "text": "Named to SUNY Canton's President's List for the Spring 2023 semester as a Bachelor of Science in Nursing student (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
    "published": "",
