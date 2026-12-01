@@ -7891,8 +7891,45 @@
    "source_page": "https://github.com/NelsonDane",
    "status": "no_photo",
    "type": null
+  },
+  {
+   "added": "2026-11-30",
+   "evidence": "Portrait captioned 'Ashley Sweeney Director of Clarkson Ignite' closing her March 14, 2022 post on Clarkson University's official blog, published the month after she became director of Clarkson Ignite.",
+   "name": "Ashley Sweeney",
+   "photo_url": "https://diy.clarkson.edu/wp-content/uploads/2022/03/Ashley-Sweeney-edited-1.jpg",
+   "source_page": "https://diy.clarkson.edu/apply-to-clarkson/undergraduate-education/clarkson-ignite-new-opportunities-from-a-new-director/",
+   "status": "likely",
+   "type": "Staff headshot"
+  },
+  {
+   "added": "2026-11-30",
+   "also": [
+    {
+     "added": "2026-11-30",
+     "evidence": "Headshot on his named MIT Summer Research Program profile page, which lists his undergraduate institution as Clarkson University.",
+     "photo_url": "https://oge.mit.edu/msrp/wp-content/uploads/sites/2/2024/08/OlugbenleOlaolu-edited.jpg",
+     "source_page": "https://oge.mit.edu/msrp/profiles/olaoluwayimika-olugbenle-2/",
+     "status": "likely",
+     "type": "profile headshot"
+    }
+   ],
+   "evidence": "Named headshot (image file 'Olaolu Olugbenle.jpg') beside his listing as a PhD student at York University on the ASTRO Lab's official team page.",
+   "name": "Olaolu Olugbenle",
+   "photo_url": "https://images.squarespace-cdn.com/content/v1/5f2f0ddfd9e97318394cc8a0/c2ec0520-adad-44b5-acc2-05af12a1a7a9/Olaolu+Olugbenle.jpg",
+   "source_page": "https://www.astrolabresearch.com/team",
+   "status": "likely",
+   "type": "Staff/team page photo"
+  },
+  {
+   "added": "2026-11-30",
+   "evidence": "Lead photo of a February 2026 Clarkson University blog post, captioned 'A picture of Miles and Owen Compani in front of a Clarkson logo.' Both brothers are pictured, but the caption does not say which is which, so this files as possible, not likely.",
+   "name": "Owen Compani",
+   "photo_url": "https://diy.clarkson.edu/wp-content/uploads/2026/02/image-1024x768.jpeg",
+   "source_page": "https://diy.clarkson.edu/apply-to-clarkson/clarkson-golden-knights-history-and-traditions/a-clarkson-brothership-miles-owen-compani/",
+   "status": "possible",
+   "type": "article photo (pair)"
   }
  ],
- "total": 705,
- "updated": "2026-11-29"
+ "total": 708,
+ "updated": "2026-11-30"
 }
