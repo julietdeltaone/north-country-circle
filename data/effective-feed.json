@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "counts": {
   "total": 1062,
   "event": 833,
@@ -16,7 +16,7 @@
   "approx": 0,
   "dated": 1062,
   "verified": 1062,
-  "merged_total": 2104,
+  "merged_total": 2113,
   "visible": 1062,
   "contact_stream": 91,
   "deduped": 1
