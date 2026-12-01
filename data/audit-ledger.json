@@ -37927,10 +37927,13 @@
   },
   "sf:olaolu-olugbenle": {
    "loc": {
-    "state": "open",
-    "class": "new",
+    "state": "satisfied",
     "first_seen": "2026-12-01T01:18:00Z",
-    "source": "New profile"
+    "last_class": "new",
+    "satisfied": {
+     "at": "2026-12-01T20:46:00Z",
+     "how": "filled"
+    }
    },
    "rel": {
     "state": "open",
@@ -38111,8 +38114,8 @@
    "cleared_at": null
   },
   "loc": {
-   "open": 5,
-   "new": 5,
+   "open": 4,
+   "new": 4,
    "regressed": 0,
    "cleared_at": "2026-11-03T15:18:00Z"
   },
@@ -42012,5 +42015,5 @@
    "source": "Photo filed"
   }
  },
- "updated": "2026-12-01T20:19:00Z"
+ "updated": "2026-12-01T20:46:00Z"
 }
