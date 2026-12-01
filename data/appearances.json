@@ -1,11 +1,11 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1674,
+  "total": 1695,
   "dated": 80,
-  "undated": 1594,
-  "placed": 1511,
-  "unplaced": 163,
+  "undated": 1615,
+  "placed": 1522,
+  "unplaced": 173,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 36,
@@ -2462,6 +2462,30 @@
    "place_src": "text"
   },
   {
+   "di": 728,
+   "display": "Ashley Sweeney",
+   "text": "Became Director of Clarkson Ignite, Feb 2022 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 728,
+   "display": "Ashley Sweeney",
+   "text": "Director of Clarkson Ignite at Clarkson University (LinkedIn)",
+   "source": "LinkedIn",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
    "di": 436,
    "display": "Ashlin Elliott",
    "text": "Ashlin Elliott competed on Alfred University's equestrian team as a senior, coming from Massena Central in Massena, New York. (Alfred University Saxons)",
@@ -4346,6 +4370,18 @@
    "place_src": "text"
   },
   {
+   "di": 733,
+   "display": "Carson Smith",
+   "text": "Process Engineer at Corning Incorporated (LinkedIn)",
+   "source": "LinkedIn",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
    "di": 724,
    "display": "Cassandra Fernandez",
    "text": "Deputy brigade S1 and battalion S1 since February 2024; enlisted as a human resources specialist in 2014 and commissioned through the AMEDD Basic Officer Leader Course in 2018 (LinkedIn profile)",
@@ -4620,6 +4656,18 @@
    "pid": "26.9597,-80.1164",
    "place": "Tequesta, FL",
    "place_src": "profile"
+  },
+  {
+   "di": 730,
+   "display": "Chris Carter",
+   "text": "Senior Data Engineer at Mindex (LinkedIn)",
+   "source": "LinkedIn",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 462,
@@ -7168,6 +7216,18 @@
   {
    "di": 713,
    "display": "Erik LaMay",
+   "text": "Considering clinical work in Tupper Lake after graduating; not interested in family medicine (JD)",
+   "source": "JD",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.2237,-74.4642",
+   "place": "Tupper Lake",
+   "place_src": "text"
+  },
+  {
+   "di": 713,
+   "display": "Erik LaMay",
    "text": "Earned Dean's List honors at SUNY Canton in Fall 2019, Spring 2021, Spring 2022, and Fall 2023 (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
@@ -7252,6 +7312,30 @@
   {
    "di": 713,
    "display": "Erik LaMay",
+   "text": "Set to finish the physician assistant program at Clarkson University in May 2027 (JD)",
+   "source": "JD",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 713,
+   "display": "Erik LaMay",
+   "text": "Started the physician assistant program at Clarkson University in January 2025 (Northern/BetterCare Physical Therapy)",
+   "source": "Northern/BetterCare Physical Therapy",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 713,
+   "display": "Erik LaMay",
    "text": "Transferred to SUNY Canton for the spring 2021 semester, in the Health and Fitness Promotion program (SUNY Canton news page)",
    "source": "SUNY Canton news page",
    "url": "",
@@ -7260,6 +7344,18 @@
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
    "place_src": "text"
+  },
+  {
+   "di": 713,
+   "display": "Erik LaMay",
+   "text": "Worked as a physical therapist assistant at Northern/BetterCare Physical Therapy (Northern/BetterCare Physical Therapy)",
+   "source": "Northern/BetterCare Physical Therapy",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6942,-75.4863",
+   "place": "Ogdensburg, NY",
+   "place_src": "profile"
   },
   {
    "di": 492,
@@ -14450,6 +14546,30 @@
    "place_src": "text"
   },
   {
+   "di": 731,
+   "display": "Martha Kitui",
+   "text": "Co-authored a paper on culturally relevant robotics and AI chatbots for elementary STEM education, presented at the ASEE Annual Conference, Jun 2026 (ASEE)",
+   "source": "ASEE",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 731,
+   "display": "Martha Kitui",
+   "text": "Electrical Engineering student at Clarkson University; undergraduate research assistant and Formula SAE Electric team member (LinkedIn)",
+   "source": "LinkedIn",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
    "di": 579,
    "display": "Martha Martin",
    "text": "Co-founded Martin's Country Store (Martin's Country Store)",
@@ -15734,6 +15854,102 @@
    "place_src": "text"
   },
   {
+   "di": 729,
+   "display": "Olaolu Olugbenle",
+   "text": "Co-authored 'Contactless Fingerprint Image Streams and Heart Rate (CFISHR),' published in IEEE Data Descriptions in 2025 (IEEE Data Descriptions)",
+   "source": "IEEE Data Descriptions",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 729,
+   "display": "Olaolu Olugbenle",
+   "text": "PhD student in the Astronautics and Robotics Laboratory (ASTRO Lab) at York University (ASTRO Lab)",
+   "source": "ASTRO Lab",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 729,
+   "display": "Olaolu Olugbenle",
+   "text": "Space Engineering PhD at York University (LinkedIn)",
+   "source": "LinkedIn",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 729,
+   "display": "Olaolu Olugbenle",
+   "text": "Took part in the MIT Summer Research Program as a Clarkson undergraduate, researching low-power underwater backscatter sensing (MIT)",
+   "source": "MIT",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 732,
+   "display": "Owen Compani",
+   "text": "Civil Engineering student at Clarkson University (LinkedIn)",
+   "source": "LinkedIn",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 732,
+   "display": "Owen Compani",
+   "text": "Graduated from Broadalbin-Perth High School in the top 10 of the Class of 2024 with a full-tuition Clarkson Ignite Presidential Fellowship (Broadalbin-Perth Central School District)",
+   "source": "Broadalbin-Perth Central School District",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 732,
+   "display": "Owen Compani",
+   "text": "Named a Presidential Scholar at Clarkson University for the Spring 2025 and Fall 2025 semesters (Merit Pages)",
+   "source": "Merit Pages",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 732,
+   "display": "Owen Compani",
+   "text": "Project management intern at Bast Hatfield Construction (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
    "di": 596,
    "display": "Owen Kennedy",
    "text": "Announced three new real-estate listings co-listed with Empire Real Estate Firm on September 17, 2026, including 912 Strong Street ($249,000) and 27 Steuben Street ($149,000) (Facebook)",
@@ -16020,6 +16236,42 @@
    "pid": "42.0987,-75.9180",
    "place": "Binghamton, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 734,
+   "display": "Patrick Wilbur",
+   "text": "Co-founder and CTO at Hologram (LinkedIn)",
+   "source": "LinkedIn",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 734,
+   "display": "Patrick Wilbur",
+   "text": "Earned a Bachelor of Science at Clarkson University and pursued PhD studies there; worked at IBM, St. Lawrence University, and PFW Research before Hologram (Hologram)",
+   "source": "Hologram",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 734,
+   "display": "Patrick Wilbur",
+   "text": "Launched Hologram with co-founder Benjamin Forgan in 2014, joining as CTO (PR Newswire)",
+   "source": "PR Newswire",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 599,
