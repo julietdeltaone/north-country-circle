@@ -1,99 +1,7 @@
 {
  "generated": "2026-12-01",
- "count": 7,
- "suggestions": [
-  {
-   "id": "pf-ff4d73cb79",
-   "key": "sf:ashley-sweeney",
-   "display": "Ashley Sweeney",
-   "field": "years_known",
-   "field_label": "Years known (since)",
-   "value": "2026",
-   "grade": "Probable",
-   "evidence": [
-    "Their earliest contact entry is 2026-01-18; known-since year follows from it."
-   ],
-   "conf": 78
-  },
-  {
-   "id": "pf-b01caca9ee",
-   "key": "sf:carson-smith",
-   "display": "Carson Smith",
-   "field": "years_known",
-   "field_label": "Years known (since)",
-   "value": "2022",
-   "grade": "Probable",
-   "evidence": [
-    "Their earliest contact entry is 2022-01-18; known-since year follows from it."
-   ],
-   "conf": 78
-  },
-  {
-   "id": "pf-84d7d67ff7",
-   "key": "sf:chris-carter",
-   "display": "Chris Carter",
-   "field": "years_known",
-   "field_label": "Years known (since)",
-   "value": "2025",
-   "grade": "Probable",
-   "evidence": [
-    "Their earliest contact entry is 2025-12-12; known-since year follows from it."
-   ],
-   "conf": 78
-  },
-  {
-   "id": "pf-c2eedd6d78",
-   "key": "sf:martha-kitui",
-   "display": "Martha Kitui",
-   "field": "years_known",
-   "field_label": "Years known (since)",
-   "value": "2025",
-   "grade": "Probable",
-   "evidence": [
-    "Their earliest contact entry is 2025-12-06; known-since year follows from it."
-   ],
-   "conf": 78
-  },
-  {
-   "id": "pf-14b4919362",
-   "key": "sf:olaolu-olugbenle",
-   "display": "Olaolu Olugbenle",
-   "field": "years_known",
-   "field_label": "Years known (since)",
-   "value": "2025",
-   "grade": "Probable",
-   "evidence": [
-    "Their earliest contact entry is 2025-12-18; known-since year follows from it."
-   ],
-   "conf": 78
-  },
-  {
-   "id": "pf-ded134b5d3",
-   "key": "sf:owen-compani",
-   "display": "Owen Compani",
-   "field": "years_known",
-   "field_label": "Years known (since)",
-   "value": "2025",
-   "grade": "Probable",
-   "evidence": [
-    "Their earliest contact entry is 2025-10-05; known-since year follows from it."
-   ],
-   "conf": 78
-  },
-  {
-   "id": "pf-edede09447",
-   "key": "sf:patrick-wilbur",
-   "display": "Patrick Wilbur",
-   "field": "years_known",
-   "field_label": "Years known (since)",
-   "value": "2021",
-   "grade": "Probable",
-   "evidence": [
-    "Their earliest contact entry is 2021-12-16; known-since year follows from it."
-   ],
-   "conf": 78
-  }
- ],
+ "count": 0,
+ "suggestions": [],
  "auto_apply": [
   {
    "key": "sf:murray",
@@ -106,74 +14,58 @@
   {
    "key": "sf:ashley-sweeney",
    "display": "Ashley Sweeney",
-   "field": "first_contact",
-   "value": "2026-01-18",
-   "conf": 93,
-   "id": "pf-f904f321b8"
+   "field": "years_known",
+   "value": "2026",
+   "conf": 95,
+   "id": "pf-ff4d73cb79"
   },
   {
    "key": "sf:olaolu-olugbenle",
    "display": "Olaolu Olugbenle",
-   "field": "first_contact",
-   "value": "2025-12-18",
-   "conf": 93,
-   "id": "pf-a9d183b1cf"
+   "field": "years_known",
+   "value": "2025",
+   "conf": 95,
+   "id": "pf-14b4919362"
   },
   {
    "key": "sf:chris-carter",
    "display": "Chris Carter",
-   "field": "specialty",
-   "value": "Engineering",
-   "conf": 62,
-   "id": "pf-4faf7997ad"
-  },
-  {
-   "key": "sf:chris-carter",
-   "display": "Chris Carter",
-   "field": "first_contact",
-   "value": "2025-12-12",
-   "conf": 93,
-   "id": "pf-6402a272e8"
+   "field": "years_known",
+   "value": "2025",
+   "conf": 95,
+   "id": "pf-84d7d67ff7"
   },
   {
    "key": "sf:martha-kitui",
    "display": "Martha Kitui",
-   "field": "first_contact",
-   "value": "2025-12-06",
-   "conf": 93,
-   "id": "pf-a860e47d47"
+   "field": "years_known",
+   "value": "2025",
+   "conf": 95,
+   "id": "pf-c2eedd6d78"
   },
   {
    "key": "sf:owen-compani",
    "display": "Owen Compani",
-   "field": "first_contact",
-   "value": "2025-10-05",
-   "conf": 93,
-   "id": "pf-493eab7072"
+   "field": "years_known",
+   "value": "2025",
+   "conf": 95,
+   "id": "pf-ded134b5d3"
   },
   {
    "key": "sf:carson-smith",
    "display": "Carson Smith",
-   "field": "specialty",
-   "value": "Engineering",
-   "conf": 62,
-   "id": "pf-d0b735be53"
-  },
-  {
-   "key": "sf:carson-smith",
-   "display": "Carson Smith",
-   "field": "first_contact",
-   "value": "2022-01-18",
-   "conf": 93,
-   "id": "pf-7e29667042"
+   "field": "years_known",
+   "value": "2022",
+   "conf": 95,
+   "id": "pf-b01caca9ee"
   },
   {
    "key": "sf:patrick-wilbur",
    "display": "Patrick Wilbur",
-   "field": "first_contact",
-   "value": "2021-12-16",
-   "conf": 93,
-   "id": "pf-9df7537e59"
+   "field": "years_known",
+   "value": "2021",
+   "conf": 95,
+   "id": "pf-edede09447"
   }
  ],
  "shelved": [
@@ -211,6 +103,16 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-a4c989c515",
+    "key": "cashhyyy",
+    "display": "Cashlynn Colbert",
+    "field": "location_on_file",
+    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
@@ -301,16 +203,6 @@
     "display": "Philip Wangerin",
     "field": "location_on_file",
     "value": "Canton, NY",
-    "rules": [
-     "tentative_floor"
-    ]
-   },
-   {
-    "id": "pf-5b6da55f7a",
-    "key": "ct:susan buckley",
-    "display": "Susan Buckley",
-    "field": "location_on_file",
-    "value": "Potsdam, NY",
     "rules": [
      "tentative_floor"
     ]
