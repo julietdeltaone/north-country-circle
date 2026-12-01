@@ -10,22 +10,6 @@
    "value": "Army National Guard",
    "conf": 100,
    "id": "pf-76ead40583"
-  },
-  {
-   "key": "sf:olaolu-olugbenle",
-   "display": "Olaolu Olugbenle",
-   "field": "location_on_file",
-   "value": "Potsdam, NY",
-   "conf": 91,
-   "id": "pf-be922b5e5d"
-  },
-  {
-   "key": "sf:owen-compani",
-   "display": "Owen Compani",
-   "field": "specialty",
-   "value": "Emergency Medical Technician",
-   "conf": 90,
-   "id": "pf-41a4c8c0db"
   }
  ],
  "shelved": [
