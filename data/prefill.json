@@ -10,6 +10,22 @@
    "value": "Army National Guard",
    "conf": 100,
    "id": "pf-76ead40583"
+  },
+  {
+   "key": "sf:olaolu-olugbenle",
+   "display": "Olaolu Olugbenle",
+   "field": "location_on_file",
+   "value": "Potsdam, NY",
+   "conf": 91,
+   "id": "pf-be922b5e5d"
+  },
+  {
+   "key": "sf:owen-compani",
+   "display": "Owen Compani",
+   "field": "specialty",
+   "value": "Emergency Medical Technician",
+   "conf": 90,
+   "id": "pf-41a4c8c0db"
   }
  ],
  "shelved": [
@@ -36,7 +52,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 18,
+   "tentative_floor": 19,
    "shelved": 2,
    "corroboration": 1
   },
@@ -152,6 +168,16 @@
     ]
    },
    {
+    "id": "pf-5b6da55f7a",
+    "key": "ct:susan buckley",
+    "display": "Susan Buckley",
+    "field": "location_on_file",
+    "value": "Potsdam, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
     "id": "pf-355f3f784b",
     "key": "ct:ana miller",
     "display": "Ana Miller",
@@ -222,9 +248,9 @@
     ]
    },
    {
-    "id": "pf-be922b5e5d",
-    "key": "sf:olaolu-olugbenle",
-    "display": "Olaolu Olugbenle",
+    "id": "pf-0c69b610f3",
+    "key": "sf:martha-kitui",
+    "display": "Martha Kitui",
     "field": "location_on_file",
     "value": "Potsdam, NY",
     "rules": [
@@ -232,11 +258,11 @@
     ]
    },
    {
-    "id": "pf-0c69b610f3",
-    "key": "sf:martha-kitui",
-    "display": "Martha Kitui",
+    "id": "pf-d3f5902da6",
+    "key": "sf:carson-smith",
+    "display": "Carson Smith",
     "field": "location_on_file",
-    "value": "Potsdam, NY",
+    "value": "Canton, NY",
     "rules": [
      "tentative_floor"
     ]
