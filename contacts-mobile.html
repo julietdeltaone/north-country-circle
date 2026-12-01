@@ -434,6 +434,9 @@ function diFromId(id){
   id = decodeURIComponent(id || '');
   if(PK2I[id] != null) return PK2I[id];
   if(PK2I['ig:' + id.toLowerCase()] != null) return PK2I['ig:' + id.toLowerCase()];
+  /* Safety net (parity with desktop V4.31.1): a bare directory index in
+     the hash resolves against the loaded directory instead of dead-ending. */
+  if(/^\d+$/.test(id)){ var n = parseInt(id, 10); if(typeof D !== 'undefined' && D && n >= 0 && n < D.directory.length) return n; }
   return null;
 }
 function personGroups(e){ return tagList(gv(e, 'groups')); }
