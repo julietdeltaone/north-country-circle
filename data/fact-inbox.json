@@ -7853,6 +7853,45 @@
     "status": "read"
    },
    "url": "https://www.facebook.com/JeffCoSheriffNY/posts/pfbid0QZkrh9jXBPtQxKYLJLQrUEibzJr7aqPagjXgXqCfLfv9Zsw7YtbAPhCwGFnd1bDVl"
+  },
+  {
+   "anchor": "Clarkson University \u00b7 Director of Clinical Education, Physical Therapy",
+   "batch": "PM run + compounding lane \u2014 Nov 30, 2026",
+   "display": "Jaime Bicknell",
+   "fact": "Jaime Bicknell oversaw international clinical placements for four Clarkson DPT students in Switzerland and Italy in spring 2026",
+   "id": "fi-20261130-jaime-bicknell-jaime-bicknell-oversaw-i",
+   "key": "sf:jaime-bicknell",
+   "learned": "2026-11-30",
+   "name": "sf:jaime-bicknell",
+   "pattern": "milestone",
+   "source": "Clarkson University",
+   "url": "https://diy.clarkson.edu/apply-to-clarkson/global-learning-local-impact-clarkson-dpt-students-train-abroad/"
+  },
+  {
+   "anchor": "Disc golf \u00b7 Watertown, NY",
+   "batch": "PM run + compounding lane \u2014 Nov 30, 2026",
+   "display": "Cody Benham",
+   "fact": "Cody Benham finished 14th in MA1 at the Pfrommer Woods Meltdown in Williamson, New York, on Mar 28, 2026, shooting +14 (96)",
+   "id": "fi-20261130-cody-benham-cody-benham-finished-14t",
+   "key": "sf:cody-benham",
+   "learned": "2026-11-30",
+   "name": "sf:cody-benham",
+   "pattern": "milestone",
+   "source": "PDGA",
+   "url": "https://www.pdga.com/tour/event/99624"
+  },
+  {
+   "anchor": "SUNY Canton \u00b7 Mechanical Engineering Technology",
+   "batch": "PM run + compounding lane \u2014 Nov 30, 2026",
+   "display": "Tim Lashomb",
+   "fact": "Tim Lashomb was named to SUNY Canton's Dean's List for the Fall 2017 semester as a Mechanical Engineering Technology student from Ogdensburg",
+   "id": "fi-20261130-tim-lashomb-tim-lashomb-was-named-to",
+   "key": "sf:tim-lashomb",
+   "learned": "2026-11-30",
+   "name": "sf:tim-lashomb",
+   "pattern": "new_credential",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2018/honorsf17.php"
   }
  ],
  "patterns": {
