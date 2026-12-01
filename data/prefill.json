@@ -10,14 +10,6 @@
    "value": "Army National Guard",
    "conf": 100,
    "id": "pf-76ead40583"
-  },
-  {
-   "key": "sf:olaolu-olugbenle",
-   "display": "Olaolu Olugbenle",
-   "field": "companies",
-   "value": "Clarkson University",
-   "conf": 92,
-   "id": "pf-065d85949a"
   }
  ],
  "shelved": [
@@ -44,7 +36,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 16,
+   "tentative_floor": 19,
    "shelved": 2,
    "corroboration": 1
   },
@@ -55,6 +47,16 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-a4c989c515",
+    "key": "cashhyyy",
+    "display": "Cashlynn Colbert",
+    "field": "location_on_file",
+    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
@@ -150,6 +152,16 @@
     ]
    },
    {
+    "id": "pf-5b6da55f7a",
+    "key": "ct:susan buckley",
+    "display": "Susan Buckley",
+    "field": "location_on_file",
+    "value": "Potsdam, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
     "id": "pf-355f3f784b",
     "key": "ct:ana miller",
     "display": "Ana Miller",
@@ -215,6 +227,16 @@
     "display": "Gabriel Wangerin",
     "field": "groups",
     "value": "Christian Fellowship Center",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-be922b5e5d",
+    "key": "sf:olaolu-olugbenle",
+    "display": "Olaolu Olugbenle",
+    "field": "location_on_file",
+    "value": "Potsdam, NY",
     "rules": [
      "tentative_floor"
     ]
