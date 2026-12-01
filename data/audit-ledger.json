@@ -37910,10 +37910,13 @@
     "source": "New profile"
    },
    "years": {
-    "state": "open",
-    "class": "new",
+    "state": "satisfied",
     "first_seen": "2026-12-01T01:18:00Z",
-    "source": "New profile"
+    "last_class": "new",
+    "satisfied": {
+     "at": "2026-12-01T01:53:00Z",
+     "how": "filled"
+    }
    },
    "phone": {
     "state": "open",
@@ -37936,10 +37939,13 @@
     "source": "New profile"
    },
    "years": {
-    "state": "open",
-    "class": "new",
+    "state": "satisfied",
     "first_seen": "2026-12-01T01:18:00Z",
-    "source": "New profile"
+    "last_class": "new",
+    "satisfied": {
+     "at": "2026-12-01T01:53:00Z",
+     "how": "filled"
+    }
    },
    "phone": {
     "state": "open",
@@ -37962,10 +37968,13 @@
     "source": "New profile"
    },
    "years": {
-    "state": "open",
-    "class": "new",
+    "state": "satisfied",
     "first_seen": "2026-12-01T01:18:00Z",
-    "source": "New profile"
+    "last_class": "new",
+    "satisfied": {
+     "at": "2026-12-01T01:53:00Z",
+     "how": "filled"
+    }
    },
    "phone": {
     "state": "open",
@@ -37988,10 +37997,13 @@
     "source": "New profile"
    },
    "years": {
-    "state": "open",
-    "class": "new",
+    "state": "satisfied",
     "first_seen": "2026-12-01T01:18:00Z",
-    "source": "New profile"
+    "last_class": "new",
+    "satisfied": {
+     "at": "2026-12-01T01:53:00Z",
+     "how": "filled"
+    }
    },
    "phone": {
     "state": "open",
@@ -38017,10 +38029,13 @@
     "source": "New profile"
    },
    "years": {
-    "state": "open",
-    "class": "new",
+    "state": "satisfied",
     "first_seen": "2026-12-01T01:18:00Z",
-    "source": "New profile"
+    "last_class": "new",
+    "satisfied": {
+     "at": "2026-12-01T01:53:00Z",
+     "how": "filled"
+    }
    },
    "phone": {
     "state": "open",
@@ -38043,10 +38058,13 @@
     "source": "New profile"
    },
    "years": {
-    "state": "open",
-    "class": "new",
+    "state": "satisfied",
     "first_seen": "2026-12-01T01:18:00Z",
-    "source": "New profile"
+    "last_class": "new",
+    "satisfied": {
+     "at": "2026-12-01T01:53:00Z",
+     "how": "filled"
+    }
    },
    "phone": {
     "state": "open",
@@ -38069,10 +38087,13 @@
     "source": "New profile"
    },
    "years": {
-    "state": "open",
-    "class": "new",
+    "state": "satisfied",
     "first_seen": "2026-12-01T01:18:00Z",
-    "source": "New profile"
+    "last_class": "new",
+    "satisfied": {
+     "at": "2026-12-01T01:53:00Z",
+     "how": "filled"
+    }
    },
    "phone": {
     "state": "open",
@@ -38102,8 +38123,8 @@
    "cleared_at": "2026-11-03T00:17:00Z"
   },
   "years": {
-   "open": 7,
-   "new": 7,
+   "open": 0,
+   "new": 0,
    "regressed": 0,
    "cleared_at": "2026-11-03T00:17:00Z"
   },
@@ -41991,5 +42012,5 @@
    "source": "Photo filed"
   }
  },
- "updated": "2026-12-01T01:41:00Z"
+ "updated": "2026-12-01T01:53:00Z"
 }
