@@ -7865,6 +7865,10 @@
    "name": "sf:jaime-bicknell",
    "pattern": "milestone",
    "source": "Clarkson University",
+   "state": {
+    "at": "2026-12-01T20:08:32.600Z",
+    "status": "read"
+   },
    "url": "https://diy.clarkson.edu/apply-to-clarkson/global-learning-local-impact-clarkson-dpt-students-train-abroad/"
   },
   {
@@ -7878,6 +7882,10 @@
    "name": "sf:cody-benham",
    "pattern": "milestone",
    "source": "PDGA",
+   "state": {
+    "at": "2026-12-01T20:08:34.115Z",
+    "status": "read"
+   },
    "url": "https://www.pdga.com/tour/event/99624"
   },
   {
@@ -7891,6 +7899,10 @@
    "name": "sf:tim-lashomb",
    "pattern": "new_credential",
    "source": "SUNY Canton",
+   "state": {
+    "at": "2026-12-01T20:08:36.411Z",
+    "status": "read"
+   },
    "url": "https://www.canton.edu/news/2018/honorsf17.php"
   }
  ],
