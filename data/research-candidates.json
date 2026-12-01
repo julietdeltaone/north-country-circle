@@ -21098,6 +21098,116 @@
    "novelty": "new",
    "id": "lr-20261130-jillian-chapman-graduated-from-physician-assistant-s",
    "run_date": "2026-11-30"
+  },
+  {
+   "name": "eli.e.thomas",
+   "display": "Eli Thomas",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "An Eli Thomas, son of Chris and Lucy Thomas, graduated Cum Laude from Madrid-Waddington Central School in 2018 and planned to attend SUNY Potsdam; he was a three-sport athlete in soccer, basketball, and track. This comes from the school's June 2018 newsletter.",
+   "file_text": "Graduated Cum Laude from Madrid-Waddington Central School, Jun 2018",
+   "source": "Madrid-Waddington Central School",
+   "url": "https://www.mwcsk12.org/Downloads/June%202018.pdf",
+   "quote": "Eli Thomas: Eli is the son of Chris and Lucy Thomas. Eli will be attending SUNY Potsdam in the fall with an undeclared major.",
+   "anchors": [
+    "Madrid-Waddington (named in the source only)",
+    "SUNY Potsdam (named in the source only)"
+   ],
+   "missing_gate": "His profile is blank, so nothing on file ties this Madrid-Waddington graduate to him.",
+   "confidence": 50,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 25,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2018-06-01",
+   "novelty": "new",
+   "id": "lr-20261130-eli-e-thomas-graduated-cum-laude-from-madrid-wadd",
+   "run_date": "2026-11-30"
+  },
+  {
+   "name": "mallory_greene",
+   "display": "Mallory Greene",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Mallory Greene received the Carbary Scholarship and the Elizabeth 'Betsy' Burgan Northrop Class of 1961 Scholarship at SUNY Potsdam's School of Education and Professional Studies Honors Convocation on May 7, 2024. This comes from SUNY Potsdam's convocation program.",
+   "file_text": "Received the Carbary Scholarship at SUNY Potsdam's Education Honors Convocation, May 2024 ;; Received the Elizabeth 'Betsy' Burgan Northrop Class of 1961 Scholarship at SUNY Potsdam's Education Honors Convocation, May 2024",
+   "source": "SUNY Potsdam",
+   "url": "https://view.publitas.com/47848/1912232/pdfs/30de926b-b20c-4416-b64e-1f25071344dd.pdf?response-content-disposition=attachment%3B",
+   "quote": "Carbary Scholarship The Carbary Scholarship was established in 1992 by an initial gift from Avis Carbary Bill, class of 1920 ... ### Mallory Greene",
+   "anchors": [
+    "SUNY Potsdam (named in the source only)"
+   ],
+   "missing_gate": "Her profile is blank, so nothing on file ties this SUNY Potsdam scholarship winner to her.",
+   "confidence": 48,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 24,
+    "detail": 12
+   },
+   "fields": {
+    "universities": "SUNY Potsdam"
+   },
+   "published": "2024-05-07",
+   "novelty": "new",
+   "id": "lr-20261130-mallory-greene-received-the-carbary-scholarship-at-",
+   "run_date": "2026-11-30"
+  },
+  {
+   "name": "bree.rogers545",
+   "display": "Bree Rogers",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Bree Rogers paddled on the Canton Jr. High FFA team that won the High School Co-Ed Challenge at Canton Canoe Weekend 2018 in 31:44. This comes from PaddleStats' official results for the race.",
+   "file_text": "Paddled on the winning Canton Jr. High FFA team at Canton Canoe Weekend, May 2018",
+   "source": "PaddleStats",
+   "url": "https://www.paddlestats.net/result/CANTON/2018",
+   "quote": "| 1 | 31:44 | Canton Jr. High FFA | Amelia Rodee, Aarik Felt, Bree Rogers & Sarah Rodee |",
+   "anchors": [
+    "Canton (named in the source only)"
+   ],
+   "missing_gate": "Her profile is blank, so nothing on file ties this Canton paddler to her.",
+   "confidence": 38,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 18,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2018-05-05",
+   "novelty": "new",
+   "id": "lr-20261130-bree-rogers545-paddled-on-the-winning-canton-jr-hig",
+   "run_date": "2026-11-30"
+  },
+  {
+   "name": "sammace11",
+   "display": "Sam Mace",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "SUNY Potsdam Athletics reports a Sam Mace '20, a former Canton, NY women's lacrosse midfielder, returned to serve as assistant coach for the Bears women's lacrosse team in spring 2022.",
+   "file_text": "Returned as assistant coach for the SUNY Potsdam women's lacrosse team, Mar 2022",
+   "source": "SUNY Potsdam Athletics",
+   "url": "https://potsdambears.com/news/2022/3/3/wlaxoreview030322.aspx",
+   "quote": "Sam Mace '20 is back to serve as assistant coach.",
+   "anchors": [
+    "SUNY Potsdam (named in the source only)",
+    "Canton, NY (named in the source only)"
+   ],
+   "missing_gate": "Her profile is blank, so nothing on file ties this SUNY Potsdam lacrosse coach to her.",
+   "confidence": 35,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 18,
+    "detail": 2
+   },
+   "fields": {
+    "universities": "SUNY Potsdam"
+   },
+   "published": "2022-03-03",
+   "novelty": "new",
+   "id": "lr-20261130-sammace11-returned-as-assistant-coach-for-the-",
+   "run_date": "2026-11-30"
   }
  ]
 }
