@@ -47,7 +47,7 @@ body.sheet-open{overflow:hidden}
 .nv em{margin-left:auto;font-size:11.5px;font-weight:600;background:var(--warn);color:var(--on-warn);border-radius:2px;padding:1px 7px}
 .railfoot{margin-top:auto;display:flex;flex-direction:column;gap:6px}
 .railfoot small{padding:0 12px;color:var(--dim)}
-#top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:12px 28px;background:var(--bg2);border-bottom:1px solid var(--line)}
+#top{position:sticky;top:0;z-index:75;display:flex;align-items:center;gap:10px;padding:12px 28px;background:var(--bg2);border-bottom:1px solid var(--line)}
 .logo-s{display:none}
 .gsearch{position:relative;flex:1;max-width:520px;display:flex;align-items:center}
 .gsearch input{width:100%;height:38px;padding:0 44px 0 38px;border-radius:2px;border:1px solid var(--line);background:var(--card);outline:none}
