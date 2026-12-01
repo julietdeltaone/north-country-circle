@@ -1,369 +1,435 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "checked": [
   {
-   "name": "sf:rosie-hoover",
-   "display": "Rosie Hoover"
+   "name": "sf:ashley-sweeney",
+   "display": "Ashley Sweeney"
   },
   {
-   "name": "sf:ben-newton",
-   "display": "Ben Newton"
+   "name": "sf:olaolu-olugbenle",
+   "display": "Olaolu Olugbenle"
   },
   {
-   "name": "sf:david-disalvo",
-   "display": "David DiSalvo"
+   "name": "sf:chris-carter",
+   "display": "Chris Carter"
   },
   {
-   "name": "sf:ian-conner",
-   "display": "Ian Conner"
+   "name": "sf:martha-kitui",
+   "display": "Martha Kitui"
   },
   {
-   "name": "sf:kyle-davis",
-   "display": "Kyle Davis"
+   "name": "sf:owen-compani",
+   "display": "Owen Compani"
   },
   {
-   "name": "sf:matthew-hazen",
-   "display": "Matthew Hazen"
+   "name": "sf:carson-smith",
+   "display": "Carson Smith"
   },
   {
-   "name": "fdb:silas_smith",
-   "display": "Silas Smith"
+   "name": "sf:patrick-wilbur",
+   "display": "Patrick Wilbur"
   },
   {
-   "name": "sf:mark-cornett",
-   "display": "Mark Cornett"
+   "name": "kaylemmccormick",
+   "display": "Kayle McCormick"
   },
   {
-   "name": "sf:vanessa-bevilacqua",
-   "display": "Vanessa Bevilacqua"
+   "name": "t.fetterley",
+   "display": "Tasia Fetterley"
   },
   {
-   "name": "sf:tracy-lynn-stowe",
-   "display": "Tracy Lynn Stowe"
+   "name": "sf:ian-bailey",
+   "display": "Ian Bailey"
   },
   {
-   "name": "ct:olivia brown",
-   "display": "Olivia Brown"
+   "name": "sf:grace-lapointe",
+   "display": "Grace LaPointe"
   },
   {
-   "name": "sf:zalika-ajamu",
-   "display": "Zalika Ajamu"
+   "name": "bronwynpaladin",
+   "display": "Bronwyn Paladin"
   },
   {
-   "name": "sf:sara-badeau",
-   "display": "Sara Badeau"
+   "name": "spurgeonfiddle",
+   "display": "Haddon Brown"
   },
   {
-   "name": "sf:cathy-boyle",
-   "display": "Cathy Boyle"
+   "name": "elizabethadaniels",
+   "display": "Elizabeth Daniels"
   },
   {
-   "name": "sf:tim-lashomb",
-   "display": "Tim Lashomb"
+   "name": "karijmoulton",
+   "display": "Kari Moulton"
   },
   {
-   "name": "sf:timothy-moulton",
-   "display": "Timothy Moulton"
-  },
-  {
-   "name": "sf:cody-dennis",
-   "display": "Cody Dennis"
-  },
-  {
-   "name": "ct:savannah adams",
-   "display": "Savannah Adams"
-  },
-  {
-   "name": "ct:azlyn richardson",
-   "display": "Azlyn Richardson"
-  },
-  {
-   "name": "sf:jaime-bicknell",
-   "display": "Jaime Bicknell"
-  },
-  {
-   "name": "ct:blake burr",
-   "display": "Blake Burr"
-  },
-  {
-   "name": "sf:shari-smith",
-   "display": "Shari Smith"
-  },
-  {
-   "name": "sf:sara-hargrave",
-   "display": "Sara Hargrave"
-  },
-  {
-   "name": "sf:tasha-bernard",
-   "display": "Tasha Bernard"
-  },
-  {
-   "name": "sf:liana-sinclair",
-   "display": "Liana Hull"
-  },
-  {
-   "name": "sf:stephy-michele",
-   "display": "Stephy Michele"
-  },
-  {
-   "name": "sf:ian-wilson",
-   "display": "Ian Wilson"
-  },
-  {
-   "name": "sf:salako-gbenga-oladoyin",
-   "display": "Salako Gbenga Oladoyin"
-  },
-  {
-   "name": "ct:sarah pederson",
-   "display": "Sarah Pederson"
-  },
-  {
-   "name": "sf:raegan-grant",
-   "display": "Raegan Grant"
-  },
-  {
-   "name": "megan.furner",
-   "display": "Megan Furner"
-  },
-  {
-   "name": "chelsea__mcgrath",
-   "display": "Chelsea McGrath"
-  },
-  {
-   "name": "nahhhhhhh.hhh",
-   "display": "Dimitri Damon"
-  },
-  {
-   "name": "sf:caroline-willis",
-   "display": "Caroline Willis"
-  },
-  {
-   "name": "sf:matthew-volz",
-   "display": "Matthew Volz"
-  },
-  {
-   "name": "sf:jenna-smellie",
-   "display": "Jenna Smellie"
-  },
-  {
-   "name": "sf:brenna-mcgrath",
-   "display": "Brenna McGrath"
-  },
-  {
-   "name": "sammace11",
-   "display": "Sam Mace"
-  },
-  {
-   "name": "ct:joe mastro",
-   "display": "Joe Mastro"
-  },
-  {
-   "name": "briettapaladin",
-   "display": "Brietta Paladin"
-  },
-  {
-   "name": "sf:danica-dunphey",
-   "display": "Danica Dunphey"
-  },
-  {
-   "name": "ct:megan davis",
-   "display": "Megan Davis"
-  },
-  {
-   "name": "sf:cristian-ruiz-marquez",
-   "display": "Cristian Ruiz-Marquez"
-  },
-  {
-   "name": "sf:conor-miller-lynch",
-   "display": "Conor Miller-Lynch"
-  },
-  {
-   "name": "sf:jackie-card",
-   "display": "Jackie Card"
-  },
-  {
-   "name": "rleeder_",
-   "display": "Ryleigh Leeder"
-  },
-  {
-   "name": "sf:corbin-ladison",
-   "display": "Corbin Ladison"
-  },
-  {
-   "name": "sf:isreal-tyler",
-   "display": "Isreal Tyler"
-  },
-  {
-   "name": "sf:grace cicchinelli",
-   "display": "Grace Cicchinelli"
-  },
-  {
-   "name": "michelledaniels9",
-   "display": "Michelle Daniels"
-  },
-  {
-   "name": "sf:taylynn-britton",
-   "display": "Taylynn Britton"
-  },
-  {
-   "name": "ct:jason sweet",
-   "display": "Jason Sweet"
-  },
-  {
-   "name": "sf:donovan-patraw",
-   "display": "Donovan Patraw"
-  },
-  {
-   "name": "fdb:maggie_marceau",
-   "display": "Maggie Marceau"
-  },
-  {
-   "name": "sf:jessica-osypiewski",
-   "display": "Jessica Osypiewski"
-  },
-  {
-   "name": "bree.rogers545",
-   "display": "Bree Rogers"
-  },
-  {
-   "name": "sf:raymond-persons",
-   "display": "Raymond Persons"
-  },
-  {
-   "name": "mallory_greene",
-   "display": "Mallory Greene"
-  },
-  {
-   "name": "eli.e.thomas",
-   "display": "Eli Thomas"
-  },
-  {
-   "name": "sf:katelynne-kulp",
-   "display": "Katelynne Kulp"
-  },
-  {
-   "name": "sf:cody-benham",
-   "display": "Cody Benham"
-  },
-  {
-   "name": "sf:kara-ferguson",
-   "display": "Kara Ferguson"
-  },
-  {
-   "name": "taswyka",
-   "display": "Tim Swyka"
-  },
-  {
-   "name": "daniel__manor",
-   "display": "Daniel Manor"
-  },
-  {
-   "name": "countess_lepevi",
-   "display": "Leslie Perri"
-  },
-  {
-   "name": "fdb:amber_ingram",
-   "display": "Amber Ingram"
-  },
-  {
-   "name": "morse_like_the_code",
-   "display": "Morgan Morse"
-  },
-  {
-   "name": "martinlovell.8",
-   "display": "Martin Lovell"
-  },
-  {
-   "name": "sphip_06",
-   "display": "Sydnie Phippen"
-  },
-  {
-   "name": "meg.peddle",
-   "display": "Megan Peddle"
-  },
-  {
-   "name": "sf:alexander-hacker",
-   "display": "Alexander Hacker"
-  },
-  {
-   "name": "wayne_brown_ii",
-   "display": "Wayne Brown"
-  },
-  {
-   "name": "ct:susan buckley",
-   "display": "Susan Buckley"
-  },
-  {
-   "name": "micahmcculley_",
-   "display": "Micah McCulley"
-  },
-  {
-   "name": "sf:thea-krywanczyk",
-   "display": "Thea Krywanczyk"
-  }
- ],
- "filed": [
-  {
-   "name": "sf:jaime-bicknell",
-   "display": "Jaime Bicknell",
-   "facts": [
-    {
-     "text": "Oversaw international clinical placements for four Clarkson DPT students in Switzerland and Italy, spring 2026",
-     "source": "Clarkson University",
-     "url": "https://diy.clarkson.edu/apply-to-clarkson/global-learning-local-impact-clarkson-dpt-students-train-abroad/",
-     "novelty": "new",
-     "published": "2026-07-02",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "sf:cody-benham",
-   "display": "Cody Benham",
-   "facts": [
-    {
-     "text": "Finished 14th in MA1 at the Pfrommer Woods Meltdown in Williamson, New York, on Mar 28, 2026, shooting +14 (96)",
-     "source": "PDGA",
-     "url": "https://www.pdga.com/tour/event/99624",
-     "novelty": "new",
-     "published": "2026-03-28",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "sf:tim-lashomb",
-   "display": "Tim Lashomb",
-   "facts": [
-    {
-     "text": "Named to SUNY Canton's Dean's List for the Fall 2017 semester as a Mechanical Engineering Technology student from Ogdensburg",
-     "source": "SUNY Canton",
-     "url": "https://www.canton.edu/news/2018/honorsf17.php",
-     "novelty": "expands",
-     "published": "2018-01-11",
-     "fresh": false
-    }
-   ]
-  }
- ],
- "coverage": {
-  "checked_total": 728,
-  "of": 728,
-  "window_days": 30
- },
- "next_up": [
-  {
-   "name": "aaronjdaniels",
-   "display": "Aaron Daniels"
+   "name": "brendan.bombard_19",
+   "display": "Brendan Bombard"
   },
   {
    "name": "abbydaniels03",
    "display": "Abigail Daniels"
   },
   {
+   "name": "dgruneisen",
+   "display": "Don Gruneisen"
+  },
+  {
+   "name": "sf:cj-tomford",
+   "display": "CJ Tomford"
+  },
+  {
+   "name": "sf:susan-blewett",
+   "display": "Susan Blewett"
+  },
+  {
+   "name": "aaronjdaniels",
+   "display": "Aaron Daniels"
+  },
+  {
+   "name": "ct:david hartman",
+   "display": "David Hartman"
+  },
+  {
+   "name": "michaeljent1",
+   "display": "Michael Jent"
+  },
+  {
+   "name": "sf:whitney-verbeck",
+   "display": "Whitney Verbeck"
+  },
+  {
+   "name": "zoeytaylor018",
+   "display": "Zoey Taylor"
+  },
+  {
+   "name": "sf:annika-greco",
+   "display": "Annika Greco"
+  },
+  {
+   "name": "dpaladin",
+   "display": "Daniel Paladin"
+  },
+  {
+   "name": "hopiek_09",
+   "display": "Hope Kilcollins"
+  },
+  {
+   "name": "sf:lennart-johns",
+   "display": "Lennart Johns"
+  },
+  {
+   "name": "syd.collins11",
+   "display": "Sydney Storrin"
+  },
+  {
+   "name": "kourtneyypeets",
+   "display": "Kourtney Peets"
+  },
+  {
+   "name": "janelc8",
+   "display": "Janel Colbert"
+  },
+  {
+   "name": "ct:julia tomford",
+   "display": "Julia Tomford"
+  },
+  {
+   "name": "sf:emily-ward",
+   "display": "Emily Ward"
+  },
+  {
+   "name": "cbresett20",
+   "display": "Caleb Bresett"
+  },
+  {
+   "name": "lynzeelou",
+   "display": "Lindsey Sorrento"
+  },
+  {
+   "name": "sf:nadia-thomas",
+   "display": "Nadia Thomas"
+  },
+  {
+   "name": "hholt_777",
+   "display": "Hannah Holt"
+  },
+  {
+   "name": "taylor_rawson_",
+   "display": "Taylor Rawson"
+  },
+  {
+   "name": "drewspov_",
+   "display": "Andrew Matott"
+  },
+  {
+   "name": "sf:greg-lapinski",
+   "display": "Greg Lapinski"
+  },
+  {
+   "name": "andy.dennis777",
+   "display": "Andy Dennis"
+  },
+  {
+   "name": "sf:gavin-matthews",
+   "display": "Gavin Matthews"
+  },
+  {
+   "name": "sf:nanette-yervasi-holt",
+   "display": "Nanette Yervasi Holt"
+  },
+  {
+   "name": "furious_myles",
+   "display": "Myles Laramay"
+  },
+  {
+   "name": "hello3milyy",
+   "display": "Emily Bouchard"
+  },
+  {
+   "name": "sf:caleb-froats",
+   "display": "Caleb Froats"
+  },
+  {
+   "name": "elisameyers",
+   "display": "Elisa Meyers"
+  },
+  {
+   "name": "anastasia_g_daniels",
+   "display": "Anastasia Daniels"
+  },
+  {
+   "name": "midwifesunday",
+   "display": "Sunday Wright Smith"
+  },
+  {
+   "name": "annabellerose.07",
+   "display": "Annabelle Dowling"
+  },
+  {
+   "name": "criscitello_riley",
+   "display": "Riley Criscitello"
+  },
+  {
+   "name": "judder_budder",
+   "display": "Judson Colbert"
+  },
+  {
    "name": "adhope2006",
    "display": "Adriana Levendusky"
   },
+  {
+   "name": "sf:savannah-durant",
+   "display": "Savannah Durant"
+  },
+  {
+   "name": "choppa_salwa",
+   "display": "Salwa Hmyene"
+  },
+  {
+   "name": "john_zufall",
+   "display": "John Zufall"
+  },
+  {
+   "name": "sf:tori-brunet",
+   "display": "Tori Brunet"
+  },
+  {
+   "name": "emily_g_ramer",
+   "display": "Emily Ramer"
+  },
+  {
+   "name": "outrageouslyloved",
+   "display": "Jeff McGrath"
+  },
+  {
+   "name": "jocelynrose04",
+   "display": "Jocelyn Daniels"
+  },
+  {
+   "name": "caroline.lafountain",
+   "display": "Caroline LaFountain"
+  },
+  {
+   "name": "ysabellamcolbert",
+   "display": "Ysabella Colbert"
+  },
+  {
+   "name": "madstop136",
+   "display": "Eric Criscitello"
+  },
+  {
+   "name": "josiahjmartin",
+   "display": "Josiah Martin"
+  },
+  {
+   "name": "delany._.durant",
+   "display": "Delany Durant"
+  },
+  {
+   "name": "m.not.a.lobster",
+   "display": "Michelle Johnston"
+  },
+  {
+   "name": "sf:cassandra-fernandez",
+   "display": "Cassandra Fernandez"
+  },
+  {
+   "name": "ct:dr kring",
+   "display": "Lawrence Kring"
+  },
+  {
+   "name": "philip__dennis",
+   "display": "Philip Dennis"
+  },
+  {
+   "name": "traci.laing",
+   "display": "Traci Laing"
+  },
+  {
+   "name": "desknaebel",
+   "display": "Debbie Knaebel"
+  },
+  {
+   "name": "sf:kundai-mugugu",
+   "display": "Kundai Mugugu"
+  },
+  {
+   "name": "ct:emily criscitello",
+   "display": "Emily Criscitello"
+  },
+  {
+   "name": "sf:toni-ajayi",
+   "display": "Toni Ajayi"
+  }
+ ],
+ "filed": [
+  {
+   "name": "sf:owen-compani",
+   "display": "Owen Compani",
+   "facts": [
+    {
+     "text": "Awarded the $2,000 Bill and Kay Davies Scholarship by the National Catholic Committee on Scouting, Jul 2024",
+     "source": "The Evangelist",
+     "url": "https://evangelist.org/news/2024/jul/17/a-true-servant-leader/",
+     "novelty": "new",
+     "published": "2024-07-17",
+     "fresh": false
+    },
+    {
+     "text": "Elected to membership into The Honor Society of Phi Kappa Phi at Clarkson University",
+     "source": "Phi Kappa Phi",
+     "url": "https://phikappaphi.meritpages.com/stories/Owen-Compani-Elected-to-Membership-into-The-Honor-Society-of-Phi-Kappa-Phi/182399861",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "sf:olaolu-olugbenle",
+   "display": "Olaolu Olugbenle",
+   "facts": [
+    {
+     "text": "Developed a MATLAB application at Clarkson University that helps scientists simulate how spot patterns form in fruit flies, cutting a 900-cell tissue simulation from 1 hour 40 minutes to 20 minutes",
+     "source": "Clarkson University",
+     "url": "https://www.clarkson.edu/news-events/clarkson-graduate-student-develops-tool-help-scientists-simulate-biological-patterns",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "kourtneyypeets",
+   "display": "Kourtney Peets",
+   "facts": [
+    {
+     "text": "Named to SUNY Canton's President's List for Spring 2021 as an Individual Studies student",
+     "source": "SUNY Canton",
+     "url": "https://www.canton.edu/news/2021/honorss21.php",
+     "novelty": "new",
+     "published": "2021-06-11",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "hholt_777",
+   "display": "Hannah Holt",
+   "facts": [
+    {
+     "text": "Presented the session 'Get Your Classroom Poppin' with Boba: Unpacking Ions, Ionic Compounds, and Chemical Reactions through Hands-On Labs' at the NSTA National Conference in Philadelphia, Mar 2025",
+     "source": "National Science Teaching Association",
+     "url": "https://my.nsta.org/conferences/sessions.aspx?id=2025PHI&strand=Resilience in Teaching and Learning&topic=Chemistry&type=&grade=&keyword=&day=0",
+     "novelty": "expands",
+     "published": "2025-03-27",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "sf:nanette-yervasi-holt",
+   "display": "Nanette Yervasi Holt",
+   "facts": [
+    {
+     "text": "Appointed an Online Summer School Tutor for Potsdam at $19 per hour by Jefferson-Lewis BOCES, Jun 2017",
+     "source": "Jefferson-Lewis BOCES",
+     "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/82639/Bd_Minutes_June_21_2017_.pdf",
+     "novelty": "new",
+     "published": "2017-06-21",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "midwifesunday",
+   "display": "Sunday Wright Smith",
+   "facts": [
+    {
+     "text": "Attended midwifery school at the University of Indianapolis",
+     "source": "New York Midwives",
+     "url": "https://newyorkmidwives.org/leadership/",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "ct:dr kring",
+   "display": "Lawrence Kring",
+   "facts": [
+    {
+     "text": "Affiliated with Claxton Hepburn Medical Center in addition to Canton Potsdam Hospital, Nov 2026",
+     "source": "WebMD",
+     "url": "https://doctor.webmd.com/doctor/lawrence-kring-iii-35d87985-1650-4243-aaaa-5092106bfc1d-overview",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "madstop136",
+   "display": "Eric Criscitello",
+   "facts": [
+    {
+     "text": "From the Heart Cabinetry advertised for a Cabinet Maker and CNC Operator in Potsdam, Nov 2026",
+     "source": "Go Tradesmen",
+     "url": "https://gotradesmen.com/job/cabinet-maker-and-cnc-operator-2/",
+     "novelty": "new",
+     "published": "2026-11-03",
+     "fresh": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "checked_total": 735,
+  "of": 735,
+  "window_days": 30
+ },
+ "next_up": [
   {
    "name": "ally.dubbioso",
    "display": "Ally Dubbioso"
@@ -373,29 +439,41 @@
    "display": "Alyssa L Ramsay"
   },
   {
-   "name": "anastasia_g_daniels",
-   "display": "Anastasia Daniels"
-  },
-  {
-   "name": "drewspov_",
-   "display": "Andrew Matott"
-  },
-  {
-   "name": "andy.dennis777",
-   "display": "Andy Dennis"
-  },
-  {
    "name": "dr.angelesfelix",
    "display": "Angeles Felix"
   },
   {
-   "name": "annabellerose.07",
-   "display": "Annabelle Dowling"
+   "name": "lise.cevallos",
+   "display": "Annelise Cevallos"
+  },
+  {
+   "name": "becca_emmett",
+   "display": "Becca Emmett"
+  },
+  {
+   "name": "brian.m.zehr",
+   "display": "Brian M. Zehr"
+  },
+  {
+   "name": "brookemariejoyce",
+   "display": "Brooke Joyce"
+  },
+  {
+   "name": "cathie_deschaine",
+   "display": "Cathie Deschaine"
+  },
+  {
+   "name": "ceciliesmith2025",
+   "display": "Cecilie Smith"
+  },
+  {
+   "name": "sf:christopher-pagan",
+   "display": "Christopher Pagan"
   }
  ],
  "unchecked_remaining": 0,
  "freshness": {
-  "d7": 728,
+  "d7": 735,
   "d30": 0,
   "d90": 0,
   "older": 0,
@@ -403,5 +481,5 @@
   "oldest": "2026-11-26"
  },
  "hot": [],
- "note": "PM run; 75 checked (the rest of the Nov 25 tier plus 22 from Nov 26). Filed 3: Jaime Bicknell [new: oversaw international clinical placements for four Clarkson DPT students in Switzerland and Italy, spring 2026], Cody Benham [new: 14th in MA1 at the Pfrommer Woods Meltdown in Williamson, Mar 28, 2026], and Tim Lashomb [expands, compounding lane: SUNY Canton Dean's List, Fall 2017, a semester outside the 2019-2022 honors range on his record]. All three were checked again on their source pages before filing and read back in the Sheet exactly once. Fresh sweep: none found (dedicated Nov 9\u201330 sweep across North Country Now, NCPR, NNY360, WWNY, ClickNNY, the four colleges' news and athletics, and health-system news \u2014 JD's Nov 25 ClickNNY promotion item is already filed, and every other in-window item named someone outside the directory). Logged rather than filed: Jenna Smellie's scoreless appearance in Clarkson's Nov 6 game at Rensselaer (a rolling stat line, not a new fact), Rosie Hoover's Belmont Dean's List story (one tie on the page), Blake Burr's December 2025 letter signature (one Facebook photo post; his on-file title stands), Caroline Willis's agent spotlight title (her employer's own post), and two leads that could not meet the source-link rule (Danica Dunphey's family item and Thea Krywanczyk's NCLEX lead). 4 candidates added to Research Command (ledger 814: identity holds for Eli Thomas, Mallory Greene, Bree Rogers, and Sam Mace). 6 of JD's console filing points reconciled into changes.json. Unharvested photo leads flagged by JD: Christine Sutter, Emily Criscitello, Jale's Turkish Delights, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Watkins, Max Ferran, Megan Converse, Joann Duclos. Lane: 5 compounded; 1 new fact filed; 0 candidates; 0 corrections flagged; 2 loop closures; 8 discards. Inbox: 3 appended; 0 suppressed. Coverage 728/728; unchecked_remaining 0."
+ "note": "AM run; 75 checked (the 7 profiles added since Nov 30, checked for the first time, plus 68 from the Nov 26 tier). Filed 9 bullets across 8 people: Owen Compani [new x2: $2,000 Bill and Kay Davies Scholarship, Jul 2024, and Phi Kappa Phi at Clarkson], Olaolu Olugbenle [new: MATLAB fruit-fly pattern app at Clarkson], Kourtney Peets [new: SUNY Canton President's List, Spring 2021], Hannah Holt [expands: her named NSTA session in Philadelphia, Mar 2025], Nanette Yervasi Holt [new: BOCES Online Summer School Tutor for Potsdam, Jun 2017], Sunday Wright Smith [new: midwifery school at the University of Indianapolis], Lawrence Kring [new: Claxton Hepburn affiliation alongside Canton Potsdam Hospital], and Eric Criscitello [new: From the Heart Cabinetry hiring a Cabinet Maker and CNC Operator in Potsdam, Nov 2026]. All nine were checked again on their source pages before filing and read back in the Sheet exactly once. Fresh sweep: none found (dedicated Nov 10\u2013Dec 1 sweep \u2014 the in-window directory items, JD's promotion and Caleb Froats's opera role, were already on file, and everything else named people outside the directory). Logged rather than filed: Sweeney's class years (her own byline), Bombard's salary listing (one aggregator), Greco's conference post (one social post), Froats's recital (his teacher's reel), Laing's farm-store closure (the farm's own post), Wilbur's directory listing (no role stated), and Kring's 2022 Medical Director minutes (funded the role; do not say he started). 5 candidates added to Research Command (ledger 825). 4 of JD's console filing points reconciled into changes.json. Unharvested photo leads flagged by JD: Christine Sutter, Emily Criscitello, Jale's Turkish Delights, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Watkins, Max Ferran, Megan Converse, Joann Duclos. Coverage 735/735; unchecked_remaining 0."
 }
