@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1705,
+  "total": 1706,
   "dated": 77,
-  "undated": 1628,
-  "placed": 1535,
+  "undated": 1629,
+  "placed": 1536,
   "unplaced": 170,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -7205,6 +7205,18 @@
    "di": 491,
    "display": "Erica Arnold",
    "text": "Clarkson's 2025 Annual Security & Fire Safety Report names her Health & Safety Officer and Emergency Management Manager on the Emergency Response Team, and Clarkson's Middle States self-study lists her as Radiation Safety Officer (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 491,
+   "display": "Erica Arnold",
+   "text": "Listed as Title VI Coordinator in Clarkson University's 2026-2027 Student Regulations, a change from the Deputy Title IX & Title VI Coordinator wording previously on file (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
    "published": "",
