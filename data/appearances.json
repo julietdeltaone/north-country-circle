@@ -1,11 +1,11 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1706,
+  "total": 1707,
   "dated": 77,
-  "undated": 1629,
+  "undated": 1630,
   "placed": 1536,
-  "unplaced": 170,
+  "unplaced": 171,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 33,
@@ -16356,6 +16356,18 @@
    "pid": "42.0987,-75.9180",
    "place": "Binghamton, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 734,
+   "display": "Patrick Wilbur",
+   "text": "Based in Chicago, IL (Crunchbase)",
+   "source": "Crunchbase",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 734,
