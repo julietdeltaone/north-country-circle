@@ -21508,6 +21508,196 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261202-philiplloydpaige-ran-as-the-republican-candidate-for",
+   "run_date": "2026-12-02",
+   "name": "philiplloydpaige",
+   "display": "Philip Lloyd Paige",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "St. Lawrence County's official results for the November 2, 2021 election list a Philip Paige as the Republican candidate for Madrid town supervisor, with 213 votes. Anthony A. Cooper won with 216.",
+   "file_text": "Ran as the Republican candidate for Madrid Town Supervisor in the Nov 2, 2021 general election, receiving 213 votes",
+   "source": "St. Lawrence County Board of Elections",
+   "url": "https://stlawco.gov/sites/default/files/BoardofElections/2021%20Statement%20of%20Canvass.pdf",
+   "anchors": [
+    "Madrid, NY, his town on file",
+    "St. Lawrence County, where he worked as an assistant county administrator"
+   ],
+   "quote": "Madrid Supervisor  DEM, BLK 216 Anthony A. Cooper Madrid Supervisor  REP 213 Philip Paige Madrid Town Clerk  DEM 334 Zoe Hawkins",
+   "missing_gate": "The county results name a Philip Paige in Madrid, but the cramped layout makes the office and vote pairing hard to confirm as his.",
+   "confidence": 77,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 27,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261202-magzta89-was-a-senior-biology-major-with-a-pr",
+   "run_date": "2026-12-02",
+   "name": "magzta89",
+   "display": "Maggie Ecker",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Maggie Ecker wrote on the University of Vermont's EPSCoR Streams Project page that she was a senior biology major with a pre-med concentration at Saint Michael's College, working in its water quality lab on rain-garden research near Burlington.",
+   "file_text": "Was a senior biology major with a pre-med concentration at Saint Michael's College, working in the Vermont EPSCoR Streams Project water quality lab on rain-garden research in the Burlington area",
+   "source": "Vermont EPSCoR Streams Project (University of Vermont)",
+   "url": "https://apps.epscor.w3.uvm.edu/web/streams/?Content=pages/undergraduate_students_past.inc",
+   "anchors": [
+    "Her name only",
+    "A pre-med path, which fits her later work as a physician assistant"
+   ],
+   "quote": "My name is Maggie Ecker and I am currently a senior at St. Michael's College. I am a biology major with a pre-med concentration. My research this summer focused on rain gardens built in the Burlington area and how effective these gardens are at reducing the phosphorus level in storm water runoff.",
+   "missing_gate": "The page names a Maggie Ecker at Saint Michael's College, but nothing on it ties her to Potsdam, Waddington, or her hospital work on file.",
+   "confidence": 51,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 22,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261202-libbycriscitello-submitted-liberty-university-online",
+   "run_date": "2026-12-02",
+   "name": "libbycriscitello",
+   "display": "Libby Criscitello",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Course Hero lists chemistry coursework dated January to March 2025 under the name Libby Criscitello for Liberty University Online Academy.",
+   "file_text": "Submitted Liberty University Online Academy chemistry coursework dated Jan-Mar 2025",
+   "source": "Course Hero",
+   "url": "https://www.coursehero.com/sitemap/schools/136217-Liberty-University-Online-Academy/courses/25916383-CHEMISTRYLUOA/",
+   "anchors": [
+    "Her name only",
+    "Liberty University Online Academy, named on the page"
+   ],
+   "quote": "Gas+Stoichiometry+Practice+Problems+v2.pdf Name Libby Criscitello Date 3/18/25 Gas Stoichiometry Practice Problems",
+   "missing_gate": "The page names a Libby Criscitello, but nothing on it ties her to Potsdam or to the Criscitello family on file.",
+   "confidence": 32,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 10,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261202-joshcparker-married-alee-on-jan-1-2017-at-star-h",
+   "run_date": "2026-12-02",
+   "name": "joshcparker_",
+   "display": "Josh Parker",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "A wedding photographer's post says Josh Parker married Alee on January 1, 2017, at Star Hill Ranch, and that the reception cake referenced his maple company, Parker's Real Maple. His file now says only that he married and had a son in 2017.",
+   "file_text": "Married Alee on Jan 1, 2017, at Star Hill Ranch in Texas, with a reception cake referencing Parker's Real Maple",
+   "source": "Alyssa Jarae Photography",
+   "url": "https://alyssajaraephotography.com/2020/10/10/starhillranchaleejosh/",
+   "anchors": [
+    "Parker's Real Maple, his company on file",
+    "Married in 2017, already on his file",
+    "The couple later moved to New York, matching his Canton, NY file"
+   ],
+   "quote": "On January 1, 2017, Josh and Alee had the opportunity to share their love, and lifelong commitment, with their closest friends and family. The beautiful ceremony was held at Star Hill Ranch",
+   "missing_gate": "This is about Josh's family, so I always check with you first.",
+   "confidence": 83,
+   "confidence_parts": {
+    "identity": 45,
+    "source": 20,
+    "detail": 18
+   },
+   "fields": {},
+   "published": "2020-10-10",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261202-aleeparker-parker-s-real-maple-designated-2026",
+   "run_date": "2026-12-02",
+   "name": "aleeparker_",
+   "display": "Alessandra Parker",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "A New York Senate resolution names Parker Family Maple of West Chazy as 2026 Business of the Year. That is a different maple business, run by Michael, Laura, and Kristina Parker, not Alessandra and Joshua Parker's company in Canton.",
+   "file_text": "Parker's Real Maple designated 2026 Business of the Year by the New York State Agricultural Society, Jan 2026",
+   "source": "LegiScan (NY Senate Resolution J01557)",
+   "url": "https://legiscan.com/NY/text/J01557/id/3350125",
+   "anchors": [
+    "Maple business and the Parker name only",
+    "West Chazy in Clinton County, not Canton, and different owners"
+   ],
+   "quote": "Parker Family Maple is a multigenerational, family-owned maple enterprise located in the hamlet of West Chazy, Clinton County",
+   "missing_gate": "I checked this and it is a different family business in West Chazy, so I did not file it.",
+   "confidence": 15,
+   "confidence_parts": {
+    "identity": 5,
+    "source": 8,
+    "detail": 2
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261202-richardsinclair-preached-from-passivity-to-purpose-l",
+   "run_date": "2026-12-02",
+   "name": "richardsinclair",
+   "display": "Rick Sinclair",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "Christian Fellowship Center's sermon listings credit Rick Sinclair with a sermon called 'From Passivity to Purpose: Living by Grace' in Canton on November 15, 2026.",
+   "file_text": "Preached 'From Passivity to Purpose: Living by Grace' at Christian Fellowship Center, Canton, Nov 15, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-11-15-from-passivity-to-purpose-living-by-grace/",
+   "anchors": [
+    "Christian Fellowship Center, his church on file",
+    "Canton, one of the church's towns on his file"
+   ],
+   "quote": "The sermon challenges listeners to move from a by-stander mindset to active, kingdom-focused service, emphasizing that it is God\u2019s grace\u2014not personal merit\u2014that\u2026",
+   "missing_gate": "The sermon page itself does not name the speaker, so I could not double-check that it was him.",
+   "confidence": 60,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 18,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2026-11-15",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261202-benlevendusky-preached-covetousness-vs-contentment",
+   "run_date": "2026-12-02",
+   "name": "benlevendusky",
+   "display": "Ben Levendusky",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "Christian Fellowship Center's sermon listings credit Ben Levendusky with a sermon called 'Covetousness vs. Contentment' in Madrid on November 8, 2026.",
+   "file_text": "Preached 'Covetousness vs. Contentment' at Christian Fellowship Center, Madrid, Nov 8, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-11-08-covetousness-vs-contentment/",
+   "anchors": [
+    "Christian Fellowship Center, his church on file",
+    "Madrid, his church's town on his file"
+   ],
+   "quote": "The sermon explores the tenth commandment, \u201cYou shall not covet,\u201d emphasizing that God judges the heart rather than outward actions.",
+   "missing_gate": "The sermon page itself does not name the speaker, so I could not double-check that it was him.",
+   "confidence": 60,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 18,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2026-11-08",
+   "novelty": "new"
   }
  ]
 }
