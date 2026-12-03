@@ -7916,6 +7916,10 @@
    "name": "awretchlikebri",
    "pattern": "new_credential",
    "source": "Guilford Technical Community College",
+   "state": {
+    "at": "2026-12-03T14:36:46.322Z",
+    "status": "read"
+   },
    "url": "https://www.gtcc.edu/about/news-and-events/2026/01/gtcc-releases-fall-2025-honor-roll.php"
   },
   {
@@ -7929,6 +7933,10 @@
    "name": "sf:jordyn-hill",
    "pattern": "milestone",
    "source": "New York Division of Military and Naval Affairs",
+   "state": {
+    "at": "2026-12-03T14:37:02.701Z",
+    "status": "read"
+   },
    "url": "https://dmna-ny.meritpages.com/stories/Syracuse-National-Guard-Soldier-Receives-New-Rank-New-Responsibilities/119334226"
   }
  ],
