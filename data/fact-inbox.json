@@ -7904,6 +7904,32 @@
     "status": "read"
    },
    "url": "https://www.canton.edu/news/2018/honorsf17.php"
+  },
+  {
+   "anchor": "Guilford Technical Community College \u00b7 Greensboro, NC",
+   "batch": "AM run \u2014 Dec 3, 2026",
+   "display": "Brianna McCarthy",
+   "fact": "Named to Guilford Technical Community College's Honors List for Fall 2025",
+   "id": "fi-20261203-brianna-mccarthy-gtcc-honors-list-fall-2025",
+   "key": "ig:awretchlikebri",
+   "learned": "2026-12-03",
+   "name": "awretchlikebri",
+   "pattern": "new_credential",
+   "source": "Guilford Technical Community College",
+   "url": "https://www.gtcc.edu/about/news-and-events/2026/01/gtcc-releases-fall-2025-honor-roll.php"
+  },
+  {
+   "anchor": "New York Army National Guard \u00b7 HHC 27th IBCT, Syracuse",
+   "batch": "AM run \u2014 Dec 3, 2026",
+   "display": "Jordyn Hill",
+   "fact": "Promoted to Specialist in the New York Army National Guard, Oct 4, 2023, while assigned to Headquarters and Headquarters Company, 27th Infantry Brigade Combat Team, Syracuse, NY",
+   "id": "fi-20261203-jordyn-hill-promoted-to-specialist-oct-2023",
+   "key": "sf:jordyn-hill",
+   "learned": "2026-12-03",
+   "name": "sf:jordyn-hill",
+   "pattern": "milestone",
+   "source": "New York Division of Military and Naval Affairs",
+   "url": "https://dmna-ny.meritpages.com/stories/Syracuse-National-Guard-Soldier-Receives-New-Rank-New-Responsibilities/119334226"
   }
  ],
  "patterns": {
