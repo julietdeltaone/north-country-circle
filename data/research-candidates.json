@@ -21698,6 +21698,328 @@
    "fields": {},
    "published": "2026-11-08",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-mauramayer-named-a-rochester-regional-health-st",
+   "run_date": "2026-12-03",
+   "name": "mauramayer",
+   "display": "Maura Mayer",
+   "run_label": "Daily rotation",
+   "category": "source",
+   "claim": "Rochester Regional Health's St. Lawrence Region named Maura Mayer a Team Member of the Quarter for Q2, in a post dated November 4, 2026, under her manager title for patient experience and corporate compliance.",
+   "file_text": "Named a Rochester Regional Health St. Lawrence Region Team Member of the Quarter for Q2, Nov 2026",
+   "source": "Rochester Regional Health \u2013 St. Lawrence Region (via FindGlocal)",
+   "url": "https://www.findglocal.com/US/Potsdam/314036119743/Rochester-Regional-Health---St.-Lawrence-Region",
+   "anchors": [
+    "Rochester Regional Health, St. Lawrence Region, her employer on file",
+    "Manager, SLR Patient Experience and Corporate Compliance, her title on file",
+    "Potsdam, NY, her town on file"
+   ],
+   "quote": "11/04/2026 / Celebrating those who make an incredible impact. / Across the St. Lawrence Region, we recognized 14 outstanding team members as 'Team Members of the Quarter.' / Q2 Honorees: \u2026 \u2022 Maura Mayer, Manager, SLR Patient Experience and Corporate Compliance",
+   "missing_gate": "I found this on an aggregator copy of her employer's post only, so I want you to decide.",
+   "confidence": 66,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 10,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "2026-11-04",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-johnaeastmond-performed-with-andrew-eastmond-in-a",
+   "run_date": "2026-12-03",
+   "name": "johnaeastmond",
+   "display": "John Eastmond",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "The Landmark Church in Binghamton lists an Andrew & John Eastmond Concert at a Sunday morning service on August 17 at 10 a.m., with John described as Andrew's son, ordained in 2014, who writes and performs his own songs on electric and acoustic guitar.",
+   "file_text": "Performed with Andrew Eastmond in a concert at The Landmark Church in Binghamton, Aug 17",
+   "source": "The Landmark Church",
+   "url": "https://www.thelandmarkchurch.com/events",
+   "anchors": [
+    "Son of Andrew Eastmond, performing as a father-and-son duo",
+    "Ordained in 2014, as on file",
+    "Writes and performs his own songs on guitar, as on file"
+   ],
+   "quote": "Andrew & John Eastmond Concert / Join us for a special morning of music and encouragement to your soul! / AUGUST 17th 10am / Sunday Morning Service / His son, John, was ordained in 2014 and enriches this ministry with his in-depth Bible teaching. He also writes and performs his original and anointed biblical songs solo, as well as with Andrew; playing electric and acoustic guitar exceptionally well.",
+   "missing_gate": "The church page gives no year for the August 17 concert, so I cannot tell if it is new.",
+   "confidence": 70,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 22,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-demers-st-hilaire-received-a-75-302-scholarship-grant",
+   "run_date": "2026-12-03",
+   "name": "demers_st.hilaire",
+   "display": "Haydn Demers-St.Hilaire",
+   "run_label": "Daily rotation",
+   "category": "source",
+   "claim": "Kindora's page for the Numed Children Foundation says the foundation gave Haydn Demers-St Hilaire of Massena, NY a $75,302 scholarship grant in 2025.",
+   "file_text": "Received a $75,302 scholarship grant from the Numed Children Foundation, 2025",
+   "source": "Kindora",
+   "url": "https://www.kindora.co/en/funders/the-numed-children-foundation-inc",
+   "anchors": [
+    "His full name",
+    "Massena, NY, the town of his employer, the Massena Police Department"
+   ],
+   "quote": "In 2025, it gave $103,241 to Myah King in Malone, NY for scholarship support, and another $75,302 to Haydn Demers-St Hilaire in Massena, NY for the same purpose.",
+   "missing_gate": "I found this on one aggregator website only, with no foundation record to check it against.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 8,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-askinnerusa-won-gold-in-mixed-team-trap-with-wil",
+   "run_date": "2026-12-03",
+   "name": "askinnerusa",
+   "display": "Aeriel Skinner",
+   "run_label": "Daily rotation",
+   "category": "source",
+   "claim": "The Sports Examiner's roundup says Aeriel Skinner and Will Hinton won gold in Mixed Team Trap at the 15th Championship of the Americas in Lima, Peru, with 37 of 40, matching the world record set in July 2026.",
+   "file_text": "Won gold in Mixed Team Trap with Will Hinton at the Championship of the Americas in Lima, 2026",
+   "source": "The Sports Examiner",
+   "url": "https://www.thesportsexaminer.com/panorama-world-aquatics-pulls-events-from-canada-on-visa-ban-dos-santos-head-burned-at-10-months-swimmers-tested-2980-times-before-worlds/",
+   "anchors": [
+    "USA Shooting women's trap, her team and event on file",
+    "Will Hinton, her U.S. trap teammate on file"
+   ],
+   "quote": "The U.S. dominated the 15th Championship of the Americas in Lima (PER) and finished the event with another gold in the Mixed Team Trap final, with Aeriel Skinner and Will Hinton combining to win with 37/40, equaling the world record by Australians Catherine Skinner and James Willett in July 2026.",
+   "missing_gate": "I found this in one sports roundup only; the official results page was not checked.",
+   "confidence": 77,
+   "confidence_parts": {
+    "identity": 48,
+    "source": 15,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-em-anuel-xa-started-as-a-cmc-statistician-dec-20",
+   "run_date": "2026-12-03",
+   "name": "em_anuel_xa",
+   "display": "Emmanuel Atindama",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "Emmanuel Atindama's own website says he started a new job in December 2025 as a CMC Statistician supporting biopharmaceutical manufacturing, after roles at Bristol Myers Squibb and SOKOL GxP and a visiting professor job at the University of Toledo.",
+   "file_text": "Started as a CMC Statistician, Dec 2025",
+   "source": "Emmanuel Atindama (own website)",
+   "url": "https://emmanuelatindama.github.io/",
+   "anchors": [
+    "Clarkson University PhD in Mathematics, 2024, as on file",
+    "SOKOL GxP, his employer on file"
+   ],
+   "quote": "Dec 01, 2025 | Started my most recent role change in Dec 2025 as a CMC Statistician supporting biopharmaceutical manufacturing and regulatory decision-making.",
+   "missing_gate": "This job change is stated only on his own website, so I want you to decide.",
+   "confidence": 65,
+   "confidence_parts": {
+    "identity": 45,
+    "source": 5,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-em-anuel-xa-taught-data-science-as-a-visiting-as",
+   "run_date": "2026-12-03",
+   "name": "em_anuel_xa",
+   "display": "Emmanuel Atindama",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "A University of Toledo news story from February 12, 2025 shows a data science class taught by Dr. Emmanuel Atindama.",
+   "file_text": "Taught data science as a Visiting Assistant Professor at the University of Toledo, 2025",
+   "source": "UToledo News (University of Toledo)",
+   "url": "https://news.utoledo.edu/index.php/02_12_2025/new-data-science-school-invites-collaboration-innovation-in-rapidly-growing-field",
+   "anchors": [
+    "His name and doctor title only"
+   ],
+   "quote": "Grant Rockwell, an environmental sciences sophomore, works at a computer during a data science class taught by Dr. Emmanuel Atindama.",
+   "missing_gate": "The Toledo page names him once and ties him to nothing else on his file.",
+   "confidence": 62,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 25,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2025-02-12",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-jennakesner-works-as-an-occupational-therapist-a",
+   "run_date": "2026-12-03",
+   "name": "jennakesner",
+   "display": "Jenna White",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Massena Central School District thanked its occupational therapists on October 27, 2026, naming a Jenna White as the therapist at Jefferson Elementary.",
+   "file_text": "Works as an occupational therapist at Jefferson Elementary, Massena Central School District, Oct 2026",
+   "source": "Massena Central School District (via GovServ)",
+   "url": "https://www.govserv.org/US/Massena/877818178969462/Massena-Central-School-District",
+   "anchors": [
+    "Massena, NY, her town on file"
+   ],
+   "quote": "Celebrating our incredible Occupational Therapists today! Your compassion and dedication make a lasting impact on our students and school community. Thank you Megan Casey (districtwide), Caitlin Adams (Madison), Francine LeClerc (Nightengale) and Jenna White (Jefferson)!!",
+   "missing_gate": "The page names a Jenna White in Massena, but nothing on it ties her to New Testament Church or the Kesner name on file.",
+   "confidence": 48,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 18,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "2026-10-27",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-marissa-k19-appointed-as-a-substitute-teacher-te",
+   "run_date": "2026-12-03",
+   "name": "marissa.k19",
+   "display": "Marissa Kelley",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "Brasher Falls Central School District board minutes from October 21, 2019 appoint a Marissa Kelley as a substitute Teacher, Teacher Assistant and Teacher Aide for the 2019-2020 school year.",
+   "file_text": "Appointed as a substitute Teacher, Teacher Assistant and Teacher Aide for the Brasher Falls Central School District for the 2019-2020 school year",
+   "source": "Brasher Falls Central School District",
+   "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/2250/BFCSD/3393413/10-21-19.min.pdf",
+   "anchors": [
+    "Brasher Falls, in St. Lawrence County, the county of her Potsdam home on file",
+    "A teaching job, matching her education degrees on file"
+   ],
+   "quote": "appoints the following individuals in their respective substitute positions for the 2019-2020 school year, pending security clearance: - Marissa Kelley - Teacher, Teacher Assistant and Teacher Aide",
+   "missing_gate": "The minutes name a Marissa Kelley in a local teaching job, but nothing on them ties her to Potsdam or SUNY Potsdam.",
+   "confidence": 66,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 25,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "2019-10-21",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-sf-calvin-brown-works-as-a-leadership-speaker-and-co",
+   "run_date": "2026-12-03",
+   "name": "sf:calvin-brown",
+   "display": "Calvin Brown",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "TruthFinder's page for Calvin Brown of Potsdam gives his full name as Calvin Augustine Brown and his job as Leadership Speaker and Coach at ESL Faceit Group - EFG, the parent company of DreamHack. His file says Product Manager at DreamHack.",
+   "file_text": "Works as a Leadership Speaker and Coach at ESL Faceit Group - EFG",
+   "source": "TruthFinder",
+   "url": "https://www.truthfinder.com/people-search/calvin-brown/new-york/",
+   "anchors": [
+    "Potsdam, NY, his town on file",
+    "Wheaton College, his school on file",
+    "ESL Faceit Group, the parent of DreamHack, his employer on file"
+   ],
+   "quote": "Calvin Augustine Brown lives in Potsdam, New York. Calvin is a Leadership Speaker And Coach who is currently employed at Esl Faceit Group - Efg. Calvin received a degree in music with elective studies in theater degree From Wheaton College.",
+   "missing_gate": "This full name and job title come from a people-search website only, and the title differs from the one on file.",
+   "confidence": 48,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 6,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-ejb1203-member-of-the-queensbury-girls-swimm",
+   "run_date": "2026-12-03",
+   "name": "ejb1203",
+   "display": "Elsie Breen",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "A Queensbury school roster lists an Elsie Breen on the Girls Swimming/Diving Varsity team for the 2018-2019 season, at 409 Aviation Road, Queensbury, NY.",
+   "file_text": "Member of the Queensbury Girls Swimming/Diving Varsity team in 2018-2019",
+   "source": "ScheduleGalaxy (Queensbury roster)",
+   "url": "https://www.schedulegalaxy.com/schools/468/teams/175430/roster.pdf?direction=desc&order=player_name&year=2018",
+   "anchors": [
+    "Queensbury, NY, her hometown on file"
+   ],
+   "quote": "Girls | Swimming/Diving Varsity | 2018 | 2019 - Elsie Breen Graduated \u2014 409 Aviation Rd | Queensbury, NY, 12804",
+   "missing_gate": "The roster names an Elsie Breen in Queensbury, but nothing on it ties her to SUNY Adirondack or the State Police.",
+   "confidence": 50,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 18,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-sarahdarah34-attended-the-reformed-presbyterian-i",
+   "run_date": "2026-12-03",
+   "name": "sarahdarah34",
+   "display": "Sarah Dahar",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "The Reformed Presbyterian Witness says members of the Oswego Reformed Presbyterian church brought Sarah Dahar to the Reformed Presbyterian International Conference at Indiana Wesleyan University on July 23-29, 2016, her first time attending.",
+   "file_text": "Attended the Reformed Presbyterian International Conference at Indiana Wesleyan University, Jul 23-29, 2016, with members of her Oswego church",
+   "source": "The Reformed Presbyterian Witness",
+   "url": "https://rpwitness.org/article/what-the-reformed-presbyterian-conference-means-to-me",
+   "anchors": [
+    "Oswego, NY and its Reformed Presbyterian church, her hometown on file"
+   ],
+   "quote": "2016 RPIC was held again at IWU on July 23-29. We brought Sarah Dahar from our church to attend for the first time.",
+   "missing_gate": "The article names a Sarah Dahar from Oswego, but nothing on it ties her to Clarkson or Corning.",
+   "confidence": 54,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 20,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-meganrconverse-listed-with-eric-lynch-among-the-gra",
+   "run_date": "2026-12-03",
+   "name": "meganrconverse",
+   "display": "Megan Converse",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "The obituary of David G. Stevens, who died November 30, 2026 at Canton-Potsdam Hospital, lists Eric Lynch and Megan Converse together among his ten grandchildren and their partners.",
+   "file_text": "Listed with Eric Lynch among the grandchildren in the obituary of David G. Stevens, who died November 30, 2026 at Canton-Potsdam Hospital",
+   "source": "Hammill Funeral Home",
+   "url": "https://www.hammillfh.com/obituaries/david-stevens",
+   "anchors": [
+    "North Country towns on the page \u2014 Brasher Falls, Winthrop, North Lawrence \u2014 near her Potsdam home on file"
+   ],
+   "quote": "He was the proud grandfather of ten: Madelaine Stevens, Charlie Stevens, Micah and Matt Ryan, Bethany and George Carpenter, Abbey Lynch, Emily Lynch, Ian and Hailey Lynch, Eric Lynch and Megan Converse, Marcus Grazen, and Matthew and Kelli Grazen.",
+   "missing_gate": "This is about Megan's family, so I always check with you first.",
+   "confidence": 52,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 20,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2026-11-30",
+   "novelty": "new"
   }
  ]
 }
