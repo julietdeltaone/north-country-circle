@@ -5,6 +5,38 @@
   {
    "date": "2026-12-03",
    "kind": "filed",
+   "display": "Elisa Meyers",
+   "text": "Online contact (2026-12-02, iMessage): exchanged messages — asked about JD's bedroom window and the furnace heat, and mentioned the household's monthly fuel costs",
+   "source": "iMessage Contacts Report",
+   "url": ""
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "filed",
+   "display": "Catherine Green",
+   "text": "Online contact (2026-12-02, iMessage): exchanged messages — commented in the Siblings group thread",
+   "source": "iMessage Contacts Report",
+   "url": ""
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "filed",
+   "display": "Ellie Criscitello",
+   "text": "Online contact (2026-12-02, iMessage): exchanged messages — emphasized an image in the Siblings group thread",
+   "source": "iMessage Contacts Report",
+   "url": ""
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "filed",
+   "display": "Elizabeth Deschaine",
+   "text": "Online contact (2026-12-02, Instagram): exchanged messages — brief joking exchange; she replied 'lol'",
+   "source": "Instagram",
+   "url": ""
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "filed",
    "display": "Jordyn Hill",
    "text": "Promoted to Specialist in the New York Army National Guard, Oct 4, 2023, while assigned to Headquarters and Headquarters Company, 27th Infantry Brigade Combat Team, Syracuse, NY",
    "source": "New York Division of Military and Naval Affairs",
@@ -2369,38 +2401,6 @@
    "text": "Majoring in health sciences at the University of New England, with minors in coaching and nutrition",
    "source": "University of New England Athletics",
    "url": "https://athletics.une.edu/sports/womens-ice-hockey/roster/adria-tebo/8118"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "filed",
-   "display": "Catherine Green",
-   "text": "Online contact (2026-11-21, iMessage): exchanged messages",
-   "source": "iMessage Contacts Report",
-   "url": ""
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "filed",
-   "display": "Elisa Meyers",
-   "text": "Online contact (2026-11-21, iMessage): exchanged messages",
-   "source": "iMessage Contacts Report",
-   "url": ""
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "filed",
-   "display": "Ellie Criscitello",
-   "text": "Online contact (2026-11-21, iMessage): exchanged messages",
-   "source": "iMessage Contacts Report",
-   "url": ""
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "filed",
-   "display": "Nabil El-labban",
-   "text": "Online contact (2026-11-22, Instagram): exchanged messages",
-   "source": "Instagram",
-   "url": ""
   }
  ]
 }
