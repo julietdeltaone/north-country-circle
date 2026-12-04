@@ -7955,6 +7955,45 @@
     "status": "read"
    },
    "url": "https://diy.clarkson.edu/apply-to-clarkson/the-healthcare-major-a-program-designed-for-the-future/"
+  },
+  {
+   "anchor": "Vivid Coffee \u00b7 Williston, VT",
+   "batch": "Late patrol re-run \u2014 Dec 3, 2026",
+   "display": "Luann Bailey",
+   "fact": "Luann Bailey is co-owner of Vivid Coffee and helped lead Vermont Green FC's first-ever tifo in July 2025.",
+   "id": "fi-20261203-luannbailey-luann-bailey-is-co-owner-of-vivid-coffee",
+   "key": "luannbailey",
+   "learned": "2026-12-03",
+   "name": "luannbailey",
+   "pattern": "milestone",
+   "source": "GatorSports",
+   "url": "https://www.gatorsports.com/story/sports/2025/07/24/vermont-green-have-created-a-unique-experience-for-soccer-fans/85320843007/"
+  },
+  {
+   "anchor": "Clarkson University \u00b7 Campus Safety & Security",
+   "batch": "Late patrol re-run \u2014 Dec 3, 2026",
+   "display": "Mark Wentworth",
+   "fact": "Mark Wentworth is now listed as Campus Safety & Security Lieutenant at Clarkson University.",
+   "id": "fi-20261203-ct-mark-wentworth-mark-wentworth-is-now-listed-as-campus-s",
+   "key": "ct:mark wentworth",
+   "learned": "2026-12-03",
+   "name": "ct:mark wentworth",
+   "pattern": "milestone",
+   "source": "Clarkson University",
+   "url": "https://www.clarkson.edu/organizational-chart?field_first_name_value=&field_last_name_value=&field_title_value=&dept_id=All"
+  },
+  {
+   "anchor": "NYSACAC \u00b7 Niskayuna High School \u00b7 Clarkson University",
+   "batch": "Late patrol re-run \u2014 Dec 3, 2026",
+   "display": "Max Ferran",
+   "fact": "Max Ferran was named a NYSACAC 2025 Scholarship recipient as a Niskayuna High School student attending Clarkson University.",
+   "id": "fi-20261203-max-ferran06-max-ferran-was-named-a-nysacac-2025-scho",
+   "key": "max_ferran06",
+   "learned": "2026-12-03",
+   "name": "max_ferran06",
+   "pattern": "new_credential",
+   "source": "NYSACAC",
+   "url": "https://nysacac.org/news/fall-2025-newsletter"
   }
  ],
  "patterns": {
