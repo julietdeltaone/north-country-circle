@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1710,
-  "dated": 77,
+  "total": 1712,
+  "dated": 79,
   "undated": 1633,
-  "placed": 1539,
+  "placed": 1541,
   "unplaced": 171,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 33,
-  "brief_standalone": 45,
+  "brief_attached": 34,
+  "brief_standalone": 46,
   "brief_unresolved": 1
  },
  "items": [
@@ -386,6 +386,18 @@
    "place_src": "text"
   },
   {
+   "di": 638,
+   "display": "Toni Squires",
+   "text": "Still listed as a SUNY Canton College Council member at the council's meeting on Feb 10, 2026 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/media/council/CC-Minutes-2-10-26.pdf",
+   "published": "2026-02-10",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
    "di": 168,
    "display": "Jocelyn Daniels",
    "text": "Named to SUNY Canton's President's List for the Fall 2025 semester as an Individual Studies student, Jan 2026",
@@ -431,6 +443,18 @@
    "fresh": false,
    "pid": "44.9281,-74.8919",
    "place": "Massena, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 218,
+   "display": "Luann Bailey",
+   "text": "Co-owner of Vivid Coffee; helped lead Vermont Green FC's first-ever tifo, Jul 2025",
+   "source": "GatorSports",
+   "url": "https://www.gatorsports.com/story/sports/2025/07/24/vermont-green-have-created-a-unique-experience-for-soccer-fans/85320843007/",
+   "published": "2025-07-24",
+   "fresh": false,
+   "pid": "44.4372,-73.0685",
+   "place": "Williston, VT",
    "place_src": "profile"
   },
   {
