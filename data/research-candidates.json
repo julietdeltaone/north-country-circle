@@ -22020,6 +22020,167 @@
    "fields": {},
    "published": "2026-11-30",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-ct-julia-sinclair-recording-artist-performing-as-sincl",
+   "name": "ct:julia sinclair",
+   "display": "Julia Sinclair",
+   "run_date": "2026-12-03",
+   "run_label": "Daily rotation (PM)",
+   "category": "sensitive",
+   "claim": "Religion News Service names the Nashville recording artist Sinclair as Julia Sinclair, Rick Sinclair's daughter, and says she attended Christian Fellowship Center's Madrid location from 1990 to 2010.",
+   "file_text": "Recording artist performing as Sinclair; attended Christian Fellowship Center in Madrid from 1990 to 2010",
+   "source": "Religion News Service",
+   "url": "https://religionnews.com/2022/08/25/an-insular-quiverfull-church-in-new-yorks-north-country-faces-a-reckoning/",
+   "anchors": [
+    "Madrid, New York",
+    "recording artist performing as Sinclair",
+    "Christian Fellowship Center"
+   ],
+   "quote": "Rick Sinclair's daughter, Julia Sinclair, a recording artist who goes by Sinclair, agreed.",
+   "missing_gate": "This is about Julia's family and her church history, so I always check with you first.",
+   "confidence": 80,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 24,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "2022-08-25",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261203-cyrusking-47-works-in-clarkson-university-s-spons",
+   "name": "cyrusking.47",
+   "display": "Judah Pare",
+   "run_date": "2026-12-03",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "A search result from Clarkson University's organizational chart page lists a Judah Pare among the staff around the Director of Research Operations in Sponsored Research Services, which would be a move from his Research Engineer role at CAMP.",
+   "file_text": "Works in Clarkson University's Sponsored Research Services",
+   "source": "Clarkson University",
+   "url": "",
+   "anchors": [
+    "Clarkson University"
+   ],
+   "quote": "",
+   "missing_gate": "I could not double-check this on the page itself, so I want you to decide.",
+   "confidence": 53,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 10,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-d-grant234-ran-cross-country-for-potsdam-centra",
+   "name": "d_grant234",
+   "display": "Derek Grant",
+   "run_date": "2026-12-03",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "Athletic.net's Potsdam Central cross-country team records list a Derek Grant, grade 10, running 27:12.0 at the 2018 NYSPHSAA Section 10 Championships.",
+   "file_text": "Ran cross-country for Potsdam Central in grade 10, 2018",
+   "source": "Athletic.net",
+   "url": "https://www.athletic.net/team/9357/cross-country/2026/team-records/m?grades=10",
+   "anchors": [
+    "Potsdam Central High School"
+   ],
+   "quote": "48. Derek Grant 27:12.0 10 Potsdam Central 2018 NYSPHSAA Section 10 Championships",
+   "missing_gate": "The page names a Derek Grant at Potsdam Central, but nothing on it ties him to Paul Smith's College or Albany, so I am not sure it is him.",
+   "confidence": 60,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 20,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-sf-frederick-laud-amoah-darko-jr-registered-participant-at-biomath-da",
+   "name": "sf:frederick-laud-amoah-darko-jr",
+   "display": "Frederick Laud Amoah-Darko Jr.",
+   "run_date": "2026-12-03",
+   "run_label": "Daily rotation (PM)",
+   "category": "source",
+   "claim": "The Fields Institute's BioMath Days 2018 page lists Frederick Amoah-Darko of Clarkson University as a registered participant in the May 14 to 16, 2018 workshop.",
+   "file_text": "Registered participant at BioMath Days 2018, Fields Institute, May 2018",
+   "source": "Fields Institute",
+   "url": "http://www.fields.utoronto.ca/activities/17-18/biomath2018",
+   "anchors": [
+    "Clarkson University"
+   ],
+   "quote": "Frederick Amoah-Darko | Clarkson University",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 68,
+   "confidence_parts": {
+    "identity": 38,
+    "source": 20,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-gracyn-elizabeth-practices-as-a-registered-nurse-in-h",
+   "name": "gracyn_elizabeth",
+   "display": "Gracyn Denny",
+   "run_date": "2026-12-03",
+   "run_label": "Daily rotation (PM)",
+   "category": "source",
+   "claim": "OurHealthNetwork, using the national provider registry, lists Gracyn E. Denny, MSN, as a registered nurse practicing at 404 State Route 37 in Hogansburg, New York, in a record updated November 12, 2026.",
+   "file_text": "Practices as a registered nurse in Hogansburg, New York",
+   "source": "OurHealthNetwork",
+   "url": "https://ourhealthnetwork.com/doctor/gracyn-denny-msn-1306783923",
+   "anchors": [
+    "registered nurse with an MSN",
+    "the full name Gracyn E. Denny"
+   ],
+   "quote": "Gracyn E. Denny, MSN - Registered Nurse in Hogansburg, NY",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 71,
+   "confidence_parts": {
+    "identity": 44,
+    "source": 14,
+    "detail": 13
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-ms-dior-gor-involved-in-clarkson-s-african-stude",
+   "name": "ms_dior.gor",
+   "display": "Chidiogor Ofodum",
+   "run_date": "2026-12-03",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "Clarkson University's page about its Healthcare major says students find mentorship, friendship, and leadership opportunities through organizations like the African Student Union, Nigerian Student Association, and the Honors Program, and that being involved in these communities gave Chidi space to thrive personally and culturally.",
+   "file_text": "Involved in Clarkson's African Student Union / Nigerian Student Association community",
+   "source": "Clarkson University",
+   "url": "https://diy.clarkson.edu/apply-to-clarkson/the-healthcare-major-a-program-designed-for-the-future/",
+   "anchors": [
+    "Clarkson University",
+    "Healthcare major",
+    "Honors Program"
+   ],
+   "quote": "For Chidi, being involved in these communities gave her space to thrive personally and culturally.",
+   "missing_gate": "This follows from something already on Chidiogor's record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 75,
+   "confidence_parts": {
+    "identity": 45,
+    "source": 22,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "2025-05-10",
+   "novelty": "new"
   }
  ]
 }
