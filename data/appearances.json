@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1710,
-  "dated": 79,
-  "undated": 1631,
-  "placed": 1539,
+  "total": 1709,
+  "dated": 77,
+  "undated": 1632,
+  "placed": 1538,
   "unplaced": 171,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 34,
-  "brief_standalone": 46,
+  "brief_attached": 33,
+  "brief_standalone": 45,
   "brief_unresolved": 1
  },
  "items": [
@@ -386,18 +386,6 @@
    "place_src": "text"
   },
   {
-   "di": 30,
-   "display": "Brianna McCarthy",
-   "text": "Named to Guilford Technical Community College's Honors List for Fall 2025",
-   "source": "Guilford Technical Community College",
-   "url": "https://www.gtcc.edu/about/news-and-events/2026/01/gtcc-releases-fall-2025-honor-roll.php",
-   "published": "2026-01-20",
-   "fresh": false,
-   "pid": "36.0726,-79.7920",
-   "place": "Greensboro, NC",
-   "place_src": "profile"
-  },
-  {
    "di": 168,
    "display": "Jocelyn Daniels",
    "text": "Named to SUNY Canton's President's List for the Fall 2025 semester as an Individual Studies student, Jan 2026",
@@ -636,18 +624,6 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
-  },
-  {
-   "di": 671,
-   "display": "Jordyn Hill",
-   "text": "Promoted to Specialist in the New York Army National Guard, Oct 4, 2023, while assigned to Headquarters and Headquarters Company, 27th Infantry Brigade Combat Team, Syracuse, NY (New York Division of Military and Naval Affairs)",
-   "source": "New York Division of Military and Naval Affairs",
-   "url": "https://dmna-ny.meritpages.com/stories/Syracuse-National-Guard-Soldier-Receives-New-Rank-New-Responsibilities/119334226",
-   "published": "2023-11-06",
-   "fresh": false,
-   "pid": "43.0481,-76.1474",
-   "place": "Syracuse, NY",
-   "place_src": "text"
   },
   {
    "di": 499,
@@ -11400,6 +11376,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 671,
+   "display": "Jordyn Hill",
+   "text": "Promoted to Specialist in the New York Army National Guard, Oct 4, 2023, while assigned to Headquarters and Headquarters Company, 27th Infantry Brigade Combat Team, Syracuse, NY (New York Division of Military and Naval Affairs)",
+   "source": "New York Division of Military and Naval Affairs",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.0481,-76.1474",
+   "place": "Syracuse, NY",
+   "place_src": "text"
   },
   {
    "di": 671,
