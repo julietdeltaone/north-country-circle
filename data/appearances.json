@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1709,
+  "total": 1710,
   "dated": 77,
-  "undated": 1632,
-  "placed": 1538,
+  "undated": 1633,
+  "placed": 1539,
   "unplaced": 171,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -7668,6 +7668,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 496,
+   "display": "Frederick Laud Amoah-Darko Jr.",
+   "text": "Registered participant at BioMath Days 2018, Fields Institute, May 2018 (Fields Institute)",
+   "source": "Fields Institute",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 496,
