@@ -22284,6 +22284,114 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261204-ct-brian-patraw-brian-patraw-s-partner-angel-ashley",
+   "name": "ct:brian patraw",
+   "display": "Brian Patraw",
+   "run_date": "2026-12-04",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "Robert G. Powell's obituary on the Hammill Funeral Home site names Brian Patraw's partner Angel Ashley and says Angel has two daughters, KK and Jazmyn. Brian's file names Angel as his partner but does not name her daughters.",
+   "file_text": "Brian Patraw's partner Angel Ashley has two daughters, KK and Jazmyn",
+   "source": "Hammill Funeral Home",
+   "url": "https://www.hammillfh.com/obituaries/robert-powell",
+   "anchors": [
+    "partner Angel Ashley",
+    "brothers Rylan, Quinn, and Donovan Patraw",
+    "Winthrop, New York"
+   ],
+   "quote": "In addition, he is survived by his great-grandchildren, Carter, Lamont, Raymond, and Phoenix and Angel's daughters, KK and Jazmyn.",
+   "missing_gate": "This is about Brian's family, so I always check with you first.",
+   "confidence": 78,
+   "confidence_parts": {
+    "identity": 46,
+    "source": 18,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "2021-11-07",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261204-sf-carson-hayes-ryan-was-listed-as-a-senior-in-the-feh-bo",
+   "name": "sf:carson-hayes-ryan",
+   "display": "Carson Hayes Ryan",
+   "run_date": "2026-12-04",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Sun Community News says students in the FEH BOCES Building Trades program built a 380-square-foot tiny house that was auctioned to support the program, and its list of the program's seniors includes a Carson Ryan. The page names the three home districts the students came from but does not say which one he came from.",
+   "file_text": "Was listed as a senior in the FEH BOCES Building Trades program whose students built a 380-square-foot tiny house auctioned to support FEH BOCES, Aug 2022",
+   "source": "Sun Community News",
+   "url": "https://suncommunitynews.com/news/98593/student-built-tiny-house-to-be-auctioned/",
+   "anchors": [
+    "FEH BOCES Building Trades program",
+    "Saranac Lake Central School District, one of the three districts named on the page"
+   ],
+   "quote": "Seniors included: Aiden Bentz, Bailey Charron, Grant Godin, Christopher Hathaway, Shane Jessie, Coleden Lewis, Braedon McFaul, Michael Ray, Carson Ryan, Kealan Ryan and Raymond Santiago.",
+   "missing_gate": "The page names a Carson Ryan, but nothing on it ties him to Saranac Lake directly, so I am not sure it is him.",
+   "confidence": 54,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 22,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2022-08-11",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261204-grace-serene-opened-for-ishani-joshi-at-the-5-spo",
+   "name": "grace.serene",
+   "display": "Grace Serene",
+   "run_date": "2026-12-04",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Bandsintown lists a show at The 5 Spot in Nashville on November 7, 2026, with Grace Serene opening for Ishani Joshi. The listing gives no school, hometown, or family detail for her.",
+   "file_text": "Opened for Ishani Joshi at The 5 Spot in Nashville, Nov 7, 2026",
+   "source": "Bandsintown",
+   "url": "https://www.bandsintown.com/e/108833252",
+   "anchors": [
+    "Nashville, Tennessee, her location on file"
+   ],
+   "quote": "With the incredible Grace Serene opening up the show, get ready for a night to feel all emotions!",
+   "missing_gate": "The listing names a Grace Serene in Nashville, but nothing on it ties her to Rochester or Monroe Community College, so I am not sure it is her.",
+   "confidence": 48,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 16,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "2026-11-07",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261204-sf-david-irving-rebranded-latitude-bookkeeping-as-la",
+   "name": "sf:david-irving",
+   "display": "David Perry",
+   "run_date": "2026-12-04",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "Search copies of David Perry's Latitude Bookkeeping site describe a rebranded Latitude Church Finance site naming him as founder and a client tool called Latitude Flow. The live site, opened during this run, showed the older bookkeeping page and none of those words.",
+   "file_text": "Rebranded Latitude Bookkeeping as Latitude Church Finance and launched a client tool called Latitude Flow",
+   "source": "Latitude Bookkeeping Services",
+   "url": "",
+   "anchors": [
+    "Latitude Bookkeeping Services",
+    "Plattsburgh, New York"
+   ],
+   "quote": "",
+   "missing_gate": "I could not double-check this on the page itself, so I want you to decide.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 24,
+    "source": 6,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
