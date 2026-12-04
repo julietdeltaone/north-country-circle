@@ -7938,6 +7938,19 @@
     "status": "read"
    },
    "url": "https://dmna-ny.meritpages.com/stories/Syracuse-National-Guard-Soldier-Receives-New-Rank-New-Responsibilities/119334226"
+  },
+  {
+   "anchor": "Clarkson University \u00b7 Healthcare",
+   "batch": "PM run + compounding lane \u2014 Dec 3, 2026",
+   "display": "Chidiogor Ofodum",
+   "fact": "Chidiogor Ofodum is involved in Clarkson's African Student Union / Nigerian Student Association community.",
+   "id": "fi-20261203-chidiogor-ofodum-african-student-union",
+   "key": "ms_dior.gor",
+   "learned": "2026-12-03",
+   "name": "ms_dior.gor",
+   "pattern": "milestone",
+   "source": "Clarkson University",
+   "url": "https://diy.clarkson.edu/apply-to-clarkson/the-healthcare-major-a-program-designed-for-the-future/"
   }
  ],
  "patterns": {
