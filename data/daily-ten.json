@@ -1,371 +1,6 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "checked": [
-  {
-   "name": "sf:kathleen-delage",
-   "display": "Kathleen DeLage"
-  },
-  {
-   "name": "katie_marie162",
-   "display": "Katie Bertrand"
-  },
-  {
-   "name": "kaitance.jenks19",
-   "display": "Katie Jenks"
-  },
-  {
-   "name": "sf:kaylee-gilbert",
-   "display": "Kaylee Gilbert"
-  },
-  {
-   "name": "sf:kayleigh-clary",
-   "display": "Kayleigh Clary"
-  },
-  {
-   "name": "sf:kenna-leigh",
-   "display": "Kenna Leigh"
-  },
-  {
-   "name": "muno_khosa",
-   "display": "Khosa Muno"
-  },
-  {
-   "name": "kylgot",
-   "display": "Kyle Gotham"
-  },
-  {
-   "name": "laelcard",
-   "display": "Lael Card"
-  },
-  {
-   "name": "liammillerlynch",
-   "display": "Liam Miller-Lynch"
-  },
-  {
-   "name": "ct:libby thomas",
-   "display": "Libby Thomas"
-  },
-  {
-   "name": "lochlan_bower",
-   "display": "Lochlan Bower"
-  },
-  {
-   "name": "luannbailey",
-   "display": "Luann Bailey"
-  },
-  {
-   "name": "sf:luke-boyle",
-   "display": "Luke Boyle"
-  },
-  {
-   "name": "ct:lydia bartlett",
-   "display": "Lydia Bartlett"
-  },
-  {
-   "name": "lydia_rose_martin",
-   "display": "Lydia Martin"
-  },
-  {
-   "name": "sf:mackenzie-leigh",
-   "display": "Mackenzie Leigh"
-  },
-  {
-   "name": "sf:maddie-morgan",
-   "display": "Maddie Morgan"
-  },
-  {
-   "name": "m4gali3",
-   "display": "Magalie Filion-Maponda"
-  },
-  {
-   "name": "ct:maggie lapinski",
-   "display": "Maggie Lapinski"
-  },
-  {
-   "name": "maliahwright",
-   "display": "Maliah Wright"
-  },
-  {
-   "name": "margaretnordberg",
-   "display": "Margaret Nordberg"
-  },
-  {
-   "name": "marissa989",
-   "display": "Marissa Wood"
-  },
-  {
-   "name": "mark.it5",
-   "display": "Mark Miller"
-  },
-  {
-   "name": "ct:mark wentworth",
-   "display": "Mark Wentworth"
-  },
-  {
-   "name": "max_ferran06",
-   "display": "Max Ferran"
-  },
-  {
-   "name": "sf:mel-zeallor",
-   "display": "Mel Zeallor"
-  },
-  {
-   "name": "mr_writers_block",
-   "display": "Merrick Sinclair"
-  },
-  {
-   "name": "ct:michaela hosmer",
-   "display": "Michaela Hosmer"
-  },
-  {
-   "name": "mdknaebel",
-   "display": "Mike Knaebel"
-  },
-  {
-   "name": "sf:morgan-williams",
-   "display": "Morgan Williams"
-  },
-  {
-   "name": "lafaverspainting",
-   "display": "Nathan LaFaver"
-  },
-  {
-   "name": "tom_nate_ford",
-   "display": "Nathaniel Tomford"
-  },
-  {
-   "name": "lena_musiienko",
-   "display": "Olena Musiienko"
-  },
-  {
-   "name": "goodrowolivia",
-   "display": "Olivia Goodrow"
-  },
-  {
-   "name": "ct:paige alves",
-   "display": "Paige Alves"
-  },
-  {
-   "name": "pmurphy_00",
-   "display": "Patrick Murphy"
-  },
-  {
-   "name": "sf:patrick-tombs",
-   "display": "Patrick Tombs"
-  },
-  {
-   "name": "haller.paula",
-   "display": "Paula Haller"
-  },
-  {
-   "name": "sf:peter-michael",
-   "display": "Peter Michael"
-  },
-  {
-   "name": "philipwangerin",
-   "display": "Philip Wangerin"
-  },
-  {
-   "name": "amotwinsmom",
-   "display": "Rachelle Amo"
-  },
-  {
-   "name": "sf:raedyn-spademan",
-   "display": "Raedyn Spademan"
-  },
-  {
-   "name": "sf:rob-larrabee",
-   "display": "Rob Larrabee"
-  },
-  {
-   "name": "sf:rumbidzai-mushamba",
-   "display": "Rumbidzai Mushamba"
-  },
-  {
-   "name": "ryanpdaniels",
-   "display": "Ryan Daniels"
-  },
-  {
-   "name": "sf:samantha-marocco",
-   "display": "Samantha Marocco"
-  },
-  {
-   "name": "ct:sarah darabon",
-   "display": "Sarah Darabon"
-  },
-  {
-   "name": "sf:sarah-diederich",
-   "display": "Sarah Diederich"
-  },
-  {
-   "name": "sarah.ellabb",
-   "display": "Sarah El-Labban"
-  },
-  {
-   "name": "sarahchristinehaller",
-   "display": "Sarah Haller"
-  },
-  {
-   "name": "the_harpist",
-   "display": "Shannon Boyle"
-  },
-  {
-   "name": "sf:skyler-trumble",
-   "display": "Skyler Trumble"
-  },
-  {
-   "name": "stephanieadamss",
-   "display": "Stephanie Adams"
-  },
-  {
-   "name": "sf:stephen-blackwood-smith",
-   "display": "Stephen Blackwood Smith"
-  },
-  {
-   "name": "sf:steve-evans",
-   "display": "Steve Evans"
-  },
-  {
-   "name": "taylorchudyk",
-   "display": "Taylor Chudyk"
-  },
-  {
-   "name": "sf:toni-squires",
-   "display": "Toni Squires"
-  },
-  {
-   "name": "sf:ujuu-tate",
-   "display": "Ujuu Tate"
-  },
-  {
-   "name": "vale_zhuu",
-   "display": "Valeria Zhukova"
-  },
-  {
-   "name": "sf:acacia-white",
-   "display": "Acacia White"
-  },
-  {
-   "name": "ct:alexis donnely",
-   "display": "Alexis Donnely"
-  },
-  {
-   "name": "sf:alicia-taillon",
-   "display": "Alicia Taillon"
-  },
-  {
-   "name": "sf:alycia-miller-lynch",
-   "display": "Alycia Miller-Lynch"
-  },
-  {
-   "name": "sf:amber-erwin",
-   "display": "Amber Erwin"
-  },
-  {
-   "name": "ct:ana miller",
-   "display": "Ana Miller"
-  },
-  {
-   "name": "anastasiasbakery",
-   "display": "Anastasia Cote"
-  },
-  {
-   "name": "sf:andrew-fox",
-   "display": "Andrew Fox"
-  },
-  {
-   "name": "ct:andrew haas",
-   "display": "Andrew Haas"
-  },
-  {
-   "name": "ct:angie canales",
-   "display": "Angie Canales"
-  },
-  {
-   "name": "sf:ann-parow-mackey",
-   "display": "Ann Parow Mackey"
-  },
-  {
-   "name": "sf:anna-molinero",
-   "display": "Anna Molinero"
-  },
-  {
-   "name": "sf:ashley-stdenis",
-   "display": "Ashley StDenis"
-  },
-  {
-   "name": "sf:beka-martin",
-   "display": "Beka Martin"
-  },
-  {
-   "name": "ct:ben hull",
-   "display": "Ben Hull"
-  }
- ],
- "filed": [
-  {
-   "name": "luannbailey",
-   "display": "Luann Bailey",
-   "facts": [
-    {
-     "text": "Co-owner of Vivid Coffee; helped lead Vermont Green FC's first-ever tifo, Jul 2025",
-     "source": "GatorSports",
-     "url": "https://www.gatorsports.com/story/sports/2025/07/24/vermont-green-have-created-a-unique-experience-for-soccer-fans/85320843007/",
-     "novelty": "expands",
-     "published": "2025-07-24",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "sf:toni-squires",
-   "display": "Toni Squires",
-   "facts": [
-    {
-     "text": "Still listed as a SUNY Canton College Council member at the council's meeting on Feb 10, 2026",
-     "source": "SUNY Canton",
-     "url": "https://www.canton.edu/media/council/CC-Minutes-2-10-26.pdf",
-     "novelty": "expands",
-     "published": "2026-02-10",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "ct:mark wentworth",
-   "display": "Mark Wentworth",
-   "facts": [
-    {
-     "text": "Now listed as Campus Safety & Security Lieutenant at Clarkson University",
-     "source": "Clarkson University",
-     "url": "https://www.clarkson.edu/organizational-chart?field_first_name_value=&field_last_name_value=&field_title_value=&dept_id=All",
-     "novelty": "expands",
-     "published": "",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "max_ferran06",
-   "display": "Max Ferran",
-   "facts": [
-    {
-     "text": "Named a NYSACAC 2025 Scholarship recipient as a Niskayuna High School student attending Clarkson University",
-     "source": "NYSACAC",
-     "url": "https://nysacac.org/news/fall-2025-newsletter",
-     "novelty": "expands",
-     "published": "",
-     "fresh": false
-    }
-   ]
-  }
- ],
- "coverage": {
-  "checked_total": 735,
-  "of": 735,
-  "window_days": 30
- },
- "next_up": [
   {
    "name": "sf:ben-roberts",
    "display": "Ben Roberts"
@@ -405,6 +40,343 @@
   {
    "name": "ct:bryan noble",
    "display": "Bryan Noble"
+  },
+  {
+   "name": "sf:carol-harris-huckle",
+   "display": "Carol Harris Huckle"
+  },
+  {
+   "name": "sf:carson-hayes-ryan",
+   "display": "Carson Hayes Ryan"
+  },
+  {
+   "name": "sf:catherine-m-thomas",
+   "display": "Catherine M Thomas"
+  },
+  {
+   "name": "ct:cayden stickney",
+   "display": "Cayden Stickney"
+  },
+  {
+   "name": "sf:christine-sinicropi-anderson",
+   "display": "Christine Sinicropi Anderson"
+  },
+  {
+   "name": "ct:christine sutter",
+   "display": "Christine Sutter"
+  },
+  {
+   "name": "ct:colby criscitello",
+   "display": "Colby Criscitello"
+  },
+  {
+   "name": "sf:colin-mackey",
+   "display": "Colin Mackey"
+  },
+  {
+   "name": "colleenhackett",
+   "display": "Colleen Hackett"
+  },
+  {
+   "name": "sf:courtney-kelly",
+   "display": "Courtney Kelly"
+  },
+  {
+   "name": "sf:courtney letiecq",
+   "display": "Courtney Letiecq"
+  },
+  {
+   "name": "ct:danielle mcpherson",
+   "display": "Danielle McPherson"
+  },
+  {
+   "name": "ct:danny wangerin",
+   "display": "Danny Wangerin"
+  },
+  {
+   "name": "sf:david-irving",
+   "display": "David Perry"
+  },
+  {
+   "name": "debbiegordon7",
+   "display": "Debbie Gordon"
+  },
+  {
+   "name": "ct:destiny ingram",
+   "display": "Destiny Ingram"
+  },
+  {
+   "name": "ct:destiny snyder",
+   "display": "Destiny Snyder"
+  },
+  {
+   "name": "sf:devon-sutton",
+   "display": "Devon Sutton"
+  },
+  {
+   "name": "sf:dianalyn-martin",
+   "display": "Dianalyn Martin"
+  },
+  {
+   "name": "ct:elena trempe",
+   "display": "Elena Trempe"
+  },
+  {
+   "name": "sf:eli-larson",
+   "display": "Eli Larson"
+  },
+  {
+   "name": "sf:ellen-m-miller",
+   "display": "Ellen M Miller"
+  },
+  {
+   "name": "ellie.jent",
+   "display": "Ellie Jent"
+  },
+  {
+   "name": "ct:emilee mcadoo",
+   "display": "Emilee McAdoo"
+  },
+  {
+   "name": "sf:emily-kendall",
+   "display": "Emily Kendall"
+  },
+  {
+   "name": "sf:emily-zimmer",
+   "display": "Emily Zimmer"
+  },
+  {
+   "name": "sf:erik-lamay",
+   "display": "Erik LaMay"
+  },
+  {
+   "name": "sf:erin-dunham",
+   "display": "Erin Dunham"
+  },
+  {
+   "name": "fdb:esther_brown",
+   "display": "Esther Brown"
+  },
+  {
+   "name": "sf:ethan-hackett",
+   "display": "Ethan Hackett"
+  },
+  {
+   "name": "sf:ethan-thompson",
+   "display": "Ethan Thompson"
+  },
+  {
+   "name": "hamiltonezra",
+   "display": "Ezra Hamilton"
+  },
+  {
+   "name": "sf:g-c-jaggs",
+   "display": "G.C. Jaggs"
+  },
+  {
+   "name": "sf:gabby-olivia",
+   "display": "Gabby Olivia"
+  },
+  {
+   "name": "ct:grace ockrin",
+   "display": "Grace Ockrin"
+  },
+  {
+   "name": "grace.serene",
+   "display": "Grace Serene"
+  },
+  {
+   "name": "sf:grace-zehr-cassulis",
+   "display": "Grace Zehr Cassulis"
+  },
+  {
+   "name": "sf:haley-quinlan-keough",
+   "display": "Haley Quinlan Keough"
+  },
+  {
+   "name": "sf:hannah-whiteford",
+   "display": "Hannah Whiteford"
+  },
+  {
+   "name": "sf:heather-foster-barrigar",
+   "display": "Heather Foster-Barrigar"
+  },
+  {
+   "name": "sf:heather-marie",
+   "display": "Heather Marie"
+  },
+  {
+   "name": "sf:heather-ramsdell",
+   "display": "Heather Ramsdell"
+  },
+  {
+   "name": "sf:hunter-woodrow",
+   "display": "Hunter Woodrow"
+  },
+  {
+   "name": "sf:ilene-lashomb",
+   "display": "Ilene Lashomb"
+  },
+  {
+   "name": "sf:indira-quintana-lala",
+   "display": "Indira Quintana"
+  },
+  {
+   "name": "ct:jack kessler",
+   "display": "Jack Kessler"
+  },
+  {
+   "name": "ct:james fortunato",
+   "display": "James Fortunato"
+  },
+  {
+   "name": "sf:james-gilchrist",
+   "display": "James Gilchrist"
+  },
+  {
+   "name": "sf:james-harmer",
+   "display": "James Harmer"
+  },
+  {
+   "name": "jamesphilipm",
+   "display": "James Meyers"
+  },
+  {
+   "name": "sf:janelle-evans",
+   "display": "Janelle Evans"
+  },
+  {
+   "name": "sf:jared-thibodeau",
+   "display": "Jared Thibodeau"
+  },
+  {
+   "name": "jazmynkyara",
+   "display": "Jazmyn Villnave"
+  },
+  {
+   "name": "sf:jennifer-meyer",
+   "display": "Jennifer Meyer"
+  },
+  {
+   "name": "sf:jesse-braun",
+   "display": "Jesse Braun"
+  },
+  {
+   "name": "sf:jim-holt",
+   "display": "Jim Holt"
+  },
+  {
+   "name": "sf:joe-charlebois",
+   "display": "Joe Charlebois"
+  },
+  {
+   "name": "sf:joe-n-lydia-moore",
+   "display": "Joe Moore"
+  },
+  {
+   "name": "ct:jon mart",
+   "display": "Jon Mart"
+  },
+  {
+   "name": "juliefelicianosec",
+   "display": "Julie Feliciano"
+  },
+  {
+   "name": "ct:julie mcormond",
+   "display": "Julie McOrmond"
+  },
+  {
+   "name": "ct:justin cardinal",
+   "display": "Justin Cardinal"
+  },
+  {
+   "name": "ct:justin daniels",
+   "display": "Justin Daniels"
+  },
+  {
+   "name": "sf:kailee paige",
+   "display": "Kailee Paige"
+  },
+  {
+   "name": "sf:karen-hoover",
+   "display": "Karen Hoover"
+  }
+ ],
+ "filed": [
+  {
+   "name": "ct:bryan noble",
+   "display": "Bryan Noble",
+   "facts": [
+    {
+     "text": "Took part in a DEC Marine Enforcement Unit boat patrol near Erie Basin Pier in Kings County that ticketed two people for possessing 40 tautog out of season, Oct 10, 2026",
+     "source": "New York State Department of Environmental Conservation",
+     "url": "https://content.govdelivery.com/accounts/NYSDECPO/bulletins/42fcd34",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "sf:janelle-evans",
+   "display": "Janelle Evans",
+   "facts": [
+    {
+     "text": "Recorded 8 goals and 11 assists for 19 points in 20 games through Clarkson's 5-0 win over Syracuse, Nov 28, 2026",
+     "source": "Clarkson University Athletics",
+     "url": "https://clarksonathletics.com/sports/womens-ice-hockey/stats",
+     "novelty": "expands",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "checked_total": 735,
+  "of": 735,
+  "window_days": 30
+ },
+ "next_up": [
+  {
+   "name": "ct:kathy eggleson",
+   "display": "Kathy Eggleson"
+  },
+  {
+   "name": "kathy.moulton",
+   "display": "Kathy Moulton"
+  },
+  {
+   "name": "ct:katie mcgrath",
+   "display": "Katie McGrath"
+  },
+  {
+   "name": "sf:katie-wolstenholme",
+   "display": "Katie Wolstenholme"
+  },
+  {
+   "name": "sf:kaylee-hartley",
+   "display": "Kaylee Hartley"
+  },
+  {
+   "name": "sf:kelsey-wilbur",
+   "display": "Kelsey Wilbur"
+  },
+  {
+   "name": "kevindaniels7",
+   "display": "Kevin Daniels"
+  },
+  {
+   "name": "sf:kevin-lynch",
+   "display": "Kevin Lynch"
+  },
+  {
+   "name": "ct:kyle deschaine",
+   "display": "Kyle Deschaine"
+  },
+  {
+   "name": "sf:kyle-prescott",
+   "display": "Kyle Prescott"
   }
  ],
  "unchecked_remaining": 0,
@@ -417,5 +389,5 @@
   "oldest": "2026-11-29"
  },
  "hot": [],
- "note": "Late patrol re-run (third run of Dec 3); 75 checked (the 60 remaining from the 2026-11-28 tier plus the first 15 of 2026-11-29, by name). Filed 4 people, one bullet each, every one parent-verified on its source page and read back in the Sheet exactly once: Luann Bailey (co-owner of Vivid Coffee; helped lead Vermont Green FC's first-ever tifo, Jul 2025 \u2014 GatorSports), Toni Squires (still listed as a SUNY Canton College Council member at the council's Feb 10, 2026 meeting \u2014 SUNY Canton minutes), Mark Wentworth (now listed as Campus Safety & Security Lieutenant at Clarkson \u2014 Clarkson's org chart; his on-file supervisor title came from a message record, so the new title is filed as a change, not an overwrite), and Max Ferran (named a NYSACAC 2025 Scholarship recipient as a Niskayuna High School student attending Clarkson \u2014 NYSACAC Fall 2025 newsletter; his file already carried a separate NYSACAC Writer's Fund item, so this is marked as expanding it). Fresh sweep: none found (dedicated Nov 12 \u2013 Dec 3 sweep across North Country Now, NCPR, NNY360, WWNY, ClickNNY, the four colleges' news and athletics, and health-system news \u2014 the only in-window directory item was JD's own sergeant promotion, ClickNNY, published Nov 25, 2026, and that fact is already on his profile). Discarded at the live-Sheet check as already on file: all four Samantha Marocco leads from the batch research (Saranac Lake Young Arts Association board member and treasurer, her three 2025 Clarkson committee roles, and her October 2025 Educational Leadership Conference poster) \u2014 each already sits in her Sheet footprint. 4 candidates added to Research Command (ledger 854): identity holds for Rumbidzai Mushamba and Maggie Lapinski, a family hold for Max Ferran, and a failed-check record for Mel Zeallor. Four more leads (Rachelle Amo's OneChild board listing, Merrick Sinclair's Hollywood Insider bylines, Margaret Nordberg's mother's death date, and Paige Alves's Fresno State talk) matched cards already waiting in the console, so they were logged as second sources in the run log instead of duplicate cards. Held in the run log only, not candidated: Stephanie Adams (one payroll aggregator), Luke Boyle (already on file), the District 8 election item (about Ben Hull's successor, not Hull), and the Blue House feature (names neither Alicia nor Josh Taillon). 6 of JD's console 'file' decisions reconciled into changes.json. Unharvested photo leads flagged by JD: Christine Sutter, Emily Criscitello, Emmanuel Atindama, Jale -, Joann Duclos, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Hettel, Max Ferran, Megan Converse. Inbox: 3 appended; 1 suppressed."
+ "note": "AM run; 75 checked (the 2026-11-29 tier). Filed 2 bullets across 2 people, each parent-verified on its source page and read back in the Sheet exactly once: Bryan Noble (DEC Marine Enforcement Unit boat patrol near Erie Basin Pier in Kings County that ticketed two people for possessing 40 tautog out of season, Oct 10, 2026 \u2014 DEC bulletin) and Janelle Evans (8 goals and 11 assists for 19 points in 20 games through Clarkson's 5-0 win over Syracuse, Nov 28, 2026 \u2014 Clarkson Athletics stats). Fresh sweep: none found (dedicated Nov 13 \u2013 Dec 4 sweep across North Country Now, NCPR, NNY360, WWNY, ClickNNY, the four colleges' news and athletics, and health-system news \u2014 in-window directory items were already on file, including JD's own sergeant promotion and Adria Tebo's two November goals, or were about non-directory people; a Rochester Regional Health feature on Maura Mayer was real but published Nov 4, outside the window). Discarded at the live-Sheet check as already on file: both Eli Larson leads from the batch research (his College Sports Communicators Academic All-District honor and his Resident Assistant / Axios club launch, both filed Nov 8). Correction flagged in the Fact Inbox: Eli Larson's on-file Fort Hays State bullet rests on a ScoutBasketball mix-up \u2014 Fort Hays State's own roster shows that player is Eli Lawson of Bennington, Kansas, a different person; the old bullet stays under the append-only rule until JD rules. 4 candidates added to Research Command (ledger 858): a family hold for Brian Patraw, identity holds for Carson Hayes Ryan and Grace Serene, and a failed-check record for David Perry. Held in the run log only, not candidated: Grace Ockrin's LegiStorm record (no second fact visible on the page), Bob Blewett's Prabook details (self-reported), Jennifer Meyer's OpenSecrets listing, and Colby Criscitello's rafting bylines. 0 of JD's console 'file' decisions reconciled into changes.json. Unharvested photo leads flagged by JD: Christine Sutter, Emily Criscitello, Emmanuel Atindama, Jale -, Joann Duclos, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Hettel, Max Ferran, Megan Converse. Inbox: 1 appended; 2 suppressed."
 }
