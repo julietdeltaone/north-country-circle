@@ -2,12 +2,12 @@
   "adopted": "2026-10-27",
   "budget": {
     "daily_tranche_pct": 14.3,
-    "expected_pct": 86,
+    "expected_pct": 94,
     "measure": "Usage is reported as a percentage of the weekly allowance, not a token count — the allowance's token size is not published, so the council budgets in percent.",
     "plan": "Power",
-    "read_at": "Dec 3, 2026, 8:00 AM ET",
-    "used_pct": 68,
-    "verdict": "Under pace — 68% used against ~86% even pace, with the week resetting Fri Dec 4, 2026, 7:39 AM EST.",
+    "read_at": "Dec 3, 2026, 10:17 PM ET",
+    "used_pct": 74,
+    "verdict": "Under pace — 74% used against ~94% even pace, with the week resetting Fri Dec 4, 2026, 7:39 AM EST.",
     "week_resets": "Fri Dec 4, 2026, 7:39 AM EST"
   },
   "charter_note": "Charter adopted Oct 27, 2026 (JD). Seven directors; JD interacts only with the Operations roll-up. Everything reports change-only; \"no findings\" is a valid report.",
@@ -220,6 +220,11 @@
     "resource": [
       {
         "date": "2026-12-03",
+        "title": "Daily gauge check: 74% used",
+        "summary": "Under pace — 74% used vs ~94% even pace (week resets Fri Dec 4, 2026, 7:39 AM EST)."
+      },
+      {
+        "date": "2026-12-03",
         "title": "Daily gauge check: 68% used",
         "summary": "Under pace — 68% used vs ~86% even pace (week resets Fri Dec 4, 2026, 7:39 AM EST)."
       },
@@ -242,11 +247,6 @@
         "date": "2026-11-30",
         "title": "Weekly cycle gauge check: 42% used",
         "summary": "On pace — 42% used vs ~42% even pace (week resets Fri Dec 4, 2026, 7:39 AM EST)."
-      },
-      {
-        "date": "2026-11-29",
-        "summary": "Ahead of pace — 35% used vs ~29% even pace (week resets Fri Dec 4, 2026, 7:39 AM EST).",
-        "title": "Daily gauge check: 35% used"
       }
     ],
     "ux": [
