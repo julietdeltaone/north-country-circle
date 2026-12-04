@@ -7994,6 +7994,19 @@
    "pattern": "new_credential",
    "source": "NYSACAC",
    "url": "https://nysacac.org/news/fall-2025-newsletter"
+  },
+  {
+   "anchor": "SUNY Canton \u00b7 men's basketball",
+   "batch": "AM run \u2014 Dec 4, 2026",
+   "display": "Eli Larson",
+   "fact": "Eli Larson's profile says he played for Fort Hays State in 2025-26, but Fort Hays State's own roster shows that player is Eli Lawson of Bennington, Kansas, a different person; the SUNY Canton graduate did not play there.",
+   "id": "fi-20261204-sf-eli-larson-eli-larson-s-profile-says-he-played-for",
+   "key": "sf:eli-larson",
+   "learned": "2026-12-04",
+   "name": "sf:eli-larson",
+   "pattern": "correction",
+   "source": "Fort Hays State University Athletics",
+   "url": "https://fhsuathletics.com/sports/mens-basketball/roster/eli-lawson/9656"
   }
  ],
  "patterns": {
