@@ -22181,6 +22181,109 @@
    "fields": {},
    "published": "2025-05-10",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-sf-rumbidzai-mushamba-co-authored-a-microbiology-resource",
+   "name": "sf:rumbidzai-mushamba",
+   "display": "Rumbidzai Mushamba",
+   "run_date": "2026-12-03",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Rumbidzai Mushamba is named as a co-author on a November 12, 2026 journal article about a Pseudomonas fluorescens evolution experiment, on Susan F. Bailey's ORCID record. Nothing on the record ties her to Clarkson University or engineering education.",
+   "file_text": "Co-authored a Microbiology Resource Announcements article on a Pseudomonas fluorescens evolution experiment, Nov 2026",
+   "source": "ORCID",
+   "url": "https://orcid.org/0000-0002-2294-1229",
+   "anchors": [
+    "the full name Rumbidzai Mushamba"
+   ],
+   "quote": "Microbiology Resource Announcements \u2014 2026-11-12 \u2014 Journal article, Contributors: Beata Moyo-Heath;, Gracious Chigome;, Rumbidzai Mushamba;, Chimaroke Onyeaghala;, Susan F. Bailey;, Annette Rowe",
+   "missing_gate": "The record names a Rumbidzai Mushamba, but nothing on it ties her to Clarkson University or Beitbridge, so I am not sure it is her.",
+   "confidence": 47,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 22,
+    "detail": 13
+   },
+   "fields": {},
+   "published": "2026-11-12",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-ct-maggie-lapinski-worked-for-canton-central-schools-in",
+   "name": "ct:maggie lapinski",
+   "display": "Maggie Lapinski",
+   "run_date": "2026-12-03",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A GovSalaries page says a Margaret Lapinski worked for Canton Central Schools in 2015 and 2016. Canton is the only detail that matches what is on file for Maggie.",
+   "file_text": "Worked for Canton Central Schools in 2015-2016",
+   "source": "GovSalaries",
+   "url": "https://govsalaries.com/lapinski-margaret-n-39227262",
+   "anchors": [
+    "Canton, New York"
+   ],
+   "quote": "Public records show Margaret Lapinski N working for Canton Central Schools from 2015 to 2016.",
+   "missing_gate": "The page names a Margaret Lapinski in Canton, but nothing on it ties her to North Central College or Kansas, so I am not sure it is her.",
+   "confidence": 46,
+   "confidence_parts": {
+    "identity": 22,
+    "source": 12,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-max-ferran06-grew-up-as-a-caregiver-to-his-mother",
+   "name": "max_ferran06",
+   "display": "Max Ferran",
+   "run_date": "2026-12-03",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "In his own words in the NYSACAC Fall 2025 newsletter, Max Ferran says he grew up as a caregiver to his mother, who has cerebral palsy.",
+   "file_text": "Grew up as a caregiver to his mother, who has cerebral palsy",
+   "source": "NYSACAC",
+   "url": "https://nysacac.org/news/fall-2025-newsletter",
+   "anchors": [
+    "Niskayuna High School",
+    "Clarkson University"
+   ],
+   "quote": "Growing up as a caregiver to my mother, who has cerebral palsy, has shaped my resilience, creativity, and drive.",
+   "missing_gate": "This is about Max's family, so I always check with you first.",
+   "confidence": 84,
+   "confidence_parts": {
+    "identity": 46,
+    "source": 22,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261203-sf-mel-zeallor-sells-through-a-jotform-product-orde",
+   "name": "sf:mel-zeallor",
+   "display": "Mel Zeallor",
+   "run_date": "2026-12-03",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "A Jotform order form that turned up under Presmel Designs belongs to a different business, Bellstead Creations. The page never names Mel Zeallor or Presmel Designs.",
+   "file_text": "Sells through a Jotform product order form for Presmel Designs",
+   "source": "Jotform",
+   "url": "",
+   "anchors": [],
+   "quote": "",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 12,
+   "confidence_parts": {
+    "identity": 4,
+    "source": 4,
+    "detail": 4
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
