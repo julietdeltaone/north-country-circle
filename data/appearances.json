@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1712,
+  "total": 1715,
   "dated": 77,
-  "undated": 1635,
-  "placed": 1541,
+  "undated": 1638,
+  "placed": 1544,
   "unplaced": 171,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -4370,6 +4370,18 @@
    "place_src": "text"
   },
   {
+   "di": 458,
+   "display": "Carson Hayes Ryan",
+   "text": "Was listed as a senior in the FEH BOCES Building Trades program whose students built a 380-square-foot tiny house auctioned to support FEH BOCES, Aug 2022 (Sun Community News)",
+   "source": "Sun Community News",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.3290,-74.1313",
+   "place": "Saranac Lake, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 733,
    "display": "Carson Smith",
    "text": "Graduated from SUNY Canton's Construction Technology: Management program, May 2022 (SUNY Canton)",
@@ -6036,6 +6048,18 @@
    "pid": "44.6995,-73.4529",
    "place": "Plattsburgh, New York",
    "place_src": "text"
+  },
+  {
+   "di": 477,
+   "display": "David Perry",
+   "text": "Rebranded Latitude Bookkeeping as Latitude Church Finance and launched a client tool called Latitude Flow (Latitude Bookkeeping Services)",
+   "source": "Latitude Bookkeeping Services",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6995,-73.4529",
+   "place": "Plattsburgh, NY",
+   "place_src": "profile"
   },
   {
    "di": 477,
@@ -17646,6 +17670,18 @@
    "display": "Rumbidzai Mushamba",
    "text": "Co-authored \"Spatial Visualization Gains by Mode in Lower-PSVT:R First-Year Engineers,\" presented at the ASEE 2026 conference, Jun 2026 (University of Cincinnati)",
    "source": "University of Cincinnati",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 613,
+   "display": "Rumbidzai Mushamba",
+   "text": "Co-authored a Microbiology Resource Announcements article on a Pseudomonas fluorescens evolution experiment, Nov 2026 (ORCID)",
+   "source": "ORCID",
    "url": "",
    "published": "",
    "fresh": false,
