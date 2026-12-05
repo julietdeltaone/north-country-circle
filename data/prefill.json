@@ -4,30 +4,6 @@
  "suggestions": [],
  "auto_apply": [
   {
-   "key": "sf:connor-caldwell",
-   "display": "Connor Caldwell",
-   "field": "first_contact",
-   "value": "2026-12-05",
-   "conf": 93,
-   "id": "pf-6394633cc0"
-  },
-  {
-   "key": "sf:hunter-woodrow",
-   "display": "Hunter Woodrow",
-   "field": "first_contact",
-   "value": "2026-12-05",
-   "conf": 93,
-   "id": "pf-f6367c42f3"
-  },
-  {
-   "key": "sf:sara-badeau",
-   "display": "Sara Badeau",
-   "field": "first_contact",
-   "value": "2026-12-05",
-   "conf": 93,
-   "id": "pf-911b9416af"
-  },
-  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
@@ -60,7 +36,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 18,
+   "tentative_floor": 16,
    "shelved": 2,
    "corroboration": 1
   },
@@ -71,16 +47,6 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
-    "rules": [
-     "tentative_floor"
-    ]
-   },
-   {
-    "id": "pf-a4c989c515",
-    "key": "cashhyyy",
-    "display": "Cashlynn Colbert",
-    "field": "location_on_file",
-    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
@@ -171,16 +137,6 @@
     "display": "Philip Wangerin",
     "field": "location_on_file",
     "value": "Canton, NY",
-    "rules": [
-     "tentative_floor"
-    ]
-   },
-   {
-    "id": "pf-5b6da55f7a",
-    "key": "ct:susan buckley",
-    "display": "Susan Buckley",
-    "field": "location_on_file",
-    "value": "Potsdam, NY",
     "rules": [
      "tentative_floor"
     ]
