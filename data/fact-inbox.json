@@ -8023,6 +8023,71 @@
     "status": "read"
    },
    "url": "https://fhsuathletics.com/sports/mens-basketball/roster/eli-lawson/9656"
+  },
+  {
+   "anchor": "Clarkson University \u00b7 physical therapy",
+   "batch": "AM run \u2014 Dec 5, 2026",
+   "display": "Jaime Bicknell",
+   "fact": "Jaime Bicknell is listed as Clinical Associate Professor and Director of Clinical Education at Clarkson University in the university's 2026 organizational chart.",
+   "id": "fi-20261205-sf-jaime-bicknell-jaime-bicknell-is-listed-as-clinical-ass",
+   "key": "sf:jaime-bicknell",
+   "learned": "2026-12-05",
+   "name": "sf:jaime-bicknell",
+   "pattern": "title_change",
+   "source": "Clarkson University",
+   "url": "https://www.clarkson.edu/organizational-chart?field_first_name_value=&field_last_name_value=Bicknell&field_title_value=&dept_id=All"
+  },
+  {
+   "anchor": "SUNY Potsdam \u00b7 Law Enforcement Training Institute",
+   "batch": "AM run \u2014 Dec 5, 2026",
+   "display": "Emma Gravlin",
+   "fact": "Emma Gravlin graduated from SUNY Potsdam's Law Enforcement Training Institute as a pre-employment student, earning her New York State basic police training certification on December 12, 2025.",
+   "id": "fi-20261205-ct-emma-gravlin-emma-gravlin-graduated-from-suny-potsdam",
+   "key": "ct:emma gravlin",
+   "learned": "2026-12-05",
+   "name": "ct:emma gravlin",
+   "pattern": "milestone",
+   "source": "SUNY Potsdam",
+   "url": "https://www.potsdam.edu/news/lawenforcementfallgraduates25"
+  },
+  {
+   "anchor": "University of Scranton \u00b7 ROTC",
+   "batch": "AM run \u2014 Dec 5, 2026",
+   "display": "Evan Dimakas",
+   "fact": "Evan Dimakas served as an MSIII cadet on the University of Scranton Royal Warrior Battalion's Ranger Challenge team that competed at Camp Smith, New York, on October 22-24, 2010.",
+   "id": "fi-20261205-sf-evan-dimakas-evan-dimakas-served-as-an-msiii-cadet-on",
+   "key": "sf:evan-dimakas",
+   "learned": "2026-12-05",
+   "name": "sf:evan-dimakas",
+   "pattern": "milestone",
+   "source": "University of Scranton",
+   "url": "http://digitalservices.scranton.edu/digital/collection/publications/id/191/rec/5"
+  },
+  {
+   "anchor": "University of Scranton \u00b7 ROTC",
+   "batch": "AM run \u2014 Dec 5, 2026",
+   "display": "Evan Dimakas",
+   "fact": "Evan Dimakas organized the hands-on drills for local high-school students in the University of Scranton's University of Success program on March 5, 2011.",
+   "id": "fi-20261205-sf-evan-dimakas-evan-dimakas-organized-the-hands-on-dril",
+   "key": "sf:evan-dimakas",
+   "learned": "2026-12-05",
+   "name": "sf:evan-dimakas",
+   "pattern": "milestone",
+   "source": "University of Scranton",
+   "url": "https://www.scranton.edu/academics/cas/military-science/docs/April%202011"
+  },
+  {
+   "anchor": "University of Scranton \u00b7 ROTC",
+   "batch": "AM run \u2014 Dec 5, 2026",
+   "display": "Evan Dimakas",
+   "fact": "Evan Dimakas, as an MSIV senior in the Royal Warrior Battalion, helped organize ROTC's Spring Field Training Exercise at Fort Dix, New Jersey, on March 30, 2012.",
+   "id": "fi-20261205-sf-evan-dimakas-evan-dimakas-as-an-msiv-senior-in-the-ro",
+   "key": "sf:evan-dimakas",
+   "learned": "2026-12-05",
+   "name": "sf:evan-dimakas",
+   "pattern": "milestone",
+   "source": "The Aquinas",
+   "url": "https://archives.scranton.edu/digital/api/collection/aquinas/id/20349/download"
   }
  ],
  "patterns": {
