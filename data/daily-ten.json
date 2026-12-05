@@ -1,343 +1,6 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "checked": [
-  {
-   "name": "ct:kathy eggleson",
-   "display": "Kathy Eggleson"
-  },
-  {
-   "name": "kathy.moulton",
-   "display": "Kathy Moulton"
-  },
-  {
-   "name": "ct:katie mcgrath",
-   "display": "Katie McGrath"
-  },
-  {
-   "name": "sf:katie-wolstenholme",
-   "display": "Katie Wolstenholme"
-  },
-  {
-   "name": "sf:kaylee-hartley",
-   "display": "Kaylee Hartley"
-  },
-  {
-   "name": "sf:kelsey-wilbur",
-   "display": "Kelsey Wilbur"
-  },
-  {
-   "name": "kevindaniels7",
-   "display": "Kevin Daniels"
-  },
-  {
-   "name": "sf:kevin-lynch",
-   "display": "Kevin Lynch"
-  },
-  {
-   "name": "ct:kyle deschaine",
-   "display": "Kyle Deschaine"
-  },
-  {
-   "name": "sf:kyle-prescott",
-   "display": "Kyle Prescott"
-  },
-  {
-   "name": "sf:lexi-kennedy-labombard",
-   "display": "Lexi Kennedy LaBombard"
-  },
-  {
-   "name": "sf:liz-wangerin",
-   "display": "Liz Wangerin"
-  },
-  {
-   "name": "sf:maddy-cusworth",
-   "display": "Maddy Cusworth"
-  },
-  {
-   "name": "ct:maggie thibodeau",
-   "display": "Maggie Thibodeau"
-  },
-  {
-   "name": "sf:maggie-tibs",
-   "display": "Maggie Tibs"
-  },
-  {
-   "name": "sf:marissa-carl",
-   "display": "Marissa Carl"
-  },
-  {
-   "name": "ct:mark dehoff",
-   "display": "Mark Dehoff"
-  },
-  {
-   "name": "sf:martha-martin",
-   "display": "Martha Martin"
-  },
-  {
-   "name": "sf:matthew-cote",
-   "display": "Matthew Cote"
-  },
-  {
-   "name": "ct:meg howard",
-   "display": "Meg Howard"
-  },
-  {
-   "name": "ct:megan daniels",
-   "display": "Megan Daniels"
-  },
-  {
-   "name": "sf:megan-eurto",
-   "display": "Megan Eurto"
-  },
-  {
-   "name": "sf:merria-figueiredo",
-   "display": "Merria Figueiredo"
-  },
-  {
-   "name": "ct:mike coventry",
-   "display": "Mike Coventry"
-  },
-  {
-   "name": "sf:molly-criscitello",
-   "display": "Molly Criscitello"
-  },
-  {
-   "name": "sf:morgan-arquette",
-   "display": "Morgan Arquette"
-  },
-  {
-   "name": "sf:murray",
-   "display": "Murray"
-  },
-  {
-   "name": "ct:natalie southworth",
-   "display": "Natalie Southworth"
-  },
-  {
-   "name": "ct:noah marshall",
-   "display": "Noah Marshall"
-  },
-  {
-   "name": "oliviamariegrant",
-   "display": "Olivia Grant"
-  },
-  {
-   "name": "ct:olivia huntly",
-   "display": "Olivia Huntly"
-  },
-  {
-   "name": "sf:paige-davis",
-   "display": "Paige Davis"
-  },
-  {
-   "name": "sf:peter-johnson",
-   "display": "Peter Johnson"
-  },
-  {
-   "name": "sf:phyllis-paladin",
-   "display": "Phyllis Paladin"
-  },
-  {
-   "name": "sf:rachel-kushner",
-   "display": "Rachel Kushner"
-  },
-  {
-   "name": "sf:rebecca-guldan",
-   "display": "Rebecca Guldan"
-  },
-  {
-   "name": "richard.haller",
-   "display": "Richard Haller"
-  },
-  {
-   "name": "ct:richard tacchino",
-   "display": "Richard Tacchino"
-  },
-  {
-   "name": "sf:rohallah-hakimvand",
-   "display": "Rohallah Hakimvand"
-  },
-  {
-   "name": "sf:wisdom",
-   "display": "Rojanni Wisdom"
-  },
-  {
-   "name": "sf:ryan-blount",
-   "display": "Ryan Blount"
-  },
-  {
-   "name": "ct:ryleigh combs",
-   "display": "Ryleigh Combs"
-  },
-  {
-   "name": "ct:sarah garber",
-   "display": "Sarah Garber"
-  },
-  {
-   "name": "sf:shania-clayton",
-   "display": "Shania Clayton"
-  },
-  {
-   "name": "sf:sian-miller",
-   "display": "Sian Miller"
-  },
-  {
-   "name": "sierra_damon",
-   "display": "Sierra Damon"
-  },
-  {
-   "name": "sf:song-yi-lee",
-   "display": "Song Yi Lee"
-  },
-  {
-   "name": "sf:stephanie-elisa",
-   "display": "Stephanie Elisa"
-  },
-  {
-   "name": "sf:stephanie-reasoner",
-   "display": "Stephanie Reasoner"
-  },
-  {
-   "name": "ct:susan brown",
-   "display": "Susan Brown"
-  },
-  {
-   "name": "sf:ticia-cudjoe",
-   "display": "Ticia Cudjoe"
-  },
-  {
-   "name": "ct:tim gault",
-   "display": "Tim Gault"
-  },
-  {
-   "name": "ct:tim parker",
-   "display": "Tim Parker"
-  },
-  {
-   "name": "ct:timothy jenkins",
-   "display": "Timothy Jenkins"
-  },
-  {
-   "name": "ct:timothy kunkle",
-   "display": "Timothy Kunkle"
-  },
-  {
-   "name": "ct:wayne lougheed",
-   "display": "Wayne Lougheed"
-  },
-  {
-   "name": "ct:william dunphey",
-   "display": "William Dunphey"
-  },
-  {
-   "name": "sf:willow-rosemarie",
-   "display": "Willow Edwards"
-  },
-  {
-   "name": "sf:zachary-dean",
-   "display": "Zachary Dean"
-  },
-  {
-   "name": "ct:zenna dale",
-   "display": "Zenna Dale"
-  },
-  {
-   "name": "sf:alexander-hacker",
-   "display": "Alexander Hacker"
-  },
-  {
-   "name": "sf:alisha-ohl",
-   "display": "Alisha Ohl"
-  },
-  {
-   "name": "fdb:amber_ingram",
-   "display": "Amber Ingram"
-  },
-  {
-   "name": "ct:annabelle boudreau",
-   "display": "Annabelle Boudreau"
-  },
-  {
-   "name": "ct:azlyn richardson",
-   "display": "Azlyn Richardson"
-  },
-  {
-   "name": "fdb:b._ryan_dunphey",
-   "display": "B. Ryan Dunphey"
-  },
-  {
-   "name": "sf:bartlomiej-brodzki",
-   "display": "Bartlomiej Brodzki"
-  },
-  {
-   "name": "sf:ben-newton",
-   "display": "Ben Newton"
-  },
-  {
-   "name": "ct:blake burr",
-   "display": "Blake Burr"
-  },
-  {
-   "name": "sf:bob-dale",
-   "display": "Bob Dale"
-  },
-  {
-   "name": "sf:breanne-sapp",
-   "display": "Breanne Sapp"
-  },
-  {
-   "name": "bree.rogers545",
-   "display": "Bree Rogers"
-  },
-  {
-   "name": "sf:brenden-vanhorn",
-   "display": "Brenden Vanhorn"
-  },
-  {
-   "name": "sf:brenna-mcgrath",
-   "display": "Brenna McGrath"
-  },
-  {
-   "name": "ct:brian hanlin",
-   "display": "Brian Hanlin"
-  }
- ],
- "filed": [
-  {
-   "name": "ct:bryan noble",
-   "display": "Bryan Noble",
-   "facts": [
-    {
-     "text": "Took part in a DEC Marine Enforcement Unit boat patrol near Erie Basin Pier in Kings County that ticketed two people for possessing 40 tautog out of season, Oct 10, 2026",
-     "source": "New York State Department of Environmental Conservation",
-     "url": "https://content.govdelivery.com/accounts/NYSDECPO/bulletins/42fcd34",
-     "novelty": "new",
-     "published": "",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "sf:janelle-evans",
-   "display": "Janelle Evans",
-   "facts": [
-    {
-     "text": "Recorded 8 goals and 11 assists for 19 points in 20 games through Clarkson's 5-0 win over Syracuse, Nov 28, 2026",
-     "source": "Clarkson University Athletics",
-     "url": "https://clarksonathletics.com/sports/womens-ice-hockey/stats",
-     "novelty": "expands",
-     "published": "",
-     "fresh": false
-    }
-   ]
-  }
- ],
- "coverage": {
-  "checked_total": 735,
-  "of": 735,
-  "window_days": 30
- },
- "next_up": [
   {
    "name": "briettapaladin",
    "display": "Brietta Paladin"
@@ -377,6 +40,443 @@
   {
    "name": "sf:cody-dennis",
    "display": "Cody Dennis"
+  },
+  {
+   "name": "sf:conor-miller-lynch",
+   "display": "Conor Miller-Lynch"
+  },
+  {
+   "name": "sf:corbin-ladison",
+   "display": "Corbin Ladison"
+  },
+  {
+   "name": "sf:cristian-ruiz-marquez",
+   "display": "Cristian Ruiz-Marquez"
+  },
+  {
+   "name": "sf:danica-dunphey",
+   "display": "Danica Dunphey"
+  },
+  {
+   "name": "daniel__manor",
+   "display": "Daniel Manor"
+  },
+  {
+   "name": "ct:danny witkop",
+   "display": "Danny Witkop"
+  },
+  {
+   "name": "sf:david-disalvo",
+   "display": "David DiSalvo"
+  },
+  {
+   "name": "ct:david tomford",
+   "display": "David Tomford"
+  },
+  {
+   "name": "sf:debbie-flack",
+   "display": "Debbie Flack"
+  },
+  {
+   "name": "nahhhhhhh.hhh",
+   "display": "Dimitri Damon"
+  },
+  {
+   "name": "sf:donovan-patraw",
+   "display": "Donovan Patraw"
+  },
+  {
+   "name": "eli.e.thomas",
+   "display": "Eli Thomas"
+  },
+  {
+   "name": "ct:emma gravlin",
+   "display": "Emma Gravlin"
+  },
+  {
+   "name": "catchandtrelease",
+   "display": "Eric Trelease"
+  },
+  {
+   "name": "sf:evan-dimakas",
+   "display": "Evan Dimakas"
+  },
+  {
+   "name": "sf:grace cicchinelli",
+   "display": "Grace Cicchinelli"
+  },
+  {
+   "name": "sf:heather-shattuck",
+   "display": "Heather Shattuck"
+  },
+  {
+   "name": "sf:ian-conner",
+   "display": "Ian Conner"
+  },
+  {
+   "name": "sf:ian-wilson",
+   "display": "Ian Wilson"
+  },
+  {
+   "name": "sf:ilene-rose",
+   "display": "Ilene Rose"
+  },
+  {
+   "name": "sf:isabelle-westerman",
+   "display": "Isabelle Westerman"
+  },
+  {
+   "name": "sf:isreal-tyler",
+   "display": "Isreal Tyler"
+  },
+  {
+   "name": "sf:jackie-card",
+   "display": "Jackie Card"
+  },
+  {
+   "name": "sf:jackie-shampine",
+   "display": "Jackie Shampine"
+  },
+  {
+   "name": "sf:jaime-bicknell",
+   "display": "Jaime Bicknell"
+  },
+  {
+   "name": "ct:jason sweet",
+   "display": "Jason Sweet"
+  },
+  {
+   "name": "jdmeyers_",
+   "display": "JD Meyers"
+  },
+  {
+   "name": "sf:jenna-smellie",
+   "display": "Jenna Smellie"
+  },
+  {
+   "name": "sf:jennifer-gallagher-moore",
+   "display": "Jennifer Gallagher Moore"
+  },
+  {
+   "name": "wholehearted_wife",
+   "display": "Jennifer Trelease"
+  },
+  {
+   "name": "sf:jennifer-kevin-blanchard",
+   "display": "Jennifer-Kevin Blanchard"
+  },
+  {
+   "name": "jessicaeevans",
+   "display": "Jess Evans"
+  },
+  {
+   "name": "ct:jessica braman",
+   "display": "Jessica Braman"
+  },
+  {
+   "name": "sf:jessica-osypiewski",
+   "display": "Jessica Osypiewski"
+  },
+  {
+   "name": "sf:jillian-chapman",
+   "display": "Jillian Chapman"
+  },
+  {
+   "name": "sf:joann-duclos",
+   "display": "Joann Duclos"
+  },
+  {
+   "name": "ct:joe mastro",
+   "display": "Joe Mastro"
+  },
+  {
+   "name": "sf:josiah-tabolt",
+   "display": "Josiah Tabolt"
+  },
+  {
+   "name": "sf:judith-tomford",
+   "display": "Judith Tomford"
+  },
+  {
+   "name": "sf:judson-foote",
+   "display": "Judson Foote"
+  },
+  {
+   "name": "sf:julianna-smith",
+   "display": "Julianna Smith"
+  },
+  {
+   "name": "kalbelleau",
+   "display": "Kallie Belleau"
+  },
+  {
+   "name": "sf:kara-ferguson",
+   "display": "Kara Ferguson"
+  },
+  {
+   "name": "sf:katelynne-kulp",
+   "display": "Katelynne Kulp"
+  },
+  {
+   "name": "sf:kayla-ervin",
+   "display": "Kayla Ervin"
+  },
+  {
+   "name": "kaylawatkins8",
+   "display": "Kayla Hettel"
+  },
+  {
+   "name": "sf:kayla-watkins",
+   "display": "Kayla Watkins"
+  },
+  {
+   "name": "sf:kwadwo-appiah-kubi",
+   "display": "Kwadwo Appiah-Kubi"
+  },
+  {
+   "name": "sf:kyle-davis",
+   "display": "Kyle Davis"
+  },
+  {
+   "name": "fdb:lacey_matott",
+   "display": "Lacey Matott"
+  },
+  {
+   "name": "countess_lepevi",
+   "display": "Leslie Perri"
+  },
+  {
+   "name": "sf:liana-sinclair",
+   "display": "Liana Hull"
+  },
+  {
+   "name": "sf:lindsey-elaine",
+   "display": "Lindsey Elaine"
+  },
+  {
+   "name": "sf:lisa-arquette",
+   "display": "Lisa Arquette"
+  },
+  {
+   "name": "sf:loni-hughes-recker",
+   "display": "Loni Hughes Recker"
+  },
+  {
+   "name": "sf:lydia-d-m",
+   "display": "Lydia Dale"
+  },
+  {
+   "name": "fdb:maggie_marceau",
+   "display": "Maggie Marceau"
+  },
+  {
+   "name": "sf:makiah-barber",
+   "display": "Makiah Barber"
+  },
+  {
+   "name": "mallory_greene",
+   "display": "Mallory Greene"
+  },
+  {
+   "name": "sf:maria-tallo",
+   "display": "Maria Criscitello"
+  },
+  {
+   "name": "sf:mark-cornett",
+   "display": "Mark Cornett"
+  },
+  {
+   "name": "martinlovell.8",
+   "display": "Martin Lovell"
+  },
+  {
+   "name": "sf:matthew-hazen",
+   "display": "Matthew Hazen"
+  },
+  {
+   "name": "ct:matthew tomford",
+   "display": "Matthew Tomford"
+  },
+  {
+   "name": "sf:matthew-volz",
+   "display": "Matthew Volz"
+  }
+ ],
+ "filed": [
+  {
+   "name": "sf:brittany-disalvo",
+   "display": "Brittany DiSalvo",
+   "facts": [
+    {
+     "text": "Co-teaching 'Neuroscience of Brain Injuries' for Clarkson University's Project Challenge 2027 for North Country high school students, Jan-Feb 2027",
+     "source": "Clarkson University",
+     "url": "https://www.clarkson.edu/academics/research/labs-centers/stem-education/project-challenge",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "sf:david-disalvo",
+   "display": "David DiSalvo",
+   "facts": [
+    {
+     "text": "Co-teaching 'Neuroscience of Brain Injuries' for Clarkson University's Project Challenge 2027 for North Country high school students, Jan-Feb 2027",
+     "source": "Clarkson University",
+     "url": "https://www.clarkson.edu/academics/research/labs-centers/stem-education/project-challenge",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "sf:jaime-bicknell",
+   "display": "Jaime Bicknell",
+   "facts": [
+    {
+     "text": "Listed as Clinical Associate Professor and Director of Clinical Education at Clarkson University in the university's organizational chart, 2026",
+     "source": "Clarkson University",
+     "url": "https://www.clarkson.edu/organizational-chart?field_first_name_value=&field_last_name_value=Bicknell&field_title_value=&dept_id=All",
+     "novelty": "expands",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "sf:jillian-chapman",
+   "display": "Jillian Chapman",
+   "facts": [
+    {
+     "text": "Assigned NPI 1225917826 as a physician assistant, Aug 28, 2025, with a primary Colorado PA license (PA.0009363) and a New York PA license (034008)",
+     "source": "NPPES NPI Registry",
+     "url": "https://npiregistry.cms.hhs.gov/provider-view/1225917826",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "ct:emma gravlin",
+   "display": "Emma Gravlin",
+   "facts": [
+    {
+     "text": "Graduated from SUNY Potsdam's Law Enforcement Training Institute as a pre-employment student, earning her New York State basic police training certification, Dec 12, 2025",
+     "source": "SUNY Potsdam",
+     "url": "https://www.potsdam.edu/news/lawenforcementfallgraduates25",
+     "novelty": "expands",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "sf:grace cicchinelli",
+   "display": "Grace Cicchinelli",
+   "facts": [
+    {
+     "text": "Named to St. Lawrence University's Dean's List for Spring 2023",
+     "source": "St. Lawrence University",
+     "url": "https://www.stlawu.edu/offices/academic-affairs/deans-list-spring-2023",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "sf:evan-dimakas",
+   "display": "Evan Dimakas",
+   "facts": [
+    {
+     "text": "Served as an MSIII cadet on the University of Scranton Royal Warrior Battalion's Ranger Challenge team that competed at Camp Smith, New York, Oct 22-24, 2010",
+     "source": "University of Scranton",
+     "url": "http://digitalservices.scranton.edu/digital/collection/publications/id/191/rec/5",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    },
+    {
+     "text": "Organized the hands-on drills for local high-school students in the University of Scranton's University of Success program, Mar 5, 2011",
+     "source": "University of Scranton",
+     "url": "https://www.scranton.edu/academics/cas/military-science/docs/April%202011",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    },
+    {
+     "text": "As an MSIV senior in the Royal Warrior Battalion, helped organize ROTC's Spring Field Training Exercise at Fort Dix, New Jersey, Mar 30, 2012",
+     "source": "The Aquinas",
+     "url": "https://archives.scranton.edu/digital/api/collection/aquinas/id/20349/download",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "sf:heather-shattuck",
+   "display": "Heather Shattuck",
+   "facts": [
+    {
+     "text": "Co-authored Poster 115, 'Using a Simulated Individualized Education Program Meeting to Promote Effective Interprofessional & Family-Centered Communication,' at the AOTA Education Summit, Nov 2023",
+     "source": "American Occupational Therapy Association",
+     "url": "https://www.aota.org/events/calendar/-/media/corporate/files/conferencedocs/2023/education-summit/2023-ed-summit.pdf",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "checked_total": 735,
+  "of": 735,
+  "window_days": 30
+ },
+ "next_up": [
+  {
+   "name": "ct:megan davis",
+   "display": "Megan Davis"
+  },
+  {
+   "name": "sf:megan-eddy",
+   "display": "Megan Eddy"
+  },
+  {
+   "name": "megan.furner",
+   "display": "Megan Furner"
+  },
+  {
+   "name": "meg.peddle",
+   "display": "Megan Peddle"
+  },
+  {
+   "name": "sf:meghan-arquette",
+   "display": "Meghan Arquette"
+  },
+  {
+   "name": "micahmcculley_",
+   "display": "Micah McCulley"
+  },
+  {
+   "name": "sf:michelle-chartier",
+   "display": "Michelle Chartier"
+  },
+  {
+   "name": "michelledaniels9",
+   "display": "Michelle Daniels"
+  },
+  {
+   "name": "ct:michelle larson",
+   "display": "Michelle Larson"
+  },
+  {
+   "name": "sf:michelle-shirley",
+   "display": "Michelle Shirley"
   }
  ],
  "unchecked_remaining": 0,
@@ -389,5 +489,5 @@
   "oldest": "2026-11-30"
  },
  "hot": [],
- "note": "AM run; 75 checked (the 2026-11-29 tier). Filed 2 bullets across 2 people, each parent-verified on its source page and read back in the Sheet exactly once: Bryan Noble (DEC Marine Enforcement Unit boat patrol near Erie Basin Pier in Kings County that ticketed two people for possessing 40 tautog out of season, Oct 10, 2026 \u2014 DEC bulletin) and Janelle Evans (8 goals and 11 assists for 19 points in 20 games through Clarkson's 5-0 win over Syracuse, Nov 28, 2026 \u2014 Clarkson Athletics stats). Fresh sweep: none found (dedicated Nov 13 \u2013 Dec 4 sweep across North Country Now, NCPR, NNY360, WWNY, ClickNNY, the four colleges' news and athletics, and health-system news \u2014 in-window directory items were already on file, including JD's own sergeant promotion and Adria Tebo's two November goals, or were about non-directory people; a Rochester Regional Health feature on Maura Mayer was real but published Nov 4, outside the window). Discarded at the live-Sheet check as already on file: both Eli Larson leads from the batch research (his College Sports Communicators Academic All-District honor and his Resident Assistant / Axios club launch, both filed Nov 8). Correction flagged in the Fact Inbox: Eli Larson's on-file Fort Hays State bullet rests on a ScoutBasketball mix-up \u2014 Fort Hays State's own roster shows that player is Eli Lawson of Bennington, Kansas, a different person; the old bullet stays under the append-only rule until JD rules. 0 candidates added to Research Command (ledger 858): a family hold for Brian Patraw, identity holds for Carson Hayes Ryan and Grace Serene, and a failed-check record for David Perry. Held in the run log only, not candidated: Grace Ockrin's LegiStorm record (no second fact visible on the page), Bob Blewett's Prabook details (self-reported), Jennifer Meyer's OpenSecrets listing, and Colby Criscitello's rafting bylines. 7 of JD's console 'file' decisions reconciled into changes.json. Unharvested photo leads flagged by JD: Christine Sutter, Emily Criscitello, Emmanuel Atindama, Jale -, Joann Duclos, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Hettel, Max Ferran, Megan Converse. Inbox: 0 appended; 3 suppressed."
+ "note": "AM run (completed in the evening after the original run stopped once its filings were in): 75 checked (the 2026-11-30 tier). Filed 11 bullets across 8 people, each parent-verified on its source page and read back in the Sheet exactly once: Brittany and David DiSalvo (co-teaching 'Neuroscience of Brain Injuries' for Clarkson's Project Challenge 2027), Jaime Bicknell (listed as Clinical Associate Professor and Director of Clinical Education in Clarkson's 2026 organizational chart \u2014 her on-file title said Clinical Assistant Professor, so the new wording was filed as a dated bullet and the structured fields were left alone), Jillian Chapman (NPI assigned Aug 28, 2025, as a physician assistant with Colorado and New York PA licenses), Emma Gravlin (SUNY Potsdam Law Enforcement Training Institute graduate as a pre-employment student with her state basic police training certification, Dec 12, 2025), Grace Cicchinelli (St. Lawrence University Dean's List, Spring 2023), Evan Dimakas (three University of Scranton ROTC records, 2010-2012), and Heather Shattuck (co-author on an AOTA Education Summit poster, Nov 2023). Fresh sweep: no fresh winner was filed \u2014 none of this run's verified filings carried an in-window publication date, and the interrupted run preserved no separate sweep winner. Discarded at the live-Sheet check as already on file: Kwadwo Appiah-Kubi's tenure fact. 0 candidates added to Research Command (ledger 858) \u2014 the interrupted run's unfiled leads were not preserved, so nothing was reconstructed after the fact. 0 of JD's console 'file' decisions were pending reconciliation. Unharvested photo leads flagged by JD: Christine Sutter, Emily Criscitello, Emmanuel Atindama, Jale -, Joann Duclos, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Hettel, Max Ferran, Megan Converse. Inbox: 5 appended; 5 suppressed."
 }
