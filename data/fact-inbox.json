@@ -7967,6 +7967,10 @@
    "name": "luannbailey",
    "pattern": "milestone",
    "source": "GatorSports",
+   "state": {
+    "at": "2026-12-05T03:32:49.473Z",
+    "status": "read"
+   },
    "url": "https://www.gatorsports.com/story/sports/2025/07/24/vermont-green-have-created-a-unique-experience-for-soccer-fans/85320843007/"
   },
   {
@@ -7980,6 +7984,10 @@
    "name": "ct:mark wentworth",
    "pattern": "milestone",
    "source": "Clarkson University",
+   "state": {
+    "at": "2026-12-05T03:32:57.697Z",
+    "status": "read"
+   },
    "url": "https://www.clarkson.edu/organizational-chart?field_first_name_value=&field_last_name_value=&field_title_value=&dept_id=All"
   },
   {
@@ -7993,6 +8001,10 @@
    "name": "max_ferran06",
    "pattern": "new_credential",
    "source": "NYSACAC",
+   "state": {
+    "at": "2026-12-05T03:32:58.383Z",
+    "status": "read"
+   },
    "url": "https://nysacac.org/news/fall-2025-newsletter"
   },
   {
@@ -8006,6 +8018,10 @@
    "name": "sf:eli-larson",
    "pattern": "correction",
    "source": "Fort Hays State University Athletics",
+   "state": {
+    "at": "2026-12-05T03:32:47.836Z",
+    "status": "read"
+   },
    "url": "https://fhsuathletics.com/sports/mens-basketball/roster/eli-lawson/9656"
   }
  ],
