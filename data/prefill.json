@@ -4,22 +4,6 @@
  "suggestions": [],
  "auto_apply": [
   {
-   "key": "ct:mark dehoff",
-   "display": "Mark Dehoff",
-   "field": "companies",
-   "value": "Clarkson University",
-   "conf": 92,
-   "id": "pf-39545e884b"
-  },
-  {
-   "key": "ct:mark dehoff",
-   "display": "Mark Dehoff",
-   "field": "specialty",
-   "value": "Teaching",
-   "conf": 90,
-   "id": "pf-ea30978691"
-  },
-  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
@@ -52,7 +36,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 18,
+   "tentative_floor": 17,
    "shelved": 2,
    "corroboration": 1
   },
@@ -63,16 +47,6 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
-    "rules": [
-     "tentative_floor"
-    ]
-   },
-   {
-    "id": "pf-a4c989c515",
-    "key": "cashhyyy",
-    "display": "Cashlynn Colbert",
-    "field": "location_on_file",
-    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
