@@ -2,12 +2,12 @@
   "adopted": "2026-10-27",
   "budget": {
     "daily_tranche_pct": 14.3,
-    "expected_pct": 0,
+    "expected_pct": 10,
     "measure": "Usage is reported as a percentage of the weekly allowance, not a token count — the allowance's token size is not published, so the council budgets in percent.",
     "plan": "Power",
-    "read_at": "Dec 4, 2026, 8:00 AM ET",
-    "used_pct": 0,
-    "verdict": "On pace — 0% used against ~0% even pace, with the week resetting Fri Dec 11, 2026, 7:39 AM EST.",
+    "read_at": "Dec 5, 2026, 12:06 AM ET",
+    "used_pct": 6,
+    "verdict": "Under pace — 6% used against ~10% even pace, with the week resetting Fri Dec 11, 2026, 7:39 AM EST.",
     "week_resets": "Fri Dec 11, 2026, 7:39 AM EST"
   },
   "charter_note": "Charter adopted Oct 27, 2026 (JD). Seven directors; JD interacts only with the Operations roll-up. Everything reports change-only; \"no findings\" is a valid report.",
@@ -45,8 +45,8 @@
     "resource": {
       "barriers": "The allowance only exists as a percentage; there is no published token budget to plan against. The check cron's first fire garbled its own numbers into a self-contradictory pace reading — its instructions were tightened to quote the tool verbatim.",
       "strategy": "Track usage as a percentage of the weekly allowance — Muse publishes no token count, so all planning is in pace points. The daily tranche is about 14.3% (a seventh of the week) and underspend rolls forward. Readings are quoted verbatim from the status tool, never converted to tokens or minutes.",
-      "stuck": "Nothing open. The week resets Fri Dec 4, 2026, 7:39 AM EST.",
-      "working": "At the Nov 30 cycle read the week stood at 42% used against ~42% elapsed — on pace, full run cleared, no flag."
+      "stuck": "Nothing open. The week resets Fri Dec 11, 2026, 7:39 AM EST.",
+      "working": "At the Dec 5 cycle read the week stood at 6% used against ~10% elapsed — under pace, full run cleared, no flag."
     },
     "ux": {
       "barriers": "Headless checks can't feel lag or judge whether a layout makes sense — that call stays JD's. Some flows deal one card per session (the Audit deck), so a couple of post-fix legs couldn't be re-run end-to-end in Audit even though they share the fixed code path.",
@@ -57,6 +57,11 @@
   },
   "findings": {
     "content": [
+      {
+        "date": "2026-12-05",
+        "title": "Scans clean; 0 new flags, 0 open",
+        "summary": "740 live profiles: zero shared phones/emails, zero exact-name duplicates, zero registry aliases in use, zero Guard→Army/Air Force inference gaps. No new flags staged; board flags remain 29 total, 0 open."
+      },
       {
         "date": "2026-11-30",
         "title": "Scans clean; Nov 9 flag verified executed and closed; 0 open flags",
@@ -81,11 +86,6 @@
         "date": "2026-11-02",
         "summary": "734 unmerged profiles: zero shared phones/emails, zero exact-name duplicates, zero registry aliases in use, no new Guard→Army inference gaps. New flags: Jai Dane vs Janice Dane (both profiles are the same CFA design/yearbook 'Mrs. Dane' — a likely duplicate; corrected same-day after a summary in this run misdescribed her as a realtor) and Azlyn Richardson's 'Michels Power, Inc.' comma-shatter. Durant ROTC flag remains open from Nov 1; the McCormick twins were not re-flagged (JD-ruled).",
         "title": "Scans clean; 2 new flags staged"
-      },
-      {
-        "date": "2026-11-01",
-        "summary": "Every Oct 27 flag has a done entry in the staged queue and was re-verified in the current bake (fragments zero, phones cleared, groups added, merges marked) — all closed, none re-asked. Fresh duplicate/org scans clean. New flags: Jeremy Taylor (Army group) and Delany Durant (ROTC → U.S. Air Force ROTC group).",
-        "title": "21 prior flags closed as executed; 2 new staged"
       }
     ],
     "layout": [
@@ -122,6 +122,11 @@
     ],
     "ops": [
       {
+        "date": "2026-12-05",
+        "title": "Weekly cycle complete: 0 filed, QC pass, 0 open flags",
+        "summary": "Charter order end-to-end. Photos: Cycle 2 final slice, 8 hunted, 0 filed, QC 3 entries/4 URLs pass. UX: spot checks clean on V4.31.1; full crawl owed (harness tooling). Content: scans clean, 0 flags. Resource: 6% vs ~10% pace, under. Progress: no tripwires. Open flags for JD: 0."
+      },
+      {
         "date": "2026-11-30",
         "title": "Weekly cycle complete: 0 filed, QC 10/10, 1 flag closed, 0 open",
         "summary": "Charter order end-to-end. Photos: 40 hunted, 0 filed, QC 10/10. UX: spot checks clean on V4.31.0; full crawl owed (harness tooling). Content: scans clean, Nov 9 flag verified executed and closed. Resource: 42% vs ~42% pace, on pace. Progress: no tripwires. Open flags for JD: 0."
@@ -145,14 +150,14 @@
         "date": "2026-11-02",
         "summary": "Resource 35% vs ~42% pace (under). Photos: cycle-1 completion slice 4 hunted / 0 filed, QC 20/20. UX: both themes clean, no fixes. Content: scans clean, 2 new flags staged. Open flags for JD: 3 (Durant ROTC from Nov 1, Jai/Janice Dane, Michels comma-shatter). Roll-up written for The Week in Full.",
         "title": "Weekly cycle complete (first regular Monday run)"
-      },
-      {
-        "date": "2026-11-01",
-        "summary": "Photos 40 hunted / 2 confirmed outcomes / QC 208 pass. UX clean both themes. Content closed 21 executed flags and staged 2 new ones. Budget under pace. Roll-up written for The Week in Full.",
-        "title": "Weekly cycle complete (JD-requested early run)"
       }
     ],
     "photos": [
+      {
+        "date": "2026-12-05",
+        "title": "Cycle 2 final slice: 8 hunted on new routes, 0 filed; QC 3 entries / 4 URLs, 0 hidden",
+        "summary": "The last 8 unattempted pool profiles (Steve Evans → Patrick Wilbur) were hunted on fresh employer/staff/news routes — namesakes and text-only sources only, nothing at even the 1-anchor standard with a verifiable image. Patrick Wilbur's Clarkson people page was opened and verified text-only. Cycle 2 is now fully attempted; Cycle 3 opens next run. QC over the 3 filings added Nov 30: all 4 image URLs GET 200 + image/jpeg, 0 hidden."
+      },
       {
         "date": "2026-11-30",
         "title": "Cycle 2 slice 4: 40 hunted on new routes, 0 filed; QC 10/10, 0 hidden",
@@ -177,15 +182,14 @@
         "date": "2026-11-02",
         "summary": "The overnight full-roster run left only 4 unattempted pool profiles (Azlyn Richardson, Jai Dane, Liana Sinclair, 1LT Murray) — all hunted with new routes, nothing fileable: Azlyn's only hit is a one-anchor Zola wedding-party lead whose image is unverified; the Jai/Janice pair proved to be two profiles of the same CFA 'Mrs. Dane' (staged for JD); the Liana SUNY Potsdam lead was an unrelated article; and Murray is formally unhuntable (surname + rank only) until a first name exists. QC re-verified all 20 photos filed since the last cycle (12 local decode, 8 remote GET 200 + image) — 20/20 pass, 0 hidden. Cycle 2 opens next run, new routes only.",
         "title": "Cycle 1 rotation complete: final 4 hunted, 0 filed; QC 20/20"
-      },
-      {
-        "date": "2026-11-02",
-        "note": "293 targets worked. Confirmed primaries: Debbie Flack, Heather Foster-Barrigar, Christopher Pagan, Evan Dimakas, Eric Criscitello, Jackie Card, Marissa Kelley, Kim Sisk; promotion: Olena Musiienko. Possible-grade: Heather Ramsdell (new), Jonathan Puglia + Jessica Hurlbut + Norah Pease (alternates). Standing rule added to the playbook: only coordinator-verified GETs file. One live-browser pass unlocks most of the ~30 remaining leads. Correction: an earlier snapshot/log note attributing names to batch 12 was superseded in the log.",
-        "summary": "The overnight full-roster run left only 4 unattempted pool profiles (Azlyn Richardson, Jai Dane, Liana Sinclair, 1LT Murray) — all hunted with new routes, nothing fileable: Azlyn's only hit is a one-anchor Zola wedding-party lead whose image is unverified; the Jai/Janice pair proved to be two profiles of the same CFA 'Mrs. Dane' (staged for JD); the Liana SUNY Potsdam lead was an unrelated article; and Murray is formally unhuntable (surname + rank only) until a first name exists. QC re-verified all 20 photos filed since the last cycle (12 local decode, 8 remote GET 200 + image) — 20/20 pass, 0 hidden. Cycle 2 opens next run, new routes only.",
-        "title": "Overnight full-roster run: 11 confirmed-grade photos + 4 possible-grade filed at the coordinator gate; ~30 hunter candidates unverifiable (1 fake wrapper URL)"
       }
     ],
     "progress": [
+      {
+        "date": "2026-12-05",
+        "title": "No tripwires; UX harness stall named again",
+        "summary": "Every directorate changed state or produced new evidence. The UX Playwright harness failed at import and was attempted once, then re-tasked to spot checks — the full crawl remains owed rather than repeated."
+      },
       {
         "date": "2026-11-30",
         "title": "No tripwires; one tooling stall named (UX harness)",
@@ -210,14 +214,14 @@
         "date": "2026-11-02",
         "summary": "UX's live-Chromium route failed on transport for the second straight cycle and was retired as primary (local harness + curl is the standing route) instead of being repeated. Photos QC: an interim tally drawn from an unreadable output was discarded and the pass re-run file-backed — verified result 20/20. Every directorate produced state change.",
         "title": "No tripwires; one route re-tasked, one self-catch"
-      },
-      {
-        "date": "2026-11-01",
-        "summary": "UX switched routes after 2 live-transport failures (local harness + curl live-byte verification) instead of repeating. The Dawson photo catch counts as new evidence, not spinning. All directorates produced state change.",
-        "title": "No tripwires; one approach switch, one catch"
       }
     ],
     "resource": [
+      {
+        "date": "2026-12-05",
+        "title": "Weekly gauge check: 6% used",
+        "summary": "Under pace — 6% used vs ~10% even pace (week resets Fri Dec 11, 2026, 7:39 AM EST)."
+      },
       {
         "date": "2026-12-04",
         "title": "Daily gauge check: 0% used",
@@ -242,14 +246,14 @@
         "date": "2026-12-01",
         "title": "Daily gauge check: 52% used",
         "summary": "Under pace — 52% used vs ~57% even pace (week resets Fri Dec 4, 2026, 7:39 AM EST)."
-      },
-      {
-        "date": "2026-11-30",
-        "title": "Daily gauge check: 44% used",
-        "summary": "Ahead of pace — 44% used vs ~43% even pace (week resets Fri Dec 4, 2026, 7:39 AM EST)."
       }
     ],
     "ux": [
+      {
+        "date": "2026-12-05",
+        "title": "Spot checks clean on V4.31.1; full harness crawl still unavailable",
+        "summary": "Local APP_VERSION 4.31.1 matches live (curl-verified); the Nov 23 dark-mode contrast fix (#828c9c) is retained. The full both-themes crawl could not run — the Playwright module is still missing in this VM environment — so overflow/overlap/control checks remain owed. No defects found by the checks that ran; no fixes shipped, no flags staged."
+      },
       {
         "date": "2026-11-30",
         "title": "Spot checks clean on V4.31.0; full harness crawl unavailable this run",
@@ -274,11 +278,6 @@
         "date": "2026-11-02",
         "summary": "10 views + profile in light and dark via the local harness (live Chromium tunnel failed again — not repeated; live bytes curl-verified: contacts-pro.html 200, APP_VERSION 3.63.0, badge V3.63.0 both themes). No defects, no overflow, nav and profile controls respond; every contrast flag was a selected/primary pairing proven correct, including Home's 'What's new' heading on its dark band. No fixes shipped. The Nov 1 dossier.html task-body flag is resolved — this run's body uses contacts-pro.html.",
         "title": "Both-themes crawl clean; transport route re-tasked"
-      },
-      {
-        "date": "2026-11-01",
-        "summary": "10 views + profile in light and dark: no defects, no overflow, controls respond, contrast flags were selected-button pairings proven correct by computed styles. Staged for JD: the cycle body's dossier.html URL 404s since the rename — live app is contacts-pro.html. Local V3.63.0 (concurrent ship) was unpushed at crawl time; live served V3.62.0.",
-        "title": "Both-themes crawl clean; 1 flag staged"
       }
     ]
   },
@@ -1600,11 +1599,11 @@
       "authority": "May file photos on its own under the identity standard: 2 anchors = confirmed, 1 anchor = possible (Confirm/Reject).",
       "icon": "camera",
       "key": "photos",
-      "last_run": "Nov 23, 2026 (weekly cycle)",
+      "last_run": "Dec 5, 2026 (weekly cycle)",
       "mission": "Own photo coverage — recruit hunter experts, keep finding new search routes, never accept that everything has been tried.",
       "name": "Photos Director",
       "next_run": "Mondays 05:30 ET — weekly cycle",
-      "status": "Active — Cycle 2 slice 3: 40 accounted (23 already carry possible-grade filings from the Nov 15 sweep; 17 hunted on new routes, 0 filed). QC over the 35 filings since Nov 10: 35/35 display, 0 hidden.",
+      "status": "Active — Cycle 2 complete (final slice: 8 hunted, 0 filed). QC over the Nov 30 filings: 4/4 URLs display, 0 hidden. Cycle 3 opens next run.",
       "subs": [
         {
           "authority": "May hide a bad photo. May never delete one.",
@@ -1617,51 +1616,51 @@
       "authority": "May fix pure presentation bugs directly (contrast, overlap, dead control). Layout and behavior changes go to JD first.",
       "icon": "eye",
       "key": "ux",
-      "last_run": "Nov 23, 2026 (weekly cycle)",
+      "last_run": "Dec 5, 2026 (weekly cycle)",
       "mission": "Walk the app as JD in both themes: every button works, all text readable, navigation simple, no overlaps or layout flaws.",
       "name": "UX Director",
       "next_run": "Mondays 05:30 ET — weekly cycle",
-      "status": "Active — both-themes crawl clean except 1 low dark-mode contrast defect (muted text 3.84:1), fixed as a pure presentation change and shipped as V4.17.4."
+      "status": "Active — spot checks clean on V4.31.1; full both-themes crawl owed (Playwright harness module missing)."
     },
     {
       "authority": "Flags and stages only. Merges and meaning changes are never executed without JD's ruling.",
       "icon": "file",
       "key": "content",
-      "last_run": "Nov 23, 2026 (weekly cycle)",
+      "last_run": "Dec 5, 2026 (weekly cycle)",
       "mission": "Runs last. Audit the universe for sense: duplicates, possible matches, missed connections, re-sort ideas, near-duplicate orgs and groups.",
       "name": "Content Director",
       "next_run": "Mondays 05:30 ET — weekly cycle",
-      "status": "Active — scans clean over 731 live profiles; no new flags; the 1 open flag (Canton-Potsdam Hospital alias on Steve Evans) is unchanged and still awaiting JD's ruling."
+      "status": "Active — scans clean over 740 profiles; 0 open flags."
     },
     {
       "authority": "No director starts a large run without Resource clearance. Extensions come only from actual headroom.",
       "icon": "sparkle",
       "key": "resource",
-      "last_run": "Dec 4, 2026",
+      "last_run": "Dec 5, 2026 (weekly cycle)",
       "mission": "Own the token budget: read the gauge against pace, authorize extra work from real headroom, call a halt when the day's tranche is spent.",
       "name": "Resource Manager",
       "next_run": "Daily, 8:00 AM ET",
-      "status": "Active — 30% used vs ~42% pace at the cycle read; under by ~12 points, no flag; week resets Fri Nov 27, 2026, 7:39 AM EST."
+      "status": "Active — 6% used vs ~10% pace at the Dec 5 read; under pace, no flag."
     },
     {
       "authority": "Can stop a spinning worker and re-task it. Tripwires: 3 attempts on one route with no new evidence; a run with no state change in its window.",
       "icon": "target",
       "key": "progress",
-      "last_run": "Nov 23, 2026 (weekly cycle)",
+      "last_run": "Dec 5, 2026 (weekly cycle)",
       "mission": "Own traction: catch spinning tires — repeated routes, stalls, work with no new evidence — and force a different approach.",
       "name": "Progress Auditor",
       "next_run": "Mondays 05:30 ET — weekly cycle",
-      "status": "Active — no tripwires this cycle; the Deschaine Courier-Observer lead is formally flagged unverified, closing that repeat; one named next route (Claxton-Hepburn provider finder, live-browser)."
+      "status": "Active — no tripwires this cycle; UX harness stall named, full crawl owed."
     },
     {
       "authority": "Final authority below JD. Directors never report to JD separately.",
       "icon": "shield",
       "key": "ops",
-      "last_run": "Nov 23, 2026 (weekly cycle)",
+      "last_run": "Dec 5, 2026 (weekly cycle)",
       "mission": "Everyone reports here. Schedule runs, deconflict file access, enforce budget and tripwires, deliver one consolidated roll-up.",
       "name": "Director of Operations",
       "next_run": "Roll-up in Monday's The Week in Full",
-      "status": "Active — weekly cycle ran end-to-end in charter order: 0 photos filed, QC 35/35, 1 contrast fix shipped as V4.17.4, 0 new flags, 1 flag still open from Nov 9."
+      "status": "Active — weekly cycle closed out Dec 5; 0 flags open. Next full cycle: Mon Dec 7, 2026 (weekly cycle, 5:30 AM ET). Owed: full both-themes UX crawl (harness tooling)."
     },
     {
       "authority": "BLOCKING gate: a build that fails the layout crawl does not ship. Failures stage as flags on the Council board like every other director's; only JD can override a held ship.",
@@ -1675,6 +1674,11 @@
     }
   ],
   "runs": [
+    {
+      "date": "2026-12-05",
+      "title": "Weekly cycle",
+      "outcome": "Resource 6% vs ~10% pace (under, no flag). Photos: Cycle 2 final slice — 8 hunted, 0 filed; QC 3 entries / 4 URLs checked, 0 hidden; Cycle 2 complete. UX: spot checks clean on V4.31.1, full harness crawl unavailable (Playwright missing) and owed. Content: scans clean, 0 new flags, 0 open. Progress: no tripwires."
+    },
     {
       "date": "2026-11-30",
       "title": "Weekly cycle",
@@ -1699,21 +1703,6 @@
       "date": "2026-11-02",
       "outcome": "Resource 35% vs ~42% pace (under). Photos: cycle-1 completion slice 4 hunted, 0 filed, QC 20/20 on overnight filings. UX: both themes clean, no fixes. Content: scans clean, 2 new flags staged (Jai/Janice Dane, Michels comma-shatter); Durant ROTC still open. Progress: no tripwires.",
       "title": "Weekly cycle"
-    },
-    {
-      "date": "2026-11-01",
-      "outcome": "Resource 30% vs ~37% pace (under). Photos: slice 2, 40 hunted, Cora Capozzi filed + Brianna Hammond upgraded to confirmed, QC 208/208. UX: both themes clean, no fixes. Content: 21 prior flags verified executed and closed, 2 new flags staged (Taylor Army group, Durant ROTC). Progress: no tripwires.",
-      "title": "Weekly cycle"
-    },
-    {
-      "date": "2026-10-27",
-      "outcome": "Resource 38% vs ~62% pace (headroom). Photos: QC 8/8 pass; 40-profile hunt, 1 confirmed filed (Aeriel Skinner), 1 rejected at the verify gate, 6 live-browser leads queued. UX: 9 views × 2 themes, no defects. Content: 13 flags staged for JD. Progress: no tripwires.",
-      "title": "Inaugural test drive"
-    },
-    {
-      "date": "2026-10-27",
-      "outcome": "Charter adopted; Council section live in the Sandbox; six director logs opened; daily resource check and Monday weekly cycle scheduled. First full cycle: Mon Nov 2, 2026.",
-      "title": "Council founded (V3.6.0)"
     }
   ],
   "staging": {
@@ -1722,5 +1711,5 @@
     "execution": "Do-now runs the action’s patches through queuePatch / sbPostBatch (batch endpoint, by profile key), then the result is verified against the Sheet. Executed entries are marked done in the queue cell and folded into council.json by Luna’s next pass.",
     "mechanism": "Staged council actions are stored as a JSON queue in the Profiles column \"Council Staged\" (BH) on JD's row ig:jdmeyers_ (Sheet row 314). The app writes it through the Apps Script batch endpoint ADDRESSED BY KEY — never through the directory: JD has two directory entries (ig:jdmeyers_ and an sf:jdmeyers_ shell at row 673) and pkey() resolves both to 'sf:jdmeyers_', so a directory patch would land on the wrong row. The endpoint resolves patch fields against the Profiles header row by name (Location-on-file precedent, no endpoint code change). The board reads the queue from the baked profiles.json (sync pull range widened to BH; council_staged added to PROFILE_FIELDS); Luna's passes read the same cell via the Sheets API."
   },
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }
