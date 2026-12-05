@@ -1,11 +1,11 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1718,
+  "total": 1727,
   "dated": 77,
-  "undated": 1641,
-  "placed": 1547,
-  "unplaced": 171,
+  "undated": 1650,
+  "placed": 1553,
+  "unplaced": 174,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 33,
@@ -3652,6 +3652,18 @@
   {
    "di": 451,
    "display": "Brittany DiSalvo",
+   "text": "Co-teaching 'Neuroscience of Brain Injuries' for Clarkson University's Project Challenge 2027 for North Country high school students, Jan-Feb 2027 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 451,
+   "display": "Brittany DiSalvo",
    "text": "DiSalvo earned a Vestibular Rehabilitation & Concussion certification through the American Institute of Balance in 2022. (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
@@ -5860,6 +5872,18 @@
   {
    "di": 476,
    "display": "David DiSalvo",
+   "text": "Co-teaching 'Neuroscience of Brain Injuries' for Clarkson University's Project Challenge 2027 for North Country high school students, Jan-Feb 2027 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 476,
+   "display": "David DiSalvo",
    "text": "Earned a BS in Biology from SUNY Oswego in 2015 and a DPT from Clarkson University in 2019 (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
@@ -7564,6 +7588,18 @@
   {
    "di": 667,
    "display": "Evan Dimakas",
+   "text": "As an MSIV senior in the Royal Warrior Battalion, helped organize ROTC's Spring Field Training Exercise at Fort Dix, New Jersey, Mar 30, 2012 (The Aquinas)",
+   "source": "The Aquinas",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 667,
+   "display": "Evan Dimakas",
    "text": "Commissioned through Army ROTC at the University of Scranton in 2012 (University of Scranton)",
    "source": "University of Scranton",
    "url": "",
@@ -7588,8 +7624,32 @@
   {
    "di": 667,
    "display": "Evan Dimakas",
+   "text": "Organized the hands-on drills for local high-school students in the University of Scranton's University of Success program, Mar 5, 2011 (University of Scranton)",
+   "source": "University of Scranton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 667,
+   "display": "Evan Dimakas",
    "text": "Served as a Captain and commanding officer of B Company, 182nd Infantry Regiment, Massachusetts National Guard, in Poptun, Guatemala, Jul 2019 (U.S. Army)",
    "source": "U.S. Army",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 667,
+   "display": "Evan Dimakas",
+   "text": "Served as an MSIII cadet on the University of Scranton Royal Warrior Battalion's Ranger Challenge team that competed at Camp Smith, New York, Oct 22-24, 2010 (University of Scranton)",
+   "source": "University of Scranton",
    "url": "",
    "published": "",
    "fresh": false,
@@ -7890,6 +7950,18 @@
    "display": "Grace Cicchinelli",
    "text": "Majored in computer science at St. Lawrence University and attended Saint Regis Falls Central School (St. Lawrence University · Merit Pages)",
    "source": "St. Lawrence University · Merit Pages",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "St. Lawrence University",
+   "place_src": "text"
+  },
+  {
+   "di": 499,
+   "display": "Grace Cicchinelli",
+   "text": "Named to St. Lawrence University's Dean's List for Spring 2023 (St. Lawrence University)",
+   "source": "St. Lawrence University",
    "url": "",
    "published": "",
    "fresh": false,
@@ -8412,6 +8484,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 508,
+   "display": "Heather Shattuck",
+   "text": "Co-authored Poster 115, 'Using a Simulated Individualized Education Program Meeting to Promote Effective Interprofessional & Family-Centered Communication,' at the AOTA Education Summit, Nov 2023 (American Occupational Therapy Association)",
+   "source": "American Occupational Therapy Association",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 508,
@@ -9928,6 +10012,18 @@
   {
    "di": 520,
    "display": "Jaime Bicknell",
+   "text": "Listed as Clinical Associate Professor and Director of Clinical Education at Clarkson University in the university's organizational chart, 2026 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 520,
+   "display": "Jaime Bicknell",
    "text": "Member of the Potsdam Central School Health and Wellness Committee (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
@@ -10884,6 +10980,18 @@
    "pid": "44.7497,-75.1282",
    "place": "Madrid, New York",
    "place_src": "text"
+  },
+  {
+   "di": 532,
+   "display": "Jillian Chapman",
+   "text": "Assigned NPI 1225917826 as a physician assistant, Aug 28, 2025, with a primary Colorado PA license (PA.0009363) and a New York PA license (034008) (NPPES NPI Registry)",
+   "source": "NPPES NPI Registry",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "39.0639,-108.5506",
+   "place": "Grand Junction, CO",
+   "place_src": "profile"
   },
   {
    "di": 532,
