@@ -8088,6 +8088,45 @@
    "pattern": "milestone",
    "source": "The Aquinas",
    "url": "https://archives.scranton.edu/digital/api/collection/aquinas/id/20349/download"
+  },
+  {
+   "anchor": "Clarkson University \u00b7 PEAK initiative",
+   "batch": "PM run \u2014 Dec 5, 2026",
+   "display": "Ashley Sweeney",
+   "fact": "Ashley Sweeney serves as Co-Director of Clarkson's PEAK initiative at Clarkson University.",
+   "id": "fi-20261205-sf-ashley-sweeney-ashley-sweeney-serves-as-co-director-of",
+   "key": "sf:ashley-sweeney",
+   "learned": "2026-12-05",
+   "name": "sf:ashley-sweeney",
+   "pattern": "title_change",
+   "source": "USASBE",
+   "url": "https://www.usasbe.org/news/board-member-spotlight-ashley-sweeney-board-secretary"
+  },
+  {
+   "anchor": "USASBE \u00b7 Board Secretary",
+   "batch": "PM run \u2014 Dec 5, 2026",
+   "display": "Ashley Sweeney",
+   "fact": "Ashley Sweeney serves as Board Secretary of USASBE, the United States Association for Small Business and Entrepreneurship.",
+   "id": "fi-20261205-sf-ashley-sweeney-ashley-sweeney-serves-as-board-secretary",
+   "key": "sf:ashley-sweeney",
+   "learned": "2026-12-05",
+   "name": "sf:ashley-sweeney",
+   "pattern": "title_change",
+   "source": "USASBE",
+   "url": "https://www.usasbe.org/news/board-member-spotlight-ashley-sweeney-board-secretary"
+  },
+  {
+   "anchor": "The Blue House \u00b7 Madrid, NY",
+   "batch": "PM run + compounding lane \u2014 Dec 5, 2026",
+   "display": "Alicia Taillon",
+   "fact": "Alicia Taillon was listed as a co-owner of The Blue House for its seven-course Local Foods Weekend dinner at the Madrid Community Center in September 2023.",
+   "id": "fi-20261205-sf-alicia-taillon-alicia-taillon-was-listed-as-a-co-owner",
+   "key": "sf:alicia-taillon",
+   "learned": "2026-12-05",
+   "name": "sf:alicia-taillon",
+   "pattern": "milestone",
+   "source": "Cornell Cooperative Extension of St. Lawrence County",
+   "url": "https://stlawrence.cce.cornell.edu/events/2023/09/08/seasonal-dinner-with-the-blue-house"
   }
  ],
  "patterns": {
