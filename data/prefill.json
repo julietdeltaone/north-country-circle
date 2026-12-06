@@ -1,21 +1,7 @@
 {
- "generated": "2026-12-05",
- "count": 1,
- "suggestions": [
-  {
-   "id": "pf-6bc68a7e60",
-   "key": "ct:caitlin ramsey",
-   "display": "Caitlin Ramsey",
-   "field": "years_known",
-   "field_label": "Years known (since)",
-   "value": "2026",
-   "grade": "Probable",
-   "evidence": [
-    "Their earliest contact entry is 2026-12-05; known-since year follows from it."
-   ],
-   "conf": 78
-  }
- ],
+ "generated": "2026-12-06",
+ "count": 0,
+ "suggestions": [],
  "auto_apply": [
   {
    "key": "sf:murray",
@@ -28,10 +14,10 @@
   {
    "key": "ct:caitlin ramsey",
    "display": "Caitlin Ramsey",
-   "field": "first_contact",
-   "value": "2026-12-05",
-   "conf": 93,
-   "id": "pf-6437500e9e"
+   "field": "years_known",
+   "value": "2026",
+   "conf": 95,
+   "id": "pf-6bc68a7e60"
   }
  ],
  "shelved": [
@@ -58,7 +44,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 17,
+   "tentative_floor": 18,
    "shelved": 2,
    "corroboration": 1
   },
@@ -169,6 +155,16 @@
     "display": "Philip Wangerin",
     "field": "location_on_file",
     "value": "Canton, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-5b6da55f7a",
+    "key": "ct:susan buckley",
+    "display": "Susan Buckley",
+    "field": "location_on_file",
+    "value": "Potsdam, NY",
     "rules": [
      "tentative_floor"
     ]
