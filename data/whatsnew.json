@@ -3,6 +3,14 @@
  "count": 300,
  "items": [
   {
+   "date": "2026-12-06",
+   "kind": "filed",
+   "display": "Carson Smith",
+   "text": "Named to SUNY Canton's Dean's List for Spring 2020 as a Construction Technology: Management student, Jun 2020",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2020/honors2020.php"
+  },
+  {
    "date": "2026-12-05",
    "kind": "filed",
    "display": "Ashley Sweeney",
@@ -2393,14 +2401,6 @@
    "text": "Served as the RSVP and offline-payment contact, as CPT Kyle Davis, for the 1st Battalion, 258th Field Artillery Saint Barbara's Day Ball on Dec 14, 2024",
    "source": "Veteran Owned Businesses News",
    "url": "https://news.veteranownedbusiness.com/event/1-258-fa-saint-barbaras-ball-2024/"
-  },
-  {
-   "date": "2026-11-25",
-   "kind": "filed",
-   "display": "Christopher Towler",
-   "text": "Began a three-year term on SUNY Canton's Health and Fitness Promotion advisory board on Jun 1, 2024, serving as a Clarkson University Associate Clinical Professor of Physical Therapy",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/media/council/Advisory-Board-5-31-24.pdf"
   }
  ]
 }
