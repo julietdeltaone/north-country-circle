@@ -1,14 +1,14 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1730,
-  "dated": 79,
-  "undated": 1651,
-  "placed": 1556,
+  "total": 1731,
+  "dated": 78,
+  "undated": 1653,
+  "placed": 1557,
   "unplaced": 174,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 35,
+  "brief_attached": 34,
   "brief_standalone": 45,
   "brief_unresolved": 1
  },
@@ -204,30 +204,6 @@
    "pid": "44.6995,-73.4529",
    "place": "Plattsburgh",
    "place_src": "text"
-  },
-  {
-   "di": 728,
-   "display": "Ashley Sweeney",
-   "text": "Serves as Co-Director of Clarkson's PEAK initiative at Clarkson University (USASBE)",
-   "source": "USASBE",
-   "url": "https://www.usasbe.org/news/board-member-spotlight-ashley-sweeney-board-secretary",
-   "published": "2026-10-27",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Clarkson University",
-   "place_src": "text"
-  },
-  {
-   "di": 728,
-   "display": "Ashley Sweeney",
-   "text": "Serves as Board Secretary of USASBE, the United States Association for Small Business and Entrepreneurship (USASBE)",
-   "source": "USASBE",
-   "url": "https://www.usasbe.org/news/board-member-spotlight-ashley-sweeney-board-secretary",
-   "published": "2026-10-27",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
   },
   {
    "di": 719,
@@ -839,6 +815,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 733,
+   "display": "Carson Smith",
+   "text": "Named to SUNY Canton's Dean's List for Spring 2020 as a Construction Technology: Management student, Jun 2020 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2020/honors2020.php",
+   "published": "2020-06-08",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
    "place_src": "text"
   },
   {
@@ -2502,6 +2490,30 @@
    "display": "Ashley Sweeney",
    "text": "Graduated from Clarkson University in 2015 and earned an MBA there in 2019 (Clarkson University blog)",
    "source": "Clarkson University blog",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 728,
+   "display": "Ashley Sweeney",
+   "text": "Serves as Board Secretary of USASBE, the United States Association for Small Business and Entrepreneurship (USASBE)",
+   "source": "USASBE",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 728,
+   "display": "Ashley Sweeney",
+   "text": "Serves as Co-Director of Clarkson's PEAK initiative at Clarkson University (USASBE)",
+   "source": "USASBE",
    "url": "",
    "published": "",
    "fresh": false,
