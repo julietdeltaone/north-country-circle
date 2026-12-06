@@ -22392,6 +22392,85 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261205-sf-nicholas-oddey-played-varsity-boys-basketball-at-fr",
+   "run_date": "2026-12-05",
+   "name": "sf:nicholas-oddey",
+   "display": "Nicholas Oddey",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Nicholas Oddey played varsity boys basketball as a forward for Franklin Academy in Malone in the 2020-21 season, per the MaxPreps Section 10 stat leaders page.",
+   "file_text": "Played varsity boys basketball at Franklin Academy in Malone, averaging 1.0 rebounds per game in the 2020-21 season",
+   "source": "MaxPreps",
+   "url": "https://www.maxpreps.com/ny/section-10/basketball/20-21/stat-leaders/rebounds/rpg/?apptype=1",
+   "anchors": [
+    "Malone, NY"
+   ],
+   "quote": "| 38 | Nicholas Oddey F Franklin Academy (Malone) | 7 | 2 | 5 | 7 | 1.0 |",
+   "missing_gate": "The page names a Nicholas Oddey in Malone, but nothing on it ties him to SUNY Canton or criminal investigation.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 18,
+    "detail": 17
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261205-sf-annika-greco-authored-be-generous-pass-on-values",
+   "run_date": "2026-12-05",
+   "name": "sf:annika-greco",
+   "display": "Annika Greco",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "Annika Greco Thompson is shown as the author of 'Be generous: pass on values and vision, not just wealth' for Seen & Unseen, dated 12 November 2025, in a search-result block; the article page itself could not be opened to confirm the byline.",
+   "file_text": "Authored 'Be generous: pass on values and vision, not just wealth' for Seen & Unseen, Nov 2025",
+   "source": "Seen & Unseen",
+   "url": "",
+   "anchors": [
+    "Stewardship UK, Growth and Relationships Manager (on file)"
+   ],
+   "quote": "",
+   "missing_gate": "I could not open the article itself to check this, so I want you to decide.",
+   "confidence": 70,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 15,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "2025-11-12",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261205-sf-antolik-listed-as-the-application-contact-fo",
+   "run_date": "2026-12-05",
+   "name": "sf:antolik",
+   "display": "Samantha Antolik",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "A New York Army National Guard vacancy announcement dated December 4, 2025 (FY26-001) for HHT, 2-101 CAV tells applicants to submit applications to 'SFC Antolik' at her army email address.",
+   "file_text": "Listed as the application contact for an HHT, 2-101 CAV enlisted vacancy announcement in the New York Army National Guard, Dec 2025",
+   "source": "New York State Division of Military and Naval Affairs",
+   "url": "https://dmna.ny.gov/jobs/traditional/1764865814-nyarng-FY26001.pdf",
+   "anchors": [
+    "HHT, 2nd Squadron, 101st Cavalry Regiment",
+    "New York Army National Guard"
+   ],
+   "quote": "Submit applications to SFC Antolik at samantha.j .antolik.mil@army.mil",
+   "missing_gate": "I could not double-check her current rank, so I want you to decide.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 12,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "2025-12-04",
+   "novelty": "new"
   }
  ]
 }
