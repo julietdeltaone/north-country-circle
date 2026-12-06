@@ -1,351 +1,10 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "checked": [
   {
-   "name": "ct:megan davis",
-   "display": "Megan Davis"
+   "name": "ct:caitlin ramsey",
+   "display": "Caitlin Ramsey"
   },
-  {
-   "name": "sf:megan-eddy",
-   "display": "Megan Eddy"
-  },
-  {
-   "name": "megan.furner",
-   "display": "Megan Furner"
-  },
-  {
-   "name": "meg.peddle",
-   "display": "Megan Peddle"
-  },
-  {
-   "name": "sf:meghan-arquette",
-   "display": "Meghan Arquette"
-  },
-  {
-   "name": "micahmcculley_",
-   "display": "Micah McCulley"
-  },
-  {
-   "name": "sf:michelle-chartier",
-   "display": "Michelle Chartier"
-  },
-  {
-   "name": "michelledaniels9",
-   "display": "Michelle Daniels"
-  },
-  {
-   "name": "ct:michelle larson",
-   "display": "Michelle Larson"
-  },
-  {
-   "name": "sf:michelle-shirley",
-   "display": "Michelle Shirley"
-  },
-  {
-   "name": "sf:michelle-tolar",
-   "display": "Michelle Tolar"
-  },
-  {
-   "name": "morse_like_the_code",
-   "display": "Morgan Morse"
-  },
-  {
-   "name": "sf:nelson-dane",
-   "display": "Nelson Dane"
-  },
-  {
-   "name": "sf:nicholas-dailey",
-   "display": "Nicholas Dailey"
-  },
-  {
-   "name": "sf:nicholas-matott",
-   "display": "Nicholas Matott"
-  },
-  {
-   "name": "sf:nicholas-oddey",
-   "display": "Nicholas Oddey"
-  },
-  {
-   "name": "ct:olivia brown",
-   "display": "Olivia Brown"
-  },
-  {
-   "name": "sf:peyton-mussaw",
-   "display": "Peyton Mussaw"
-  },
-  {
-   "name": "ct:philip hubbe",
-   "display": "Philip Hubbe"
-  },
-  {
-   "name": "sf:raegan-grant",
-   "display": "Raegan Grant"
-  },
-  {
-   "name": "sf:raymond-persons",
-   "display": "Raymond Persons"
-  },
-  {
-   "name": "sf:renee-dale",
-   "display": "Renee Dale"
-  },
-  {
-   "name": "sf:renee-lia-de-voe",
-   "display": "Renee Lia De Voe"
-  },
-  {
-   "name": "rileyymulligan",
-   "display": "Riley Mulligan"
-  },
-  {
-   "name": "sf:rina-nicole",
-   "display": "Rina Nicole"
-  },
-  {
-   "name": "sf:rosie-hoover",
-   "display": "Rosie Hoover"
-  },
-  {
-   "name": "rleeder_",
-   "display": "Ryleigh Leeder"
-  },
-  {
-   "name": "sf:salako-gbenga-oladoyin",
-   "display": "Salako Gbenga Oladoyin"
-  },
-  {
-   "name": "sammace11",
-   "display": "Sam Mace"
-  },
-  {
-   "name": "sf:sam-rusaw",
-   "display": "Sam Rusaw"
-  },
-  {
-   "name": "sf:antolik",
-   "display": "Samantha Antolik"
-  },
-  {
-   "name": "ct:samarah martin",
-   "display": "Samarah Martin"
-  },
-  {
-   "name": "sf:sara-badeau",
-   "display": "Sara Badeau"
-  },
-  {
-   "name": "sf:sara-hargrave",
-   "display": "Sara Hargrave"
-  },
-  {
-   "name": "ct:sarah pederson",
-   "display": "Sarah Pederson"
-  },
-  {
-   "name": "ct:savannah adams",
-   "display": "Savannah Adams"
-  },
-  {
-   "name": "sf:savannah-gabriella",
-   "display": "Savannah Gabriella"
-  },
-  {
-   "name": "sf:scott-hanlin",
-   "display": "Scott Hanlin"
-  },
-  {
-   "name": "sf:shannon-zych",
-   "display": "Shannon Zych"
-  },
-  {
-   "name": "sf:shari-smith",
-   "display": "Shari Smith"
-  },
-  {
-   "name": "sf:shelleymae-bartlett",
-   "display": "Shelleymae Bartlett"
-  },
-  {
-   "name": "fdb:silas_smith",
-   "display": "Silas Smith"
-  },
-  {
-   "name": "sf:stephy-michele",
-   "display": "Stephy Michele"
-  },
-  {
-   "name": "ct:susan buckley",
-   "display": "Susan Buckley"
-  },
-  {
-   "name": "sphip_06",
-   "display": "Sydnie Phippen"
-  },
-  {
-   "name": "sf:tasha-bernard",
-   "display": "Tasha Bernard"
-  },
-  {
-   "name": "sf:taylynn-britton",
-   "display": "Taylynn Britton"
-  },
-  {
-   "name": "sf:thea-krywanczyk",
-   "display": "Thea Krywanczyk"
-  },
-  {
-   "name": "sf:thomas-quant",
-   "display": "Thomas Quant"
-  },
-  {
-   "name": "sf:tim-lashomb",
-   "display": "Tim Lashomb"
-  },
-  {
-   "name": "taswyka",
-   "display": "Tim Swyka"
-  },
-  {
-   "name": "sf:timothy-moulton",
-   "display": "Timothy Moulton"
-  },
-  {
-   "name": "sf:tom-allan-green",
-   "display": "Tom Allan Green"
-  },
-  {
-   "name": "sf:tracy-lynn-stowe",
-   "display": "Tracy Lynn Stowe"
-  },
-  {
-   "name": "sf:vanessa-bevilacqua",
-   "display": "Vanessa Bevilacqua"
-  },
-  {
-   "name": "sf:victor-njoku",
-   "display": "Victor Njoku"
-  },
-  {
-   "name": "sf:victoria-fitch",
-   "display": "Victoria Fitch"
-  },
-  {
-   "name": "wayne_brown_ii",
-   "display": "Wayne Brown"
-  },
-  {
-   "name": "sf:wesley-hissong",
-   "display": "Wesley Hissong"
-  },
-  {
-   "name": "sf:zalika-ajamu",
-   "display": "Zalika Ajamu"
-  },
-  {
-   "name": "aaronjdaniels",
-   "display": "Aaron Daniels"
-  },
-  {
-   "name": "abbydaniels03",
-   "display": "Abigail Daniels"
-  },
-  {
-   "name": "adhope2006",
-   "display": "Adriana Levendusky"
-  },
-  {
-   "name": "alexfornyassembly_",
-   "display": "Alex Hammond"
-  },
-  {
-   "name": "ally.dubbioso",
-   "display": "Ally Dubbioso"
-  },
-  {
-   "name": "alyssalramsay",
-   "display": "Alyssa L Ramsay"
-  },
-  {
-   "name": "anastasia_g_daniels",
-   "display": "Anastasia Daniels"
-  },
-  {
-   "name": "drewspov_",
-   "display": "Andrew Matott"
-  },
-  {
-   "name": "andy.dennis777",
-   "display": "Andy Dennis"
-  },
-  {
-   "name": "dr.angelesfelix",
-   "display": "Angeles Felix"
-  },
-  {
-   "name": "annabellerose.07",
-   "display": "Annabelle Dowling"
-  },
-  {
-   "name": "lise.cevallos",
-   "display": "Annelise Cevallos"
-  },
-  {
-   "name": "sf:annika-greco",
-   "display": "Annika Greco"
-  },
-  {
-   "name": "ariannarider",
-   "display": "Arianna Rider"
-  },
-  {
-   "name": "sf:ashley-sweeney",
-   "display": "Ashley Sweeney"
-  }
- ],
- "filed": [
-  {
-   "name": "sf:ashley-sweeney",
-   "display": "Ashley Sweeney",
-   "facts": [
-    {
-     "text": "Serves as Co-Director of Clarkson's PEAK initiative at Clarkson University",
-     "source": "USASBE",
-     "url": "https://www.usasbe.org/news/board-member-spotlight-ashley-sweeney-board-secretary",
-     "novelty": "new",
-     "published": "2026-10-27",
-     "fresh": false
-    },
-    {
-     "text": "Serves as Board Secretary of USASBE, the United States Association for Small Business and Entrepreneurship",
-     "source": "USASBE",
-     "url": "https://www.usasbe.org/news/board-member-spotlight-ashley-sweeney-board-secretary",
-     "novelty": "new",
-     "published": "2026-10-27",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "sf:alicia-taillon",
-   "display": "Alicia Taillon",
-   "facts": [
-    {
-     "text": "Listed as a co-owner of The Blue House for its seven-course Local Foods Weekend dinner at the Madrid Community Center, Sep 2023",
-     "source": "Cornell Cooperative Extension of St. Lawrence County",
-     "url": "https://stlawrence.cce.cornell.edu/events/2023/09/08/seasonal-dinner-with-the-blue-house",
-     "novelty": "expands",
-     "published": "",
-     "fresh": false
-    }
-   ]
-  }
- ],
- "coverage": {
-  "checked_total": 735,
-  "of": 736,
-  "window_days": 30
- },
- "next_up": [
   {
    "name": "becca_emmett",
    "display": "Becca Emmett"
@@ -385,17 +44,336 @@
   {
    "name": "sf:cassandra-fernandez",
    "display": "Cassandra Fernandez"
+  },
+  {
+   "name": "cathie_deschaine",
+   "display": "Cathie Deschaine"
+  },
+  {
+   "name": "eastmoewest",
+   "display": "Cayden Westwood"
+  },
+  {
+   "name": "ceciliesmith2025",
+   "display": "Cecilie Smith"
+  },
+  {
+   "name": "sf:chris-carter",
+   "display": "Chris Carter"
+  },
+  {
+   "name": "sf:christopher-pagan",
+   "display": "Christopher Pagan"
+  },
+  {
+   "name": "sf:cj-tomford",
+   "display": "CJ Tomford"
+  },
+  {
+   "name": "sf:cora-capozzi",
+   "display": "Cora Capozzi"
+  },
+  {
+   "name": "coreyd123103",
+   "display": "Corey Delisa"
+  },
+  {
+   "name": "cameramancory",
+   "display": "Cory Williams"
+  },
+  {
+   "name": "cy.cy.17",
+   "display": "Cynthia"
+  },
+  {
+   "name": "daniel_ursus_arctos",
+   "display": "Daniel Moulton"
+  },
+  {
+   "name": "dpaladin",
+   "display": "Daniel Paladin"
+  },
+  {
+   "name": "dsmithroc",
+   "display": "Daniel Smith"
+  },
+  {
+   "name": "daniellecaskinett",
+   "display": "Danielle Caskinett"
+  },
+  {
+   "name": "ct:david hartman",
+   "display": "David Hartman"
+  },
+  {
+   "name": "dawsonwiegandt",
+   "display": "Dawson Wiegandt"
+  },
+  {
+   "name": "desknaebel",
+   "display": "Debbie Knaebel"
+  },
+  {
+   "name": "delany._.durant",
+   "display": "Delany Durant"
+  },
+  {
+   "name": "dgruneisen",
+   "display": "Don Gruneisen"
+  },
+  {
+   "name": "eileen_mackenzie",
+   "display": "Eileen Mackenzie"
+  },
+  {
+   "name": "elisameyers",
+   "display": "Elisa Meyers"
+  },
+  {
+   "name": "elizabethadaniels",
+   "display": "Elizabeth Daniels"
+  },
+  {
+   "name": "elizabeth.deschaine",
+   "display": "Elizabeth Deschaine"
+  },
+  {
+   "name": "liz.zehr",
+   "display": "Elizabeth Kelly Zehr"
+  },
+  {
+   "name": "elliecriscitello",
+   "display": "Ellie Criscitello"
+  },
+  {
+   "name": "sf:elliot-martin",
+   "display": "Elliot Martin"
+  },
+  {
+   "name": "hello3milyy",
+   "display": "Emily Bouchard"
+  },
+  {
+   "name": "ct:emily criscitello",
+   "display": "Emily Criscitello"
+  },
+  {
+   "name": "emily_g_ramer",
+   "display": "Emily Ramer"
+  },
+  {
+   "name": "sf:emily-ward",
+   "display": "Emily Ward"
+  },
+  {
+   "name": "emma_bortnick5",
+   "display": "Emma Bortnick"
+  },
+  {
+   "name": "emma_morse315",
+   "display": "Emma Morse"
+  },
+  {
+   "name": "madstop136",
+   "display": "Eric Criscitello"
+  },
+  {
+   "name": "ethan_j_bates",
+   "display": "Ethan Bates"
+  },
+  {
+   "name": "gabematthis",
+   "display": "Gabe Matthis"
+  },
+  {
+   "name": "gabepaladin",
+   "display": "Gabe Paladin"
+  },
+  {
+   "name": "sf:gavin-matthews",
+   "display": "Gavin Matthews"
+  },
+  {
+   "name": "sf:grace-lapointe",
+   "display": "Grace LaPointe"
+  },
+  {
+   "name": "sf:greg-lapinski",
+   "display": "Greg Lapinski"
+  },
+  {
+   "name": "sf:gregory-hurlbut",
+   "display": "Gregory Hurlbut"
+  },
+  {
+   "name": "spurgeonfiddle",
+   "display": "Haddon Brown"
+  },
+  {
+   "name": "haleydlutz",
+   "display": "Haley Lutz"
+  },
+  {
+   "name": "hholt_777",
+   "display": "Hannah Holt"
+  },
+  {
+   "name": "hannahllbanana",
+   "display": "Hannah McConnell"
+  },
+  {
+   "name": "hjlevendusky",
+   "display": "Heidi Jo Levendusky"
+  },
+  {
+   "name": "hopiek_09",
+   "display": "Hope Kilcollins"
+  },
+  {
+   "name": "sf:ian-bailey",
+   "display": "Ian Bailey"
+  },
+  {
+   "name": "jackson.paladin",
+   "display": "Jackson Paladin"
+  },
+  {
+   "name": "jake_seguin",
+   "display": "Jake Seguin"
+  },
+  {
+   "name": "sf:jamal-moses",
+   "display": "Jamal Moses"
+  },
+  {
+   "name": "janelc8",
+   "display": "Janel Colbert"
+  },
+  {
+   "name": "outrageouslyloved",
+   "display": "Jeff McGrath"
+  },
+  {
+   "name": "jemma.cooper4",
+   "display": "Jemma Cooper"
+  },
+  {
+   "name": "sf:jeremy-taylor",
+   "display": "Jeremy Taylor"
+  },
+  {
+   "name": "jessicahurlbut",
+   "display": "Jessica Hurlbut"
+  },
+  {
+   "name": "ct:jillian ferrante",
+   "display": "Jillian Ferrante"
+  },
+  {
+   "name": "jocelynrose04",
+   "display": "Jocelyn Daniels"
+  },
+  {
+   "name": "jtmoulton",
+   "display": "Joel Moulton"
+  },
+  {
+   "name": "johnmeyers_sr",
+   "display": "John Meyers"
+  },
+  {
+   "name": "john_zufall",
+   "display": "John Zufall"
+  },
+  {
+   "name": "jj750d",
+   "display": "Josh De Voe"
+  },
+  {
+   "name": "josiahjmartin",
+   "display": "Josiah Martin"
+  },
+  {
+   "name": "judder_budder",
+   "display": "Judson Colbert"
+  },
+  {
+   "name": "fulton.julia",
+   "display": "Julia Fulton"
   }
  ],
- "unchecked_remaining": 1,
+ "filed": [
+  {
+   "name": "sf:carson-smith",
+   "display": "Carson Smith",
+   "facts": [
+    {
+     "text": "Named to SUNY Canton's Dean's List for Spring 2020 as a Construction Technology: Management student, Jun 2020",
+     "source": "SUNY Canton",
+     "url": "https://www.canton.edu/news/2020/honors2020.php",
+     "novelty": "expands",
+     "published": "2020-06-08",
+     "fresh": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "checked_total": 736,
+  "of": 736,
+  "window_days": 30
+ },
+ "next_up": [
+  {
+   "name": "juliacarmella1",
+   "display": "Julia Swy"
+  },
+  {
+   "name": "ct:julia tomford",
+   "display": "Julia Tomford"
+  },
+  {
+   "name": "julianna_shatraw",
+   "display": "Julianna Shatraw"
+  },
+  {
+   "name": "ct:justin estep",
+   "display": "Justin Estep"
+  },
+  {
+   "name": "karijmoulton",
+   "display": "Kari Moulton"
+  },
+  {
+   "name": "kaylemmccormick",
+   "display": "Kayle McCormick"
+  },
+  {
+   "name": "sf:kim-sisk",
+   "display": "Kim Sisk"
+  },
+  {
+   "name": "kimberlymitchelldamon",
+   "display": "Kimberly Damon"
+  },
+  {
+   "name": "kourtneyypeets",
+   "display": "Kourtney Peets"
+  },
+  {
+   "name": "sf:kundai-mugugu",
+   "display": "Kundai Mugugu"
+  }
+ ],
+ "unchecked_remaining": 0,
  "freshness": {
-  "d7": 735,
+  "d7": 736,
   "d30": 0,
   "d90": 0,
   "older": 0,
-  "never": 1,
+  "never": 0,
   "oldest": "2026-12-01"
  },
  "hot": [],
- "note": "PM run: 75 checked (60 from the 2026-11-30 tier + 15 from the 2026-12-01 tier). Filed 3 bullets across 2 people, each parent-verified on its source page and read back in the Sheet exactly once: Ashley Sweeney (serves as Co-Director of Clarkson's PEAK initiative at Clarkson University, and as Board Secretary of USASBE \u2014 the USASBE spotlight is dated Oct 27, 2026 on the association's news listing) and Alicia Taillon (listed as a co-owner of The Blue House for its seven-course Local Foods Weekend dinner at the Madrid Community Center, Sep 2023 \u2014 compounding lane). Fresh sweep: none found (dedicated Nov 14 - Dec 5 sweep across North Country Now, NCPR, NNY360, WWNY, ClickNNY, the four colleges' news + athletics, and health-system news \u2014 the only directory members in current coverage, JD Meyers, Maura Mayer, and Richard Haller, were already on file or known-role only). Discarded at the live-Sheet check as already on file: all five claims from the U.S. Army article on Alex Hammond (his Cornell MPA, his George Washington University legislative-affairs master's, the SUNY Potsdam COVID vaccination-site command, the Grafenwoehr deployment, and the Meritorious Service Medal are all already in his Sheet record) and Sam Mace's Assistant Director of Budget and Planning title at St. Lawrence University (already on file for 2026-2027). Logged, not filed and not candidated: Michelle Larson's Business Council of New York State board listing (one partly stale member-directory page, no second source), Victoria Fitch's class-year caption ('19 & '24 on a SUNY Potsdam news page against '19 & '23 in the same university's staff directory \u2014 the directory matches her record, so the caption reads as a source error), and the compounding lane's likely finds for Alicia Taillon and Ana Miller, which did not meet the source-link rule for a card. 3 candidates added to Research Command (ledger 861): identity hold for Nicholas Oddey, verification records for Annika Greco and Samantha Antolik. 0 of JD's console 'file' decisions were pending reconciliation. Unharvested photo leads flagged by JD: Christine Sutter, Emily Criscitello, Emmanuel Atindama, Jale -, Joann Duclos, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Hettel, Max Ferran, Megan Converse. Lane: 5 compounded; 1 new fact filed; 0 candidates; 0 corrections flagged; 8 loop closures; 17 discards. Inbox: 3 appended; 0 suppressed."
+ "note": "AM run: 75 checked (74 from the 2026-12-01 tier plus Caitlin Ramsey, who had never been checked). Filed 1 bullet, parent-verified on the source page and read back in the Sheet exactly once: Carson Smith (named to SUNY Canton's Dean's List for Spring 2020 as a Construction Technology: Management student \u2014 the honors page is dated June 8, 2020, his name sits in the Dean's List section, and the program matches the degree already on his record). Fresh sweep: none found (dedicated Nov 15 - Dec 6 sweep across North Country Now, NCPR, NNY360, WWNY, ClickNNY, the four colleges' news and athletics, and health-system news \u2014 the only directory members in current coverage, Liam Miller-Lynch with a Nov 16 Liberty League All-Academic honor and JD Meyers with his Nov 25 sergeant promotion, already had those facts on file). Discarded at the live-Sheet check as already on file: Jessica Hurlbut's Mother to Mother Luncheon guest-speaker item (already in her Sheet record, and the luncheon site is already in her Files). Bronwyn Paladin's on-file synopsis line about a 2026 Presser Scholar award could not be confirmed on any Lee University page this run (Lee names a different 2025 Presser Scholar); nothing was changed and no card was made, since there is no new claim to file. 4 candidates added to Research Command (ledger 865): a family hold for Elisa Meyers, close calls for Elizabeth Kelly Zehr and Emma Bortnick, and a one-source hold for Ian Bailey. 0 of JD's console 'file' decisions were pending reconciliation. Unharvested photo leads flagged by JD: Christine Sutter, Emily Criscitello, Emmanuel Atindama, Jale -, Joann Duclos, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Hettel, Max Ferran, Megan Converse."
 }
