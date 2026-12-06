@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30",
+ "updated": "2026-12-06",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -22471,6 +22471,115 @@
    "fields": {},
    "published": "2025-12-04",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261206-elisameyers-her-father-in-law-charles-meyers-of",
+   "run_date": "2026-12-06",
+   "name": "elisameyers",
+   "display": "Elisa Meyers",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "Elisa Meyers is named, as \"John (Elisa) Meyers of Potsdam, NY,\" among the surviving sons in the July 2010 Elmira Star Gazette obituary of Charles Meyers of Addison \u2014 Charles was her father-in-law, who died July 4, 2010.",
+   "file_text": "Her father-in-law Charles Meyers of Addison died on July 4, 2010",
+   "source": "Tri-County Clippings",
+   "url": "https://www.joycetice.com/clippings/tcobt451.htm",
+   "anchors": [
+    "Her husband John Meyers",
+    "Potsdam, NY"
+   ],
+   "quote": "two sons, Steven (Lynne) Meyers of Round Rock, TX and John (Elisa) Meyers of Potsdam, NY",
+   "missing_gate": "This is about Elisa's family, so I always check with you first.",
+   "confidence": 68,
+   "confidence_parts": {
+    "identity": 38,
+    "source": 15,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "2010-07-07",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261206-liz-zehr-led-the-lowville-academy-select-chor",
+   "run_date": "2026-12-06",
+   "name": "liz.zehr",
+   "display": "Elizabeth Kelly Zehr",
+   "run_label": "Daily rotation",
+   "category": "close",
+   "claim": "Elizabeth Zehr led the Lowville Academy Select Chorus in Christmas caroling at Constable Hall in Constableville, per the Constable Hall news page.",
+   "file_text": "Led the Lowville Academy Select Chorus in Christmas caroling at Constable Hall",
+   "source": "Constable Hall",
+   "url": "https://constablehall.org/news/new-executive-director-and-other-news/",
+   "anchors": [
+    "Lowville Academy, her school on file",
+    "Chorus directing at Lowville Academy, her role on file"
+   ],
+   "quote": "We had a wonderful time Christmas caroling at the Hall with the Lowville Academy Select Chorus led by Elizabeth Zehr and a guest appearance from Matt Macaulay.",
+   "missing_gate": "This one is your call: the page has no date, so I cannot tell whether the caroling is new or from an earlier season.",
+   "confidence": 72,
+   "confidence_parts": {
+    "identity": 42,
+    "source": 20,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261206-emma-bortnick5-helped-classmate-savona-hanna-into-c",
+   "run_date": "2026-12-06",
+   "name": "emma_bortnick5",
+   "display": "Emma Bortnick",
+   "run_label": "Daily rotation",
+   "category": "close",
+   "claim": "On February 24, 2022, Emma Bortnick and fellow student Gabrielle Parrotte helped classmate Savona Hanna into Cook Hall after Hanna slipped on ice and broke her ankle at SUNY Canton, per the New York Court of Claims decision in Hanna v. State of New York.",
+   "file_text": "Helped classmate Savona Hanna into Cook Hall after she fell and broke her ankle on the SUNY Canton pedestrian plaza, Feb 24, 2022",
+   "source": "FindLaw",
+   "url": "https://caselaw.findlaw.com/court/ny-court-of-claims/116763226.html",
+   "anchors": [
+    "SUNY Canton, her school on file",
+    "Her nursing program at SUNY Canton"
+   ],
+   "quote": "Claimant had been walking by herself, but after she fell two students in her program, Emma Bortnick and Gabrielle Parrotte, helped her get into the building and placed her on the floor inside the entrance (T-38-39; Exhibit 7, p. 3-4).",
+   "missing_gate": "This one is your call: it is a one-off moment in a court case, not a change in Emma's work or life.",
+   "confidence": 76,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 24,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261206-sf-ian-bailey-described-vivid-coffee-s-sourcing-mo",
+   "run_date": "2026-12-06",
+   "name": "sf:ian-bailey",
+   "display": "Ian Bailey",
+   "run_label": "Daily rotation",
+   "category": "source",
+   "claim": "In an October 2026 Anew Caf\u00e9 & Goods interview, Vivid Coffee founder Ian Bailey described buying the full vertical (all elevations) of a farm's coffee harvest and buying from the same producers year after year.",
+   "file_text": "Described Vivid Coffee's sourcing model of buying the full vertical of a farm's harvest and returning to the same producers year after year, in an Anew Caf\u00e9 & Goods interview, Oct 2026",
+   "source": "Anew Caf\u00e9 & Goods",
+   "url": "https://anewhq.substack.com/p/a-conversation-with-vivid-coffee",
+   "anchors": [
+    "Vivid Coffee, his company on file",
+    "Burlington, Vermont",
+    "Anew Caf\u00e9 & Goods in New York City, already on file"
+   ],
+   "quote": "We often buy the vertical quality of the farm, which means we buy all of the coffee from a farm at multiple elevations.",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 68,
+   "confidence_parts": {
+    "identity": 45,
+    "source": 13,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2026-10-08",
+   "novelty": "expands"
   }
  ]
 }
