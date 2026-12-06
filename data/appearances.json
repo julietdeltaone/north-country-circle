@@ -1,14 +1,14 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1727,
-  "dated": 77,
-  "undated": 1650,
-  "placed": 1553,
+  "total": 1730,
+  "dated": 79,
+  "undated": 1651,
+  "placed": 1556,
   "unplaced": 174,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 33,
+  "brief_attached": 35,
   "brief_standalone": 45,
   "brief_unresolved": 1
  },
@@ -204,6 +204,30 @@
    "pid": "44.6995,-73.4529",
    "place": "Plattsburgh",
    "place_src": "text"
+  },
+  {
+   "di": 728,
+   "display": "Ashley Sweeney",
+   "text": "Serves as Co-Director of Clarkson's PEAK initiative at Clarkson University (USASBE)",
+   "source": "USASBE",
+   "url": "https://www.usasbe.org/news/board-member-spotlight-ashley-sweeney-board-secretary",
+   "published": "2026-10-27",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 728,
+   "display": "Ashley Sweeney",
+   "text": "Serves as Board Secretary of USASBE, the United States Association for Small Business and Entrepreneurship (USASBE)",
+   "source": "USASBE",
+   "url": "https://www.usasbe.org/news/board-member-spotlight-ashley-sweeney-board-secretary",
+   "published": "2026-10-27",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 719,
@@ -1266,6 +1290,18 @@
    "display": "Alicia Taillon",
    "text": "Co-owner of The Blue House restaurant in Madrid with her husband Josh; they renovated a former bakery house into the restaurant and opened during the pandemic in 2020 (NCPR)",
    "source": "NCPR",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid",
+   "place_src": "text"
+  },
+  {
+   "di": 423,
+   "display": "Alicia Taillon",
+   "text": "Listed as a co-owner of The Blue House for its seven-course Local Foods Weekend dinner at the Madrid Community Center, Sep 2023 (Cornell Cooperative Extension of St. Lawrence County)",
+   "source": "Cornell Cooperative Extension of St. Lawrence County",
    "url": "",
    "published": "",
    "fresh": false,
