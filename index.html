@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0e12">
+<title>North Country Circle</title>
+<meta name="description" content="North Country Circle — one map of the people around JD Meyers: who they are, how they connect, and where their paths cross. Home of Contacts Pro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script>try{var m=localStorage.getItem('ncc_theme_mode');document.documentElement.setAttribute('data-mode',m==='dark'?'dark':(m==='medium'?'medium':'light'));}catch(e){document.documentElement.setAttribute('data-mode','light');}</script>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --bg:#e9eff4; --bg2:#dde6ee; --card:rgba(255,255,255,.55); --card-solid:#f4f8fb;
+    --line:rgba(20,40,60,.14); --txt:#12212e; --mut:#4c6070; --dim:#71879a;
+    --blue:#2f6db3; --gold:#9c7218; --shadow:0 18px 50px rgba(18,33,46,.14);
+  }
+  html[data-mode="dark"]{
+    --bg:#07090c; --bg2:#0b0e12; --card:rgba(255,255,255,.045); --card-solid:#10151b;
+    --line:rgba(255,255,255,.10); --txt:#eef3f7; --mut:#9db0c0; --dim:#67798a;
+    --blue:#5ea2e8; --gold:#d9a441; --shadow:0 18px 50px rgba(0,0,0,.5);
+  }
+  html[data-mode="medium"]{
+    --bg:#171d24; --bg2:#1d242d; --card:rgba(255,255,255,.06); --card-solid:#232b34;
+    --line:rgba(255,255,255,.12); --txt:#e8eef4; --mut:#a5b6c5; --dim:#71859a;
+    --blue:#5ea2e8; --gold:#d9a441; --shadow:0 18px 50px rgba(0,0,0,.4);
+  }
+  html,body{min-height:100%}
+  body{
+    font-family:'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+    color:var(--txt);
+    background:
+      radial-gradient(1100px 550px at 85% -10%, rgba(94,162,232,.16), transparent 60%),
+      radial-gradient(900px 500px at -10% 110%, rgba(217,164,65,.10), transparent 55%),
+      linear-gradient(160deg, var(--bg), var(--bg2));
+    display:flex; flex-direction:column; align-items:center;
+    padding:28px 20px 40px;
+  }
+  ::-webkit-scrollbar{width:9px;height:9px}
+  ::-webkit-scrollbar-thumb{background:rgba(128,140,150,.45);border-radius:99px;border:2px solid transparent;background-clip:content-box}
+  .wrap{width:100%;max-width:880px;display:flex;flex-direction:column;gap:34px}
+  header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+  .wordmark{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:.14em;font-size:13px;text-transform:uppercase}
+  .wordmark span{color:var(--gold)}
+  .place{margin-top:5px;font-size:12.5px;color:var(--mut);letter-spacing:.04em}
+  #themeBtn{
+    font:inherit;font-size:12px;font-weight:600;letter-spacing:.05em;color:var(--mut);
+    background:var(--card);border:1px solid var(--line);border-radius:999px;
+    padding:7px 14px;cursor:pointer;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  }
+  #themeBtn:hover{color:var(--txt)}
+  .hero{margin-top:8px}
+  h1{
+    font-family:'Space Grotesk',sans-serif;font-weight:700;
+    font-size:clamp(42px,8vw,74px);line-height:.98;letter-spacing:-.01em;
+  }
+  h1 .thin{display:block;color:var(--mut);font-weight:500;font-size:.52em;letter-spacing:.01em;margin-top:10px;line-height:1.25}
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:12px;
+  }
+  .stat{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:16px 16px 13px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  }
+  .stat b{font-family:'Space Grotesk',sans-serif;font-size:clamp(20px,3.4vw,28px);font-weight:700;display:block}
+  .stat span{font-size:11.5px;color:var(--mut);letter-spacing:.05em;text-transform:uppercase;display:block;margin-top:4px}
+  .apps{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  a.app{
+    display:block;text-decoration:none;color:var(--txt);
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:22px 22px 18px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    box-shadow:var(--shadow);transition:transform .18s ease, border-color .18s ease;
+  }
+  a.app:hover{transform:translateY(-2px);border-color:var(--blue)}
+  a.app.primary{grid-column:1 / -1;padding:28px 26px 22px}
+  .app .kicker{font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .app h2{font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:700;margin-top:8px}
+  a.app.primary h2{font-size:34px}
+  .app p{color:var(--mut);font-size:14.5px;line-height:1.5;margin-top:8px;max-width:56ch}
+  .app .go{margin-top:16px;font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--blue)}
+  footer{
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+    font-size:12.5px;color:var(--dim);border-top:1px solid var(--line);padding-top:16px;
+  }
+  @media (max-width:640px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .apps{grid-template-columns:1fr}
+    a.app.primary h2{font-size:28px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="wordmark">North Country <span>Circle</span></div>
+      <div class="place">Potsdam &middot; St. Lawrence County, New York</div>
+    </div>
+    <button id="themeBtn" type="button" aria-label="Toggle theme">Theme</button>
+  </header>
+
+  <section class="hero">
+    <h1>The people around JD,<br>on one map.
+      <span class="thin">Who they are, how they connect, and where their paths cross &mdash; kept current a few facts at a time.</span>
+    </h1>
+  </section>
+
+  <section class="stats" aria-label="Circle at a glance">
+    <div class="stat"><b id="stCircle">22,846</b><span>Accounts in the circle</span></div>
+    <div class="stat"><b id="stEdges">51,117</b><span>Connections mapped</span></div>
+    <div class="stat"><b id="stScope">732</b><span>People in scope</span></div>
+    <div class="stat"><b id="stMutual">344</b><span>Mutual connections</span></div>
+  </section>
+
+  <section class="apps">
+    <a class="app primary" href="contacts-pro.html">
+      <div class="kicker">The App</div>
+      <h2>Contacts Pro</h2>
+      <p>Profiles, the network wheel, timeline, photos, and the daily record for everyone in the circle. This is where the Circle lives day to day.</p>
+      <div class="go">OPEN CONTACTS PRO &rarr;</div>
+    </a>
+    <a class="app" href="contacts-mobile.html">
+      <div class="kicker">On the go</div>
+      <h2>Contacts Mobile</h2>
+      <p>The phone view &mdash; the same circle, sized for one hand.</p>
+      <div class="go">OPEN &rarr;</div>
+    </a>
+    <a class="app" href="contacts-pro.html#/daily">
+      <div class="kicker">Every morning</div>
+      <h2>Today in the Circle</h2>
+      <p>Fresh facts, new photos, and who needs a decision &mdash; the daily page inside Contacts Pro.</p>
+      <div class="go">OPEN &rarr;</div>
+    </a>
+  </section>
+
+  <footer>
+    <div>North Country Circle &middot; a JD Meyers project</div>
+    <div id="updated">Updated from the live record</div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var btn=document.getElementById('themeBtn');
+  function label(){btn.textContent=document.documentElement.getAttribute('data-mode')==='light'?'Light':'Dark';}
+  label();
+  btn.addEventListener('click',function(){
+    var cur=document.documentElement.getAttribute('data-mode');
+    var next=cur==='light'?'dark':'light';
+    document.documentElement.setAttribute('data-mode',next);
+    try{localStorage.setItem('ncc_theme_mode',next);}catch(e){}
+    label();
+  });
+  function fmt(n){return typeof n==='number'?n.toLocaleString('en-US'):n;}
+  fetch('data/dossier.json').then(function(r){return r.json();}).then(function(d){
+    var m=d&&d.metrics; if(!m) return;
+    if(m.circle_total) document.getElementById('stCircle').textContent=fmt(m.circle_total);
+    if(m.circle_edges) document.getElementById('stEdges').textContent=fmt(m.circle_edges);
+    if(m.scope) document.getElementById('stScope').textContent=fmt(m.scope);
+    if(m.relations&&m.relations.mutual) document.getElementById('stMutual').textContent=fmt(m.relations.mutual);
+    if(d.updated){
+      var dt=new Date(d.updated.replace(' ','T')+'Z');
+      if(!isNaN(dt)) document.getElementById('updated').textContent='Live record updated '+dt.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+    }
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
