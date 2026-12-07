@@ -22580,6 +22580,143 @@
    "fields": {},
    "published": "2026-10-08",
    "novelty": "expands"
+  },
+  {
+   "id": "lr-20261206-midwifesunday-her-practice-midwife-sunday-wellness",
+   "run_date": "2026-12-06",
+   "name": "midwifesunday",
+   "display": "Sunday Wright Smith",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "The Rotary Club of Potsdam stories page says Midwife Sunday Wellness and Birth Center in Potsdam sponsored the $1,000 first-place award in the St. Lawrence County Rotary Clubs Four-Way Test Essay Contest, which Joie-Lynn Jabaut of Massena High School won.",
+   "file_text": "Her practice, Midwife Sunday Wellness and Birth Center in Potsdam, sponsored the $1,000 first-place award in the St. Lawrence County Rotary Clubs Four-Way Test Essay Contest",
+   "source": "Rotary Club of Potsdam",
+   "url": "https://potsdamrotary.org/stories",
+   "anchors": [
+    "Midwife Sunday Wellness and Birth Center, her practice",
+    "Potsdam, NY"
+   ],
+   "quote": "Joie-Lynn Jabaut of Massena High School took the $1,000 first-place award with her essay on radiology. Midwife Sunday Wellness and Birth Center in Potsdam sponsored the award with a $1,000 donation",
+   "missing_gate": "The story names her birth center as the sponsor, not Sunday herself, so I want you to decide.",
+   "confidence": 66,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 22,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261206-sf-owen-kennedy-listed-610-norwood-ave-schenectady-n",
+   "run_date": "2026-12-06",
+   "name": "sf:owen-kennedy",
+   "display": "Owen Kennedy",
+   "run_label": "Daily rotation (PM)",
+   "category": "close",
+   "claim": "Owen Kennedy of Empire Real Estate Firm is the listing agent for 610 Norwood Ave in Schenectady, listed December 3, 2026 at $339,000, per the Global MLS listing data on The Good Life 518.",
+   "file_text": "Listed 610 Norwood Ave, Schenectady, NY, for $339,000 with Empire Real Estate Firm, Dec 3, 2026",
+   "source": "The Good Life 518",
+   "url": "https://www.goodlife518.com/homes-for-sale/schenectady/610-norwood-mls-202630887/",
+   "anchors": [
+    "Empire Real Estate Firm, his employer on file",
+    "Schenectady, his sales area on file",
+    "His cell number on the listing matches his other listings on file"
+   ],
+   "quote": "Listing courtesy of Empire Real Estate Firm LLC \u00b7 518-662-7653 \u00b7 Owen Kennedy, cell 585-315-4961",
+   "missing_gate": "This one is your call: it is one more routine listing in a record that already carries several of his listings.",
+   "confidence": 79,
+   "confidence_parts": {
+    "identity": 45,
+    "source": 18,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "2026-12-03",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261206-abbydaniels03-her-grandmother-marion-frances-huber",
+   "run_date": "2026-12-06",
+   "name": "abbydaniels03",
+   "display": "Abigail Daniels",
+   "run_label": "Compounding lane",
+   "category": "sensitive",
+   "claim": "The obituary of Marion Frances Huber, who died June 16, 2022 in Dobbin, Texas, names Abigail Daniels among Marion's 19 grandchildren, in the family of Phyllis Paladin and Lawrence Paladin Jr.",
+   "file_text": "Her grandmother Marion Frances Huber died on June 16, 2022, in Dobbin, Texas",
+   "source": "Lindley-Robertson-Holt Funeral Home",
+   "url": "https://www.lindleyrobertsonholt.com/obituary/marion-huber?lud=97842CB6B6F0206909CCB83F4B470932",
+   "anchors": [
+    "Her full name, Abigail Daniels",
+    "Daniel Paladin, her brother on file, named just before her in the same list"
+   ],
+   "quote": "19 Grandchildren: Thomas Battenhouse, Jennifer Stoecklein, Anna Rogert, Robbie Brillhart, Lawrence Paladin lll, Daniel Paladin, Abigail Daniels, Elizabeth Jeffries, Jacqueline James, Kathryn Huber",
+   "missing_gate": "This is about Abigail's family, so I always check with you first.",
+   "confidence": 76,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 22,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261206-abbydaniels03-jocelyn-daniels-is-a-freshman-in-the",
+   "run_date": "2026-12-06",
+   "name": "abbydaniels03",
+   "display": "Abigail Daniels",
+   "run_label": "Compounding lane",
+   "category": "identity",
+   "claim": "A SUNY Canton student bio for a Jocelyn Daniels of Norwood says she is a freshman in the Pre-Physical Therapy Assistant program, the oldest of eight children, and the social media director for LifeGroup, a Christian college group in Potsdam.",
+   "file_text": "Jocelyn Daniels is a freshman in the Pre-Physical Therapy Assistant program at SUNY Canton and serves as social media director for LifeGroup in Potsdam",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/media/pdf/Student-Bio-Jocelyn-Daniels.pdf",
+   "anchors": [
+    "The name Jocelyn Daniels, Abigail's daughter on file",
+    "Norwood, NY, the family's town on file"
+   ],
+   "quote": "My name is Jocelyn Daniels, and I am a freshman in my second semester in the Pre-Physical Therapy Assistant (Pre-PTA) program at SUNY Canton. I live in Norwood, New York",
+   "missing_gate": "The page says this Jocelyn is the oldest of eight children, which does not match the family on Abigail's record, so I am not sure she is Abigail's daughter.",
+   "confidence": 58,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 24,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261206-ig-aleeparker-lives-in-upstate-new-york-with-her-h",
+   "run_date": "2026-12-06",
+   "name": "ig:aleeparker_",
+   "display": "Alessandra Parker",
+   "run_label": "Compounding lane",
+   "category": "sensitive",
+   "claim": "A roundup of motherhood blogs on The Source says Alessandra Parker now lives in Upstate New York with her husband Josh and their two boys, and writes the blog Alessandra Juliet, with recipes tied to Parker's Real Maple.",
+   "file_text": "Lives in Upstate New York with her husband Josh and their two boys, and writes the blog Alessandra Juliet",
+   "source": "The Source",
+   "url": "https://www.thesource.org/post/6-mommy-blogs-that-are-actually-helpful",
+   "anchors": [
+    "Her husband Josh Parker",
+    "Parker's Real Maple, the family business on file",
+    "Austin, Texas, her home on file"
+   ],
+   "quote": "Alessandra is a dear friend of mine from here in Austin, Texas. Alee now lives with her husband, Josh, and their two precious boys in Upstate New York.",
+   "missing_gate": "This is about Alessandra's family, so I always check with you first.",
+   "confidence": 72,
+   "confidence_parts": {
+    "identity": 42,
+    "source": 16,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
