@@ -8139,6 +8139,10 @@
    "name": "sf:olaolu-olugbenle",
    "pattern": "new_credential",
    "source": "Clarkson University",
+   "state": {
+    "at": "2026-12-07T12:33:17.832Z",
+    "status": "read"
+   },
    "url": "https://www.clarkson.edu/node?page=42"
   },
   {
@@ -8152,6 +8156,10 @@
    "name": "sf:olaolu-olugbenle",
    "pattern": "milestone",
    "source": "Clarkson University",
+   "state": {
+    "at": "2026-12-07T12:33:17.832Z",
+    "status": "read"
+   },
    "url": "https://www.clarkson.edu/student-life/clarkson-ignite/student-entrepreneurship"
   },
   {
@@ -8165,6 +8173,10 @@
    "name": "sf:owen-compani",
    "pattern": "title_change",
    "source": "Clarkson University",
+   "state": {
+    "at": "2026-12-07T12:33:19.041Z",
+    "status": "read"
+   },
    "url": "https://diy.clarkson.edu/apply-to-clarkson/clarkson-golden-knights-history-and-traditions/a-clarkson-brothership-miles-owen-compani/"
   },
   {
@@ -8178,6 +8190,10 @@
    "name": "sf:owen-compani",
    "pattern": "milestone",
    "source": "Clarkson University",
+   "state": {
+    "at": "2026-12-07T12:33:19.041Z",
+    "status": "read"
+   },
    "url": "https://diy.clarkson.edu/apply-to-clarkson/clarkson-golden-knights-history-and-traditions/a-clarkson-brothership-miles-owen-compani/"
   },
   {
@@ -8191,6 +8207,10 @@
    "name": "sf:owen-compani",
    "pattern": "new_credential",
    "source": "Clarkson University",
+   "state": {
+    "at": "2026-12-07T12:33:19.041Z",
+    "status": "read"
+   },
    "url": "https://diy.clarkson.edu/apply-to-clarkson/clarkson-golden-knights-history-and-traditions/a-clarkson-brothership-miles-owen-compani/"
   },
   {
@@ -8204,6 +8224,10 @@
    "name": "ig:aleeparker_",
    "pattern": "milestone",
    "source": "SUNY Canton",
+   "state": {
+    "at": "2026-12-07T12:33:20.010Z",
+    "status": "read"
+   },
    "url": "https://www.canton.edu/news/2021/transfers.php"
   },
   {
@@ -8217,6 +8241,10 @@
    "name": "ig:aleeparker_",
    "pattern": "milestone",
    "source": "Alyssa Jarae Photography",
+   "state": {
+    "at": "2026-12-07T12:33:20.010Z",
+    "status": "read"
+   },
    "url": "https://alyssajaraephotography.com/2020/10/10/starhillranchaleejosh/"
   },
   {
