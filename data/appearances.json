@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1731,
+  "total": 1736,
   "dated": 78,
-  "undated": 1653,
-  "placed": 1557,
+  "undated": 1658,
+  "placed": 1562,
   "unplaced": 174,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -16216,6 +16216,18 @@
   {
    "di": 729,
    "display": "Olaolu Olugbenle",
+   "text": "Received the Phalanx Commendable Service Award and the Phalanx Commendable Leadership Award for graduate students at Clarkson University (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 729,
+   "display": "Olaolu Olugbenle",
    "text": "Space Engineering PhD at York University (LinkedIn)",
    "source": "LinkedIn",
    "url": "",
@@ -16224,6 +16236,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 729,
+   "display": "Olaolu Olugbenle",
+   "text": "Took first place in the Learn, Work, & Live category of Clarkson Ignite's student entrepreneurship competition with the venture Olùkọ́, alongside Isaac Ibidun (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
   },
   {
    "di": 729,
@@ -16264,6 +16288,18 @@
   {
    "di": 732,
    "display": "Owen Compani",
+   "text": "Completed his PADI Open Water Diver certification through Clarkson University's Diving Club in spring 2025 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 732,
+   "display": "Owen Compani",
    "text": "Elected to membership into The Honor Society of Phi Kappa Phi at Clarkson University (Phi Kappa Phi)",
    "source": "Phi Kappa Phi",
    "url": "",
@@ -16284,6 +16320,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 732,
+   "display": "Owen Compani",
+   "text": "Headed back to Bast Hatfield Construction for a second project-management internship round in 2026 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
   },
   {
    "di": 732,
@@ -16313,6 +16361,18 @@
    "di": 732,
    "display": "Owen Compani",
    "text": "Project management intern at Bast Hatfield Construction (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 732,
+   "display": "Owen Compani",
+   "text": "Works at Clarkson's Cheel Arena, where he started as an usher during hockey games and later joined the Net Crew, and as an Event Logistics Specialist for Clarkson's Office of the President (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
    "published": "",
