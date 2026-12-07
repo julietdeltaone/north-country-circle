@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1739,
+  "total": 1741,
   "dated": 77,
-  "undated": 1662,
-  "placed": 1565,
+  "undated": 1664,
+  "placed": 1567,
   "unplaced": 174,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -16072,6 +16072,18 @@
   {
    "di": 712,
    "display": "Nicholas Oddey",
+   "text": "Played varsity boys basketball at Franklin Academy in Malone, averaging 1.0 rebounds per game in the 2020-21 season (MaxPreps)",
+   "source": "MaxPreps",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.8487,-74.3250",
+   "place": "Malone",
+   "place_src": "text"
+  },
+  {
+   "di": 712,
+   "display": "Nicholas Oddey",
    "text": "Stated career goal while at SUNY Canton: become a New York State Trooper and eventually work his way up to detective (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
@@ -18186,6 +18198,18 @@
    "display": "Samantha Antolik",
    "text": "Health care sergeant with Headquarters and Headquarters Troop, 2nd Squadron, 101st Cavalry Regiment; competed in the squadron Best Warrior Competition at Ellicottville, New York, in May 2021 (DVIDS)",
    "source": "DVIDS",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.0411,-78.8773",
+   "place": "North Tonawanda, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 655,
+   "display": "Samantha Antolik",
+   "text": "Listed as the application contact for an HHT, 2-101 CAV enlisted vacancy announcement in the New York Army National Guard, Dec 2025 (New York State Division of Military and Naval Affairs)",
+   "source": "New York State Division of Military and Naval Affairs",
    "url": "",
    "published": "",
    "fresh": false,
