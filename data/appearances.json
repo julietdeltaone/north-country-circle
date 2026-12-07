@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1736,
-  "dated": 78,
-  "undated": 1658,
-  "placed": 1562,
+  "total": 1738,
+  "dated": 82,
+  "undated": 1656,
+  "placed": 1564,
   "unplaced": 174,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 34,
-  "brief_standalone": 45,
+  "brief_attached": 36,
+  "brief_standalone": 47,
   "brief_unresolved": 1
  },
  "items": [
@@ -383,6 +383,42 @@
    "fresh": false,
    "pid": "43.9747,-75.9107",
    "place": "Watertown, New York",
+   "place_src": "text"
+  },
+  {
+   "di": 732,
+   "display": "Owen Compani",
+   "text": "Works at Clarkson's Cheel Arena, where he started as an usher during hockey games and later joined the Net Crew, and as an Event Logistics Specialist for Clarkson's Office of the President (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "https://diy.clarkson.edu/apply-to-clarkson/clarkson-golden-knights-history-and-traditions/a-clarkson-brothership-miles-owen-compani/",
+   "published": "2026-02-03",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 732,
+   "display": "Owen Compani",
+   "text": "Headed back to Bast Hatfield Construction for a second project-management internship round in 2026 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "https://diy.clarkson.edu/apply-to-clarkson/clarkson-golden-knights-history-and-traditions/a-clarkson-brothership-miles-owen-compani/",
+   "published": "2026-02-03",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 732,
+   "display": "Owen Compani",
+   "text": "Completed his PADI Open Water Diver certification through Clarkson University's Diving Club in spring 2025 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "https://diy.clarkson.edu/apply-to-clarkson/clarkson-golden-knights-history-and-traditions/a-clarkson-brothership-miles-owen-compani/",
+   "published": "2026-02-03",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
    "place_src": "text"
   },
   {
@@ -770,6 +806,18 @@
    "place_src": "profile"
   },
   {
+   "di": 10,
+   "display": "Alessandra Parker",
+   "text": "Entered SUNY Canton as a transfer student in the Graphic and Multimedia Design program for the spring 2021 semester",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2021/transfers.php",
+   "published": "2021-03-02",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
    "di": 76,
    "display": "Daniel Manor",
    "text": "Named to the St. Lawrence-Lewis BOCES Seaway Career and Technical Center second-quarter honor roll for 2020-2021 in Building Trades 1, listed as Daniel Manor III",
@@ -794,6 +842,18 @@
    "place_src": "text"
   },
   {
+   "di": 10,
+   "display": "Alessandra Parker",
+   "text": "Married Josh Parker on January 1, 2017, at Star Hill Ranch in Texas, having first met him at CPAC, where she was hosting a Students for Cruz event",
+   "source": "Alyssa Jarae Photography",
+   "url": "https://alyssajaraephotography.com/2020/10/10/starhillranchaleejosh/",
+   "published": "2020-10-10",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 704,
    "display": "Donovan Patraw",
    "text": "Graduated from SUNY Canton in spring 2020 with a Bachelor of Technology in Criminal Investigation (SUNY Canton)",
@@ -815,18 +875,6 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
-   "place_src": "text"
-  },
-  {
-   "di": 733,
-   "display": "Carson Smith",
-   "text": "Named to SUNY Canton's Dean's List for Spring 2020 as a Construction Technology: Management student, Jun 2020 (SUNY Canton)",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2020/honors2020.php",
-   "published": "2020-06-08",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
    "place_src": "text"
   },
   {
@@ -4445,6 +4493,18 @@
    "di": 733,
    "display": "Carson Smith",
    "text": "Graduated from SUNY Canton's Construction Technology: Management program, May 2022 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 733,
+   "display": "Carson Smith",
+   "text": "Named to SUNY Canton's Dean's List for Spring 2020 as a Construction Technology: Management student, Jun 2020 (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
    "published": "",
@@ -16288,18 +16348,6 @@
   {
    "di": 732,
    "display": "Owen Compani",
-   "text": "Completed his PADI Open Water Diver certification through Clarkson University's Diving Club in spring 2025 (Clarkson University)",
-   "source": "Clarkson University",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Clarkson University",
-   "place_src": "text"
-  },
-  {
-   "di": 732,
-   "display": "Owen Compani",
    "text": "Elected to membership into The Honor Society of Phi Kappa Phi at Clarkson University (Phi Kappa Phi)",
    "source": "Phi Kappa Phi",
    "url": "",
@@ -16320,18 +16368,6 @@
    "pid": "",
    "place": "",
    "place_src": ""
-  },
-  {
-   "di": 732,
-   "display": "Owen Compani",
-   "text": "Headed back to Bast Hatfield Construction for a second project-management internship round in 2026 (Clarkson University)",
-   "source": "Clarkson University",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Clarkson University",
-   "place_src": "text"
   },
   {
    "di": 732,
@@ -16361,18 +16397,6 @@
    "di": 732,
    "display": "Owen Compani",
    "text": "Project management intern at Bast Hatfield Construction (Clarkson University)",
-   "source": "Clarkson University",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Clarkson University",
-   "place_src": "text"
-  },
-  {
-   "di": 732,
-   "display": "Owen Compani",
-   "text": "Works at Clarkson's Cheel Arena, where he started as an usher during hockey games and later joined the Net Crew, and as an Event Logistics Specialist for Clarkson's Office of the President (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
    "published": "",
