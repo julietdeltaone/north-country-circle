@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -22716,6 +22716,68 @@
    },
    "fields": {},
    "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261207-sf-richard-gilchrist-established-the-gilchrist-award-for",
+   "name": "sf:richard-gilchrist",
+   "display": "Richard Gilchrist",
+   "run_date": "2026-12-07",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A SUNY Potsdam page says Richard Gilchrist and his wife Sally Gilchrist '65 established the Gilchrist Award for Applied Learning at SUNY Potsdam in 2015, and in 2020 he sold a Red Lion Ale can for $8,500 at auction to support the award.",
+   "file_text": "Established the Gilchrist Award for Applied Learning at SUNY Potsdam with his wife Sally, 2015",
+   "source": "SUNY Potsdam",
+   "url": "https://www.potsdam.edu/giving/societies/raymond-legacy-society-news/adding-some-fizz-giving",
+   "anchors": [
+    "SUNY Potsdam connection in the source",
+    "The name Richard Gilchrist"
+   ],
+   "quote": "He and his wife, Sally Gilchrist '65, chose to use the proceeds of the sale to support their recurring pledge to the Gilchrist Award for Applied Learning, which they established at SUNY Potsdam in 2015.",
+   "missing_gate": "The page names a Richard Gilchrist near Potsdam, but nothing on it ties him to the Corning job or the Fredericksburg address on file.",
+   "confidence": 45,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 22,
+    "detail": 8
+   },
+   "fields": {
+    "highlights": [
+     "Gilchrist Award for Applied Learning, SUNY Potsdam"
+    ]
+   },
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261207-courtney_delosh-psychology-major-at-suny-oswego-clas",
+   "name": "courtney_delosh",
+   "display": "Courtney Delosh",
+   "run_date": "2026-12-07",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "SUNY Oswego's alumni magazine (Summer 2004) says Courtney DeLosh, class of 2006, was a psychology major whose paper on the justice of the gender-structured family led to a joint survey project with Dr. Robert Card.",
+   "file_text": "Psychology major at SUNY Oswego, class of 2006, whose paper on the justice of the gender-structured family led to a collaborative survey project, 2004",
+   "source": "SUNY Oswego Alumni Magazine",
+   "url": "https://alumni.oswego.edu/s/1552/images/editor_documents/magazine/oswegomagsmr04.pdf",
+   "anchors": [
+    "The name Courtney DeLosh",
+    "Psychology, her field on file"
+   ],
+   "quote": "A paper by Courtney DeLosh '06  about the justice of the gender-structured family in Dr. Robert Card's public affairs class was the impetus for the project they will conduct. DeLosh, a psychology major, and Card, an assistant professor of philosophy, will conduct a Central New York survey on the division of labor by gender within the family.",
+   "missing_gate": "The page is about a SUNY Oswego student from 2004. The Courtney on file graduated from St. Lawrence in 2023, so this may be a different person.",
+   "confidence": 35,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 15,
+    "detail": 5
+   },
+   "fields": {
+    "universities": [
+     "SUNY Oswego"
+    ]
+   },
+   "published": "2004-08-01",
    "novelty": "new"
   }
  ]
