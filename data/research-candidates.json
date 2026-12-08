@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -22963,6 +22963,34 @@
    },
    "fields": {},
    "published": "2026-10-02",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261208-sf-jacob-bellucci-jacob-bellucci-is-married-and-has-a",
+   "run_date": "2026-12-08",
+   "name": "sf:jacob-bellucci",
+   "display": "Jacob Bellucci",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "Jacob Bellucci's employer page at E5 Support Services says that when he is not on the truck or working in the emergency room, he spends time with his wife, son, and their dog.",
+   "file_text": "Jacob Bellucci is married and has a son",
+   "source": "E5 Support Services",
+   "url": "https://E5SupportServices.Com/team.php",
+   "anchors": [
+    "E5 Support Services, his employer on file",
+    "EMT-B in 2019 and A-EMT in 2021, both on his record",
+    "His sister works alongside him at E5, on his record"
+   ],
+   "quote": "When he isn't at one of those two places he is spending time with his lovely wife, adorable son, and their dog on any and all outside adventures.",
+   "missing_gate": "This is about Jacob's family, so I always check with you first.",
+   "confidence": 82,
+   "confidence_parts": {
+    "identity": 48,
+    "source": 24,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
    "novelty": "new"
   }
  ]
