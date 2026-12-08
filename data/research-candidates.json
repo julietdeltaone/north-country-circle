@@ -22779,6 +22779,191 @@
    },
    "published": "2004-08-01",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261207-e-flam-won-a-higher-than-tomorrow-award-at",
+   "run_date": "2026-12-07",
+   "name": "e._.flam",
+   "display": "Ethan Flamand",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "Clarkson University's Ignite page lists Ethan Flamand of EV Consulting as a winner of its Higher Than Tomorrow Award.",
+   "file_text": "Won a Higher Than Tomorrow Award at Clarkson University for the venture EV Consulting",
+   "source": "Clarkson University",
+   "url": "https://www.clarkson.edu/student-life/clarkson-ignite/student-entrepreneurship",
+   "anchors": [
+    "Clarkson University, his college on file"
+   ],
+   "quote": "Higher Than Tomorrow Award  Ethan Flamand, EV Consulting (Ethan Flamand)",
+   "missing_gate": "The page names an Ethan Flamand at Clarkson but gives no second tie to his record, so I am not sure it is him.",
+   "confidence": 58,
+   "confidence_parts": {
+    "identity": 24,
+    "source": 24,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261207-dillynngrant16-placed-fifth-in-juvenile-plus-girls",
+   "run_date": "2026-12-07",
+   "name": "dillynngrant16",
+   "display": "Dillynn Grant",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "The Skater Stats results for the 2023 Empire State Winter Games in Lake Placid list a Dillynn Grant in fifth place in Juvenile Plus Girls Excel, Group B.",
+   "file_text": "Placed fifth in Juvenile Plus Girls Excel, Group B, at the 2023 Empire State Winter Games in Lake Placid",
+   "source": "Skater Stats",
+   "url": "https://skater-stats.com/c/2023-empire-state-winter-games-singles",
+   "anchors": [
+    "Figure skating, her sport on file"
+   ],
+   "quote": "5. 5. Dillynn Grant - Majority: 2/4 (#1)",
+   "missing_gate": "The results page names a Dillynn Grant but does not tie her to Potsdam, so I am not sure it is her.",
+   "confidence": 48,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 14,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261207-sf-alex-koberda-won-the-men-s-19-25-class-at-the-top",
+   "run_date": "2026-12-07",
+   "name": "sf:alex-koberda",
+   "display": "Alex Koberda",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "Live-Timing's results for the Top of The Mountain ski race at Mt. Pisgah on March 12, 2023 list an Alex Koberda first in the men's 19-25 class with a combined time of 1:28.79.",
+   "file_text": "Won the men's 19-25 class at the Top of The Mountain ski race at Mt. Pisgah on March 12, 2023",
+   "source": "Live-Timing.com",
+   "url": "https://www.live-timing.com/report.php?r=251215&rp=1003763",
+   "anchors": [
+    "Mt. Pisgah ski racing, on his record"
+   ],
+   "quote": "1   97   M 19-       Alex Koberda          45.08 (7)     43.71 (7)   1:28.79 (7)",
+   "missing_gate": "The results name an Alex Koberda at Mt. Pisgah but give no tie to Potsdam or Florida State, so I am not sure it is him.",
+   "confidence": 52,
+   "confidence_parts": {
+    "identity": 22,
+    "source": 16,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261207-ct-brad-ingram-officiated-the-graveside-service-for",
+   "run_date": "2026-12-07",
+   "name": "ct:brad ingram",
+   "display": "Brad Ingram",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "The Tribute Archive obituary for Alice Lee Donnelly of Canton, NY says a Rev. Brad Ingram officiated her graveside service at Morley Cemetery on November 11, 2026.",
+   "file_text": "Officiated the graveside service for Alice Lee Donnelly in Canton, NY, on November 11, 2026",
+   "source": "Tribute Archive",
+   "url": "https://www.tributearchive.com/obituaries/50098927/alice-lee-donnelly",
+   "anchors": [
+    "Canton, NY, his town on file",
+    "The name Rev. Brad Ingram"
+   ],
+   "quote": "A graveside service will be held on Wednesday, November 11, 2026 at 11:00 a.m. in Morley Cemetery with Rev. Brad Ingram officiating.",
+   "missing_gate": "The notice names a Rev. Brad Ingram in Canton, but nothing on it ties him to Calvary Baptist Church, so I am not sure it is him.",
+   "confidence": 60,
+   "confidence_parts": {
+    "identity": 28,
+    "source": 18,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261207-askinnerusa-won-women-s-trap-team-gold-at-the-20",
+   "run_date": "2026-12-07",
+   "name": "askinnerusa",
+   "display": "Aeriel Skinner",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "The Sports Examiner reported that the United States women's trap team of Rachel Tozier, Aeriel Skinner and Carey Garrison won team gold at the 2026 Championship of the Americas in Lima with a score of 344, with Skinner seventh individually.",
+   "file_text": "Won Women's Trap Team gold at the 2026 Championship of the Americas in Lima with Rachel Tozier and Carey Garrison, scoring 344",
+   "source": "The Sports Examiner",
+   "url": "",
+   "anchors": [
+    "USA Shooting women's trap, her team on file",
+    "The 2026 Championship of the Americas in Lima, where her mixed team gold is on file"
+   ],
+   "quote": "",
+   "missing_gate": "I could not open the page to double-check this, so I want you to decide.",
+   "confidence": 45,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 8,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261207-sf-amber-erwin-named-to-suny-canton-s-dean-s-list-f",
+   "run_date": "2026-12-07",
+   "name": "sf:amber-erwin",
+   "display": "Amber Erwin",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "SUNY Canton's official honors lists name an Amber Erwin on the Dean's List for Fall 2022 in Individual Studies and on the President's List for Spring 2023 in Management.",
+   "file_text": "Named to SUNY Canton's Dean's List for Fall 2022 as an Individual Studies student ;; Named to SUNY Canton's President's List for Spring 2023 as a Management student",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2023/honorss23.php",
+   "anchors": [
+    "SUNY Canton, her college on file"
+   ],
+   "quote": "- Amber Erwin, Management",
+   "missing_gate": "The two lists name her in other programs, not nursing, so I am not sure they are her.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 24,
+    "detail": 11
+   },
+   "fields": {},
+   "published": "2023-06-16",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261207-ig-nat-waterman-the-acs-catalysis-author-named-water",
+   "run_date": "2026-12-07",
+   "name": "ig:nat.waterman",
+   "display": "Natalie Waterman",
+   "run_label": "Compounding lane",
+   "category": "conflict",
+   "claim": "The Waterman named as an author on the October 2026 ACS Catalysis paper is Rory Waterman; the paper's author list contains no Natalie Waterman.",
+   "file_text": "The ACS Catalysis author named Waterman in October 2026 is Rory Waterman, not Natalie Waterman",
+   "source": "ACS Catalysis",
+   "url": "https://pubs.acs.org/accacs/article/16/19/18716/5415814/Reproducibility-Replicability-and-Research-Quality",
+   "anchors": [
+    "ACS Catalysis, the journal on her record",
+    "October 2026, the date on her record"
+   ],
+   "quote": "Timothy H. Warren, Rory Waterman; Reproducibility, Replicability, and Research Quality in Homogeneous Catalysis. ACS Catal. 2 October 2026; 16 (19): 18716\u201318732",
+   "missing_gate": "Her record says she co-authored an ACS Catalysis paper in Oct 2026. The two don't match, and I don't change a record on my own when new information disagrees with it.",
+   "confidence": 78,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 24,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "2026-10-02",
+   "novelty": "new"
   }
  ]
 }
