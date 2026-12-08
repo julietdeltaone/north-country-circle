@@ -8441,6 +8441,32 @@
    "pattern": "new_credential",
    "source": "SUNY Canton",
    "url": "https://www.canton.edu/news/2022/honors-s22.php"
+  },
+  {
+   "anchor": "Christian Fellowship Center \u00b7 Gouverneur, NY",
+   "batch": "AM run \u2014 Dec 8, 2026",
+   "display": "Mike Tomford",
+   "fact": "Installed as Associate Pastor at Christian Fellowship Center in 1994, as a graduate of RHEMA Bible Training Center",
+   "id": "fi-20261208-ct-mike-tomford-installed-as-associate-pastor-at-christi",
+   "key": "ct:mike tomford",
+   "learned": "2026-12-08",
+   "name": "ct:mike tomford",
+   "pattern": "title_change",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/history/"
+  },
+  {
+   "anchor": "Christian Fellowship Center \u00b7 Gouverneur, NY",
+   "batch": "AM run \u2014 Dec 8, 2026",
+   "display": "Mike Tomford",
+   "fact": "North Country Christian Fellowship in Gouverneur, the church he leads, completed a multi-year building addition in 2025",
+   "id": "fi-20261208-ct-mike-tomford-north-country-christian-fellowship-in-go",
+   "key": "ct:mike tomford",
+   "learned": "2026-12-08",
+   "name": "ct:mike tomford",
+   "pattern": "milestone",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/history/"
   }
  ],
  "patterns": {
