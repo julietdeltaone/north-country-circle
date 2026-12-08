@@ -3,6 +3,46 @@
  "count": 300,
  "items": [
   {
+   "date": "2026-12-08",
+   "kind": "filed",
+   "display": "Mike Tomford",
+   "text": "Installed as Associate Pastor at Christian Fellowship Center in 1994, as a graduate of RHEMA Bible Training Center",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/history/"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "filed",
+   "display": "Mike Tomford",
+   "text": "North Country Christian Fellowship in Gouverneur, the church he leads, completed a multi-year building addition in 2025",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/history/"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "filed",
+   "display": "Isa Goettl",
+   "text": "Helped create Clarkson's opening goal in the 4-2 win over Colgate at Cheel Arena, Dec 5, 2026",
+   "source": "Clarkson University Athletics",
+   "url": "https://clarksonathletics.com/news/2026/12/5/womens-hockey-knights-push-win-streak-to-nine-with-4-2-victory-over-colgate.aspx"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "filed",
+   "display": "Raedyn Spademan",
+   "text": "Assisted on Layla Matthew's first-period goal in Clarkson's 4-2 win over Colgate, Dec 5, 2026",
+   "source": "Clarkson University Athletics",
+   "url": "https://clarksonathletics.com/news/2026/12/5/womens-hockey-knights-push-win-streak-to-nine-with-4-2-victory-over-colgate.aspx"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "filed",
+   "display": "Sarah Haller",
+   "text": "Placed 25th in the long jump (3.96 m) for SUNY Potsdam at the Utica College Pioneer Open, Jan 26, 2019",
+   "source": "Leone Timing",
+   "url": "https://www.leonetiming.com/2019/Indoor/PioneerOpen/Women.pdf"
+  },
+  {
    "date": "2026-12-07",
    "kind": "filed",
    "display": "Amber Erwin",
@@ -2361,46 +2401,6 @@
    "text": "As Rotary Club of Potsdam president, presented the club's $200 donation to Helping Hands of Potsdam for its annual Thanksgiving food basket giveaway, Nov 2026",
    "source": "Rotary Club of Potsdam",
    "url": "https://potsdamrotary.org/Stories/potsdam-rotary-donates-to-helping-hands"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "filed",
-   "display": "Julia Fulton",
-   "text": "Presented undergraduate research titled 'Liberty, Equality, Sisterhood: The Role of Women in the French Revolution' in Hope College's Celebration of Undergraduate Research, 2016",
-   "source": "Hope College",
-   "url": "https://hope.edu/academics/world-languages-cultures/special-programs-opportunities/index.html"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "filed",
-   "display": "Julia Fulton",
-   "text": "Served as an executive board member of Vox Populi, the Hope College student group that managed the Holland mayoral debate dialogue, Oct 2017",
-   "source": "The Anchor",
-   "url": "https://anchor.hope.edu/campus/student-groups-host-mayoral-debate/"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "filed",
-   "display": "Caroline LaFountain",
-   "text": "Started all 24 games in the 2021-22 season for SUNY Potsdam women's basketball, averaging 7.4 points and 4.8 rebounds per game",
-   "source": "SUNY Potsdam Athletics",
-   "url": "https://potsdambears.com/sports/womens-basketball/roster/caroline-lafountain/8121"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "filed",
-   "display": "Caroline LaFountain",
-   "text": "Played in 23 games in the 2019-20 season for SUNY Potsdam women's basketball, averaging 12.3 points and 4.0 rebounds per game",
-   "source": "SUNY Potsdam Athletics",
-   "url": "https://potsdambears.com/sports/womens-basketball/roster/caroline-lafountain/8121"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "filed",
-   "display": "Wayne Brown",
-   "text": "Featured as Gather Markets' Wayne Brown on the Chrisman Commentary podcast discussing CRA-eligible loans, Oct 2026",
-   "source": "Chrisman Commentary",
-   "url": "https://chrismancommentary.com/podcast/10-8-26/"
   }
  ]
 }
