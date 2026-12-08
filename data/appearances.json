@@ -4,8 +4,8 @@
   "total": 1751,
   "dated": 80,
   "undated": 1671,
-  "placed": 1577,
-  "unplaced": 174,
+  "placed": 1570,
+  "unplaced": 181,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 35,
@@ -13425,9 +13425,9 @@
    "url": "",
    "published": "",
    "fresh": false,
-   "pid": "-18.1850,31.5480",
-   "place": "Marondera",
-   "place_src": "profile"
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 558,
@@ -13437,9 +13437,9 @@
    "url": "",
    "published": "",
    "fresh": false,
-   "pid": "-18.1850,31.5480",
-   "place": "Marondera",
-   "place_src": "profile"
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 558,
@@ -13449,9 +13449,9 @@
    "url": "",
    "published": "",
    "fresh": false,
-   "pid": "-18.1850,31.5480",
-   "place": "Marondera",
-   "place_src": "profile"
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 559,
@@ -19521,9 +19521,9 @@
    "url": "",
    "published": "",
    "fresh": false,
-   "pid": "52.0907,5.1214",
-   "place": "Utrecht",
-   "place_src": "profile"
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 627,
@@ -19533,9 +19533,9 @@
    "url": "",
    "published": "",
    "fresh": false,
-   "pid": "52.0907,5.1214",
-   "place": "Utrecht",
-   "place_src": "profile"
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 627,
@@ -19545,9 +19545,9 @@
    "url": "",
    "published": "",
    "fresh": false,
-   "pid": "52.0907,5.1214",
-   "place": "Utrecht",
-   "place_src": "profile"
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 627,
@@ -19557,9 +19557,9 @@
    "url": "",
    "published": "",
    "fresh": false,
-   "pid": "52.0907,5.1214",
-   "place": "Utrecht",
-   "place_src": "profile"
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 706,
