@@ -1757,12 +1757,11 @@
     }
    },
    "loc": {
-    "state": "open",
-    "class": "regressed",
+    "state": "satisfied",
     "first_seen": "2026-12-08T14:03:00Z",
-    "source": "Field blanked",
-    "prev_satisfied": {
-     "at": "2026-11-09T14:34:00Z",
+    "last_class": "regressed",
+    "satisfied": {
+     "at": "2026-12-08T14:12:00Z",
      "how": "filled"
     }
    }
@@ -6422,12 +6421,11 @@
     }
    },
    "loc": {
-    "state": "open",
-    "class": "regressed",
+    "state": "satisfied",
     "first_seen": "2026-12-08T14:03:00Z",
-    "source": "Field blanked",
-    "prev_satisfied": {
-     "at": "2026-11-09T14:34:00Z",
+    "last_class": "regressed",
+    "satisfied": {
+     "at": "2026-12-08T14:12:00Z",
      "how": "filled"
     }
    }
@@ -7865,12 +7863,11 @@
     }
    },
    "loc": {
-    "state": "open",
-    "class": "regressed",
+    "state": "satisfied",
     "first_seen": "2026-12-08T14:03:00Z",
-    "source": "Field blanked",
-    "prev_satisfied": {
-     "at": "2026-11-09T14:34:00Z",
+    "last_class": "regressed",
+    "satisfied": {
+     "at": "2026-12-08T14:12:00Z",
      "how": "filled"
     }
    }
@@ -8959,12 +8956,11 @@
     }
    },
    "loc": {
-    "state": "open",
-    "class": "regressed",
+    "state": "satisfied",
     "first_seen": "2026-12-08T14:03:00Z",
-    "source": "Field blanked",
-    "prev_satisfied": {
-     "at": "2026-11-09T14:34:00Z",
+    "last_class": "regressed",
+    "satisfied": {
+     "at": "2026-12-08T14:12:00Z",
      "how": "filled"
     }
    }
@@ -9539,12 +9535,11 @@
     }
    },
    "loc": {
-    "state": "open",
-    "class": "regressed",
+    "state": "satisfied",
     "first_seen": "2026-12-08T14:03:00Z",
-    "source": "Field blanked",
-    "prev_satisfied": {
-     "at": "2026-11-09T14:34:00Z",
+    "last_class": "regressed",
+    "satisfied": {
+     "at": "2026-12-08T14:12:00Z",
      "how": "filled"
     }
    }
@@ -11094,12 +11089,11 @@
     }
    },
    "loc": {
-    "state": "open",
-    "class": "regressed",
+    "state": "satisfied",
     "first_seen": "2026-12-08T14:03:00Z",
-    "source": "Field blanked",
-    "prev_satisfied": {
-     "at": "2026-11-09T14:34:00Z",
+    "last_class": "regressed",
+    "satisfied": {
+     "at": "2026-12-08T14:12:00Z",
      "how": "filled"
     }
    }
@@ -16542,12 +16536,11 @@
   },
   "ig:cashhyyy": {
    "loc": {
-    "state": "open",
-    "class": "regressed",
+    "state": "satisfied",
     "first_seen": "2026-12-08T14:03:00Z",
-    "source": "Field blanked",
-    "prev_satisfied": {
-     "at": "2026-12-02T16:20:00Z",
+    "last_class": "regressed",
+    "satisfied": {
+     "at": "2026-12-08T14:12:00Z",
      "how": "filled"
     }
    }
@@ -17692,12 +17685,11 @@
   },
   "ig:debbiegordon7": {
    "loc": {
-    "state": "open",
-    "class": "regressed",
+    "state": "satisfied",
     "first_seen": "2026-12-08T14:03:00Z",
-    "source": "Field blanked",
-    "prev_satisfied": {
-     "at": "2026-12-02T16:20:00Z",
+    "last_class": "regressed",
+    "satisfied": {
+     "at": "2026-12-08T14:12:00Z",
      "how": "filled"
     }
    }
@@ -34273,12 +34265,11 @@
   },
   "ct:philip hubbe": {
    "loc": {
-    "state": "open",
-    "class": "regressed",
+    "state": "satisfied",
     "first_seen": "2026-12-08T14:03:00Z",
-    "source": "Field blanked",
-    "prev_satisfied": {
-     "at": "2026-11-09T14:34:00Z",
+    "last_class": "regressed",
+    "satisfied": {
+     "at": "2026-12-08T14:12:00Z",
      "how": "filled"
     }
    }
@@ -38224,9 +38215,9 @@
    "cleared_at": null
   },
   "loc": {
-   "open": 13,
+   "open": 4,
    "new": 4,
-   "regressed": 9,
+   "regressed": 0,
    "cleared_at": "2026-11-03T15:18:00Z"
   },
   "rel": {
@@ -42125,5 +42116,5 @@
    "source": "Photo filed"
   }
  },
- "updated": "2026-12-08T14:03:00Z"
+ "updated": "2026-12-08T14:12:00Z"
 }
