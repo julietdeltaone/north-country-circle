@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1751,
+  "total": 1755,
   "dated": 80,
-  "undated": 1671,
-  "placed": 1577,
+  "undated": 1675,
+  "placed": 1581,
   "unplaced": 174,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -1154,6 +1154,18 @@
    "place_src": "text"
   },
   {
+   "di": 421,
+   "display": "Alex Koberda",
+   "text": "Won the men's 19-25 class at the Top of The Mountain ski race at Mt. Pisgah on March 12, 2023 (Live-Timing.com)",
+   "source": "Live-Timing.com",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "30.4383,-84.2807",
+   "place": "Tallahassee, FL",
+   "place_src": "profile"
+  },
+  {
    "di": 422,
    "display": "Alexis Sullivan",
    "text": "Accepted a job offer as a medical oncology nurse on January 30, 2026 (Facebook)",
@@ -1672,6 +1684,18 @@
   {
    "di": 426,
    "display": "Amber Erwin",
+   "text": "Named to SUNY Canton's Dean's List for Fall 2022 as an Individual Studies student (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 426,
+   "display": "Amber Erwin",
    "text": "Named to SUNY Canton's Dean's List for Spring 2026, listed as a Nursing - BS student (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
@@ -1697,6 +1721,18 @@
    "di": 426,
    "display": "Amber Erwin",
    "text": "Named to SUNY Canton's President's List for Fall 2023 as a Bachelor of Science in Nursing student (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 426,
+   "display": "Amber Erwin",
+   "text": "Named to SUNY Canton's President's List for Spring 2023 as a Management student (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
    "published": "",
@@ -9977,6 +10013,18 @@
    "di": 519,
    "display": "Jacob Bellucci",
    "text": "Jacob Bellucci grew up in an EMS family — his mother, step-father and sister are still active participants in the local volunteer rescue squad, and his sister works alongside him at E5 Support Services. (E5 Support Services)",
+   "source": "E5 Support Services",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "41.7606,-88.3201",
+   "place": "Aurora, IL",
+   "place_src": "profile"
+  },
+  {
+   "di": 519,
+   "display": "Jacob Bellucci",
+   "text": "Jacob Bellucci is married and has a son (E5 Support Services)",
    "source": "E5 Support Services",
    "url": "",
    "published": "",
