@@ -1,6 +1,46 @@
 {
  "entries": [
   {
+   "filed": "2026-12-08",
+   "name": "Mike Tomford",
+   "what": "Installed as Associate Pastor at Christian Fellowship Center in 1994, as a graduate of RHEMA Bible Training Center",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/history/",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-08",
+   "name": "Mike Tomford",
+   "what": "North Country Christian Fellowship in Gouverneur, the church he leads, completed a multi-year building addition in 2025",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/history/",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-08",
+   "name": "Isa Goettl",
+   "what": "Helped create Clarkson's opening goal in the 4-2 win over Colgate at Cheel Arena, Dec 5, 2026",
+   "source": "Clarkson University Athletics",
+   "url": "https://clarksonathletics.com/news/2026/12/5/womens-hockey-knights-push-win-streak-to-nine-with-4-2-victory-over-colgate.aspx",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-08",
+   "name": "Raedyn Spademan",
+   "what": "Assisted on Layla Matthew's first-period goal in Clarkson's 4-2 win over Colgate, Dec 5, 2026",
+   "source": "Clarkson University Athletics",
+   "url": "https://clarksonathletics.com/news/2026/12/5/womens-hockey-knights-push-win-streak-to-nine-with-4-2-victory-over-colgate.aspx",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-08",
+   "name": "Sarah Haller",
+   "what": "Placed 25th in the long jump (3.96 m) for SUNY Potsdam at the Utica College Pioneer Open, Jan 26, 2019",
+   "source": "Leone Timing",
+   "url": "https://www.leonetiming.com/2019/Indoor/PioneerOpen/Women.pdf",
+   "novelty": "expands"
+  },
+  {
    "filed": "2026-12-07",
    "name": "Amber Erwin",
    "what": "Named to SUNY Canton's President's List for Fall 2023 as a Bachelor of Science in Nursing student",
@@ -18369,5 +18409,5 @@
    "key": "ig:elliecriscitello"
   }
  ],
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }
