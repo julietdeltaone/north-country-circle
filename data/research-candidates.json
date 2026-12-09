@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -23233,6 +23233,59 @@
    },
    "fields": {},
    "published": "2026-03-16",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261209-sf-heather-ramsdell-approved-as-a-long-term-substitute-a",
+   "run_date": "2026-12-09",
+   "name": "sf:heather-ramsdell",
+   "display": "Heather Ramsdell",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Brasher Falls Central School District board minutes from Oct 20, 2014 approve a Heather Ramsdell as a long-term substitute for Alissa Grant, starting Oct 27, 2014.",
+   "file_text": "Approved as a long-term substitute at Brasher Falls Central School District, Oct 2014",
+   "source": "Brasher Falls Central School District",
+   "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/2250/BFCSD/3394025/10-20-14.min.pdf",
+   "anchors": [
+    "Brasher Falls, her hometown on file",
+    "Brasher Falls Central, her school on file"
+   ],
+   "quote": "Motion made by Rhonda Shorette-Peets and seconded by Mary-Margaret Bellinger, that the Board of Education approves Molly McCuin as the long term sub for Kara Cushing, beginning on the 3rd day of October, 2014 for approximately 12 weeks; and Heather Ramsdell as long term sub for Alissa Grant, beginning on 27th day of October, 2014 for approximately 2 weeks.",
+   "missing_gate": "The minutes name a Heather Ramsdell in Brasher Falls, but nothing on the page ties her to the churches on her record.",
+   "confidence": 67,
+   "confidence_parts": {
+    "identity": 28,
+    "source": 27,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2014-10-20",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261209-sf-morgan-arquette-played-kahoot-and-jeopardy-with-hori",
+   "run_date": "2026-12-09",
+   "name": "sf:morgan-arquette",
+   "display": "Morgan Arquette",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "An October 2026 Horizons Youth Clubhouse newsletter says Shelbie and Morgan from the Seaway Valley Prevention Council played Kahoot and Jeopardy with the kids on being drug and tobacco free. It gives only Morgan's first name.",
+   "file_text": "Played Kahoot and Jeopardy with Horizons Youth Clubhouse youth on drug- and tobacco-free topics, Oct 2026",
+   "source": "Horizons Youth Clubhouse",
+   "url": "https://app.smore.com/n/smfu1-horizons-october-newsletter",
+   "anchors": [
+    "Seaway Valley Prevention Council, her employer on file"
+   ],
+   "quote": "We were lucky enough to have Shelbie and Morgan from SVPC come and play Kahoot and Jeopardy with our kids and test their knowledge on being drug and tobacco free.",
+   "missing_gate": "The newsletter names only a first name, Morgan, so I am not sure it is her.",
+   "confidence": 43,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 18,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
    "novelty": "new"
   }
  ]
