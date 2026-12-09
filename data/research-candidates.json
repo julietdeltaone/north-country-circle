@@ -22992,6 +22992,248 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261208-ct-richard-tacchino-worked-as-business-development-manag",
+   "run_date": "2026-12-08",
+   "name": "ct:richard tacchino",
+   "display": "Richard Tacchino",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Step By Step Inc. page says Richard Tacchino was Business Development Manager at St. Lawrence Federal Credit Union in Ogdensburg, New York, and gave community talks on financial literacy.",
+   "file_text": "Worked as Business Development Manager at St. Lawrence Federal Credit Union in Ogdensburg, NY, before his Clarkson role",
+   "source": "S.T.E.P. by S.T.E.P., Inc.",
+   "url": "https://www.stepbystepinc.org/post/how-to-improve-your-financial-health-in-2023",
+   "anchors": [
+    "North Country native",
+    "Ogdensburg, New York"
+   ],
+   "quote": "Richard is a North Country native, the Business Development Manager at St. Lawrence Credit Union in Ogdensburg, New York, and gives an informative presentation in our community on Financial Literacy.",
+   "missing_gate": "The page names a Richard Tacchino in Ogdensburg, but nothing on it ties him to Clarkson or the Lewis School.",
+   "confidence": 58,
+   "confidence_parts": {
+    "identity": 26,
+    "source": 20,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2022-12-19",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261208-sarahdarah34-process-engineer-at-corning-incorpor",
+   "run_date": "2026-12-08",
+   "name": "sarahdarah34",
+   "display": "Sarah Dahar",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Corning Incorporated page profiles a Sarah who is a Process Engineer at Corning and a member of its Society of Women Engineers chapter, and whose father and two sisters also work at Corning in engineering.",
+   "file_text": "Process Engineer at Corning Incorporated",
+   "source": "Corning Incorporated",
+   "url": "https://www.corning.com/asean/en/sustainability/articles/people/diversity/women-at-corning/shaping-a-brighter-clearer-future/sarah.html",
+   "anchors": [
+    "Corning Incorporated, her employer on file"
+   ],
+   "quote": "As a process engineer, Sarah spends the majority of her day on a manufacturing floor, collaborating with her colleagues to streamline processes and ensure product lines are running efficiently.",
+   "missing_gate": "The page gives only the first name Sarah, with no last name, Clarkson, or Oswego tie.",
+   "confidence": 49,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 24,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261208-jazmine-albin-worked-as-an-intern-at-northland-she",
+   "run_date": "2026-12-08",
+   "name": "jazmine_albin",
+   "display": "Jazzy Dunn",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Year On The Field journal post from Jul 11, 2025 says an intern named Jazmine Albin stacked hay bales at Northland Sheep Farm in Marathon, New York.",
+   "file_text": "Worked as an intern at Northland Sheep Farm in Marathon, NY, in summer 2025",
+   "source": "A Year On The Field",
+   "url": "https://www.yearonthefield.net/post/hay-makers-journal-donn-hewes-part-i",
+   "anchors": [
+    "The exact name Jazmine Albin",
+    "Central New York farm"
+   ],
+   "quote": "Maryrose and I alternated some tractor driving and bale wagon unloading while farmer Becky Frye (horsetail Herb Farm) and Intern Jazmine Albin did some furious stacking of dry but heavy bales.",
+   "missing_gate": "The post names a Jazmine Albin in New York, but nothing on it ties her to Greene, Oxford Academy, or her health work.",
+   "confidence": 54,
+   "confidence_parts": {
+    "identity": 24,
+    "source": 18,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2025-07-11",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261208-katiie-huestis-played-flute-in-the-crane-flute-ense",
+   "run_date": "2026-12-08",
+   "name": "katiie.huestis",
+   "display": "Katie Huestis",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "Two SUNY Potsdam Crane School concert programmes from fall 2019 list a Katie Huestis playing flute, in the Crane Flute Ensemble on Oct 31, 2019 and in the Concert and Symphonic Band on Oct 10, 2019.",
+   "file_text": "Played flute in the Crane Flute Ensemble at SUNY Potsdam, Oct 31, 2019 ;; Played flute in the SUNY Potsdam Concert and Symphonic Band, Oct 10, 2019",
+   "source": "SUNY Potsdam",
+   "url": "https://potsdam.edu/sites/default/files/inline-files/Flute%20Ensemble%2010%2031%2019.pdf",
+   "anchors": [
+    "SUNY Potsdam, her school on file"
+   ],
+   "quote": "Crane Flute Ensemble Personnel / Katie Huestis Gillian Julien",
+   "missing_gate": "The programmes name a Katie Huestis at SUNY Potsdam, but nothing on them ties her to Carthage or her Spanish teaching.",
+   "confidence": 62,
+   "confidence_parts": {
+    "identity": 26,
+    "source": 24,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261208-sf-stephen-blackwood-smith-one-of-four-children-of-rev-harold-w",
+   "run_date": "2026-12-08",
+   "name": "sf:stephen-blackwood-smith",
+   "display": "Stephen Blackwood Smith",
+   "run_label": "Daily rotation (PM)",
+   "category": "sensitive",
+   "claim": "His father's 2019 obituary at Burke Funeral Home names Stephen as one of four children of Rev. Harold Watson Smith and Camilla Parlin Smith, with siblings Hyla Smith Skudder of Westerville, Ohio, Heather Smith Xie of Hong Kong, and H. Nathan Smith of Leipzig, Germany.",
+   "file_text": "One of four children of Rev. Harold Watson Smith and Camilla Parlin Smith; his siblings are Hyla Smith Skudder, Heather Smith Xie, and H. Nathan Smith",
+   "source": "Burke & Bussing Funeral Homes",
+   "url": "https://www.burkefuneralhome.com/obituaries/reverend-watson-smith",
+   "anchors": [
+    "His father Harold Watson Smith, on file",
+    "Malone, NY, his home on file",
+    "His wife Theresa, on file"
+   ],
+   "quote": "Harold is survived by his wife, Camilla Parlin Smith, and their four children, Hyla Smith Skudder (Chris) of Westerville, OH, Heather Smith Xie, Esq. (Dr. Xie Yong) of Hong Kong, H. Nathan Smith (Ina Witek) of Leipzig, Germany, and the Reverend Stephen Blackwood Smith (Theresa) of Malone, NY, and ten grandchildren.",
+   "missing_gate": "This is about Stephen's family, so I always check with you first.",
+   "confidence": 78,
+   "confidence_parts": {
+    "identity": 44,
+    "source": 18,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "2019-04-23",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261208-mauramayer-her-primary-care-provider-is-emily-w",
+   "run_date": "2026-12-08",
+   "name": "mauramayer",
+   "display": "Maura Mayer",
+   "run_label": "Daily rotation (PM)",
+   "category": "sensitive",
+   "claim": "Rochester Regional Health's GenoWell story gives health details for Maura Mayer that are not on her record: her father was adopted, so half her family health history was unknown; her primary care provider is Emily Wood, MD; and after screening she had an EGD and colonoscopy and was encouraged to have a yearly skin exam, urine cancer screening, endometrial biopsy, and MRCP imaging.",
+   "file_text": "Her primary care provider is Emily Wood, MD, and after her GenoWell screening she had an EGD and colonoscopy and was encouraged to have yearly skin exams, urine cancer screening, endometrial biopsy, and MRCP imaging",
+   "source": "Rochester Regional Health",
+   "url": "https://www.rochesterregional.org/hub/maura-mayer-genowell-genetic-screening",
+   "anchors": [
+    "Rochester Regional Health, her employer on file",
+    "Patient Experience and Compliance Manager in Potsdam, her role on file"
+   ],
+   "quote": "Based on that conversation and in coordination with her primary care provider - Emily Wood, MD - Maura had an EGD (upper endoscopy) and colonoscopy, and was encouraged to undergo an annual skin exam, urine cancer screening, endometrial biopsy, and MRCP (pancreatic and biliary imaging).",
+   "missing_gate": "This is about Maura's health and family, so I always check with you first.",
+   "confidence": 88,
+   "confidence_parts": {
+    "identity": 48,
+    "source": 28,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261208-walczykmark-honored-andrea-smith-as-2026-woman-o",
+   "run_date": "2026-12-08",
+   "name": "walczykmark",
+   "display": "Mark C Walczyk",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "The New York State Senate newsroom page for Mark Walczyk carries the headline that he honored Andrea Smith as 2026 Woman of Distinction for District 49, dated May 6, 2026.",
+   "file_text": "Honored Andrea Smith as 2026 Woman of Distinction for District 49, May 2026",
+   "source": "New York State Senate",
+   "url": "https://www.nysenate.gov/senators/mark-walczyk/newsroom",
+   "anchors": [
+    "New York State Senate, his office on file",
+    "District 49, his district on file"
+   ],
+   "quote": "SENATOR MARK WALCZYK HONORS ANDREA SMITH AS 2026 WOMEN OF DISTINCTION FOR DISTRICT 49",
+   "missing_gate": "This follows from Mark's record, but only the headline was read, not the full release.",
+   "confidence": 72,
+   "confidence_parts": {
+    "identity": 44,
+    "source": 20,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "2026-05-06",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261208-sf-kwadwo-appiah-kubi-received-an-nih-grant-for-a-study-of",
+   "run_date": "2026-12-08",
+   "name": "sf:kwadwo-appiah-kubi",
+   "display": "Kwadwo Appiah-Kubi",
+   "run_label": "Compounding lane",
+   "category": "source",
+   "claim": "Kwadwo Appiah-Kubi's ORCID record lists an NIH grant, Effects of concurrent headshake and postural training on postural control using virtual reality in older adults, running Aug 2025 to Jul 2026.",
+   "file_text": "Received an NIH grant for a study of concurrent headshake and postural training on postural control using virtual reality in older adults, Aug 2025 to Jul 2026",
+   "source": "ORCID",
+   "url": "https://orcid.org/0000-0001-6566-9758",
+   "anchors": [
+    "His GaitSIT virtual-reality balance work at Clarkson, on file",
+    "NIH funding, the funder of his on-file awards"
+   ],
+   "quote": "Effects of concurrent headshake and postural training on postural control using virtual reality in older adults / 2025-08 to 2026-07 | Grant / NIH (Bethesda, Maryland, US) / Source: Kwadwo Appiah-Kubi",
+   "missing_gate": "This follows from Kwadwo's record, but the only source so far is his own ORCID entry.",
+   "confidence": 64,
+   "confidence_parts": {
+    "identity": 42,
+    "source": 8,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261208-ct-michelle-larson-hosted-a-campus-wide-forum-on-ai-and",
+   "run_date": "2026-12-08",
+   "name": "ct:michelle larson",
+   "display": "Michelle Larson",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "A Clarkson University blog post dated Mar 16, 2026 says President Michelle Larson recently hosted a campus-wide forum on AI and machine learning at Clarkson.",
+   "file_text": "Hosted a campus-wide forum on AI and machine learning at Clarkson University",
+   "source": "Clarkson University",
+   "url": "https://diy.clarkson.edu/uncategorized/clarkson-university-succeed-in-ai-with-or-without-an-ai-degree/",
+   "anchors": [
+    "Clarkson University, her school on file",
+    "President of Clarkson, her role on file"
+   ],
+   "quote": "University President Michelle Larson recently hosted a campus-wide forum on AI and machine learning focusing on the importance of looking outside one's own discipline for collaboration and inspiration.",
+   "missing_gate": "This follows from Michelle's record, but it rests on one blog post and the forum itself is undated.",
+   "confidence": 66,
+   "confidence_parts": {
+    "identity": 44,
+    "source": 14,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "2026-03-16",
+   "novelty": "new"
   }
  ]
 }
