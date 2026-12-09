@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1755,
+  "total": 1756,
   "dated": 80,
-  "undated": 1675,
-  "placed": 1581,
+  "undated": 1676,
+  "placed": 1582,
   "unplaced": 174,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -10613,6 +10613,18 @@
    "di": 717,
    "display": "Janelle Evans",
    "text": "Recorded nine goals and 12 assists for 21 points in 27 games in her first Clarkson season, 2025-26, after transferring from Robert Morris University (Clarkson University Athletics)",
+   "source": "Clarkson University Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 717,
+   "display": "Janelle Evans",
+   "text": "Scored Clarkson's fourth goal in its 5-1 win over Cornell at Cheel Arena, Dec 4, 2026 (Clarkson University Athletics)",
    "source": "Clarkson University Athletics",
    "url": "",
    "published": "",
