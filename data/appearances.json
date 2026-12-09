@@ -1,30 +1,18 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1757,
-  "dated": 80,
-  "undated": 1677,
-  "placed": 1583,
+  "total": 1756,
+  "dated": 78,
+  "undated": 1678,
+  "placed": 1582,
   "unplaced": 174,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 34,
-  "brief_standalone": 47,
+  "brief_standalone": 45,
   "brief_unresolved": 1
  },
  "items": [
-  {
-   "di": 717,
-   "display": "Janelle Evans",
-   "text": "Scored Clarkson's fourth goal in its 5-1 win over Cornell at Cheel Arena, Dec 4, 2026 (Clarkson University Athletics)",
-   "source": "Clarkson University Athletics",
-   "url": "https://clarksonathletics.com/news/2026/12/4/womens-hockey-pellerins-second-hat-trick-of-2026-leads-clarkson-over-cornell-5-1.aspx",
-   "published": "2026-12-04",
-   "fresh": true,
-   "pid": "44.6698,-74.9818",
-   "place": "Clarkson University",
-   "place_src": "text"
-  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -302,18 +290,6 @@
    "place_src": "text"
   },
   {
-   "di": 322,
-   "display": "Mark C Walczyk",
-   "text": "Presented the New York State Senate Liberty Award to Lake Durant caretaker Kristen Cummins for her Jun 6, 2026 water rescue, Sep 2026",
-   "source": "New York State Senate",
-   "url": "https://www.nysenate.gov/newsroom/press-releases/2026/mark-walczyk/lake-durant-caretaker-kristen-cummins-honored-new-york",
-   "published": "2026-09-29",
-   "fresh": false,
-   "pid": "43.9747,-75.9107",
-   "place": "Watertown, NY",
-   "place_src": "profile"
-  },
-  {
    "di": 719,
    "display": "Raedyn Spademan",
    "text": "Recorded a hat trick in Clarkson's 8-1 win over RIT at Cheel Arena, Sep 26, 2026 (Clarkson University Athletics)",
@@ -443,6 +419,18 @@
    "fresh": false,
    "pid": "44.9281,-74.8919",
    "place": "Massena, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 547,
+   "display": "Karen Hoover",
+   "text": "Co-authored 'Development, Reliability, and Validity of the Occupational Therapy Self-Efficacy of Clinical Competence (OT-SECC) Assessment' in the American Journal of Occupational Therapy, Nov 2025 (American Journal of Occupational Therapy)",
+   "source": "American Journal of Occupational Therapy",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40977044/",
+   "published": "2025-11-01",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
    "place_src": "profile"
   },
   {
@@ -947,18 +935,6 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
-   "place_src": "text"
-  },
-  {
-   "di": 348,
-   "display": "Mark Wentworth",
-   "text": "Was the first Potsdam village police officer to respond to the Garrett Phillips apartment call, as a 15-year veteran patrolman, and testified as the prosecution's first witness in the Hillary trial, Sep 2016",
-   "source": "North Country Public Radio",
-   "url": "https://www.northcountrypublicradio.org/news/story/32598/20160920/hillary-trial-police-former-boyfriend-john-jones-testifies",
-   "published": "2016-09-20",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam",
    "place_src": "text"
   },
   {
@@ -10625,6 +10601,18 @@
    "di": 717,
    "display": "Janelle Evans",
    "text": "Recorded nine goals and 12 assists for 21 points in 27 games in her first Clarkson season, 2025-26, after transferring from Robert Morris University (Clarkson University Athletics)",
+   "source": "Clarkson University Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 717,
+   "display": "Janelle Evans",
+   "text": "Scored Clarkson's fourth goal in its 5-1 win over Cornell at Cheel Arena, Dec 4, 2026 (Clarkson University Athletics)",
    "source": "Clarkson University Athletics",
    "url": "",
    "published": "",
