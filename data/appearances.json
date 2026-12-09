@@ -1,11 +1,11 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1756,
+  "total": 1760,
   "dated": 78,
-  "undated": 1678,
-  "placed": 1582,
-  "unplaced": 174,
+  "undated": 1682,
+  "placed": 1585,
+  "unplaced": 175,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 34,
@@ -8596,6 +8596,18 @@
   {
    "di": 507,
    "display": "Heather Ramsdell",
+   "text": "Approved as a long-term substitute at Brasher Falls Central School District, Oct 2014 (Brasher Falls Central School District)",
+   "source": "Brasher Falls Central School District",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.8097,-74.7758",
+   "place": "Brasher Falls",
+   "place_src": "text"
+  },
+  {
+   "di": 507,
+   "display": "Heather Ramsdell",
    "text": "Educated at SUNY Plattsburgh, St. Lawrence High School, and Brasher Falls Central (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -13624,6 +13636,18 @@
   {
    "di": 559,
    "display": "Kwadwo Appiah-Kubi",
+   "text": "Received an NIH grant for a study of concurrent headshake and postural training on postural control using virtual reality in older adults, Aug 2025 to Jul 2026 (ORCID)",
+   "source": "ORCID",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 559,
+   "display": "Kwadwo Appiah-Kubi",
    "text": "Recipient of three NIH Loan Repayment Program awards, the NIH-funded Restore Center Pilot Project Award, and the American Physical Therapy Association New York Arthur J. Nelson Research Designated Fund Award (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
@@ -15768,6 +15792,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, New York",
    "place_src": "text"
+  },
+  {
+   "di": 590,
+   "display": "Morgan Arquette",
+   "text": "Played Kahoot and Jeopardy with Horizons Youth Clubhouse youth on drug- and tobacco-free topics, Oct 2026 (Horizons Youth Clubhouse)",
+   "source": "Horizons Youth Clubhouse",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 590,
@@ -19656,6 +19692,18 @@
    "pid": "43.0831,-73.7846",
    "place": "Saratoga Springs, New York",
    "place_src": "text"
+  },
+  {
+   "di": 699,
+   "display": "Stephen Blackwood Smith",
+   "text": "One of four children of Rev. Harold Watson Smith and Camilla Parlin Smith; his siblings are Hyla Smith Skudder, Heather Smith Xie, and H. Nathan Smith (Burke & Bussing Funeral Homes)",
+   "source": "Burke & Bussing Funeral Homes",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.8487,-74.3250",
+   "place": "Malone, NY",
+   "place_src": "profile"
   },
   {
    "di": 699,
