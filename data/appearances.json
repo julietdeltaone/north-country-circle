@@ -1,18 +1,30 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1760,
-  "dated": 78,
-  "undated": 1682,
-  "placed": 1585,
-  "unplaced": 175,
+  "total": 1764,
+  "dated": 81,
+  "undated": 1683,
+  "placed": 1588,
+  "unplaced": 176,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 34,
-  "brief_standalone": 45,
+  "brief_attached": 33,
+  "brief_standalone": 49,
   "brief_unresolved": 1
  },
  "items": [
+  {
+   "di": 27,
+   "display": "Aeriel Skinner",
+   "text": "Won gold in Women's Trap Team with Rachel Tozier and Carey Garrison at the 2026 Championship of the Americas in Lima, Dec 2026",
+   "source": "USA Shooting",
+   "url": "https://usashooting.org/usa-shooting-earns-eight-la28-olympic-quotas-and-35-medals-in-lima/",
+   "published": "2026-12-09",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -98,6 +110,18 @@
    "place_src": "profile"
   },
   {
+   "di": 106,
+   "display": "Ellie Jent",
+   "text": "Took part in the vine cutting that officially launched Plattsburgh's Eat Smart, Waste Less food scrap collection program, Nov 2026",
+   "source": "Sun Community News",
+   "url": "https://suncommunitynews.com/news/128955/pumpkin-compost-a-smash-hit-at-eat-smart-waste-less-launch/",
+   "published": "2026-11-09",
+   "fresh": false,
+   "pid": "44.6995,-73.4529",
+   "place": "Plattsburgh",
+   "place_src": "text"
+  },
+  {
    "di": 212,
    "display": "Liam Miller-Lynch",
    "text": "Recorded one solo tackle, for a 3-yard loss, for St. Lawrence in its game against Buffalo State in Canton on Nov 7, 2026",
@@ -137,6 +161,18 @@
    "di": 58,
    "display": "Charlie Garrelts",
    "text": "Reported in Nov 2026 that Ogdensburg International Airport travelers are expected to be able to connect through Raleigh-Durham to Las Vegas beginning in June 2027, with an evening arrival in Las Vegas and an overnight return",
+   "source": "ClickNNY",
+   "url": "https://steve.clicknny.com/news/ogdensburg-airport-traffic-rises-as-breeze-expands-raleigh-connections-68vz",
+   "published": "2026-11-02",
+   "fresh": false,
+   "pid": "44.6942,-75.4863",
+   "place": "Ogdensburg",
+   "place_src": "text"
+  },
+  {
+   "di": 58,
+   "display": "Charlie Garrelts",
+   "text": "Reported Breeze Airways planes at Ogdensburg International Airport were about 77% full in August 2026, with about 2,531 passengers projected for October 2026",
    "source": "ClickNNY",
    "url": "https://steve.clicknny.com/news/ogdensburg-airport-traffic-rises-as-breeze-expands-raleigh-connections-68vz",
    "published": "2026-11-02",
@@ -422,18 +458,6 @@
    "place_src": "profile"
   },
   {
-   "di": 547,
-   "display": "Karen Hoover",
-   "text": "Co-authored 'Development, Reliability, and Validity of the Occupational Therapy Self-Efficacy of Clinical Competence (OT-SECC) Assessment' in the American Journal of Occupational Therapy, Nov 2025 (American Journal of Occupational Therapy)",
-   "source": "American Journal of Occupational Therapy",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/40977044/",
-   "published": "2025-11-01",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
-  },
-  {
    "di": 164,
    "display": "Jessica Hurlbut",
    "text": "Was a guest on episode 117 of the Growing Home Together Podcast, 'Finding Your Ministry in the Season of Motherhood,' Oct 2025",
@@ -647,6 +671,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "St. Lawrence University",
+   "place_src": "text"
+  },
+  {
+   "di": 106,
+   "display": "Ellie Jent",
+   "text": "Appointed to the City of Plattsburgh's Districting Advisory Committee for the 2023 ward redistricting review, Apr 2023",
+   "source": "City of Plattsburgh",
+   "url": "http://cityofplattsburgh.com/sites/cityofplattsburgh.com/files/meeting-documents/Resolution%20Titles%20Regular%20Meeting%20042023_0.pdf",
+   "published": "2023-04-20",
+   "fresh": false,
+   "pid": "44.6995,-73.4529",
+   "place": "Plattsburgh",
    "place_src": "text"
   },
   {
@@ -12564,6 +12600,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 547,
+   "display": "Karen Hoover",
+   "text": "Co-authored 'Development, Reliability, and Validity of the Occupational Therapy Self-Efficacy of Clinical Competence (OT-SECC) Assessment' in the American Journal of Occupational Therapy, Nov 2025 (American Journal of Occupational Therapy)",
+   "source": "American Journal of Occupational Therapy",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 547,
