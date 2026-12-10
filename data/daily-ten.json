@@ -1,376 +1,318 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "checked": [
   {
-   "name": "kathy.moulton",
-   "display": "Kathy Moulton"
+   "name": "sf:jessica-osypiewski",
+   "display": "Jessica Osypiewski"
   },
   {
-   "name": "sf:molly-criscitello",
-   "display": "Molly Criscitello"
+   "name": "sf:renee-dale",
+   "display": "Renee Dale"
   },
   {
-   "name": "sf:gabby-olivia",
-   "display": "Gabby Olivia"
+   "name": "sf:ian-wilson",
+   "display": "Ian Wilson"
   },
   {
-   "name": "sf:brittany-fountain-sharlow",
-   "display": "Brittany Fountain Sharlow"
+   "name": "ct:david tomford",
+   "display": "David Tomford"
   },
   {
-   "name": "sf:devon-sutton",
-   "display": "Devon Sutton"
+   "name": "sf:scott-hanlin",
+   "display": "Scott Hanlin"
   },
   {
-   "name": "fdb:esther_brown",
-   "display": "Esther Brown"
+   "name": "sf:tasha-bernard",
+   "display": "Tasha Bernard"
   },
   {
-   "name": "ct:olivia huntly",
-   "display": "Olivia Huntly"
+   "name": "sf:jennifer-gallagher-moore",
+   "display": "Jennifer Gallagher Moore"
   },
   {
-   "name": "sf:ben-roberts",
-   "display": "Ben Roberts"
+   "name": "sf:grace cicchinelli",
+   "display": "Grace Cicchinelli"
   },
   {
-   "name": "sf:kevin-lynch",
-   "display": "Kevin Lynch"
+   "name": "ct:sarah pederson",
+   "display": "Sarah Pederson"
   },
   {
-   "name": "fdb:b._ryan_dunphey",
-   "display": "B. Ryan Dunphey"
+   "name": "sf:michelle-chartier",
+   "display": "Michelle Chartier"
   },
   {
-   "name": "sf:catherine-m-thomas",
-   "display": "Catherine M Thomas"
+   "name": "sf:christopher-towler",
+   "display": "Christopher Towler"
   },
   {
-   "name": "sf:emily-zimmer",
-   "display": "Emily Zimmer"
+   "name": "sf:nicholas-dailey",
+   "display": "Nicholas Dailey"
   },
   {
-   "name": "sf:hunter-woodrow",
-   "display": "Hunter Woodrow"
+   "name": "ct:olivia brown",
+   "display": "Olivia Brown"
   },
   {
-   "name": "sf:bartlomiej-brodzki",
-   "display": "Bartlomiej Brodzki"
+   "name": "sf:jennifer-kevin-blanchard",
+   "display": "Jennifer-Kevin Blanchard"
   },
   {
-   "name": "brookelynnmoore_",
-   "display": "Brooke Moore"
+   "name": "sf:peyton-mussaw",
+   "display": "Peyton Mussaw"
   },
   {
-   "name": "ct:brooke larrabee",
-   "display": "Brooke Larrabee"
+   "name": "sf:judith-tomford",
+   "display": "Judith Tomford"
   },
   {
-   "name": "sf:sian-miller",
-   "display": "Sian Miller"
+   "name": "ct:danny witkop",
+   "display": "Danny Witkop"
   },
   {
-   "name": "oliviamariegrant",
-   "display": "Olivia Grant"
+   "name": "michelledaniels9",
+   "display": "Michelle Daniels"
   },
   {
-   "name": "ct:danny wangerin",
-   "display": "Danny Wangerin"
+   "name": "sf:jillian-chapman",
+   "display": "Jillian Chapman"
   },
   {
-   "name": "hamiltonezra",
-   "display": "Ezra Hamilton"
+   "name": "meg.peddle",
+   "display": "Megan Peddle"
   },
   {
-   "name": "sf:liz-wangerin",
-   "display": "Liz Wangerin"
+   "name": "briettapaladin",
+   "display": "Brietta Paladin"
   },
   {
-   "name": "ct:blake burr",
-   "display": "Blake Burr"
+   "name": "sf:isreal-tyler",
+   "display": "Isreal Tyler"
   },
   {
-   "name": "sf:breanne-sapp",
-   "display": "Breanne Sapp"
+   "name": "sf:nicholas-matott",
+   "display": "Nicholas Matott"
   },
   {
-   "name": "sf:indira-quintana-lala",
-   "display": "Indira Quintana"
+   "name": "sf:raegan-grant",
+   "display": "Raegan Grant"
   },
   {
-   "name": "jamesphilipm",
-   "display": "James Meyers"
+   "name": "fdb:maggie_marceau",
+   "display": "Maggie Marceau"
   },
   {
-   "name": "ct:bryan noble",
-   "display": "Bryan Noble"
+   "name": "ct:emma gravlin",
+   "display": "Emma Gravlin"
   },
   {
-   "name": "sf:stephanie-elisa",
-   "display": "Stephanie Elisa"
+   "name": "charlotte_clark04",
+   "display": "Charlotte Clark"
   },
   {
-   "name": "ct:noah marshall",
-   "display": "Noah Marshall"
+   "name": "megan.furner",
+   "display": "Megan Furner"
   },
   {
-   "name": "richard.haller",
-   "display": "Richard Haller"
+   "name": "sf:isabelle-westerman",
+   "display": "Isabelle Westerman"
   },
   {
-   "name": "fdb:amber_ingram",
-   "display": "Amber Ingram"
+   "name": "sf:shari-smith",
+   "display": "Shari Smith"
   },
   {
-   "name": "sierra_damon",
-   "display": "Sierra Damon"
+   "name": "sf:ian-conner",
+   "display": "Ian Conner"
   },
   {
-   "name": "sf:ticia-cudjoe",
-   "display": "Ticia Cudjoe"
+   "name": "kaylawatkins8",
+   "display": "Kayla Hettel"
   },
   {
-   "name": "sf:erik-lamay",
-   "display": "Erik LaMay"
+   "name": "sf:salako-gbenga-oladoyin",
+   "display": "Salako Gbenga Oladoyin"
   },
   {
-   "name": "sf:erin-dunham",
-   "display": "Erin Dunham"
+   "name": "sf:tom-allan-green",
+   "display": "Tom Allan Green"
   },
   {
-   "name": "ct:grace ockrin",
-   "display": "Grace Ockrin"
+   "name": "chelsea__mcgrath",
+   "display": "Chelsea McGrath"
   },
   {
-   "name": "sf:rebecca-guldan",
-   "display": "Rebecca Guldan"
+   "name": "rileyymulligan",
+   "display": "Riley Mulligan"
   },
   {
-   "name": "grace.serene",
-   "display": "Grace Serene"
+   "name": "sf:ashley-sweeney",
+   "display": "Ashley Sweeney"
   },
   {
-   "name": "ct:maggie thibodeau",
-   "display": "Maggie Thibodeau"
+   "name": "ct:savannah adams",
+   "display": "Savannah Adams"
   },
   {
-   "name": "ct:destiny snyder",
-   "display": "Destiny Snyder"
+   "name": "sf:cristian-ruiz-marquez",
+   "display": "Cristian Ruiz-Marquez"
   },
   {
-   "name": "ct:brian patraw",
-   "display": "Brian Patraw"
+   "name": "sf:tim-lashomb",
+   "display": "Tim Lashomb"
   },
   {
-   "name": "ct:natalie southworth",
-   "display": "Natalie Southworth"
+   "name": "sf:julianna-smith",
+   "display": "Julianna Smith"
   },
   {
-   "name": "sf:stephanie-reasoner",
-   "display": "Stephanie Reasoner"
+   "name": "sf:maria-tallo",
+   "display": "Maria Criscitello"
   },
   {
-   "name": "ct:susan brown",
-   "display": "Susan Brown"
+   "name": "ariannarider",
+   "display": "Arianna Rider"
   },
   {
-   "name": "sf:kailee paige",
-   "display": "Kailee Paige"
+   "name": "dr.angelesfelix",
+   "display": "Angeles Felix"
   },
   {
-   "name": "ct:james fortunato",
-   "display": "James Fortunato"
+   "name": "abbydaniels03",
+   "display": "Abigail Daniels"
   },
   {
-   "name": "ct:timothy kunkle",
-   "display": "Timothy Kunkle"
+   "name": "sf:kayla-watkins",
+   "display": "Kayla Watkins"
   },
   {
-   "name": "ellie.jent",
-   "display": "Ellie Jent"
+   "name": "sf:rosie-hoover",
+   "display": "Rosie Hoover"
   },
   {
-   "name": "sf:james-gilchrist",
-   "display": "James Gilchrist"
+   "name": "sf:savannah-gabriella",
+   "display": "Savannah Gabriella"
   },
   {
-   "name": "ct:wayne lougheed",
-   "display": "Wayne Lougheed"
+   "name": "sf:shannon-zych",
+   "display": "Shannon Zych"
   },
   {
-   "name": "sf:ethan-hackett",
-   "display": "Ethan Hackett"
+   "name": "sf:loni-hughes-recker",
+   "display": "Loni Hughes Recker"
   },
   {
-   "name": "sf:paige-davis",
-   "display": "Paige Davis"
+   "name": "sf:mark-cornett",
+   "display": "Mark Cornett"
   },
   {
-   "name": "sf:heather-marie",
-   "display": "Heather Marie"
+   "name": "ct:philip hubbe",
+   "display": "Philip Hubbe"
   },
   {
-   "name": "ct:elena trempe",
-   "display": "Elena Trempe"
+   "name": "alyssalramsay",
+   "display": "Alyssa L Ramsay"
   },
   {
-   "name": "sf:kyle-prescott",
-   "display": "Kyle Prescott"
+   "name": "sphip_06",
+   "display": "Sydnie Phippen"
   },
   {
-   "name": "sf:david-irving",
-   "display": "David Perry"
+   "name": "fdb:lacey_matott",
+   "display": "Lacey Matott"
   },
   {
-   "name": "ct:julie mcormond",
-   "display": "Julie McOrmond"
+   "name": "rleeder_",
+   "display": "Ryleigh Leeder"
   },
   {
-   "name": "ct:megan daniels",
-   "display": "Megan Daniels"
+   "name": "alexfornyassembly_",
+   "display": "Alex Hammond"
   },
   {
-   "name": "sf:kelsey-wilbur",
-   "display": "Kelsey Wilbur"
+   "name": "lise.cevallos",
+   "display": "Annelise Cevallos"
   },
   {
-   "name": "ct:azlyn richardson",
-   "display": "Azlyn Richardson"
+   "name": "sf:jackie-card",
+   "display": "Jackie Card"
   },
   {
-   "name": "sf:maddy-cusworth",
-   "display": "Maddy Cusworth"
+   "name": "sf:evan-dimakas",
+   "display": "Evan Dimakas"
   },
   {
-   "name": "ct:mike coventry",
-   "display": "Mike Coventry"
+   "name": "sf:kyle-davis",
+   "display": "Kyle Davis"
   },
   {
-   "name": "ct:matthew tomford",
-   "display": "Matthew Tomford"
+   "name": "anastasia_g_daniels",
+   "display": "Anastasia Daniels"
   },
   {
-   "name": "sf:caroline-willis",
-   "display": "Caroline Willis"
+   "name": "jessicaeevans",
+   "display": "Jess Evans"
   },
   {
-   "name": "sf:kayla-ervin",
-   "display": "Kayla Ervin"
+   "name": "sf:sam-rusaw",
+   "display": "Sam Rusaw"
   },
   {
-   "name": "fdb:silas_smith",
-   "display": "Silas Smith"
+   "name": "sf:meghan-arquette",
+   "display": "Meghan Arquette"
   },
   {
-   "name": "sf:thomas-quant",
-   "display": "Thomas Quant"
+   "name": "sf:conor-miller-lynch",
+   "display": "Conor Miller-Lynch"
   },
   {
-   "name": "sf:brittney-carnicelli",
-   "display": "Brittney Carnicelli"
+   "name": "sf:kwadwo-appiah-kubi",
+   "display": "Kwadwo Appiah-Kubi"
   },
   {
-   "name": "sf:rina-nicole",
-   "display": "Rina Nicole"
+   "name": "martinlovell.8",
+   "display": "Martin Lovell"
   },
   {
-   "name": "sf:jaime-bicknell",
-   "display": "Jaime Bicknell"
+   "name": "sf:zalika-ajamu",
+   "display": "Zalika Ajamu"
   },
   {
-   "name": "sf:jenna-smellie",
-   "display": "Jenna Smellie"
+   "name": "sf:wesley-hissong",
+   "display": "Wesley Hissong"
   },
   {
-   "name": "sf:joann-duclos",
-   "display": "Joann Duclos"
+   "name": "sf:sara-hargrave",
+   "display": "Sara Hargrave"
   },
   {
-   "name": "sf:stephy-michele",
-   "display": "Stephy Michele"
+   "name": "sf:cody-dennis",
+   "display": "Cody Dennis"
   },
   {
-   "name": "sf:thea-krywanczyk",
-   "display": "Thea Krywanczyk"
+   "name": "sf:debbie-flack",
+   "display": "Debbie Flack"
   },
   {
-   "name": "catchandtrelease",
-   "display": "Eric Trelease"
+   "name": "sf:annika-greco",
+   "display": "Annika Greco"
   },
   {
-   "name": "eli.e.thomas",
-   "display": "Eli Thomas"
+   "name": "adhope2006",
+   "display": "Adriana Levendusky"
   }
  ],
  "filed": [
   {
-   "name": "ellie.jent",
-   "display": "Ellie Jent",
+   "name": "sf:jackie-card",
+   "display": "Jackie Card",
    "facts": [
     {
-     "text": "Appointed to the City of Plattsburgh's Districting Advisory Committee for the 2023 ward redistricting review, Apr 2023",
-     "source": "City of Plattsburgh",
-     "url": "http://cityofplattsburgh.com/sites/cityofplattsburgh.com/files/meeting-documents/Resolution%20Titles%20Regular%20Meeting%20042023_0.pdf",
-     "novelty": "new",
-     "published": "2023-04-20",
-     "fresh": false
-    },
-    {
-     "text": "Took part in the vine cutting that officially launched Plattsburgh's Eat Smart, Waste Less food scrap collection program, Nov 2026",
-     "source": "Sun Community News",
-     "url": "https://suncommunitynews.com/news/128955/pumpkin-compost-a-smash-hit-at-eat-smart-waste-less-launch/",
+     "text": "Listed as GardenShare's Community Engagement Manager in a SUNY Potsdam internship story, 2026, after starting as Community Engagement Coordinator in Feb 2025",
+     "source": "SUNY Potsdam",
+     "url": "https://www.potsdam.edu/academics/AAS/depts/Env/field-experiences-internships/stories-field/mia-iaccino",
      "novelty": "expands",
-     "published": "2026-11-09",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "ct:elena trempe",
-   "display": "Elena Trempe",
-   "facts": [
-    {
-     "text": "Placed 21st in the 60m hurdles preliminaries (10.46) at the Liberty League Indoor Track & Field Championships, Feb 28-Mar 1, 2025",
-     "source": "Leone Timing and Results Services",
-     "url": "https://www.leonetiming.com/2025/Indoor/LibertyLeague/Results.pdf",
-     "novelty": "new",
      "published": "",
-     "fresh": false
-    },
-    {
-     "text": "Finished 8th in the 100m hurdles (18.05) and 8th in the 400m hurdles (1:19.48) at the Hamilton College Continental Invitational, Apr 4, 2025",
-     "source": "Leone Timing and Results Services",
-     "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utica.sidearmsports.com/documents/2025/4/4/Results__7_.pdf",
-     "novelty": "new",
-     "published": "",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "askinnerusa",
-   "display": "Aeriel Skinner",
-   "facts": [
-    {
-     "text": "Won gold in Women's Trap Team with Rachel Tozier and Carey Garrison at the 2026 Championship of the Americas in Lima, Dec 2026",
-     "source": "USA Shooting",
-     "url": "https://usashooting.org/usa-shooting-earns-eight-la28-olympic-quotas-and-35-medals-in-lima/",
-     "novelty": "new",
-     "published": "2026-12-09",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "charlie_garrelts",
-   "display": "Charlie Garrelts",
-   "facts": [
-    {
-     "text": "Reported Breeze Airways planes at Ogdensburg International Airport were about 77% full in August 2026, with about 2,531 passengers projected for October 2026",
-     "source": "ClickNNY",
-     "url": "https://steve.clicknny.com/news/ogdensburg-airport-traffic-rises-as-breeze-expands-raleigh-connections-68vz",
-     "novelty": "expands",
-     "published": "2026-11-02",
      "fresh": false
     }
    ]
@@ -387,28 +329,8 @@
    "display": "Aaron Daniels"
   },
   {
-   "name": "abbydaniels03",
-   "display": "Abigail Daniels"
-  },
-  {
-   "name": "adhope2006",
-   "display": "Adriana Levendusky"
-  },
-  {
-   "name": "alexfornyassembly_",
-   "display": "Alex Hammond"
-  },
-  {
    "name": "ally.dubbioso",
    "display": "Ally Dubbioso"
-  },
-  {
-   "name": "alyssalramsay",
-   "display": "Alyssa L Ramsay"
-  },
-  {
-   "name": "anastasia_g_daniels",
-   "display": "Anastasia Daniels"
   },
   {
    "name": "drewspov_",
@@ -419,8 +341,28 @@
    "display": "Andy Dennis"
   },
   {
-   "name": "dr.angelesfelix",
-   "display": "Angeles Felix"
+   "name": "annabellerose.07",
+   "display": "Annabelle Dowling"
+  },
+  {
+   "name": "sf:brittany-disalvo",
+   "display": "Brittany DiSalvo"
+  },
+  {
+   "name": "sf:cathy-boyle",
+   "display": "Cathy Boyle"
+  },
+  {
+   "name": "sf:cody-benham",
+   "display": "Cody Benham"
+  },
+  {
+   "name": "sf:corbin-ladison",
+   "display": "Corbin Ladison"
+  },
+  {
+   "name": "sf:danica-dunphey",
+   "display": "Danica Dunphey"
   }
  ],
  "unchecked_remaining": 0,
@@ -442,5 +384,5 @@
    "published": "2026-12-09"
   }
  ],
- "note": "PM run: 75 checked (the last 61 of the Dec 4 tier plus 14 from Dec 5). Filed 6 bullets across 4 people, each verified on its source page and read back in the Sheet exactly once: Ellie Jent was appointed to Plattsburgh's Districting Advisory Committee in April 2023 and took part in the vine cutting that launched the Eat Smart, Waste Less food scrap program in November 2026; Elena Trempe placed 21st in the Liberty League indoor 60m hurdles preliminaries in 2025 and finished 8th in both hurdles races at the Hamilton Invitational that April; Aeriel Skinner won Women's Trap Team gold at the Championship of the Americas in Lima (USA Shooting, published today); Charlie Garrelts reported Breeze Airways planes at Ogdensburg were about 77% full in August 2026 with about 2,531 passengers projected for October. Fresh sweep: none found \u2014 the dedicated sweep of Nov 18 \u2013 Dec 9 coverage (North Country Now, NCPR, NNY360, WWNY, ClickNNY, the four colleges' news and athletics, honors announcements, and health-system news) found no genuinely current, new, two-anchor item about a directory member; the Skinner gold was published today but surfaced through the compounding lane, not the sweep. Three batch findings were already on the live Sheet and were not re-filed: Jenna Smellie's 2025-26 Clarkson season line, Bryan Noble's DEC academy graduation, and Wayne Lougheed's Wayne Township police lieutenant detail. 2 candidates added to Research Command (ledger 893): an identity hold for Matthew Tomford (a Wake Forest half-marathon result tied only by town and age) and a compounding-lane find for Aeriel Skinner (fifth among the Trap Women quota places in the ISSF Lima results book). 11 of your console 'file' decision points were reconciled into the change log (2374 entries). Unharvested photo leads flagged by JD: Christine Sutter, Emily Criscitello, Emmanuel Atindama, Jale -, Joann Duclos, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Hettel, Max Ferran, Megan Converse, Richard Tacchino."
+ "note": "AM run: 75 checked, all from the Dec 5 tier. Filed 1 bullet for 1 person, verified on its source page and read back in the Sheet exactly once: Jackie Card is shown as GardenShare's Community Engagement Manager in a SUNY Potsdam internship story from 2026, after starting as Community Engagement Coordinator in February 2025. Fresh sweep: none found \u2014 the dedicated sweep of Nov 19 \u2013 Dec 10 coverage (North Country Now, NCPR, NNY360, WWNY, ClickNNY, the four colleges' news and athletics, honors announcements, and health-system news) found no genuinely current, new, two-anchor item about a directory member. Three batch findings were already on the live Sheet and were not re-filed: Christopher Towler's SUNY Canton advisory board term, Alex Hammond's move to the Washington, D.C. area, and Kwadwo Appiah-Kubi's GaitSIT study in Methods and Protocols. A claimed Clarkson honors listing for Peyton Mussaw failed direct verification and was recorded as a failed-verification candidate instead of filed. 3 candidates added to Research Command (ledger 896): identity holds for Jennifer-Kevin Blanchard (an LSU horticulture instructor who matches only her botanist specialty) and Meghan Arquette (a Minnesota class-action plaintiff with no local tie), plus the Mussaw failed-verification record. A Maggie Marceau dart-league lead matched her pending Nov 26 card, so it was logged as a second source for that card instead of a new one. 0 of your console 'file' decision points were reconciled into the change log (2375 entries). Unharvested photo leads flagged by JD: Christine Sutter, Emily Criscitello, Emmanuel Atindama, Jale -, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Hettel, Max Ferran, Megan Converse, Richard Tacchino, Joann Duclos."
 }
