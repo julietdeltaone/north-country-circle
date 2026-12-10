@@ -23287,6 +23287,61 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261209-ct-matthew-tomford-finished-the-wake-forest-historic-ha",
+   "run_date": "2026-12-09",
+   "name": "ct:matthew tomford",
+   "display": "Matthew Tomford",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A results page for the 2026 Wake Forest Historic Half in North Carolina lists a Matthew Tomford, age 32, of Wake Forest, NC, finishing 15th in 1:42:56.",
+   "file_text": "Finished the Wake Forest Historic Half in 1:42:56, placing 15th, 2026",
+   "source": "HalfRuns",
+   "url": "http://halfruns.com/events/wake-forest-historic-half-nc",
+   "anchors": [
+    "Wake Forest, North Carolina, his base on file",
+    "Age 32, in line with his Clarkson Class of 2015 degree on file"
+   ],
+   "quote": "| 15 | Matthew Tomford | 32 | M | Wake Forest, NC | 1:42:56 | 12 | \u2014 |",
+   "missing_gate": "The results page names a Matthew Tomford in Wake Forest, but nothing on it ties him to Clarkson or Jewett Automation.",
+   "confidence": 52,
+   "confidence_parts": {
+    "identity": 22,
+    "source": 18,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261209-askinnerusa-listed-fifth-among-the-trap-women-qu",
+   "run_date": "2026-12-09",
+   "name": "askinnerusa",
+   "display": "Aeriel Skinner",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "The official ISSF results book for the 2026 Championship of the Americas in Lima lists Aeriel Skinner fifth among the Trap Women quota places for the Lima 2027 Pan American Games.",
+   "file_text": "Listed fifth among the Trap Women quota places to the Lima 2027 Pan American Games in the ISSF results book for the 2026 Championship of the Americas",
+   "source": "International Shooting Sport Federation",
+   "url": "https://backoffice.issf-sports.org/media/calendar/2026/3524/completeresult/CAT-Lima-2026-Results-Book.pdf",
+   "anchors": [
+    "Aeriel Skinner, her full name in the results book",
+    "Trap Women, her event on file",
+    "Championship of the Americas in Lima, the meet her on-file Lima medals come from"
+   ],
+   "quote": "5 CAT 2026 SKINNER Aeriel Alease USA",
+   "missing_gate": "This follows from her Lima results already on file, but the quota-place listing itself has not been confirmed in a second source yet.",
+   "confidence": 74,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 22,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
