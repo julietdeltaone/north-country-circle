@@ -3,12 +3,12 @@
  "count": 300,
  "items": [
   {
-   "date": "2026-12-09",
-   "kind": "hot",
-   "display": "Aeriel Skinner",
-   "text": "Won gold in Women's Trap Team with Rachel Tozier and Carey Garrison at the 2026 Championship of the Americas in Lima, Dec 2026",
-   "source": "USA Shooting",
-   "url": "https://usashooting.org/usa-shooting-earns-eight-la28-olympic-quotas-and-35-medals-in-lima/"
+   "date": "2026-12-10",
+   "kind": "filed",
+   "display": "Jackie Card",
+   "text": "Listed as GardenShare's Community Engagement Manager in a SUNY Potsdam internship story, 2026, after starting as Community Engagement Coordinator in Feb 2025",
+   "source": "SUNY Potsdam",
+   "url": "https://www.potsdam.edu/academics/AAS/depts/Env/field-experiences-internships/stories-field/mia-iaccino"
   },
   {
    "date": "2026-12-09",
@@ -41,6 +41,14 @@
    "text": "Finished 8th in the 100m hurdles (18.05) and 8th in the 400m hurdles (1:19.48) at the Hamilton College Continental Invitational, Apr 4, 2025",
    "source": "Leone Timing and Results Services",
    "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utica.sidearmsports.com/documents/2025/4/4/Results__7_.pdf"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "filed",
+   "display": "Aeriel Skinner",
+   "text": "Won gold in Women's Trap Team with Rachel Tozier and Carey Garrison at the 2026 Championship of the Americas in Lima, Dec 2026",
+   "source": "USA Shooting",
+   "url": "https://usashooting.org/usa-shooting-earns-eight-la28-olympic-quotas-and-35-medals-in-lima/"
   },
   {
    "date": "2026-12-09",
@@ -2393,14 +2401,6 @@
    "text": "Earned U.S. Distinguished International Shooter Badge #530 in 2019, winning gold in Trap Women at the 2019 World Cup Final in Al Ain, UAE, and finishing 2019 ranked fourth in the world in that event",
    "source": "Civilian Marksmanship Program",
    "url": "https://vloutdoormedia.com/eight-usa-athletes-earned-international-distinguished-badges-in-2019/"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "filed",
-   "display": "Zvi Szafran",
-   "text": "Became SUNY Canton's fourth President on July 1, 2014, after serving as Vice President for Academic Affairs at New England College from 1998 to 2005 and at Southern Polytechnic State University from 2005",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/about/leadership.html"
   }
  ]
 }
