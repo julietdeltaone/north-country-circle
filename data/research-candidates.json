@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -23338,6 +23338,87 @@
     "identity": 40,
     "source": 22,
     "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261210-sf-jennifer-kevin-blanchard-instructor-of-horticulture-medicinal",
+   "run_date": "2026-12-10",
+   "name": "sf:jennifer-kevin-blanchard",
+   "display": "Jennifer-Kevin Blanchard",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Jennifer Blanchard is an Instructor of Horticulture (Medicinal Plants) at LSU, listed on the LSU AgCenter site with Louisiana medicinal-plant publications, and a post about her says she launched a plant-science Substack called Botanica Broadcast.",
+   "file_text": "Instructor of Horticulture (Medicinal Plants) at LSU and botanist researching Louisiana native medicinal plants",
+   "source": "LSU AgCenter",
+   "url": "https://www.lsuagcenter.com/profiles/JBlanchard",
+   "anchors": [
+    "Botanist, her specialty on file"
+   ],
+   "quote": "Blanchard, J., 10 Native Louisiana Medicinal Plants for your garden, Louisiana Agriculture Magazine, Winter 2024, LSU AgCenter",
+   "missing_gate": "The page names a Jennifer Blanchard in Louisiana, but nothing on it ties her to Potsdam, NY or to Kevin Blanchard.",
+   "confidence": 52,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 26,
+    "detail": 14
+   },
+   "fields": {
+    "companies": "Louisiana State University"
+   },
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261210-sf-meghan-arquette-named-class-representative-in-the-ha",
+   "run_date": "2026-12-10",
+   "name": "sf:meghan-arquette",
+   "display": "Meghan Arquette",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Meghan Arquette is a named class representative in a Minnesota security-deposit class action against Renters Warehouse, per the settlement site for the case.",
+   "file_text": "Named class representative in the Hansen v. Renters Warehouse security-deposit class action in Minnesota, 2024",
+   "source": "Renters Warehouse Security Deposit Class Action",
+   "url": "https://renterswarehousesecuritydepositclassaction.com/faq.aspx",
+   "anchors": [
+    "Name only; nothing on the page ties her to Massena, Potsdam, or the Akwesasne Mohawk Casino"
+   ],
+   "quote": "In a class action, one or more people called Class Representatives (in this Action, Nick Hansen and Meghan Arquette) sue on behalf of people who have similar claims.",
+   "missing_gate": "The page names a Meghan Arquette in Minnesota, but nothing on it ties her to Massena or Potsdam.",
+   "confidence": 45,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 22,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261210-sf-peyton-mussaw-named-to-a-clarkson-university-honor",
+   "run_date": "2026-12-10",
+   "name": "sf:peyton-mussaw",
+   "display": "Peyton Mussaw",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "A research pass claimed Peyton Mussaw was named to a Clarkson University honors list for a recent term, but no such listing naming her could be found.",
+   "file_text": "Named to a Clarkson University honors list for a recent term",
+   "source": "Clarkson University (claimed, not found)",
+   "url": "",
+   "anchors": [
+    "Clarkson University, her school on file",
+    "Presidential Scholar standing on file from her May 2025 graduation"
+   ],
+   "quote": "",
+   "missing_gate": "I could not find this honors listing on a direct check, so I want you to decide.",
+   "confidence": 30,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 5,
+    "detail": 5
    },
    "fields": {},
    "published": "",
