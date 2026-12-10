@@ -1,6 +1,19 @@
 {
  "entries": [
   {
+   "anchor": "Ogdensburg International Airport \u00b7 airport manager",
+   "batch": "PM run + compounding lane \u2014 Dec 9, 2026",
+   "display": "Charlie Garrelts",
+   "fact": "Reported Breeze Airways planes at Ogdensburg International Airport were about 77% full in August 2026, with about 2,531 passengers projected for October 2026",
+   "id": "fi-20261209-charlie-garrelts-reported-breeze-airways",
+   "key": "charlie_garrelts",
+   "learned": "2026-12-09",
+   "name": "charlie_garrelts",
+   "pattern": "milestone",
+   "source": "ClickNNY",
+   "url": "https://steve.clicknny.com/news/ogdensburg-airport-traffic-rises-as-breeze-expands-raleigh-connections-68vz"
+  },
+  {
    "anchor": "University of Toledo \u00b7 Data Science & Statistics",
    "batch": "Nov 3, 2026 research batch",
    "display": "Emmanuel Atindama",
