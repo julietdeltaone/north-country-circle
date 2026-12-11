@@ -8506,6 +8506,58 @@
    "pattern": "new_credential",
    "source": "Darie Research Group (Clarkson University)",
    "url": "https://people.clarkson.edu/~cdarie/publications.html"
+  },
+  {
+   "anchor": "The Crossing Church \u00b7 Tennessee",
+   "batch": "AM run \u2014 Dec 11, 2026",
+   "display": "Gabe Paladin",
+   "fact": "Led a 'Fighting for Future Generations' breakout at BOB North 2026 as a speaker from The Crossing Church, TN",
+   "id": "fi-20261211-ig-gabepaladin-led-a-fighting-for-future-generat",
+   "key": "ig:gabepaladin",
+   "learned": "2026-12-11",
+   "name": "ig:gabepaladin",
+   "pattern": "milestone",
+   "source": "Band of Brothers (iVoox)",
+   "url": "https://www.ivoox.com/en/podcast-nrp-band-of-brothers_sq_f12376269_1.html"
+  },
+  {
+   "anchor": "Lowville Academy \u00b7 summer school",
+   "batch": "AM run \u2014 Dec 11, 2026",
+   "display": "Brian M. Zehr",
+   "fact": "Taught English 9 in Lowville Academy's summer school program, Jul-Aug 2026",
+   "id": "fi-20261211-ig-brian-m-zehr-taught-english-9-in-lowville-aca",
+   "key": "ig:brian.m.zehr",
+   "learned": "2026-12-11",
+   "name": "ig:brian.m.zehr",
+   "pattern": "milestone",
+   "source": "Lowville Academy and Central School",
+   "url": "https://files.smartsites.parentsquare.com/4459/2026_june_8.pdf"
+  },
+  {
+   "anchor": "SUNY Potsdam \u00b7 Army National Guard recruiting",
+   "batch": "AM run \u2014 Dec 11, 2026",
+   "display": "Jake Seguin",
+   "fact": "Thanked for leadership in bringing the SUNY Potsdam campus National Guard recruiting office to life at its ribbon-cutting, Mar 24, 2025",
+   "id": "fi-20261211-ig-jake-seguin-thanked-for-leadership-in-bringin",
+   "key": "ig:jake_seguin",
+   "learned": "2026-12-11",
+   "name": "ig:jake_seguin",
+   "pattern": "milestone",
+   "source": "SUNY Potsdam",
+   "url": "https://www.potsdam.edu/news/suny-potsdam-new-york-army-national-guard-hold-ribboncutting-campus-recruiting-office"
+  },
+  {
+   "anchor": "Full Spectrum Parent podcast",
+   "batch": "AM run \u2014 Dec 11, 2026",
+   "display": "Gregory Hurlbut",
+   "fact": "Released the milestone 100th episode of the Full Spectrum Parent podcast with Jessica Hurlbut, Oct 2025",
+   "id": "fi-20261211-sf-gregory-hurlbut-released-the-milestone-100th",
+   "key": "sf:gregory-hurlbut",
+   "learned": "2026-12-11",
+   "name": "sf:gregory-hurlbut",
+   "pattern": "milestone",
+   "source": "Christian Parenting",
+   "url": "https://www.christianparenting.org/podcast/full-spectrum-parent/medication-and-our-kids/"
   }
  ],
  "patterns": {
