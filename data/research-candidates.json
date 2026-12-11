@@ -23423,6 +23423,114 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261210-daniel-manor-serves-as-a-town-of-pierrepont-counc",
+   "run_date": "2026-12-10",
+   "name": "daniel__manor",
+   "display": "Daniel Manor",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Daniel Manor Jr. serving as a Town of Pierrepont councilman moved to approve a $3.67 million, 25-year loan with Greene County Bank at a special town board meeting on September 28, 2026, per the Town of Pierrepont's own minutes.",
+   "file_text": "Serves as a Town of Pierrepont councilman; moved to approve a $3.67 million, 25-year Greene County Bank loan, Sep 2026",
+   "source": "Town of Pierrepont",
+   "url": "https://www.townofpierrepont.gov/uploads/1/4/0/3/140338910/special_meeting__september_28_2026.pdf",
+   "anchors": [
+    "Manor family name in the Potsdam/Pierrepont area",
+    "Manor's Stump Grinding and Lawn Restoration, Potsdam, is registered in the names Daniel Manor Jr and Daniel Manor Sr"
+   ],
+   "quote": "Motion was made by Daniel Manor Jr. and seconded by Shawn Spellacy to approve the financing plan and authorize the Town of Pierrepont to enter into a $3.67 million loan with Greene County Bank for a 25-year term.",
+   "missing_gate": "The councilman is Daniel Manor Jr., but Daniel's record is Daniel Manor III, so the councilman is most likely his father.",
+   "confidence": 48,
+   "confidence_parts": {
+    "identity": 14,
+    "source": 24,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2026-09-28",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261210-sf-kevin-lynch-said-slicfiber-is-expanding-across-u",
+   "run_date": "2026-12-10",
+   "name": "sf:kevin-lynch",
+   "display": "Kevin Lynch",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "Kevin Lynch told the Gouverneur Tribune Press in September 2026 that SLICFiber is expanding across Upstate New York and into Massachusetts.",
+   "file_text": "Said SLICFiber is expanding across Upstate New York and into Massachusetts, Sep 2026",
+   "source": "Gouverneur Tribune Press",
+   "url": "https://bloximages.chicago2.vip.townnews.com/dailygazette.com/content/tncms/assets/v3/eedition/1/99/19987eea-2583-59d1-9073-78293d93195f/6a974409362c8.pdf.pdf",
+   "anchors": [
+    "SLICFiber, his company on file",
+    "CEO title, on file"
+   ],
+   "quote": "Kevin Lynch, CEO, SLICFiber, said: \u201cAt SLICFiber, our network is about more than speed and reliability \u2014 it\u2019s about the communities we serve every day. \u2026 As we expand across Upstate New York and into Massachusetts, we\u2019re proud to give back right here in the North Country, where we began in 1902\u201d",
+   "missing_gate": "This follows from his SLICFiber role on file, but the Massachusetts expansion is not confirmed on its own yet, so I want you to decide.",
+   "confidence": 68,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 16,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2026-09-04",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261210-adria-t18-played-in-the-university-of-new-engl",
+   "run_date": "2026-12-10",
+   "name": "adria.t18",
+   "display": "Adria Tebo",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "Colby College's official box score for the University of New England's 4-2 loss at No. 14 Colby on December 1, 2026 lists number 17, A. Tebo, with three shots on goal and two blocked shots.",
+   "file_text": "Played in the University of New England's 4-2 loss at No. 14 Colby on Dec 1, 2026, recording three shots on goal and two blocked shots",
+   "source": "Colby College Athletics",
+   "url": "https://colbyathletics.com/sidearmstats/whockey/print-stats",
+   "anchors": [
+    "University of New England women's ice hockey, her team on file",
+    "Number 17 forward, on file"
+   ],
+   "quote": "| 17 | A. TEBO | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 2 | -2 | 0 |",
+   "missing_gate": "This follows from her UNE hockey record on file, but the box score lists her by initial only, so I want you to decide.",
+   "confidence": 62,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 20,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2026-12-01",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261210-cameramancory-railroad-productions-named-a-technic",
+   "run_date": "2026-12-10",
+   "name": "cameramancory",
+   "display": "Cory Williams",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "Cornell Cooperative Extension of St. Lawrence County's Regional Food Business Incubator page, updated November 24, 2026, names Railroad Productions as one of its Technical Service Partners for photography and videography.",
+   "file_text": "Railroad Productions named a Technical Service Partner of Cornell Cooperative Extension of St. Lawrence County's Regional Food Business Incubator, Nov 2026",
+   "source": "Cornell Cooperative Extension of St. Lawrence County",
+   "url": "http://stlawrence.cce.cornell.edu/agriculture-natural-resources/regional-food-business-incubator",
+   "anchors": [
+    "Railroad Productions, his business on file",
+    "Canton / St. Lawrence County, on file"
+   ],
+   "quote": "Technical Service Partners: Lionheart Graphics, FMN Creative, McCluskey Photography, Railroad Productions",
+   "missing_gate": "This follows from his Railroad Productions record on file, but the page names the business, not Cory himself, so I want you to decide.",
+   "confidence": 60,
+   "confidence_parts": {
+    "identity": 28,
+    "source": 22,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2026-11-24",
+   "novelty": "new"
   }
  ]
 }
