@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1762,
-  "dated": 78,
-  "undated": 1684,
-  "placed": 1586,
+  "total": 1765,
+  "dated": 80,
+  "undated": 1685,
+  "placed": 1589,
   "unplaced": 176,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 33,
-  "brief_standalone": 46,
+  "brief_attached": 34,
+  "brief_standalone": 47,
   "brief_unresolved": 1
  },
  "items": [
@@ -108,6 +108,18 @@
    "pid": "44.5956,-75.1691",
    "place": "Canton, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 180,
+   "display": "Josiah Martin",
+   "text": "Traveled to Washington, D.C. in 2026 for Martin's Pretzel Bakery's 2026 National Small Business Manufacturer of the Year honor, where Martin's pretzels made their way into the West Wing",
+   "source": "Ugandan Water Project",
+   "url": "https://ugandanwaterproject.com/2026/11/august-2026/",
+   "published": "2026-11-12",
+   "fresh": false,
+   "pid": "38.9072,-77.0369",
+   "place": "Washington",
+   "place_src": "text"
   },
   {
    "di": 212,
@@ -444,6 +456,18 @@
    "pid": "44.9281,-74.8919",
    "place": "Massena, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 643,
+   "display": "Victor Njoku",
+   "text": "Co-authored 'In Search of Ideal Solutions for Cancer Diagnosis: From Conventional Methods to Protein Biomarkers in Liquid Biopsy' in Proteomes, Sep 2025 (Darie Research Group (Clarkson University))",
+   "source": "Darie Research Group (Clarkson University)",
+   "url": "https://people.clarkson.edu/~cdarie/publications.html",
+   "published": "2025-09-23",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
   },
   {
    "di": 375,
@@ -5160,6 +5184,18 @@
    "pid": "43.9747,-75.9107",
    "place": "Watertown, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 466,
+   "display": "Cody Benham",
+   "text": "Finished 15th in MA1 at the Clay Park Classic in Liverpool, NY, on Jul 19, 2025, shooting +11 (131) (PDGA)",
+   "source": "PDGA",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.1064,-76.2177",
+   "place": "Liverpool, NY",
+   "place_src": "text"
   },
   {
    "di": 466,
