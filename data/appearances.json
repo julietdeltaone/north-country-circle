@@ -1,30 +1,18 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1765,
-  "dated": 80,
-  "undated": 1685,
-  "placed": 1589,
+  "total": 1766,
+  "dated": 79,
+  "undated": 1687,
+  "placed": 1590,
   "unplaced": 176,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 34,
+  "brief_attached": 33,
   "brief_standalone": 47,
   "brief_unresolved": 1
  },
  "items": [
-  {
-   "di": 27,
-   "display": "Aeriel Skinner",
-   "text": "Won gold in Women's Trap Team with Rachel Tozier and Carey Garrison at the 2026 Championship of the Americas in Lima, Dec 2026",
-   "source": "USA Shooting",
-   "url": "https://usashooting.org/usa-shooting-earns-eight-la28-olympic-quotas-and-35-medals-in-lima/",
-   "published": "2026-12-09",
-   "fresh": true,
-   "pid": "",
-   "place": "",
-   "place_src": ""
-  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -108,18 +96,6 @@
    "pid": "44.5956,-75.1691",
    "place": "Canton, NY",
    "place_src": "profile"
-  },
-  {
-   "di": 180,
-   "display": "Josiah Martin",
-   "text": "Traveled to Washington, D.C. in 2026 for Martin's Pretzel Bakery's 2026 National Small Business Manufacturer of the Year honor, where Martin's pretzels made their way into the West Wing",
-   "source": "Ugandan Water Project",
-   "url": "https://ugandanwaterproject.com/2026/11/august-2026/",
-   "published": "2026-11-12",
-   "fresh": false,
-   "pid": "38.9072,-77.0369",
-   "place": "Washington",
-   "place_src": "text"
   },
   {
    "di": 212,
@@ -350,12 +326,36 @@
    "place_src": "text"
   },
   {
+   "di": 37,
+   "display": "Brian M. Zehr",
+   "text": "Taught English 9 in Lowville Academy's summer school program, Jul-Aug 2026",
+   "source": "Lowville Academy and Central School",
+   "url": "https://files.smartsites.parentsquare.com/4459/2026_june_8.pdf",
+   "published": "2026-06-08",
+   "fresh": false,
+   "pid": "43.7865,-75.4919",
+   "place": "Lowville",
+   "place_src": "text"
+  },
+  {
    "di": 266,
    "display": "Nevaeh Phillips",
    "text": "Won the Texas UIL 6A Division II state championship with Katy High School, May 30, 2026",
    "source": "Katy ISD",
    "url": "https://www.katyisd.org/news-details/~board/news-headlines-katy-independent-school-district-100/post/softball-dynasty-katy-softball-dominates-to-net-third-state-title-in-11-years",
    "published": "2026-06-01",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 266,
+   "display": "Nevaeh Phillips",
+   "text": "Named to the 2026 UIL Softball State All-Tournament Team at second base for Katy High School, May 2026",
+   "source": "University Interscholastic League (UIL)",
+   "url": "https://www.uiltexas.org/press-releases/detail/2026-uil-softball-state-all-tournament-teams",
+   "published": "2026-05-31",
    "fresh": false,
    "pid": "",
    "place": "",
@@ -456,18 +456,6 @@
    "pid": "44.9281,-74.8919",
    "place": "Massena, NY",
    "place_src": "profile"
-  },
-  {
-   "di": 643,
-   "display": "Victor Njoku",
-   "text": "Co-authored 'In Search of Ideal Solutions for Cancer Diagnosis: From Conventional Methods to Protein Biomarkers in Liquid Biopsy' in Proteomes, Sep 2025 (Darie Research Group (Clarkson University))",
-   "source": "Darie Research Group (Clarkson University)",
-   "url": "https://people.clarkson.edu/~cdarie/publications.html",
-   "published": "2025-09-23",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Clarkson University",
-   "place_src": "text"
   },
   {
    "di": 375,
@@ -8454,6 +8442,18 @@
    "display": "Gregory Hurlbut",
    "text": "Presented 'Church Multiplication in Small Towns' with Jessica Hurlbut on the MFI Leaders Podcast, Nov 2025 (Listen Notes)",
    "source": "Listen Notes",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.9281,-74.8919",
+   "place": "Massena, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 504,
+   "display": "Gregory Hurlbut",
+   "text": "Released the milestone 100th episode of the Full Spectrum Parent podcast with Jessica Hurlbut, Oct 2025 (Christian Parenting)",
+   "source": "Christian Parenting",
    "url": "",
    "published": "",
    "fresh": false,
@@ -20508,6 +20508,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 643,
+   "display": "Victor Njoku",
+   "text": "Co-authored 'In Search of Ideal Solutions for Cancer Diagnosis: From Conventional Methods to Protein Biomarkers in Liquid Biopsy' in Proteomes, Sep 2025 (Darie Research Group (Clarkson University))",
+   "source": "",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
   },
   {
    "di": 643,
