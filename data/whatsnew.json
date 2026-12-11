@@ -1,7 +1,39 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "count": 300,
  "items": [
+  {
+   "date": "2026-12-10",
+   "kind": "filed",
+   "display": "Josiah Martin",
+   "text": "Traveled to Washington, D.C. in 2026 for Martin's Pretzel Bakery's 2026 National Small Business Manufacturer of the Year honor, where Martin's pretzels made their way into the West Wing",
+   "source": "Ugandan Water Project",
+   "url": "https://ugandanwaterproject.com/2026/11/august-2026/"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "filed",
+   "display": "Victor Njoku",
+   "text": "Co-authored 'In Search of Ideal Solutions for Cancer Diagnosis: From Conventional Methods to Protein Biomarkers in Liquid Biopsy' in Proteomes, Sep 2025",
+   "source": "Darie Research Group (Clarkson University)",
+   "url": "https://people.clarkson.edu/~cdarie/publications.html"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "filed",
+   "display": "Cody Benham",
+   "text": "Finished 15th in MA1 at the Clay Park Classic in Liverpool, NY, on Jul 19, 2025, shooting +11 (131)",
+   "source": "PDGA",
+   "url": "https://www.pdga.com/tour/event/91124"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "filed",
+   "display": "Micah McCulley",
+   "text": "Placed 26th in the men's 8K (25:39.3) at the Harry F. Anderson Invitational in Rochester, NY, on Sep 26, 2026, running as a SUNY Geneseo senior",
+   "source": "TFRRS",
+   "url": "https://tfrrs.org/results/xc/24150/Harry_F_Anderson_Invitational?meet_hnd=24150"
+  },
   {
    "date": "2026-12-10",
    "kind": "filed",
@@ -2369,38 +2401,6 @@
    "text": "Online contact (2026-11-27, iMessage): exchanged messages — shared a photo in the Familia group thread captioned about the siblings climbing a few steps in Guanajuato",
    "source": "iMessage Contacts Report",
    "url": ""
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "filed",
-   "display": "Elisa Meyers",
-   "text": "Online contact (2026-11-28, iMessage): exchanged messages — shared a photo in the Familia group thread and said she was watching the Macy's Thanksgiving parade",
-   "source": "iMessage Contacts Report",
-   "url": ""
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "filed",
-   "display": "Jeeves Green",
-   "text": "Online contact (2026-11-27, iMessage): exchanged messages — reacted with a heart to a photo in the Familia group thread",
-   "source": "iMessage Contacts Report",
-   "url": ""
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "filed",
-   "display": "David Zufall",
-   "text": "Online contact (2026-11-28, iMessage): exchanged messages — shared that he had just gotten back from a Canadian dance, a last-minute trip an hour and a half drive from Lisbon, and said he would keep JD in the loop for the other ones",
-   "source": "iMessage Contacts Report",
-   "url": ""
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "photo",
-   "display": "Jazmyn Villnave",
-   "text": "Primary photo filed (grade: likely)",
-   "source": "Photos on File",
-   "url": "https://zeta.creativecirclecdn.com/ncn/original/20240317-141918-Potsdam%20figure%20skating%20skaters%20seniors.jpg"
   }
  ]
 }
