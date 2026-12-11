@@ -8480,6 +8480,32 @@
    "pattern": "milestone",
    "source": "Christian Fellowship Center",
    "url": "https://www.cfconline.org/history/"
+  },
+  {
+   "anchor": "Martin's Pretzel Bakery \u00b7 Moira, NY",
+   "batch": "PM run + compounding lane \u2014 Dec 10, 2026",
+   "display": "Josiah Martin",
+   "fact": "Traveled to Washington, D.C. in 2026 for Martin's Pretzel Bakery's 2026 National Small Business Manufacturer of the Year honor, where Martin's pretzels made their way into the West Wing",
+   "id": "fi-20261210-ig-josiahjmartin-traveled-to-washington-d-c-in-2",
+   "key": "ig:josiahjmartin",
+   "learned": "2026-12-10",
+   "name": "ig:josiahjmartin",
+   "pattern": "milestone",
+   "source": "Ugandan Water Project",
+   "url": "https://ugandanwaterproject.com/2026/11/august-2026/"
+  },
+  {
+   "anchor": "Clarkson University \u00b7 Darie proteomics group",
+   "batch": "PM run + compounding lane \u2014 Dec 10, 2026",
+   "display": "Victor Njoku",
+   "fact": "Co-authored 'In Search of Ideal Solutions for Cancer Diagnosis: From Conventional Methods to Protein Biomarkers in Liquid Biopsy' in Proteomes, Sep 2025",
+   "id": "fi-20261210-sf-victor-njoku-co-authored-in-search-of-ideal-s",
+   "key": "sf:victor-njoku",
+   "learned": "2026-12-10",
+   "name": "sf:victor-njoku",
+   "pattern": "new_credential",
+   "source": "Darie Research Group (Clarkson University)",
+   "url": "https://people.clarkson.edu/~cdarie/publications.html"
   }
  ],
  "patterns": {
