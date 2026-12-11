@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -23530,6 +23530,111 @@
    },
    "fields": {},
    "published": "2026-11-24",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261211-emma-morse315-served-as-president-of-the-associati",
+   "run_date": "2026-12-11",
+   "name": "emma_morse315",
+   "display": "Emma Morse",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "SUNY Potsdam's computer science page profiles an Emily Morse, class of 2021, who was president of the Association for Computing Machinery (ACM) at SUNY Potsdam.",
+   "file_text": "Served as president of the Association for Computing Machinery (ACM) at SUNY Potsdam as a computer science major, class of 2021",
+   "source": "SUNY Potsdam",
+   "url": "https://www.potsdam.edu/academics/AAS/depts/CS/EmilyMorse",
+   "anchors": [
+    "SUNY Potsdam"
+   ],
+   "quote": "When Emily Morse \u201921 came to SUNY Potsdam as a theatre major who hated math, she never anticipated that the Potsdam family would one day help her find success in the computer science industry.",
+   "missing_gate": "The page names an Emily Morse, class of 2021, but nothing on it ties her to Emma's record.",
+   "confidence": 30,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 14,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261211-nancyhull9-pianist-for-the-albany-symphony-orch",
+   "run_date": "2026-12-11",
+   "name": "nancyhull9",
+   "display": "Nancy Hull",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A 2002 Bard College release names pianist Nancy Hull, a summa cum laude graduate of the Crane School of Music, as pianist for the Albany Symphony Orchestra, the Saratoga Chamber Singers, and Albany Pro Musica.",
+   "file_text": "Pianist for the Albany Symphony Orchestra, Saratoga Chamber Singers, and Albany Pro Musica, Apr 2002",
+   "source": "Bard College",
+   "url": "https://www.bard.edu/news/releases/pr/fstory.php?id=9155",
+   "anchors": [
+    "SUNY Potsdam / Crane School of Music"
+   ],
+   "quote": "Pianist Nancy Hull is a summa cum laude graduate of the Crane School of Music.",
+   "missing_gate": "The page puts this Nancy Hull in the Albany area, but Nancy's record says Madrid, NY, so I am not sure it is her.",
+   "confidence": 45,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 17,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "2002-04-02",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261211-sf-jamal-moses-helped-with-the-bea-gaddy-dinner-at",
+   "run_date": "2026-12-11",
+   "name": "sf:jamal-moses",
+   "display": "Jamal Moses",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "BmoreNews reported on November 25, 2026 that a Jamal Moses helped with the Bea Gaddy Dinner at Post #285 in Baltimore.",
+   "file_text": "Helped with the Bea Gaddy Dinner at Post #285 in Baltimore, Nov 2026",
+   "source": "BmoreNews",
+   "url": "https://bmorenews.com/baltimores-own-jamal-moses-helping-bea-gaddy-dinner-at-post-285-at-2324-mcelderry-volunteers/",
+   "anchors": [
+    "Baltimore, MD hometown"
+   ],
+   "quote": "Baltimore\u2019s own Jamal Moses helping Bea Gaddy Dinner at Post #285 at 2324 McElderry. Volunteers!",
+   "missing_gate": "The page names a Jamal Moses in Baltimore, but nothing on it ties him to the Army or his school on file.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 15,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2026-11-25",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261211-benlevendusky-preached-behold-jesus-who-walks-amon",
+   "run_date": "2026-12-11",
+   "name": "benlevendusky",
+   "display": "Ben Levendusky",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "Christian Fellowship Center's sermon page for November 22, 2026 is titled 'Behold Jesus, Who Walks Among the Churches' and walks through Revelation 2:1-11.",
+   "file_text": "Preached 'Behold Jesus, Who Walks Among the Churches' at Christian Fellowship Center, Madrid, Nov 22, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "",
+   "anchors": [
+    "Christian Fellowship Center",
+    "Madrid, NY"
+   ],
+   "quote": "",
+   "missing_gate": "I could not double-check this: the sermon page does not name who preached it.",
+   "confidence": 35,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 10,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2026-11-22",
    "novelty": "new"
   }
  ]
