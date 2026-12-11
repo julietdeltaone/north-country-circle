@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "count": 0,
  "suggestions": [],
  "auto_apply": [
@@ -36,7 +36,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 16,
+   "tentative_floor": 17,
    "shelved": 2,
    "corroboration": 1
   },
@@ -47,6 +47,16 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-a4c989c515",
+    "key": "cashhyyy",
+    "display": "Cashlynn Colbert",
+    "field": "location_on_file",
+    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
