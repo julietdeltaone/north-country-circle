@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -23769,6 +23769,56 @@
    },
    "fields": {},
    "published": "2026-05-20",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261212-sf-ashlin-elliott-works-in-public-relations-at-ecu-hea",
+   "run_date": "2026-12-12",
+   "name": "sf:ashlin-elliott",
+   "display": "Ashlin Elliott",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "The Greenville-Pitt Chamber of Commerce lists an Ashlin Elliott as the ECU Health public relations media contact in Greenville, North Carolina, on November 13, 2026.",
+   "file_text": "Works in public relations at ECU Health in Greenville, NC, Nov 2026",
+   "source": "Greenville-Pitt Chamber of Commerce",
+   "url": "https://www.greenvillenc.org/news/details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=462&cHash=e29473bc18d97387727af5dc106ecba2",
+   "anchors": [],
+   "quote": "Media Contact: Ashlin Elliott\n\nECU Health Public Relations",
+   "missing_gate": "The page names an Ashlin Elliott in Greenville, NC, but nothing on it ties her to Massena, NY or Alfred University.",
+   "confidence": 35,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 15,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2026-11-13",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261212-brianna-hammond-received-the-dorothy-b-carpenter-34",
+   "run_date": "2026-12-12",
+   "name": "brianna.hammond",
+   "display": "Brianna Hammond",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "SUNY Potsdam's School of Education & Professional Studies 2024 Honors Convocation program lists a Brianna Hammond right after the Dorothy B. Carpenter '34 Memorial Scholarship description, which reads as a scholarship recipient listing.",
+   "file_text": "Received the Dorothy B. Carpenter '34 Memorial Scholarship at SUNY Potsdam, May 2024",
+   "source": "SUNY Potsdam",
+   "url": "https://view.publitas.com/47848/1912232/pdfs/30de926b-b20c-4416-b64e-1f25071344dd.pdf?response-content-disposition=attachment%3B",
+   "anchors": [
+    "SUNY Potsdam"
+   ],
+   "quote": "Brianna Hammond",
+   "missing_gate": "The program ties her name to SUNY Potsdam only, with no tie to Waddington or SUNY Canton on her record.",
+   "confidence": 42,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 16,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
    "novelty": "new"
   }
  ]
