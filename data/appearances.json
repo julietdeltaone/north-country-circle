@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1766,
-  "dated": 79,
+  "total": 1764,
+  "dated": 77,
   "undated": 1687,
-  "placed": 1590,
-  "unplaced": 176,
+  "placed": 1589,
+  "unplaced": 175,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 33,
-  "brief_standalone": 47,
+  "brief_standalone": 45,
   "brief_unresolved": 1
  },
  "items": [
@@ -326,36 +326,12 @@
    "place_src": "text"
   },
   {
-   "di": 37,
-   "display": "Brian M. Zehr",
-   "text": "Taught English 9 in Lowville Academy's summer school program, Jul-Aug 2026",
-   "source": "Lowville Academy and Central School",
-   "url": "https://files.smartsites.parentsquare.com/4459/2026_june_8.pdf",
-   "published": "2026-06-08",
-   "fresh": false,
-   "pid": "43.7865,-75.4919",
-   "place": "Lowville",
-   "place_src": "text"
-  },
-  {
    "di": 266,
    "display": "Nevaeh Phillips",
    "text": "Won the Texas UIL 6A Division II state championship with Katy High School, May 30, 2026",
    "source": "Katy ISD",
    "url": "https://www.katyisd.org/news-details/~board/news-headlines-katy-independent-school-district-100/post/softball-dynasty-katy-softball-dominates-to-net-third-state-title-in-11-years",
    "published": "2026-06-01",
-   "fresh": false,
-   "pid": "",
-   "place": "",
-   "place_src": ""
-  },
-  {
-   "di": 266,
-   "display": "Nevaeh Phillips",
-   "text": "Named to the 2026 UIL Softball State All-Tournament Team at second base for Katy High School, May 2026",
-   "source": "University Interscholastic League (UIL)",
-   "url": "https://www.uiltexas.org/press-releases/detail/2026-uil-softball-state-all-tournament-teams",
-   "published": "2026-05-31",
    "fresh": false,
    "pid": "",
    "place": "",
