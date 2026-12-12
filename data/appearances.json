@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1764,
-  "dated": 77,
-  "undated": 1687,
-  "placed": 1589,
+  "total": 1769,
+  "dated": 81,
+  "undated": 1688,
+  "placed": 1594,
   "unplaced": 175,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 33,
-  "brief_standalone": 45,
+  "brief_attached": 35,
+  "brief_standalone": 47,
   "brief_unresolved": 1
  },
  "items": [
@@ -314,12 +314,36 @@
    "place_src": "profile"
   },
   {
+   "di": 83,
+   "display": "David Zufall",
+   "text": "Served as a volunteer Fine Arts & Fine Crafts (Section DB) project evaluator at the St. Lawrence County 4-H Judging Day at the Gouverneur Fairgrounds, Aug 1, 2026",
+   "source": "Gouverneur Tribune Press",
+   "url": "https://bloximages.chicago2.vip.townnews.com/dailygazette.com/content/tncms/assets/v3/eedition/f/08/f0846455-4e52-540d-bb09-8866e124cf74/6a725d8a38751.pdf.pdf",
+   "published": "2026-08-07",
+   "fresh": false,
+   "pid": "44.3369,-75.4658",
+   "place": "Gouverneur",
+   "place_src": "text"
+  },
+  {
    "di": 97,
    "display": "Ethan Flamand",
    "text": "Named a Presidential Scholar at Clarkson University for the Spring 2026 semester, as a senior majoring in Engineering and Management from Ware",
    "source": "The Republican",
    "url": "https://reader.sr.repub.com/wp-content/uploads/sites/1136/2026/06/import/the_republican_2026_06_11-page_18_pdf-fee39340ff39060cd0f1fad54c00df49.pdf",
    "published": "2026-06-11",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 732,
+   "display": "Owen Compani",
+   "text": "Named to Clarkson University's Dean's List, Jun 2026 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "https://meritpages.com/Owen-Compani/8634131",
+   "published": "2026-06-04",
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
@@ -386,6 +410,18 @@
    "place_src": "text"
   },
   {
+   "di": 423,
+   "display": "Alicia Taillon",
+   "text": "The Blue House in Madrid, the restaurant she co-owns with her husband Josh, was operating again and took part in Eat Local New York Restaurant Week, Apr 13-26, 2026 (Eat Local New York)",
+   "source": "Eat Local New York",
+   "url": "https://eatlocalnewyork.com/blogs/blue-house-madrid-ny-best-restaurant-st-lawrence-county/",
+   "published": "2026-03-09",
+   "fresh": false,
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid",
+   "place_src": "text"
+  },
+  {
    "di": 168,
    "display": "Jocelyn Daniels",
    "text": "Named to SUNY Canton's President's List for the Fall 2025 semester as an Individual Studies student, Jan 2026",
@@ -432,6 +468,18 @@
    "pid": "44.9281,-74.8919",
    "place": "Massena, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 273,
+   "display": "Olivia Miller",
+   "text": "Resigned as a teacher aide at Madison Elementary in the Massena Central School District, effective Oct 16, 2025",
+   "source": "Massena Central School District",
+   "url": "https://4.files.edl.io/d035/10/15/25/124359-abfc12fb-7f0e-4a06-856a-e3b5200799ef.pdf",
+   "published": "2025-10-16",
+   "fresh": false,
+   "pid": "42.7758,-75.5169",
+   "place": "Madison",
+   "place_src": "text"
   },
   {
    "di": 375,
@@ -4584,6 +4632,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 733,
+   "display": "Carson Smith",
+   "text": "Recognized at SUNY Canton's 2020 Honors Convocation for the top GPA in Construction Technology: Management for the Class of 2020 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
   },
   {
    "di": 724,
