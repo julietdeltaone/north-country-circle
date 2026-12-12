@@ -23636,6 +23636,140 @@
    "fields": {},
    "published": "2026-11-22",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261211-jamiesinclair-serves-as-a-spiritual-life-advisor-f",
+   "name": "jamiesinclair",
+   "display": "Jamie Sinclair",
+   "run_date": "2026-12-11",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "St. Lawrence University's Spiritual Life Advisors page lists a Jamie Sinclair in Canton, NY as the advisor for the Agape Christian Club, with a phone number.",
+   "file_text": "Serves as a Spiritual Life Advisor for the Agape Christian Club at St. Lawrence University in Canton",
+   "source": "St. Lawrence University",
+   "url": "https://www.stlawu.edu/offices/chaplains-office/interfaith-life-slu/spiritual-life-advisors",
+   "anchors": [
+    "Canton, NY"
+   ],
+   "quote": "Agape Christian Club - Jamie Sinclair (315) 528-1614",
+   "missing_gate": "The page names a Jamie Sinclair in Canton, but nothing on it ties him to the Christian Fellowship Center role already on file.",
+   "confidence": 58,
+   "confidence_parts": {
+    "identity": 22,
+    "source": 26,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261211-sf-owen-kennedy-sold-905-balltown-road-schenectady-a",
+   "name": "sf:owen-kennedy",
+   "display": "Owen Kennedy",
+   "run_date": "2026-12-11",
+   "run_label": "Daily rotation (PM)",
+   "category": "source",
+   "claim": "Zillow lists Owen Kennedy of Empire Real Estate Firm LLC as the buyer's agent on the sale of 905 Balltown Road, Schenectady, which closed Jul 31, 2026 for $367,000.",
+   "file_text": "Sold 905 Balltown Road, Schenectady, as buyer's agent with Empire Real Estate Firm, closed Jul 31, 2026",
+   "source": "Zillow",
+   "url": "https://www.zillow.com/homedetails/905-Balltown-Rd-Niskayuna-NY-12309/32492740_zpid/",
+   "anchors": [
+    "Empire Real Estate Firm LLC",
+    "NY real estate license 10401394921"
+   ],
+   "quote": "Bought with: Owen Kennedy, 10401394921 Empire Real Estate Firm LLC",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 10,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261211-hjlevendusky-leads-hopeyouth-on-wednesdays-at-red",
+   "name": "hjlevendusky",
+   "display": "Heidi Jo Levendusky",
+   "run_date": "2026-12-11",
+   "run_label": "Daily rotation (PM)",
+   "category": "source",
+   "claim": "Pastors.ai's page for Redeeming Hope in Clarksville says the church's HopeYouth group meets Wednesdays and is led by Derek and Heidi Levendusky.",
+   "file_text": "Leads HopeYouth on Wednesdays at Redeeming Hope in Clarksville with Derek Levendusky, 2026",
+   "source": "Pastors.ai",
+   "url": "https://pastors.ai/church/@redeeminghopetn",
+   "anchors": [
+    "Derek Levendusky (husband)",
+    "Clarksville, TN"
+   ],
+   "quote": "HopeYouth: Wednesdays at 7:00 p.m., led by Derek and Heidi Levendusky",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 52,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 8,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261211-hjlevendusky-listed-as-a-sub-tier-employee-of-the",
+   "name": "hjlevendusky",
+   "display": "Heidi Jo Levendusky",
+   "run_date": "2026-12-11",
+   "run_label": "Daily rotation (PM)",
+   "category": "source",
+   "claim": "GovSalaries lists a Heidi Levendusky as a Sub Tier employee of the Clarksville-Montgomery County School District in 2025.",
+   "file_text": "Listed as a Sub Tier employee of the Clarksville-Montgomery County School District in 2025",
+   "source": "GovSalaries",
+   "url": "https://govsalaries.com/salaries/TN/clarksville-montgomery-county-school-district?page=94",
+   "anchors": [
+    "Clarksville-Montgomery County School District"
+   ],
+   "quote": "| 2025 Sub Tier Clarksville-Montgomery County School District | Heidi Levendusky | 2025 | Sub Tier | Clarksville-Montgomery County School District |",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 45,
+   "confidence_parts": {
+    "identity": 22,
+    "source": 10,
+    "detail": 13
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261211-em-anuel-xa-working-on-ai-integration-for-automa",
+   "name": "em_anuel_xa",
+   "display": "Emmanuel Atindama",
+   "run_date": "2026-12-11",
+   "run_label": "Compounding lane",
+   "category": "source",
+   "claim": "Emmanuel Atindama's own website says he is working on AI integration for automating statistical reporting in regulatory submissions, dated May 20, 2026. The same site says he built PyEBSD-SEM, an open-source toolkit for EBSD data processing, during his Clarkson PhD.",
+   "file_text": "Working on AI integration for automating statistical reporting in regulatory submissions, May 2026 ;; Built PyEBSD-SEM, an open-source toolkit for EBSD data processing, during his Clarkson PhD",
+   "source": "Emmanuel Atindama (personal site)",
+   "url": "https://emmanuelatindama.github.io/",
+   "anchors": [
+    "Clarkson University PhD 2024",
+    "EBSD",
+    "CMC Statistician / regulatory submissions"
+   ],
+   "quote": "Currently, I am working on AI integration for automating statistical reporting in regulatory submissions",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 32,
+    "source": 8,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "2026-05-20",
+   "novelty": "new"
   }
  ]
 }
