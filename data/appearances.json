@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1769,
+  "total": 1770,
   "dated": 81,
-  "undated": 1688,
-  "placed": 1594,
+  "undated": 1689,
+  "placed": 1595,
   "unplaced": 175,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -17238,6 +17238,18 @@
    "display": "Peyton Mussaw",
    "text": "Graduated from Clarkson University in May 2025 with a BS in Psychology as a Presidential Scholar; of Gouverneur, New York (Clarkson University · Merit Pages)",
    "source": "Clarkson University · Merit Pages",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 705,
+   "display": "Peyton Mussaw",
+   "text": "Named to a Clarkson University honors list for a recent term (Clarkson University (claimed, not found))",
+   "source": "",
    "url": "",
    "published": "",
    "fresh": false,
