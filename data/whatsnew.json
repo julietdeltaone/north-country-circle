@@ -3,6 +3,62 @@
  "count": 300,
  "items": [
   {
+   "date": "2026-12-12",
+   "kind": "filed",
+   "display": "Carson Smith",
+   "text": "Recognized at SUNY Canton's 2020 Honors Convocation for the top GPA in Construction Technology: Management for the Class of 2020",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/honors_convocation/2020/"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "filed",
+   "display": "Owen Compani",
+   "text": "Named to Clarkson University's Dean's List, Jun 2026",
+   "source": "Clarkson University",
+   "url": "https://meritpages.com/Owen-Compani/8634131"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "filed",
+   "display": "Alicia Taillon",
+   "text": "The Blue House in Madrid, the restaurant she co-owns with her husband Josh, was operating again and took part in Eat Local New York Restaurant Week, Apr 13-26, 2026",
+   "source": "Eat Local New York",
+   "url": "https://eatlocalnewyork.com/blogs/blue-house-madrid-ny-best-restaurant-st-lawrence-county/"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "filed",
+   "display": "David Zufall",
+   "text": "Served as a volunteer Fine Arts & Fine Crafts (Section DB) project evaluator at the St. Lawrence County 4-H Judging Day at the Gouverneur Fairgrounds, Aug 1, 2026",
+   "source": "Gouverneur Tribune Press",
+   "url": "https://bloximages.chicago2.vip.townnews.com/dailygazette.com/content/tncms/assets/v3/eedition/f/08/f0846455-4e52-540d-bb09-8866e124cf74/6a725d8a38751.pdf.pdf"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "filed",
+   "display": "Olivia Miller",
+   "text": "Resigned as a teacher aide at Madison Elementary in the Massena Central School District, effective Oct 16, 2025",
+   "source": "Massena Central School District",
+   "url": "https://4.files.edl.io/d035/10/15/25/124359-abfc12fb-7f0e-4a06-856a-e3b5200799ef.pdf"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "filed",
+   "display": "Hannah Braun",
+   "text": "Elected President of the IETS Morulas Board of Governors, 2026 (office ends Jan 2028)",
+   "source": "International Embryo Technology Society",
+   "url": "https://www.iets.org/Morulas-Trainee-Group/Board-of-Governors"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "filed",
+   "display": "Ethan Flamand",
+   "text": "Serves on Clarkson University's Knightline Engagement Center student-caller team, 2026",
+   "source": "Clarkson University",
+   "url": "https://engage.clarkson.edu/knightline/"
+  },
+  {
    "date": "2026-12-11",
    "kind": "filed",
    "display": "Gabe Paladin",
@@ -2345,62 +2401,6 @@
    "text": "Zufall Farm was still selling its 100% grass-fed organic ground beef and beef snack sticks at the Canton Farmers Market in October 2026",
    "source": "Canton Farmers Market on Facebook",
    "url": "https://www.facebook.com/CantonNYFarmersMarket/posts/pfbid026DBDx2bbX8pwaF9hTq6JYW2TrNfjmNRQ8XxaAjhkYjZrewGgkrQGv94jSZWjaVfsl"
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "filed",
-   "display": "John Zufall",
-   "text": "A farmer named Robert Zufall was listed as a partner in a 2009-2010 farm research trial held at Zufall Family Farm in Lisbon (lead only: his relationship to John is not proven)",
-   "source": "SARE Projects (state farm research program)",
-   "url": "https://projects.sare.org/sare_project/one09-095/?ar=2010"
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "filed",
-   "display": "Josh McGrath",
-   "text": "His children's book Can i Have a Phone? was illustrated by Karina Bulgakova, runs 55 pages, is aimed at ages 6 to 12, and carries ISBN 979-8856252049",
-   "source": "The Children's Book Review",
-   "url": "https://www.thechildrensbookreview.com/can-i-have-a-phone-dedicated-review"
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "filed",
-   "display": "Josh McGrath",
-   "text": "Runs his own author website at mcgrath.works, built around his children's book",
-   "source": "His author website, mcgrath.works",
-   "url": "https://mcgrath.works/"
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "filed",
-   "display": "Michelle Johnston",
-   "text": "Is teaching three SUNY Canton criminal justice courses online in spring 2027, including Violent Crime Analysis (JUST-422)",
-   "source": "SUNY Online course catalog",
-   "url": "https://explore.suny.edu/courses/1463003"
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "filed",
-   "display": "Max Ferran",
-   "text": "Clarkson University's award pages call him a sophomore studying civil engineering, while his own scholarship profile says mechanical engineering",
-   "source": "Clarkson University Merit Pages",
-   "url": "https://meritpages.com/Max-Rocco-Ferran/9515616"
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "filed",
-   "display": "Max Ferran",
-   "text": "Went to Niskayuna High School near Albany and finished in 2025",
-   "source": "Bold.org (his own scholarship profile)",
-   "url": "http://bold.org/students/max-ferran/"
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "filed",
-   "display": "Max Ferran",
-   "text": "Did relief work with the Salvation Army in Iceland and Quebec, helping Ukrainian refugee families",
-   "source": "Bold.org (his own scholarship profile)",
-   "url": "http://bold.org/students/max-ferran/"
   }
  ]
 }
