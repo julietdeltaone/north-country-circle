@@ -8558,6 +8558,71 @@
    "pattern": "milestone",
    "source": "Christian Parenting",
    "url": "https://www.christianparenting.org/podcast/full-spectrum-parent/medication-and-our-kids/"
+  },
+  {
+   "anchor": "SUNY Canton \u00b7 Construction Technology: Management",
+   "batch": "AM run \u2014 Dec 12, 2026",
+   "display": "Carson Smith",
+   "fact": "Recognized at SUNY Canton's 2020 Honors Convocation for the top GPA in Construction Technology: Management for the Class of 2020",
+   "id": "fi-20261212-sf-carson-smith-recognized-at-suny-canton-s-2020",
+   "key": "sf:carson-smith",
+   "learned": "2026-12-12",
+   "name": "sf:carson-smith",
+   "pattern": "milestone",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/honors_convocation/2020/"
+  },
+  {
+   "anchor": "The Blue House \u00b7 Madrid, NY",
+   "batch": "AM run \u2014 Dec 12, 2026",
+   "display": "Alicia Taillon",
+   "fact": "The Blue House in Madrid, the restaurant she co-owns with her husband Josh, was operating again and took part in Eat Local New York Restaurant Week, Apr 13-26, 2026",
+   "id": "fi-20261212-sf-alicia-taillon-the-blue-house-in-madrid-the-r",
+   "key": "sf:alicia-taillon",
+   "learned": "2026-12-12",
+   "name": "sf:alicia-taillon",
+   "pattern": "milestone",
+   "source": "Eat Local New York",
+   "url": "https://eatlocalnewyork.com/blogs/blue-house-madrid-ny-best-restaurant-st-lawrence-county/"
+  },
+  {
+   "anchor": "St. Lawrence County 4-H \u00b7 Fine Arts",
+   "batch": "AM run \u2014 Dec 12, 2026",
+   "display": "David Zufall",
+   "fact": "Served as a volunteer Fine Arts & Fine Crafts (Section DB) project evaluator at the St. Lawrence County 4-H Judging Day at the Gouverneur Fairgrounds, Aug 1, 2026",
+   "id": "fi-20261212-ig-davidzufall-served-as-a-volunteer-fine-arts-f",
+   "key": "ig:davidzufall",
+   "learned": "2026-12-12",
+   "name": "ig:davidzufall",
+   "pattern": "milestone",
+   "source": "Gouverneur Tribune Press",
+   "url": "https://bloximages.chicago2.vip.townnews.com/dailygazette.com/content/tncms/assets/v3/eedition/f/08/f0846455-4e52-540d-bb09-8866e124cf74/6a725d8a38751.pdf.pdf"
+  },
+  {
+   "anchor": "Massena Central School District \u00b7 Madison Elementary",
+   "batch": "AM run \u2014 Dec 12, 2026",
+   "display": "Olivia Miller",
+   "fact": "Resigned as a teacher aide at Madison Elementary in the Massena Central School District, effective Oct 16, 2025",
+   "id": "fi-20261212-ig-oliviamiller9334-resigned-as-a-teacher-aide-a",
+   "key": "ig:oliviamiller9334",
+   "learned": "2026-12-12",
+   "name": "ig:oliviamiller9334",
+   "pattern": "milestone",
+   "source": "Massena Central School District",
+   "url": "https://4.files.edl.io/d035/10/15/25/124359-abfc12fb-7f0e-4a06-856a-e3b5200799ef.pdf"
+  },
+  {
+   "anchor": "Clarkson University \u00b7 Knightline",
+   "batch": "AM run \u2014 Dec 12, 2026",
+   "display": "Ethan Flamand",
+   "fact": "Serves on Clarkson University's Knightline Engagement Center student-caller team, 2026",
+   "id": "fi-20261212-ig-e-flam-serves-on-clarkson-university-s-knight",
+   "key": "ig:e._.flam",
+   "learned": "2026-12-12",
+   "name": "ig:e._.flam",
+   "pattern": "milestone",
+   "source": "Clarkson University",
+   "url": "https://engage.clarkson.edu/knightline/"
   }
  ],
  "patterns": {
