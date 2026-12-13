@@ -8623,6 +8623,32 @@
    "pattern": "milestone",
    "source": "Clarkson University",
    "url": "https://engage.clarkson.edu/knightline/"
+  },
+  {
+   "anchor": "SUNY Canton \u00b7 Criminal Justice",
+   "batch": "AM run \u2014 Dec 13, 2026",
+   "display": "Benjamin Horner",
+   "fact": "Named to SUNY Canton's President's List for Fall 2020 as a Criminal Justice student",
+   "id": "fi-20261213-sf-benjamin-horner-named-to-suny-canton-s-presid",
+   "key": "sf:benjamin-horner",
+   "learned": "2026-12-13",
+   "name": "sf:benjamin-horner",
+   "pattern": "milestone",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2021/honorsf20.php"
+  },
+  {
+   "anchor": "Potsdam Figure Skating Club \u00b7 Potsdam, NY",
+   "batch": "AM run \u2014 Dec 13, 2026",
+   "display": "Dillynn Grant",
+   "fact": "Won the Excel Intermediate Plus Women free skate (47.72) at the 40th Snowflake Invitational in Potsdam, Dec 12, 2026",
+   "id": "fi-20261213-ig-dillynngrant16-won-the-excel-intermediate-plu",
+   "key": "ig:dillynngrant16",
+   "learned": "2026-12-13",
+   "name": "ig:dillynngrant16",
+   "pattern": "milestone",
+   "source": "Skater Stats",
+   "url": "https://skater-stats.com/dillynn-grant"
   }
  ],
  "patterns": {
