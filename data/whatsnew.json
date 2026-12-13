@@ -3,6 +3,38 @@
  "count": 300,
  "items": [
   {
+   "date": "2026-12-13",
+   "kind": "filed",
+   "display": "Benjamin Horner",
+   "text": "Named to SUNY Canton's President's List for Fall 2020 as a Criminal Justice student",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2021/honorsf20.php"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "filed",
+   "display": "Dillynn Grant",
+   "text": "Won the Excel Intermediate Plus Women free skate (47.72) at the 40th Snowflake Invitational in Potsdam, Dec 12, 2026",
+   "source": "Skater Stats",
+   "url": "https://skater-stats.com/dillynn-grant"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "filed",
+   "display": "Jamie Sinclair",
+   "text": "Serves as a Spiritual Life Advisor for the Agape Christian Club at St. Lawrence University in Canton",
+   "source": "St. Lawrence University",
+   "url": "https://www.stlawu.edu/offices/chaplains-office/interfaith-life-slu/spiritual-life-advisors"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "filed",
+   "display": "Peyton Mussaw",
+   "text": "Named to a Clarkson University honors list for a recent term",
+   "source": "Clarkson University (claimed, not found)",
+   "url": ""
+  },
+  {
    "date": "2026-12-12",
    "kind": "filed",
    "display": "Carson Smith",
@@ -2369,38 +2401,6 @@
    "text": "Scored a goal and recorded an assist in Clarkson's 5-0 win over Syracuse, Nov 28, 2026",
    "source": "Clarkson University Athletics",
    "url": "https://clarksonathletics.com/news/2026/11/28/womens-hockey-knights-11-28-vs-syracuse.aspx"
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "filed",
-   "display": "Caleb Froats",
-   "text": "Played the Judge in the Crane Opera Ensemble's production of Gilbert and Sullivan's 'Trial by Jury,' Nov 13-15, 2026",
-   "source": "SUNY Potsdam",
-   "url": "https://potsdam.meritpages.com/news/first-look--crane-opera-ensemble-presents-a-double-bill-of-gossip--chaos---missed-connections/63179"
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "filed",
-   "display": "Janelle Evans",
-   "text": "Recorded an assist on Abby Richardson's goal in Clarkson's 5-0 win over Syracuse, Nov 28, 2026",
-   "source": "Syracuse University Athletics",
-   "url": "https://cuse.com:443/news/2026/11/28/ice-hockey-ava-drabyk-stands-tall-as-orange-fall-at-no-6-clarkson"
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "filed",
-   "display": "Grace Serene",
-   "text": "Performed with Wiley at Dee's Country Cocktail Lounge in Nashville, May 16, 2026",
-   "source": "Nashville Scene",
-   "url": "https://preview.mailerlite.io/preview/2076830/emails/186900955239810505"
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "filed",
-   "display": "Rumbidzai Mushamba",
-   "text": "Co-authored \"Spatial Visualization Gains by Mode in Lower-PSVT:R First-Year Engineers,\" presented at the ASEE 2026 conference, Jun 2026",
-   "source": "University of Cincinnati",
-   "url": "https://www.ceas.uc.edu/academics/departments/engineering-education/conference-participation.html"
   }
  ]
 }
