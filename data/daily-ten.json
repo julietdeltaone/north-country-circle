@@ -1,400 +1,330 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "checked": [
   {
-   "name": "anastasiasbakery",
-   "display": "Anastasia Cote"
+   "name": "sf:ashley-lafay",
+   "display": "Ashley LaFay"
   },
   {
-   "name": "sf:eleora-trelease",
-   "display": "Eleora Trelease"
+   "name": "krlap315",
+   "display": "Katie Lapinski"
   },
   {
-   "name": "brianna.hammond",
-   "display": "Brianna Hammond"
+   "name": "cadencolbert",
+   "display": "Caden Colbert"
   },
   {
-   "name": "sf:carol-fox",
-   "display": "Carol Fox"
+   "name": "aidantruth",
+   "display": "Aidan Daniels"
   },
   {
-   "name": "c.w.bailey64",
-   "display": "Cliff Bailey"
+   "name": "d_grant234",
+   "display": "Derek Grant"
   },
   {
-   "name": "sf:charlie-sharon-sweet",
-   "display": "Charlie-Sharon Sweet"
+   "name": "norahpease",
+   "display": "Norah Pease"
   },
   {
-   "name": "caelin.ramsay",
-   "display": "Caelin Ramsay"
+   "name": "joetherockboyle",
+   "display": "Joseph Boyle"
   },
   {
-   "name": "sf:katherine-whitson",
-   "display": "Katherine Whitson"
+   "name": "jamesondunphey",
+   "display": "Jameson Dunphey"
   },
   {
-   "name": "emijent",
-   "display": "Emily R. Jent"
+   "name": "ambikab.09",
+   "display": "Ambika Banavara"
   },
   {
-   "name": "sf:alicia-taillon",
-   "display": "Alicia Taillon"
+   "name": "sf:alexis-sullivan",
+   "display": "Alexis Sullivan"
   },
   {
-   "name": "oliviaa.rose.01",
-   "display": "Olivia Rose"
+   "name": "doriejreiter",
+   "display": "Dorie Colbert Reiter"
   },
   {
-   "name": "davidzufall",
-   "display": "David Zufall"
+   "name": "joshcparker_",
+   "display": "Josh Parker"
   },
   {
-   "name": "cierrahitchman",
-   "display": "Cierra Hitchman"
+   "name": "rosalie_page_smith",
+   "display": "Rosalie Smith"
   },
   {
-   "name": "sf:courtney-cabaniss",
-   "display": "Courtney Cabaniss"
+   "name": "jonah_black01",
+   "display": "Jonah Black"
   },
   {
-   "name": "sf:andrew-fox",
-   "display": "Andrew Fox"
+   "name": "sf:emma turell",
+   "display": "Emma Turell"
   },
   {
-   "name": "sf:deanna-colbert-dennis",
-   "display": "Deanna Colbert Dennis"
+   "name": "boylemarky",
+   "display": "Mark Joseph Boyle"
   },
   {
-   "name": "labellek14",
-   "display": "Katie LaBelle"
+   "name": "johnnny_martinnn_",
+   "display": "Johnny Martin"
   },
   {
-   "name": "acole313",
-   "display": "Allison Cole"
+   "name": "sf:emma-kormanyos",
+   "display": "Emma Kormanyos"
   },
   {
-   "name": "ct:brad ingram",
-   "display": "Brad Ingram"
+   "name": "sf:connor-caldwell",
+   "display": "Connor Caldwell"
   },
   {
-   "name": "oliviamiller9334",
-   "display": "Olivia Miller"
+   "name": "sf:benjamin-horner",
+   "display": "Benjamin Horner"
   },
   {
-   "name": "evan_dennis_",
-   "display": "Evan Dennis"
+   "name": "sf:theresa-smith",
+   "display": "Theresa Smith"
   },
   {
-   "name": "alli.potter17",
-   "display": "Alli Potter"
+   "name": "sf:alycia-miller-lynch",
+   "display": "Alycia Miller-Lynch"
   },
   {
-   "name": "the.ndrx",
-   "display": "Noah Diederich"
+   "name": "jjcyph",
+   "display": "Jon Cyphers"
   },
   {
-   "name": "ejb1203",
-   "display": "Elsie Breen"
+   "name": "em_anuel_xa",
+   "display": "Emmanuel Atindama"
   },
   {
-   "name": "kylepmoulton",
-   "display": "Kyle Moulton"
+   "name": "the_nonsters",
+   "display": "Debra Criscitello"
   },
   {
-   "name": "sandytallo",
-   "display": "Sandra Mills Tallo"
+   "name": "richardsinclair",
+   "display": "Rick Sinclair"
   },
   {
-   "name": "sf:calvin-brown",
-   "display": "Calvin Brown"
+   "name": "sf:ashley-stdenis",
+   "display": "Ashley StDenis"
   },
   {
-   "name": "emiliealbertt",
-   "display": "Emilie Albert"
+   "name": "emilywangerin",
+   "display": "Emily Wangerin"
   },
   {
-   "name": "ramseyclary",
-   "display": "Ramsey Clary Thomas"
+   "name": "ct:ethan ryan",
+   "display": "Ethan Ryan"
   },
   {
-   "name": "philipwangerin",
-   "display": "Philip Wangerin"
+   "name": "libbycriscitello",
+   "display": "Libby Criscitello"
   },
   {
-   "name": "fdb:baxter_brown",
-   "display": "Baxter Brown"
+   "name": "chiara.frasc",
+   "display": "Chiara"
   },
   {
-   "name": "walczykmark",
-   "display": "Mark C Walczyk"
+   "name": "sf:eliza-sullivan",
+   "display": "Eliza Sullivan"
   },
   {
-   "name": "ms_dior.gor",
-   "display": "Chidiogor Ofodum"
+   "name": "demers_st.hilaire",
+   "display": "Haydn Demers-St.Hilaire"
   },
   {
-   "name": "sregan1717",
-   "display": "Stephanie Regan"
+   "name": "andrea247_",
+   "display": "Andrea Vetere"
   },
   {
-   "name": "mrstabolt",
-   "display": "Louissa Sinclair Tabolt"
+   "name": "askinnerusa",
+   "display": "Aeriel Skinner"
   },
   {
-   "name": "ct:andrew haas",
-   "display": "Andrew Haas"
+   "name": "cashhyyy",
+   "display": "Cashlynn Colbert"
   },
   {
-   "name": "sf:richard-gilchrist",
-   "display": "Richard Gilchrist"
+   "name": "daniveteree",
+   "display": "Danielle Vetere"
   },
   {
-   "name": "hulton2moulton",
-   "display": "Jenna Moulton"
+   "name": "katerina_islost",
+   "display": "Katerina Cavellos"
   },
   {
-   "name": "josiahbounce",
-   "display": "Josiah McGrath"
+   "name": "sf:daniel-todhunter",
+   "display": "Daniel Todhunter"
   },
   {
-   "name": "darlenesinclair3643",
-   "display": "Darlene Sinclair"
+   "name": "ct:alexis donnely",
+   "display": "Alexis Donnely"
   },
   {
-   "name": "hnnbraun",
-   "display": "Hannah Braun"
+   "name": "ct:danielle guimond",
+   "display": "Danielle Guimond"
   },
   {
-   "name": "sf:amber-erwin",
-   "display": "Amber Erwin"
+   "name": "joshua_white3",
+   "display": "Joshua White"
   },
   {
-   "name": "sf:ashleigh-graveline",
-   "display": "Ashleigh Graveline"
+   "name": "david.tulloch.10",
+   "display": "David Tulloch"
   },
   {
-   "name": "elisedeuel",
-   "display": "Elise Deuel"
+   "name": "cornbrain",
+   "display": "Corinne O'Brien"
   },
   {
-   "name": "dragon.n.hobbes",
-   "display": "Shannon Brown"
+   "name": "sf:dale-fournier",
+   "display": "Dale Fournier"
   },
   {
-   "name": "m_atkinson03",
-   "display": "Mary Atkinson"
+   "name": "sf:beth-randall",
+   "display": "Beth Randall"
   },
   {
-   "name": "certified.sauce",
-   "display": "Alfredo Rodriguez"
+   "name": "sf:caleb-dollinger",
+   "display": "Caleb Dollinger"
   },
   {
-   "name": "sf:erica-arnold",
-   "display": "Erica Arnold"
+   "name": "sf:ann-parow-mackey",
+   "display": "Ann Parow Mackey"
   },
   {
-   "name": "sf:asher-cragg",
-   "display": "Asher Cragg"
+   "name": "levi_white90",
+   "display": "Levi White"
   },
   {
-   "name": "oliviarorybrown",
-   "display": "Olivia Briggs"
+   "name": "_lanie_brown",
+   "display": "Elena Brown"
   },
   {
-   "name": "danielzufall",
-   "display": "Daniel Zufall"
+   "name": "ariannamason91",
+   "display": "Arianna Mason"
   },
   {
-   "name": "e._.flam",
-   "display": "Ethan Flamand"
+   "name": "dillynngrant16",
+   "display": "Dillynn Grant"
   },
   {
-   "name": "inawangerin",
-   "display": "Ina Wangerin"
+   "name": "philiplloydpaige",
+   "display": "Philip Lloyd Paige"
   },
   {
-   "name": "colleendcheney",
-   "display": "Colleen Cheney"
+   "name": "sf:christa-scott",
+   "display": "Christa Scott"
   },
   {
-   "name": "alex_conn504",
-   "display": "Alexandra Colbert"
+   "name": "marblehilldesigns",
+   "display": "Angela Quant"
   },
   {
-   "name": "ct:angie canales",
-   "display": "Angie Canales"
+   "name": "charlie_garrelts",
+   "display": "Charlie Garrelts"
   },
   {
-   "name": "stefaniiabulakh",
-   "display": "Stefaniia Bulakh"
+   "name": "courtney_delosh",
+   "display": "Courtney Delosh"
   },
   {
-   "name": "kdusky",
-   "display": "Keila Levendusky"
+   "name": "maliahwright",
+   "display": "Maliah Wright"
   },
   {
-   "name": "sf:zvi-szafran",
-   "display": "Zvi Szafran"
+   "name": "sf:alex-koberda",
+   "display": "Alex Koberda"
   },
   {
-   "name": "sf:beka-martin",
-   "display": "Beka Martin"
+   "name": "sf:grace-martin",
+   "display": "Grace Martin"
   },
   {
-   "name": "sf:emily-elliott",
-   "display": "Emily Elliott"
+   "name": "gabi_paige",
+   "display": "Gabi White"
   },
   {
-   "name": "magzta89",
-   "display": "Maggie Ecker"
+   "name": "meggreg4",
+   "display": "Meg Lapinski"
   },
   {
-   "name": "joshuamcgrath",
-   "display": "Josh McGrath"
+   "name": "sf:adepegba",
+   "display": "Ray Adepegba"
   },
   {
-   "name": "ct:blake amo",
-   "display": "Blake Amo"
+   "name": "vivian_de_voe",
+   "display": "Vivian De Voe"
   },
   {
-   "name": "brocktulley",
-   "display": "Brock Tulley"
+   "name": "karajdaniels",
+   "display": "Kara Daniels"
   },
   {
-   "name": "ct:michaela hosmer",
-   "display": "Michaela Hosmer"
+   "name": "margaretnordberg",
+   "display": "Margaret Nordberg"
   },
   {
-   "name": "awretchlikebri",
-   "display": "Brianna McCarthy"
+   "name": "sf:jim-wing",
+   "display": "Jim Wing"
   },
   {
-   "name": "oliviasandra04",
-   "display": "Olivia Smith"
+   "name": "lydia_rose_martin",
+   "display": "Lydia Martin"
   },
   {
-   "name": "mercy.maurer",
-   "display": "Mercy Maurer"
+   "name": "sf:kaitlyn-mallette",
+   "display": "Kaitlyn Mallette"
   },
   {
-   "name": "daddy_cheesebutt",
-   "display": "Leilani Leal"
+   "name": "ct:tim parker",
+   "display": "Tim Parker"
   },
   {
-   "name": "_cathaccino_",
-   "display": "Catherine Green"
+   "name": "ct:sarah darabon",
+   "display": "Sarah Darabon"
   },
   {
-   "name": "the_harpist",
-   "display": "Shannon Boyle"
+   "name": "ct:paige alves",
+   "display": "Paige Alves"
   },
   {
-   "name": "frannie_anniee",
-   "display": "Franny Olsen"
+   "name": "sf:jim-holt",
+   "display": "Jim Holt"
   },
   {
-   "name": "sf:ashlin-elliott",
-   "display": "Ashlin Elliott"
+   "name": "sf:rachael-marshall",
+   "display": "Rachael Marshall"
   },
   {
-   "name": "ct:corey laprad",
-   "display": "Corey Laprad"
+   "name": "pmurphy_00",
+   "display": "Patrick Murphy"
   }
  ],
  "filed": [
   {
-   "name": "sf:carson-smith",
-   "display": "Carson Smith",
+   "name": "sf:benjamin-horner",
+   "display": "Benjamin Horner",
    "facts": [
     {
-     "text": "Recognized at SUNY Canton's 2020 Honors Convocation for the top GPA in Construction Technology: Management for the Class of 2020",
+     "text": "Named to SUNY Canton's President's List for Fall 2020 as a Criminal Justice student",
      "source": "SUNY Canton",
-     "url": "https://www.canton.edu/honors_convocation/2020/",
+     "url": "https://www.canton.edu/news/2021/honorsf20.php",
      "novelty": "new",
-     "published": "",
+     "published": "2021-01-15",
      "fresh": false
     }
    ]
   },
   {
-   "name": "sf:owen-compani",
-   "display": "Owen Compani",
+   "name": "dillynngrant16",
+   "display": "Dillynn Grant",
    "facts": [
     {
-     "text": "Named to Clarkson University's Dean's List, Jun 2026",
-     "source": "Clarkson University",
-     "url": "https://meritpages.com/Owen-Compani/8634131",
-     "novelty": "new",
-     "published": "2026-06-04",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "sf:alicia-taillon",
-   "display": "Alicia Taillon",
-   "facts": [
-    {
-     "text": "The Blue House in Madrid, the restaurant she co-owns with her husband Josh, was operating again and took part in Eat Local New York Restaurant Week, Apr 13-26, 2026",
-     "source": "Eat Local New York",
-     "url": "https://eatlocalnewyork.com/blogs/blue-house-madrid-ny-best-restaurant-st-lawrence-county/",
-     "novelty": "expands",
-     "published": "2026-03-09",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "ig:davidzufall",
-   "display": "David Zufall",
-   "facts": [
-    {
-     "text": "Served as a volunteer Fine Arts & Fine Crafts (Section DB) project evaluator at the St. Lawrence County 4-H Judging Day at the Gouverneur Fairgrounds, Aug 1, 2026",
-     "source": "Gouverneur Tribune Press",
-     "url": "https://bloximages.chicago2.vip.townnews.com/dailygazette.com/content/tncms/assets/v3/eedition/f/08/f0846455-4e52-540d-bb09-8866e124cf74/6a725d8a38751.pdf.pdf",
-     "novelty": "new",
-     "published": "2026-08-07",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "ig:oliviamiller9334",
-   "display": "Olivia Miller",
-   "facts": [
-    {
-     "text": "Resigned as a teacher aide at Madison Elementary in the Massena Central School District, effective Oct 16, 2025",
-     "source": "Massena Central School District",
-     "url": "https://4.files.edl.io/d035/10/15/25/124359-abfc12fb-7f0e-4a06-856a-e3b5200799ef.pdf",
-     "novelty": "new",
-     "published": "2025-10-16",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "ig:hnnbraun",
-   "display": "Hannah Braun",
-   "facts": [
-    {
-     "text": "Elected President of the IETS Morulas Board of Governors, 2026 (office ends Jan 2028)",
-     "source": "International Embryo Technology Society",
-     "url": "https://www.iets.org/Morulas-Trainee-Group/Board-of-Governors",
-     "novelty": "expands",
-     "published": "",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "ig:e._.flam",
-   "display": "Ethan Flamand",
-   "facts": [
-    {
-     "text": "Serves on Clarkson University's Knightline Engagement Center student-caller team, 2026",
-     "source": "Clarkson University",
-     "url": "https://engage.clarkson.edu/knightline/",
+     "text": "Won the Excel Intermediate Plus Women free skate (47.72) at the 40th Snowflake Invitational in Potsdam, Dec 12, 2026",
+     "source": "Skater Stats",
+     "url": "https://skater-stats.com/dillynn-grant",
      "novelty": "new",
      "published": "",
      "fresh": false
@@ -409,44 +339,44 @@
  },
  "next_up": [
   {
-   "name": "askinnerusa",
-   "display": "Aeriel Skinner"
+   "name": "sf:benjamin-emmanuel",
+   "display": "Benjamin Emmanuel"
   },
   {
-   "name": "aidantruth",
-   "display": "Aidan Daniels"
+   "name": "sf:bob-blewett",
+   "display": "Bob Blewett"
   },
   {
-   "name": "sf:alex-koberda",
-   "display": "Alex Koberda"
+   "name": "ct:brian hanlin",
+   "display": "Brian Hanlin"
   },
   {
-   "name": "ct:alexis donnely",
-   "display": "Alexis Donnely"
+   "name": "ct:christine sutter",
+   "display": "Christine Sutter"
   },
   {
-   "name": "sf:alexis-sullivan",
-   "display": "Alexis Sullivan"
+   "name": "sf:dianalyn-martin",
+   "display": "Dianalyn Martin"
   },
   {
-   "name": "sf:alycia-miller-lynch",
-   "display": "Alycia Miller-Lynch"
+   "name": "sf:ellen-m-miller",
+   "display": "Ellen M Miller"
   },
   {
-   "name": "ambikab.09",
-   "display": "Ambika Banavara"
+   "name": "ct:emilee mcadoo",
+   "display": "Emilee McAdoo"
   },
   {
-   "name": "andrea247_",
-   "display": "Andrea Vetere"
+   "name": "sf:frederick-laud-amoah-darko-jr",
+   "display": "Frederick Laud Amoah-Darko Jr."
   },
   {
-   "name": "marblehilldesigns",
-   "display": "Angela Quant"
+   "name": "gabeockrin",
+   "display": "Gabriel Ockrin"
   },
   {
-   "name": "sf:ann-parow-mackey",
-   "display": "Ann Parow Mackey"
+   "name": "ct:gabriel wangerin",
+   "display": "Gabriel Wangerin"
   }
  ],
  "unchecked_remaining": 0,
@@ -456,8 +386,8 @@
   "d90": 0,
   "older": 0,
   "never": 0,
-  "oldest": "2026-12-07"
+  "oldest": "2026-12-08"
  },
  "hot": [],
- "note": "AM run: 75 checked (all from the 2026-12-07 tier, shuffled within the tier). Filed 7 bullets across 7 people, each verified on its source page by the parent and read back in the Sheet exactly once: Carson Smith (recognized at SUNY Canton's 2020 Honors Convocation for the top GPA in Construction Technology: Management, Class of 2020 \u2014 SUNY Canton) and Owen Compani (named to Clarkson University's Dean's List, Jun 2026 \u2014 Clarkson University / Merit Pages; the page states no term, so no term was claimed) \u2014 both held over from the Dec 11 PM run, whose filing was blocked by the Sheets rate limit \u2014 plus Alicia Taillon (The Blue House in Madrid, co-owned with her husband Josh, was operating again and took part in Eat Local New York Restaurant Week, Apr 13-26, 2026 \u2014 Eat Local New York, pub. 2026-03-09), David Zufall (volunteer Fine Arts & Fine Crafts evaluator at the St. Lawrence County 4-H Judging Day, Gouverneur Fairgrounds, Aug 1, 2026 \u2014 Gouverneur Tribune Press), Olivia Miller (resigned as a teacher aide at Madison Elementary, Massena Central School District, effective Oct 16, 2025 \u2014 district personnel actions), Hannah Braun (elected President of the IETS Morulas Board of Governors, 2026, office ends Jan 2028 \u2014 IETS; her record held only her candidacy), and Ethan Flamand (serves on Clarkson's Knightline Engagement Center student-caller team, 2026 \u2014 Clarkson University; the page lists him as class of '27 against the Class of 2026 on his record, so the role was filed with no class-year claim and the difference is noted here). Fresh sweep: none found \u2014 the dedicated Nov 21 - Dec 12 sweep across North Country Now, NCPR, NNY360, WWNY, ClickNNY, the four colleges' news and athletics, honors, and health-system news surfaced no new two-anchor item about a directory member; the only directory matches were Richard Haller appearing as an NCPR byline/photo credit in his known role, and Maura Mayer's Dec 5 GenoWell feature, which repeats the Rochester Regional Health story already on her record and is health-sensitive. Hot list is empty: no filed fact was published Dec 11 or 12. Discarded at the Sheet check as already on file: Zvi Szafran's Giving Tuesday $6,500 matching donations (on his record verbatim, with the same source link) and Erica Arnold's Deputy Title IX Coordinator for Human Resources line in Clarkson's 2026 Annual Security Report (her record already carries Deputy Title IX & Title VI Coordinator). Dropped by Luna under the 2026-11-04 rule (logged in the run log, no card): Szafran's fall 2021 meeting mention in the NY Inspector General's December 2026 report (institutional misconduct story, not a personal change), Charlie-Sharon Sweet's Sweet Life Consulting 990-EZ detail (aggregator republication only; his Legacy Ministry Network board seat from the same batch is already on file verbatim), Alicia Taillon's current Blue House hours (Restaurantji aggregator only; it corroborates the filed Restaurant Week item), Anastasia Cote's MCS-150 mileage detail (the Jul 30, 2025 filing and active status are already on file), and Emily R. Jent's Fall 2017 SUNY Canton honor roll (her honors are already on file in general form). Held as identity candidates: Ashlin Elliott (an ECU Health public relations contact in Greenville, NC ties to none of her Massena / Alfred University anchors) and Brianna Hammond (a SUNY Potsdam honors program name listing ties only one anchor). 2 candidates added to Research Command (ledger 911). 0 of JD's console 'file' decision points reconciled into changes.json (2403 entries). Photo leads you flagged remain unharvested: Christine Sutter, Emily Criscitello, Emmanuel Atindama, Joann Duclos, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Hettel, Max Ferran, Megan Converse, Richard Tacchino."
+ "note": "AM run: 75 checked (61 from the 2026-12-07 tier + 14 from the 2026-12-08 tier, shuffled within tiers). Filed 2 bullets across 2 people, each verified on its source page by the parent and read back in the Sheet exactly once: Benjamin Horner (named to SUNY Canton's President's List for Fall 2020 as a Criminal Justice student \u2014 SUNY Canton, pub. 2021-01-15; that semester was missing from his record, which held Fall 2019, Spring 2020 Dean's List, and Fall 2021 onward) and Dillynn Grant (won the Excel Intermediate Plus Women free skate, 47.72, at the 40th Snowflake Invitational in Potsdam, Dec 12, 2026 \u2014 Skater Stats; the results page shows the event date but no publication date, so no published date is claimed and the fact is not marked fresh). Fresh sweep: none found \u2014 the dedicated Nov 22 - Dec 13 sweep across North Country Now, NCPR, NNY360, WWNY, ClickNNY, the four colleges' news and athletics, honors, and health-system news surfaced no new two-anchor item about a directory member; directory matches were Richard Haller NCPR bylines/photo credits only, Zvi Szafran's already-filed Giving Tuesday match, and Aeriel Skinner's Lima golds, which are already on her record. Hot list is empty: no filed fact was published Dec 12 or 13. Discarded at the Sheet check as already on file: Aeriel Skinner's Women's Trap Team gold and her world-record-tying Mixed Team Trap gold at the 2026 Championship of the Americas in Lima (both on her record verbatim, the team gold with the same USA Shooting source) \u2014 a research batch had reported the team gold as new, and the parent check caught it before filing. Dropped by Luna under the 2026-11-04 rule (logged in the run log, no card): the NCPR Dec 10 SUNY Canton faculty story (it never names President Szafran \u2014 it says only 'the President and Provost' \u2014 and it is an institutional story, not a personal change), Charlie Garrelts's 'Director' title in Aviation View Magazine (one magazine source against his on-file Airport Manager title), Philip Lloyd Paige's Homes.com listing for 78 & 80 Miner St, Canton (aggregator page, no listing date), Rick Sinclair's Nov 29, 2026 CFC sermon on a podcast aggregator (the listing's text does not state the sermon), and Libby Criscitello's CliffsNotes chemistry schoolwork upload (no profile anchor ties it to her). Held as candidates: identity holds for Jonah Black, Mark Joseph Boyle, Connor Caldwell, Danielle Vetere, Margaret Nordberg, and Courtney Delosh. Levi White's sensitive family item matched his pending Nov 27 card at the fingerprint check and was logged as a second source for that card, not added again. 6 candidates added to Research Command (ledger 917). 2 of JD's console 'file' decision points reconciled into changes.json (2416 entries). Photo leads you flagged remain unharvested: Christine Sutter, Emily Criscitello, Emmanuel Atindama, Joann Duclos, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Hettel, Max Ferran, Megan Converse, Richard Tacchino."
 }
