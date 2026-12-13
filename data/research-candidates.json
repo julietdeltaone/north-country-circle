@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -23816,6 +23816,160 @@
     "identity": 18,
     "source": 16,
     "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261213-jonah-black01-listed-in-suny-canton-s-2024-honors",
+   "run_date": "2026-12-13",
+   "name": "jonah_black01",
+   "display": "Jonah Black",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "SUNY Canton's official 2024 Honors Convocation page lists a Jonah Black in its Honors Program list.",
+   "file_text": "Listed in SUNY Canton's 2024 Honors Convocation Honors Program list",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/honors_convocation/2024/",
+   "anchors": [
+    "SUNY Canton"
+   ],
+   "quote": "Israel Akande, Carter Aldridge, Trey Barnes, Amanda Bird, Jonah Black, Teresa Burnor, Isaiah Canty, William Cerne, Kyle Chen, Emma Clark, Chloe Combs, Joie Culkin",
+   "missing_gate": "The page ties Jonah Black to SUNY Canton only, and the 2024 listing sits oddly with his 2023 graduation on file.",
+   "confidence": 51,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 25,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261213-boylemarky-listed-as-an-academic-counselor-at-t",
+   "run_date": "2026-12-13",
+   "name": "boylemarky",
+   "display": "Mark Joseph Boyle",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "GovSalaries lists a Mark Boyle as a 2026 Academic Counselor at The Research Foundation for SUNY.",
+   "file_text": "Listed as an Academic Counselor at The Research Foundation for SUNY, 2026",
+   "source": "GovSalaries",
+   "url": "https://govsalaries.com/salaries/NY/the-research-foundation-for-suny/j/academic-counselor",
+   "anchors": [
+    "SUNY system"
+   ],
+   "quote": "2026 Academic Counselor The Research Foundation for SUNY | Mark Boyle | 2026 | Academic Counselor | The Research Foundation for SUNY",
+   "missing_gate": "The page names a Mark Boyle at a SUNY foundation, but nothing on it ties him to SUNY Potsdam or Canton.",
+   "confidence": 30,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 10,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261213-sf-connor-caldwell-placed-ninth-in-the-boys-55-meter-da",
+   "run_date": "2026-12-13",
+   "name": "sf:connor-caldwell",
+   "display": "Connor Caldwell",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "MileSplit's Canton team results show a senior Connor Caldwell placing ninth in the 55-meter dash prelims at the Section 10 State Qualifier on Feb 15, 2013.",
+   "file_text": "Placed ninth in the boys 55-meter dash prelims for Canton at the Section 10 State Qualifier, Feb 15, 2013",
+   "source": "MileSplit",
+   "url": "https://ny.milesplit.com/meets/134928-section-10-state-qualifier-2013/teams/15315",
+   "anchors": [
+    "Canton, NY"
+   ],
+   "quote": "9th | Connor Caldwell SR (Grade) | 7.24 h (Hand timed) | Prelims",
+   "missing_gate": "The results page ties Connor Caldwell to Canton only, with no tie to the Air Force or Clarkson on his record.",
+   "confidence": 48,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 18,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261213-daniveteree-listed-as-an-employee-of-salmon-rive",
+   "run_date": "2026-12-13",
+   "name": "daniveteree",
+   "display": "Danielle Vetere",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "GovSalaries lists a Danielle Vetere as a 2026 employee of Salmon River Central Schools, with no job title shown.",
+   "file_text": "Listed as an employee of Salmon River Central Schools in 2026",
+   "source": "GovSalaries",
+   "url": "https://govsalaries.com/salaries/NY/salmon-river-central-schools?page=3",
+   "anchors": [],
+   "quote": "2026 N/A Salmon River Central Schools | Danielle Vetere | 2026 | N/A | Salmon River Central Schools",
+   "missing_gate": "The listing names a Danielle Vetere with no job title and nothing tying her to SUNY Potsdam or Potsdam.",
+   "confidence": 26,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 10,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261213-margaretnordberg-sold-a-waterfront-property-in-colton",
+   "run_date": "2026-12-13",
+   "name": "margaretnordberg",
+   "display": "Margaret Nordberg",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A five-star seller review on USDAProperties for agent Daci Shenfield of Tina Leonard Real Estate says a Margaret Nordberg sold a waterfront property in Colton, NY.",
+   "file_text": "Sold a waterfront property in Colton, NY, with agent Daci Shenfield of Tina Leonard Real Estate",
+   "source": "USDAProperties",
+   "url": "https://usdaproperties.com/agents/AgentReviews.cgi?aId=100275482",
+   "anchors": [
+    "Colton, NY (St. Lawrence County)"
+   ],
+   "quote": "Margaret Nordberg \u2605 5.0 \u2014 At our initial meeting with Daci she explored the property, review documents, took pictures and was very encouraging about the potential sale. ... The sale of the property was facilitated very professionally and efficiently. SELLER \u00b7 Colton, NY",
+   "missing_gate": "The review names a Margaret Nordberg in Colton, but nothing ties her to her Canton address or Dr. Robert Nordberg.",
+   "confidence": 41,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 12,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261213-courtney-delosh-named-to-st-lawrence-university-s-sp",
+   "run_date": "2026-12-13",
+   "name": "courtney_delosh",
+   "display": "Courtney Delosh",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "St. Lawrence University's official Spring 2022 Dean's List page lists a Courtney Delosh as a junior.",
+   "file_text": "Named to St. Lawrence University's Spring 2022 Dean's List as a junior",
+   "source": "St. Lawrence University",
+   "url": "https://www.stlawu.edu/offices/academic-affairs/deans-list-spring-2022",
+   "anchors": [
+    "St. Lawrence University"
+   ],
+   "quote": "Delosh, Courtney | JR",
+   "missing_gate": "The list ties Courtney Delosh to St. Lawrence University only, with no major, hometown, or class detail to confirm her.",
+   "confidence": 59,
+   "confidence_parts": {
+    "identity": 22,
+    "source": 25,
+    "detail": 12
    },
    "fields": {},
    "published": "",
