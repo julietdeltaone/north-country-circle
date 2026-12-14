@@ -1,11 +1,11 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1772,
+  "total": 1786,
   "dated": 77,
-  "undated": 1695,
-  "placed": 1597,
-  "unplaced": 175,
+  "undated": 1709,
+  "placed": 1609,
+  "unplaced": 177,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 33,
@@ -2642,6 +2642,18 @@
    "place_src": "profile"
   },
   {
+   "di": 436,
+   "display": "Ashlin Elliott",
+   "text": "Works in public relations at ECU Health in Greenville, NC, Nov 2026 (Greenville-Pitt Chamber of Commerce)",
+   "source": "Greenville-Pitt Chamber of Commerce",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "42.4156,-74.0208",
+   "place": "Greenville",
+   "place_src": "text"
+  },
+  {
    "di": 437,
    "display": "Avery Charleson",
    "text": "Bachelor of Science in Nursing student at SUNY Canton who earned Part-Time Honors for the Fall 2025 semester (SUNY Canton)",
@@ -3348,6 +3360,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 445,
+   "display": "Beth Randall",
+   "text": "Oversaw two Clarkson occupational therapy students partnering with engineering colleagues on assistive-technology work, Apr 2023 (Study International)",
+   "source": "Study International",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 445,
@@ -5471,6 +5495,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "Canton, New York",
+   "place_src": "text"
+  },
+  {
+   "di": 469,
+   "display": "Connor Caldwell",
+   "text": "Placed ninth in the boys 55-meter dash prelims for Canton at the Section 10 State Qualifier, Feb 15, 2013 (MileSplit)",
+   "source": "MileSplit",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton",
    "place_src": "text"
   },
   {
@@ -10228,6 +10264,30 @@
   {
    "di": 520,
    "display": "Jaime Bicknell",
+   "text": "Commented as Clarkson Director of Clinical Education on Caleb Knowles being named the 2026 Melissa A. Walsh Memorial Scholarship recipient (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 520,
+   "display": "Jaime Bicknell",
+   "text": "Commented as Clarkson Director of Clinical Education on Keyla Vergara '26 receiving the 2025 Samuel B. Feitelberg Physical Therapy Endowed Fellowship (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 520,
+   "display": "Jaime Bicknell",
    "text": "Her You First practice is listed as a cash-based outpatient practice specializing in pelvic and women's health (APTA ChoosePT)",
    "source": "APTA ChoosePT",
    "url": "",
@@ -10656,6 +10716,30 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 717,
+   "display": "Janelle Evans",
+   "text": "Recorded 9 goals and 13 assists for 22 points in 22 games through Clarkson's Dec 5, 2026 win over Colgate (College Hockey Index)",
+   "source": "College Hockey Index",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 717,
+   "display": "Janelle Evans",
+   "text": "Recorded an assist in Clarkson's 4-2 win over Colgate, Dec 5, 2026 (College Hockey Index)",
+   "source": "College Hockey Index",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 717,
@@ -11100,6 +11184,18 @@
    "pid": "43.1566,-77.6088",
    "place": "Rochester, New York",
    "place_src": "text"
+  },
+  {
+   "di": 527,
+   "display": "Jennifer-Kevin Blanchard",
+   "text": "Instructor of Horticulture (Medicinal Plants) at LSU and botanist researching Louisiana native medicinal plants (LSU AgCenter)",
+   "source": "LSU AgCenter",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 527,
@@ -13492,6 +13588,18 @@
   {
    "di": 555,
    "display": "Kevin Lynch",
+   "text": "Said SLICFiber is expanding across Upstate New York and into Massachusetts, Sep 2026 (Gouverneur Tribune Press)",
+   "source": "Gouverneur Tribune Press",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.3369,-75.4658",
+   "place": "Gouverneur",
+   "place_src": "text"
+  },
+  {
+   "di": 555,
+   "display": "Kevin Lynch",
    "text": "Served as Chief Operating Officer of SLICFiber, May 2025 (Westelcom / SLICFiber)",
    "source": "Westelcom / SLICFiber",
    "url": "",
@@ -15508,6 +15616,18 @@
   {
    "di": 584,
    "display": "Meghan Arquette",
+   "text": "Named class representative in the Hansen v. Renters Warehouse security-deposit class action in Minnesota, 2024 (Renters Warehouse Security Deposit Class Action)",
+   "source": "Renters Warehouse Security Deposit Class Action",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 584,
+   "display": "Meghan Arquette",
    "text": "Works at Akwesasne Mohawk Casino (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -16852,6 +16972,18 @@
   {
    "di": 596,
    "display": "Owen Kennedy",
+   "text": "Sold 905 Balltown Road, Schenectady, as buyer's agent with Empire Real Estate Firm, closed Jul 31, 2026 (Zillow)",
+   "source": "Zillow",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 596,
+   "display": "Owen Kennedy",
    "text": "Supervisor (Cross Utilized, Customer Service) for SkyWest Airlines at Ogdensburg station (OGS) in 2021 (Email, Jan 2021)",
    "source": "Email, Jan 2021",
    "url": "",
@@ -17130,6 +17262,18 @@
    "display": "Pete Molinero",
    "text": "Educated at Huntington University; homeschooled (Facebook)",
    "source": "Facebook",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 599,
+   "display": "Pete Molinero",
+   "text": "Finished 5th in MA2 at the Holiday Hucking at the Springs disc golf tournament in Shelton, WA, Dec 2020 (Disc Golf Scene)",
+   "source": "Disc Golf Scene",
    "url": "",
    "published": "",
    "fresh": false,
@@ -17562,6 +17706,18 @@
    "display": "Raedyn Spademan",
    "text": "Named to the 2025-26 ECAC Hockey All-Academic Team, Jul 2026 (ECAC Hockey)",
    "source": "ECAC Hockey",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 719,
+   "display": "Raedyn Spademan",
+   "text": "Reached 15 points (8 goals, 7 assists) in 22 games for Clarkson through the first half of the 2026-27 season, Dec 2026 (College Hockey Index)",
+   "source": "College Hockey Index",
    "url": "",
    "published": "",
    "fresh": false,
@@ -18072,6 +18228,18 @@
    "pid": "44.5956,-75.1691",
    "place": "St. Lawrence University",
    "place_src": "text"
+  },
+  {
+   "di": 610,
+   "display": "Rob Larrabee",
+   "text": "Stood in the top 12 of the Great New York State Fair's first Star-Spangled Challenge with 11,131 votes, Aug 2015 (New York State Department of Agriculture and Markets)",
+   "source": "New York State Department of Agriculture and Markets",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton, NY",
+   "place_src": "profile"
   },
   {
    "di": 610,
