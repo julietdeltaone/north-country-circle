@@ -23974,6 +23974,301 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261213-ct-christine-sutter-listed-on-therapyden-as-specializing",
+   "run_date": "2026-12-13",
+   "name": "ct:christine sutter",
+   "display": "Christine Sutter",
+   "run_label": "Daily rotation (PM)",
+   "category": "source",
+   "claim": "TherapyDen lists Christine Sutter as specializing in sexual trauma, alongside neurodiversity-affirming care, somatic healing, and living in recovery, under her license #113035.",
+   "file_text": "Listed on TherapyDen as specializing in sexual trauma, license #113035",
+   "source": "TherapyDen",
+   "url": "https://www.therapyden.com/therapists/us/ny/name/c",
+   "anchors": [
+    "NY LMSW license #113035",
+    "neurodiversity affirming care specialty"
+   ],
+   "quote": "Specializes in neurodiversity affirming care, sexual trauma, somatic healing, and living in recovery.",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 66,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 12,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261213-sf-jesse-braun-had-a-bachelor-of-arts-degree-confer",
+   "run_date": "2026-12-13",
+   "name": "sf:jesse-braun",
+   "display": "Jesse Braun",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "Columbia College's Class Day 2021 page lists a Jesse Braun among the candidates for the Bachelor of Arts degree conferred in May, June, or October 2021.",
+   "file_text": "Had a Bachelor of Arts degree conferred by Columbia College, Columbia University, in 2021",
+   "source": "Columbia College, Columbia University",
+   "url": "https://www.college.columbia.edu/classday/2021/graduates",
+   "anchors": [
+    "Columbia University"
+   ],
+   "quote": "The following students will have their degrees conferred in May, June, or October 2021. Candidates for the Degree of Bachelor of Arts: Jesse Braun",
+   "missing_gate": "The list ties Jesse Braun to Columbia only, with no swimming, Lisbon, or Woodcrest tie to confirm it is him.",
+   "confidence": 52,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 25,
+    "detail": 7
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261213-isacriscitello-listed-as-a-259-499-donor-in-the-uni",
+   "run_date": "2026-12-13",
+   "name": "isacriscitello",
+   "display": "Isa Luciano Criscitello",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "The United Way of Southington 2025 annual report donor roll lists an 'Isabeth Criscitello' in the $259-$499 bracket; ServiceMaster Apple Valley appears in the same report only as a separate donor entry.",
+   "file_text": "Listed as a $259-$499 donor in the United Way of Southington 2025 annual report donor roll",
+   "source": "United Way of Southington",
+   "url": "https://www.unitedwayofsouthington.org/application/files/3717/6478/2688/UW.Annual_Report_2025_IA_Donor_Pages.pdf",
+   "anchors": [
+    "Southington, CT",
+    "ServiceMaster Apple Valley (separate entry, same report)"
+   ],
+   "quote": "Isabeth Criscitello",
+   "missing_gate": "The report names an 'Isabeth Criscitello', not Isa, and her company is only a separate entry, so I am not sure it is her.",
+   "confidence": 52,
+   "confidence_parts": {
+    "identity": 22,
+    "source": 20,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261213-stephanieadamss-listed-as-a-general-brown-central-sc",
+   "run_date": "2026-12-13",
+   "name": "stephanieadamss",
+   "display": "Stephanie Adams",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "GovSalaries lists a Stephanie Adams J as a 2025 employee of General Brown Central Schools, paid $1,080, with no job title shown.",
+   "file_text": "Listed as a General Brown Central Schools employee in 2025",
+   "source": "GovSalaries",
+   "url": "https://govsalaries.com/search?year=2025&employee=Stephanie%20Adams%20R",
+   "anchors": [
+    "General Brown Central Schools"
+   ],
+   "quote": "NY 2025 General Brown Central Schools N/A $1,080 | Stephanie Adams J | NY | 2025 | N/A | General Brown Central Schools",
+   "missing_gate": "The listing ties a Stephanie Adams to General Brown schools only, and the name is common, so I am not sure it is her.",
+   "confidence": 33,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 10,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261213-luannbailey-painted-floor-to-ceiling-murals-in-b",
+   "run_date": "2026-12-13",
+   "name": "luannbailey",
+   "display": "Luann Bailey",
+   "run_label": "Daily rotation (PM)",
+   "category": "source",
+   "claim": "Love Burlington's 'Best Bathrooms in Burlington' page credits Luann Bailey with the floor-to-ceiling murals in both bathrooms at Grey Jay, a Burlington brunch spot.",
+   "file_text": "Painted floor-to-ceiling murals in both bathrooms at Grey Jay in Burlington, Vermont",
+   "source": "Love Burlington",
+   "url": "https://loveburlington.org/best-bathrooms-in-burlington",
+   "anchors": [
+    "Burlington area",
+    "mural artist work"
+   ],
+   "quote": "Both bathrooms feature floor-to-ceiling murals by artists Luann Bailey and Tanya Talamante.",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 64,
+   "confidence_parts": {
+    "identity": 38,
+    "source": 12,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261213-sf-raedyn-spademan-reached-15-points-8-goals-7-assists",
+   "run_date": "2026-12-13",
+   "name": "sf:raedyn-spademan",
+   "display": "Raedyn Spademan",
+   "run_label": "Daily rotation (PM)",
+   "category": "source",
+   "claim": "College Hockey Index's player page for Raedyn Spademan gives her 15 points (8 goals, 7 assists) in 22 games for Clarkson through the first half of the 2026-27 season.",
+   "file_text": "Reached 15 points (8 goals, 7 assists) in 22 games for Clarkson through the first half of the 2026-27 season, Dec 2026",
+   "source": "College Hockey Index",
+   "url": "https://collegehockeyindex.com/womens-d1/player/3485",
+   "anchors": [
+    "Clarkson University",
+    "Clarkson women's hockey, forward #18"
+   ],
+   "quote": "22, GP, Nat'l # \u2014, 8, G, Nat'l # 41, 7, A, Nat'l # 121, 15, PTS, Nat'l # 72",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 68,
+   "confidence_parts": {
+    "identity": 42,
+    "source": 10,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261213-sf-jaime-bicknell-commented-as-clarkson-director-of-cl",
+   "run_date": "2026-12-13",
+   "name": "sf:jaime-bicknell",
+   "display": "Jaime Bicknell",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "Clarkson University news quotes Jaime Bicknell, its physical therapy Director of Clinical Education, on Keyla Vergara '26 receiving the 2025 Feitelberg Fellowship. A second Clarkson article quotes her in the same role on Caleb Knowles being named the 2026 Melissa A. Walsh Memorial Scholarship recipient.",
+   "file_text": "Commented as Clarkson Director of Clinical Education on Keyla Vergara '26 receiving the 2025 Samuel B. Feitelberg Physical Therapy Endowed Fellowship ;; Commented as Clarkson Director of Clinical Education on Caleb Knowles being named the 2026 Melissa A. Walsh Memorial Scholarship recipient",
+   "source": "Clarkson University",
+   "url": "https://www.clarkson.edu/news-events/clarkson-university-physical-therapy-student-awarded-feitelberg-physical-therapy-endowed-fellowship",
+   "anchors": [
+    "Clarkson University",
+    "Physical Therapy Director of Clinical Education"
+   ],
+   "quote": "said Jaime Bicknell, director of clinical education and clinical assistant professor in the Physical Therapy Department",
+   "missing_gate": "This follows from something already on this record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 75,
+   "confidence_parts": {
+    "identity": 45,
+    "source": 18,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261213-sf-beth-randall-oversaw-two-clarkson-occupational-th",
+   "run_date": "2026-12-13",
+   "name": "sf:beth-randall",
+   "display": "Beth Randall",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "Study International's April 27, 2023 article on Clarkson's occupational therapy program says Beth Randall was overseeing two OT students partnering with engineering colleagues on assistive-technology work.",
+   "file_text": "Oversaw two Clarkson occupational therapy students partnering with engineering colleagues on assistive-technology work, Apr 2023",
+   "source": "Study International",
+   "url": "https://studyinternational.com/news/a-collaborative-career-readying-education-in-occupational-therapy/",
+   "anchors": [
+    "Clarkson University",
+    "Occupational Therapy",
+    "assistive technology / ATREC"
+   ],
+   "quote": "notes Clinical Assistant Professor Beth Randall, who is currently overseeing the work of two OT students partnering with engineering colleagues",
+   "missing_gate": "This follows from something already on this record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 67,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 15,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2023-04-27",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261213-ct-wayne-lougheed-addressed-as-lt-wayne-lougheed-of-th",
+   "run_date": "2026-12-13",
+   "name": "ct:wayne lougheed",
+   "display": "Wayne Lougheed",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "An FCC order dated Aug 11, 2010 quotes a March 23, 2009 letter addressed to Lt. Wayne Lougheed of the Wayne Police Department.",
+   "file_text": "Addressed as Lt. Wayne Lougheed of the Wayne Police Department in a March 23, 2009 letter filed with the FCC",
+   "source": "Federal Communications Commission",
+   "url": "https://docs.fcc.gov/public/attachments/DA-10-1483A1.pdf",
+   "anchors": [
+    "Wayne Township Police Department",
+    "Police Lieutenant"
+   ],
+   "quote": "Letter from Division of Police, Township of Marlboro to Lt. Wayne Lougheed, Wayne Police Department (March 23, 2009)",
+   "missing_gate": "This follows from something already on this record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 69,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 22,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2010-08-11",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261213-sf-rob-larrabee-stood-in-the-top-12-of-the-great-new",
+   "run_date": "2026-12-13",
+   "name": "sf:rob-larrabee",
+   "display": "Rob Larrabee",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "A New York State Department of Agriculture and Markets release on the Great New York State Fair's first Star-Spangled Challenge lists Rob Larrabee of Canton in the top 12 with 11,131 votes, Aug 2015.",
+   "file_text": "Stood in the top 12 of the Great New York State Fair's first Star-Spangled Challenge with 11,131 votes, Aug 2015",
+   "source": "New York State Department of Agriculture and Markets",
+   "url": "http://agriculture.ny.gov/news/its-down-final-week-voting-great-new-york-state-fairs-new-star-spangled-challenge",
+   "anchors": [
+    "Canton, NY"
+   ],
+   "quote": "Rob Larrabee of Canton, 11,131 votes",
+   "missing_gate": "This follows from something already on this record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 66,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 22,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261213-sf-janelle-evans-recorded-an-assist-in-clarkson-s-4-2-win",
+   "run_date": "2026-12-13",
+   "name": "sf:janelle-evans",
+   "display": "Janelle Evans",
+   "run_label": "Compounding lane",
+   "category": "source",
+   "claim": "College Hockey Index's box score for Clarkson's Dec 5, 2026 game against Colgate credits Janelle Evans with an assist on a Jessie Pellerin goal, and its player page gives her 9 goals and 13 assists for 22 points in 22 games this season.",
+   "file_text": "Recorded an assist in Clarkson's 4-2 win over Colgate, Dec 5, 2026 ;; Recorded 9 goals and 13 assists for 22 points in 22 games through Clarkson's Dec 5, 2026 win over Colgate",
+   "source": "College Hockey Index",
+   "url": "https://collegehockeyindex.com/womens-d1/game/222172",
+   "anchors": [
+    "Clarkson University women's hockey",
+    "#17 forward"
+   ],
+   "quote": "J. Evans (13), K. Manness (21)",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 69,
+   "confidence_parts": {
+    "identity": 44,
+    "source": 10,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "2026-12-05",
+   "novelty": "expands"
   }
  ]
 }
