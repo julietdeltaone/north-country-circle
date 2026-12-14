@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-13",
  "count": 300,
  "items": [
   {
@@ -79,6 +79,22 @@
    "kind": "filed",
    "display": "Ysabella Colbert",
    "text": "In-person contact (2026-12-13): said hi at Park Bros",
+   "source": "JD note",
+   "url": ""
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "filed",
+   "display": "Matthew Volz",
+   "text": "In-person contact (2026-12-13): said hi at Stewart's — he was working security while JD was out driving Uber",
+   "source": "JD note",
+   "url": ""
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "filed",
+   "display": "Hunter Woodrow",
+   "text": "In-person contact (2026-12-13): said hi at Stewart's — he was working security while JD was out driving Uber",
    "source": "JD note",
    "url": ""
   },
@@ -2385,22 +2401,6 @@
    "text": "Earned a Bachelor of Science in Mathematics from Fresno State, 2026",
    "source": "Fresno State",
    "url": "https://commencement.fresnostate.edu/ceremonies/science-math.html"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "filed",
-   "display": "Max Ferran",
-   "text": "Competed in the TRM 142 chess tournament (Make The Right Move, Giffen), scoring 1.0 in the USCF Rated Rook section",
-   "source": "Make The Right Move",
-   "url": "https://www.chesstrm.org/trm-142-results/"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "filed",
-   "display": "Jonathan Puglia",
-   "text": "Preached 'Covetousness, Contentment, and the Call to Charity' at Christian Fellowship Center Moira, Nov 2026",
-   "source": "Christian Fellowship Center",
-   "url": ""
   }
  ]
 }
