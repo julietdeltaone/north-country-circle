@@ -8649,6 +8649,32 @@
    "pattern": "milestone",
    "source": "Skater Stats",
    "url": "https://skater-stats.com/dillynn-grant"
+  },
+  {
+   "anchor": "Clarkson University \u00b7 Occupational Therapy",
+   "batch": "PM run + compounding lane \u2014 Dec 13, 2026",
+   "display": "Beth Randall",
+   "fact": "Oversaw two Clarkson occupational therapy students partnering with engineering colleagues on assistive-technology work, Apr 2023",
+   "id": "fi-20261213-sf-beth-randall-oversaw-two-clarkson-occupationa",
+   "key": "sf:beth-randall",
+   "learned": "2026-12-13",
+   "name": "sf:beth-randall",
+   "pattern": "milestone",
+   "source": "Study International",
+   "url": "https://studyinternational.com/news/a-collaborative-career-readying-education-in-occupational-therapy/"
+  },
+  {
+   "anchor": "Wayne Police Department \u00b7 Lieutenant",
+   "batch": "PM run + compounding lane \u2014 Dec 13, 2026",
+   "display": "Wayne Lougheed",
+   "fact": "Addressed as Lt. Wayne Lougheed of the Wayne Police Department in a March 23, 2009 letter filed with the FCC",
+   "id": "fi-20261213-ct-wayne-lougheed-addressed-as-lt-wayne-lougheed",
+   "key": "ct:wayne lougheed",
+   "learned": "2026-12-13",
+   "name": "ct:wayne lougheed",
+   "pattern": "milestone",
+   "source": "Federal Communications Commission",
+   "url": "https://docs.fcc.gov/public/attachments/DA-10-1483A1.pdf"
   }
  ],
  "patterns": {
