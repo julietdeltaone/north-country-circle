@@ -1,30 +1,18 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1770,
-  "dated": 78,
-  "undated": 1692,
-  "placed": 1595,
+  "total": 1772,
+  "dated": 77,
+  "undated": 1695,
+  "placed": 1597,
   "unplaced": 175,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 34,
+  "brief_attached": 33,
   "brief_standalone": 45,
   "brief_unresolved": 1
  },
  "items": [
-  {
-   "di": 717,
-   "display": "Janelle Evans",
-   "text": "Recorded an assist on Jessie Pellerin's hat-trick goal in Clarkson's 5-1 win over Cornell, Dec 4, 2026 (Cornell University Athletics)",
-   "source": "Cornell University Athletics",
-   "url": "https://cornellbigred.com/news/2026/12/4/womens-ice-hockey-big-third-period-pushes-no-5-clarkson-past-no-10-womens-hockey.aspx",
-   "published": "2026-12-04",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
-  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -7984,6 +7972,18 @@
   {
    "di": 496,
    "display": "Frederick Laud Amoah-Darko Jr.",
+   "text": "Presented poster 'Continuous Model for Microtubule Dynamic instability with Pausing' at the SMB 2021 annual meeting, 2021 (Society for Mathematical Biology)",
+   "source": "Society for Mathematical Biology",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 496,
+   "display": "Frederick Laud Amoah-Darko Jr.",
    "text": "Registered participant at BioMath Days 2018, Fields Institute, May 2018 (Fields Institute)",
    "source": "Fields Institute",
    "url": "",
@@ -9496,6 +9496,18 @@
   {
    "di": 720,
    "display": "Isa Goettl",
+   "text": "Has three goals and eight assists for 11 points through Clarkson's first 22 games of the 2026-27 women's hockey season, as of Dec 13, 2026 (hockeydb)",
+   "source": "hockeydb",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 720,
+   "display": "Isa Goettl",
    "text": "Has two goals and six assists for eight points through Clarkson's first 16 games of the 2026-27 women's hockey season, as of Nov 14, 2026 (Clarkson University Athletics)",
    "source": "Clarkson University Athletics",
    "url": "",
@@ -10668,6 +10680,18 @@
    "pid": "43.0481,-76.1474",
    "place": "Syracuse",
    "place_src": "text"
+  },
+  {
+   "di": 717,
+   "display": "Janelle Evans",
+   "text": "Recorded an assist on Jessie Pellerin's hat-trick goal in Clarkson's 5-1 win over Cornell, Dec 4, 2026 (Cornell University Athletics)",
+   "source": "Cornell University Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 717,
