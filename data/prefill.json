@@ -4,6 +4,22 @@
  "suggestions": [],
  "auto_apply": [
   {
+   "key": "brianna.hammond",
+   "display": "Brianna Hammond",
+   "field": "specialty",
+   "value": "Carpentry",
+   "conf": 62,
+   "id": "pf-02503accec"
+  },
+  {
+   "key": "sf:jennifer-kevin-blanchard",
+   "display": "Jennifer-Kevin Blanchard",
+   "field": "specialty",
+   "value": "Teaching",
+   "conf": 90,
+   "id": "pf-a7e84bae3f"
+  },
+  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
@@ -47,16 +63,6 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
-    "rules": [
-     "tentative_floor"
-    ]
-   },
-   {
-    "id": "pf-a4c989c515",
-    "key": "cashhyyy",
-    "display": "Cashlynn Colbert",
-    "field": "location_on_file",
-    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
@@ -127,6 +133,16 @@
     "display": "Katie Jenks",
     "field": "location_on_file",
     "value": "Canton, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-ab0f3b7a74",
+    "key": "magzta89",
+    "display": "Maggie Ecker",
+    "field": "location_on_file",
+    "value": "Potsdam, NY",
     "rules": [
      "tentative_floor"
     ]
