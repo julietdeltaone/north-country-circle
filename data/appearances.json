@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1769,
+  "total": 1770,
   "dated": 78,
-  "undated": 1691,
-  "placed": 1594,
+  "undated": 1692,
+  "placed": 1595,
   "unplaced": 175,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -13,6 +13,18 @@
   "brief_unresolved": 1
  },
  "items": [
+  {
+   "di": 717,
+   "display": "Janelle Evans",
+   "text": "Recorded an assist on Jessie Pellerin's hat-trick goal in Clarkson's 5-1 win over Cornell, Dec 4, 2026 (Cornell University Athletics)",
+   "source": "Cornell University Athletics",
+   "url": "https://cornellbigred.com/news/2026/12/4/womens-ice-hockey-big-third-period-pushes-no-5-clarkson-past-no-10-womens-hockey.aspx",
+   "published": "2026-12-04",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -785,18 +797,6 @@
    "di": 251,
    "display": "Michael Jent",
    "text": "Named to SUNY Canton's Part-Time Honors for Fall 2020 as a Nursing student",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2021/honorsf20.php",
-   "published": "2021-01-15",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
-   "place_src": "text"
-  },
-  {
-   "di": 444,
-   "display": "Benjamin Horner",
-   "text": "Named to SUNY Canton's President's List for Fall 2022 as a Criminal Investigation student (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "https://www.canton.edu/news/2021/honorsf20.php",
    "published": "2021-01-15",
@@ -3161,6 +3161,18 @@
    "di": 444,
    "display": "Benjamin Horner",
    "text": "Named to SUNY Canton's President's List for Fall 2020 as a Criminal Justice student (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 444,
+   "display": "Benjamin Horner",
+   "text": "Named to SUNY Canton's President's List for Fall 2022 as a Criminal Investigation student (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
    "published": "",
