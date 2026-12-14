@@ -24269,6 +24269,60 @@
    "fields": {},
    "published": "2026-12-05",
    "novelty": "expands"
+  },
+  {
+   "id": "lr-20261214-gabeockrin-presented-analysis-of-a-two-degree-of-fr",
+   "name": "gabeockrin",
+   "display": "Gabriel Ockrin",
+   "run_date": "2026-12-14",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Clarkson professor's page lists 'G. Ockrin' with B. T. Helenbrook as presenting 'Analysis of a Two Degree of Freedom Airfoil Using a High Order Finite Element Method Code' at the Symposium on Undergraduate Research at Clarkson University in Potsdam in 2008.",
+   "file_text": "Presented 'Analysis of a Two Degree of Freedom Airfoil Using a High Order Finite Element Method Code' at Symposium on Undergraduate Research, Clarkson University, Potsdam, NY, 2008",
+   "source": "Clarkson University",
+   "url": "https://people.clarkson.edu/~joijodp/Helenbrook/publications/webse5.html",
+   "anchors": [
+    "Clarkson University",
+    "Potsdam, NY"
+   ],
+   "quote": "G. Ockrin* and B. T. Helenbrook. \u201cAnalysis of a Two Degree of Freedom Airfoil Using a High Order Finite Element Method Code\u201d, in: Symposium on Undergraduate Research. Clarkson University. Potsdam, NY, 2008.",
+   "missing_gate": "The page lists only 'G. Ockrin', not his full name, so I am not sure it is him.",
+   "confidence": 65,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 25,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261214-sf-pete-molinero-finished-5th-in-ma2-at-the-holiday-hucki",
+   "name": "sf:pete-molinero",
+   "display": "Pete Molinero",
+   "run_date": "2026-12-14",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Disc Golf Scene's results for the Holiday Hucking at the Springs tournament in Shelton, Washington, on Dec 5, 2020, list Pete Molinero fifth in the MA2 division, with rounds of 60 and 61 for 121.",
+   "file_text": "Finished 5th in MA2 at the Holiday Hucking at the Springs disc golf tournament in Shelton, WA, Dec 2020",
+   "source": "Disc Golf Scene",
+   "url": "https://www.discgolfscene.com/tournament/Holiday_Hucking_at_the_Springs_2020/results",
+   "anchors": [
+    "amateur disc golfer",
+    "Lacey, Washington area"
+   ],
+   "quote": "| 5 | P. Molinero Pete Molinero | 60 | 61 | 121 | $50 |",
+   "missing_gate": "The results page names him and the Washington disc golf scene fits, but nothing on it ties him to Potsdam or his studio.",
+   "confidence": 68,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 20,
+    "detail": 18
+   },
+   "fields": {},
+   "published": "2020-12-05",
+   "novelty": "new"
   }
  ]
 }
