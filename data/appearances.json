@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1786,
-  "dated": 77,
+  "total": 1791,
+  "dated": 82,
   "undated": 1709,
-  "placed": 1609,
-  "unplaced": 177,
+  "placed": 1612,
+  "unplaced": 179,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 33,
-  "brief_standalone": 45,
+  "brief_attached": 37,
+  "brief_standalone": 46,
   "brief_unresolved": 1
  },
  "items": [
@@ -266,6 +266,18 @@
    "place_src": "profile"
   },
   {
+   "di": 555,
+   "display": "Kevin Lynch",
+   "text": "Reported to the St. Lawrence County Services Committee that about 200 of SLICFiber's 535 ARPA broadband addresses remained to connect, with the build on target to finish by the end of 2026, Oct 2026 (St. Lawrence County Services Committee)",
+   "source": "St. Lawrence County Services Committee",
+   "url": "https://stlawrencecounty.myopennewyork.org/meetings/2026-10-19-services-committee-oct-19-2026-cc275f45-9d7c-4466-9c15-0e490b3e935f?t=131",
+   "published": "2026-10-19",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
    "di": 717,
    "display": "Janelle Evans",
    "text": "Scored a power-play goal in Clarkson's 3-1 win over Franklin Pierce, Oct 16, 2026 (Franklin Pierce University)",
@@ -302,6 +314,18 @@
    "place_src": "text"
   },
   {
+   "di": 718,
+   "display": "Jenna Smellie",
+   "text": "Started the 2026-27 season unavailable to play for Clarkson women's hockey, Sep 2026 (Clarkson University Athletics)",
+   "source": "Clarkson University Athletics",
+   "url": "https://clarksonathletics.com/news/2026/9/18/womens-hockey-clarkson-opens-2026-27-season-with-exhibition-against-bishops-college.aspx",
+   "published": "2026-09-18",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
    "di": 468,
    "display": "Colin Mackey",
    "text": "Named Treasurer of Mohawk Valley Community College's Board of Trustees for the 2026-2027 academic year, Aug 2026 (Mohawk Valley Community College)",
@@ -312,6 +336,18 @@
    "pid": "43.0019,-75.2731",
    "place": "Sauquoit, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 106,
+   "display": "Ellie Jent",
+   "text": "Provided extensive historical research and content for JCEO's 60th-anniversary news feature, Jun 2026",
+   "source": "Sun Community News",
+   "url": "https://suncommunitynews.com/news/126170/going-strong-at-60-jceo-marks-a-milestone/",
+   "published": "2026-06-18",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 97,
@@ -434,6 +470,18 @@
    "place_src": "profile"
   },
   {
+   "di": 600,
+   "display": "Peter Johnson",
+   "text": "Named Principal Investigator for Ombra's $1,999,956 U.S. Army SBIR Phase II 'Touchless Biometrics – Capture and Matching (TB-CAM)' award, Aug 2025 (SBIR.gov)",
+   "source": "SBIR.gov",
+   "url": "https://www.sbir.gov/awards/215401",
+   "published": "2025-08-26",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 375,
    "display": "Bryan Noble",
    "text": "Crewed a DEC vessel that escorted the USS New York into New York Harbor for the Fleet Week Parade of Ships, May 2025",
@@ -487,6 +535,18 @@
    "text": "Named to SUNY Canton's Dean's List for Fall 2024 as a Health Care Management student, listed as Kayleigh Peets (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "https://www.canton.edu/news/2025/honorsf24.php?sfnsn=mo",
+   "published": "2025-01-08",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 422,
+   "display": "Alexis Sullivan",
+   "text": "Named to SUNY Canton's President's List for Fall 2024 as a Bachelor of Science in Nursing student (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2025/honorsf24.php",
    "published": "2025-01-08",
    "fresh": false,
    "pid": "44.5956,-75.1691",
