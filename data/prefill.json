@@ -6,10 +6,10 @@
   {
    "key": "sf:peter-johnson",
    "display": "Peter Johnson",
-   "field": "companies",
+   "field": "groups",
    "value": "U.S. Army",
-   "conf": 74,
-   "id": "pf-b1b5881616"
+   "conf": 100,
+   "id": "pf-60ec2058de"
   },
   {
    "key": "sf:murray",
@@ -44,7 +44,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 19,
+   "tentative_floor": 18,
    "shelved": 2,
    "corroboration": 1
   },
@@ -55,16 +55,6 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
-    "rules": [
-     "tentative_floor"
-    ]
-   },
-   {
-    "id": "pf-a4c989c515",
-    "key": "cashhyyy",
-    "display": "Cashlynn Colbert",
-    "field": "location_on_file",
-    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
