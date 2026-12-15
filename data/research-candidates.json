@@ -24323,6 +24323,140 @@
    "fields": {},
    "published": "2020-12-05",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261214-sf-carol-harris-huckle-listed-as-the-wife-of-alan-huckle-son-of",
+   "name": "sf:carol-harris-huckle",
+   "display": "Carol Harris Huckle",
+   "run_date": "2026-12-14",
+   "run_label": "Daily rotation (PM)",
+   "category": "sensitive",
+   "claim": "Bing Huckle's obituary names his son Alan's wife as Carol. Bing Huckle was a former director of campus safety at Clarkson University, and a celebration of his life is to be held in Potsdam, New York.",
+   "file_text": "Listed as the wife of Alan Huckle, son of Bing Huckle, former Clarkson University director of campus safety, in Bing Huckle's obituary, Aug 2025",
+   "source": "QRZ Forums (Legacy.com obituary)",
+   "url": "https://forums.qrz.com/index.php?threads/bingferd-e-huckle-wb2sxn-sk-august-31-2025.965749/",
+   "anchors": [
+    "Potsdam, NY",
+    "Clarkson University Campus Safety & Security"
+   ],
+   "quote": "He is survived by his beloved wife of nearly sixty years, Ruth Ann; sons, Alan (Carol) and Adam; grandchildren, Brandon, Joshua (Katie) and Macy; and great grandchildren Avery and Rhys.",
+   "missing_gate": "This is about Carol's family, so I always check with you first.",
+   "confidence": 52,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 15,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2025-08-31",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261214-ct-ben-hull-moved-an-amendment-to-the-county-women-s",
+   "name": "ct:ben hull",
+   "display": "Ben Hull",
+   "run_date": "2026-12-14",
+   "run_label": "Compounding lane",
+   "category": "source",
+   "claim": "At the St. Lawrence County Board of Legislators meeting on Mar 2, 2026, Ben Hull moved an amendment to the Women's History Month resolution defining a woman as a person born as a biological female. The amendment failed 6-6 with one abstention, and the resolution passed.",
+   "file_text": "Moved an amendment to the county Women's History Month resolution that failed 6-6 at the St. Lawrence County Board of Legislators meeting, Mar 2026",
+   "source": "OpenNewYork",
+   "url": "https://stlawrencecounty.myopennewyork.org/meetings/2026-03-02-women-s-history-month-resolution-sparks-6-6-amendment-showdown-board-also-oks-30-b4160920-a1c3-4db4-96c6-4feb89def058",
+   "anchors": [
+    "St. Lawrence County Legislature"
+   ],
+   "quote": "Legislator Hull's amendment defining a woman as \"a person born as a biological female\" failed 6-6 with one abstention; the original resolution then passed.",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 10,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "2026-03-02",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261214-sf-annika-greco-authored-what-connects-generosity-and-le",
+   "name": "sf:annika-greco",
+   "display": "Annika Greco",
+   "run_date": "2026-12-14",
+   "run_label": "Compounding lane",
+   "category": "source",
+   "claim": "Annika Greco Thompson wrote 'What connects generosity and Lent?' for the Evangelical Alliance on Feb 26, 2025, about Stewardship's relaunched 40 Acts Lent campaign.",
+   "file_text": "Authored 'What connects generosity and Lent?' for the Evangelical Alliance, Feb 2025",
+   "source": "Evangelical Alliance",
+   "url": "https://www.eauk.org/news-and-views/what-connects-generosity-and-lent",
+   "anchors": [
+    "Stewardship",
+    "married name Annika Greco Thompson"
+   ],
+   "quote": "Annika Greco Thompson illustrates why Lent can be a great opportunity to demonstrate God's compassion and generosity",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 74,
+   "confidence_parts": {
+    "identity": 38,
+    "source": 20,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "2025-02-26",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261214-sf-annika-greco-appeared-as-guest-on-stewardship-s-activ",
+   "name": "sf:annika-greco",
+   "display": "Annika Greco",
+   "run_date": "2026-12-14",
+   "run_label": "Compounding lane",
+   "category": "source",
+   "claim": "Annika Greco Thompson was the guest on Stewardship's Active Generosity podcast, Episode 8, in August 2025, talking about her work as a Growth and Relationships Manager with professional advisers and wealthy Christian donors.",
+   "file_text": "Appeared as guest on Stewardship's Active Generosity podcast, Episode 8, 'Generosity as a ministry of reconciliation', Aug 2025",
+   "source": "Stewardship",
+   "url": "https://www.stewardship.org.uk/sites/default/files/2025-08/Active%20Generosity%20Ep%208%20Annika%20Greco%20Thompson%20transcript.pdf",
+   "anchors": [
+    "Stewardship",
+    "Growth and Relationships Manager role"
+   ],
+   "quote": "today, I'm delighted to be joined by my colleague Annika as a growth and relationships manager for stewardship. Annika engages with two main audiences, firstly, professional advisors like wealth managers and financial advisors, about why and how to speak with their clients about charitable giving, a",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 76,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 20,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "2025-08-07",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261214-dr-angelesfelix-go-be-international-lists-el-salvador-am",
+   "name": "dr.angelesfelix",
+   "display": "Angeles Felix",
+   "run_date": "2026-12-14",
+   "run_label": "Compounding lane",
+   "category": "source",
+   "claim": "Go Be International's website lists El Salvador among the countries its volunteers serve, along with Guatemala, Peru and the Dominican Republic, and reports more than 200 volunteers mobilized and more than 1,500 patients served. El Salvador is not in the list of countries on Angeles Felix's record.",
+   "file_text": "Go Be International lists El Salvador among the countries its volunteers serve",
+   "source": "Go Be International",
+   "url": "https://gobeinternational.org/",
+   "anchors": [
+    "Go Be International",
+    "Cumberland, Rhode Island"
+   ],
+   "quote": "Go Be International empowers and mobilizes volunteers to bring dental, medical, and social care to underserved communities in Guatemala, Peru, El Salvador, and the Dominican Republic.",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 62,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 12,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "expands"
   }
  ]
 }
