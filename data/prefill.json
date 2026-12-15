@@ -1,8 +1,16 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "count": 0,
  "suggestions": [],
  "auto_apply": [
+  {
+   "key": "sf:peter-johnson",
+   "display": "Peter Johnson",
+   "field": "companies",
+   "value": "U.S. Army",
+   "conf": 74,
+   "id": "pf-b1b5881616"
+  },
   {
    "key": "sf:murray",
    "display": "Murray",
@@ -36,7 +44,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 17,
+   "tentative_floor": 19,
    "shelved": 2,
    "corroboration": 1
   },
@@ -47,6 +55,16 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-a4c989c515",
+    "key": "cashhyyy",
+    "display": "Cashlynn Colbert",
+    "field": "location_on_file",
+    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
@@ -147,6 +165,16 @@
     "display": "Philip Wangerin",
     "field": "location_on_file",
     "value": "Canton, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-5b6da55f7a",
+    "key": "ct:susan buckley",
+    "display": "Susan Buckley",
+    "field": "location_on_file",
+    "value": "Potsdam, NY",
     "rules": [
      "tentative_floor"
     ]
