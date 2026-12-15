@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -24457,6 +24457,304 @@
    "fields": {},
    "published": "",
    "novelty": "expands"
+  },
+  {
+   "id": "lr-20261215-kevindaniels7-owner-of-tactics-games-llc-in-potsda",
+   "name": "kevindaniels7",
+   "display": "Kevin Daniels",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation",
+   "category": "source",
+   "claim": "FINRA BrokerCheck's report for Kevin Michael Daniels of Potsdam, New York lists him as owner of Tactics Games, LLC at 5 Market St, Potsdam since May 2016. The report says this other-business information is as provided by the broker on Form U4, so it is self-reported.",
+   "file_text": "Owner of Tactics Games, LLC in Potsdam since May 2016",
+   "source": "FINRA BrokerCheck",
+   "url": "https://files.brokercheck.finra.org/individual/individual_5951043.pdf",
+   "anchors": [
+    "Potsdam, NY",
+    "Kevin Daniels Agency"
+   ],
+   "quote": "- Owner of Tactics Games, LLC at 5 Market St in Potsdam, NY since 05/2016. Spends 10 hours/month with 8 hours during trading hours. Not investment related",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 65,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 10,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261215-sf-rachel-kushner-listed-as-a-boston-public-schools-re",
+   "name": "sf:rachel-kushner",
+   "display": "Rachel Kushner",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation",
+   "category": "close",
+   "claim": "The University of Michigan Education Policy Initiative's Boston partnership staff page lists Rachel Kushner among its Researchers and Students, grouped under Boston Public Schools. Her record already files her 2021 service on the Michigan research team for the Boston Public Schools Universal Prekindergarten study, so this page may only restate that same role.",
+   "file_text": "Listed as a Boston Public Schools researcher on the University of Michigan Education Policy Initiative Boston partnership staff page",
+   "source": "University of Michigan Education Policy Initiative",
+   "url": "https://edpolicy.umich.edu/brpp/key-staff",
+   "anchors": [
+    "University of Michigan",
+    "Boston Public Schools Universal Prekindergarten study"
+   ],
+   "quote": "###### Boston Public Schools\n\n### Rachel Kushner",
+   "missing_gate": "This one is your call: the page may only restate the Boston schools research role already on her record.",
+   "confidence": 68,
+   "confidence_parts": {
+    "identity": 38,
+    "source": 20,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261215-sf-kara-ferguson-spotlighted-as-a-graduate-adjunct-ed",
+   "name": "sf:kara-ferguson",
+   "display": "Kara Ferguson",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation",
+   "category": "source",
+   "claim": "Clarkson University Graduate School featured Dr. Kara Ferguson in a Graduate School Adjunct Spotlight post in November 2026, which points to a graduate adjunct teaching role alongside the physical therapy faculty post already on her record. The full post text sits behind a LinkedIn sign-in, so only the post title could be read.",
+   "file_text": "Spotlighted as a graduate adjunct educator by Clarkson University Graduate School, Nov 2026",
+   "source": "Clarkson University Graduate School (LinkedIn)",
+   "url": "https://www.linkedin.com/posts/clarkson-university-graduate-school_where-my-degree-took-me-thanks-to-clarkson-activity-7533241850443264001-bXoL",
+   "anchors": [
+    "Clarkson University",
+    "Physical Therapy / Lewis School of Health Sciences"
+   ],
+   "quote": "Dr. Kara Ferguson | Graduate School Adjunct Spotlight: Celebrating the Educators Behind the Graduate Experience",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 64,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 12,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261215-daniel-manor-elected-town-of-pierrepont-councilma",
+   "name": "daniel__manor",
+   "display": "Daniel Manor",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "The St. Lawrence County Board of Canvassers certifies that Dan Manor, Jr. was elected Town of Pierrepont Councilmember in the November 4, 2025 general election with 274 votes. His record already shows him serving as a Pierrepont councilman in September 2026.",
+   "file_text": "Elected Town of Pierrepont councilman in the Nov 4, 2025 general election, Nov 2025",
+   "source": "St. Lawrence County Board of Elections",
+   "url": "https://www.stlawco.gov/sites/default/files/BoardofElections/Statement%20of%20canvass_1.pdf",
+   "anchors": [
+    "Potsdam, NY",
+    "Town of Pierrepont"
+   ],
+   "quote": "TOWN OF PIERREPONT  REP, CON  274  Councilmember  Dan Manor, Jr.",
+   "missing_gate": "The canvass names a Dan Manor, Jr., but his school record says Daniel Manor III, so I am not sure the councilman is him.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 25,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2025-11-04",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261215-fdb-amber-ingram-named-as-the-wife-of-brad-ingram-amo",
+   "name": "fdb:amber_ingram",
+   "display": "Amber Ingram",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "Faye Ryan Alldredge of Oneonta, Alabama died on November 3, 2026. Her obituary lists eight surviving grandchildren, including Brad Ingram and his wife Amber. Brad Ingram is the pastor of Calvary Baptist Church in Canton, and Amber is his wife.",
+   "file_text": "Named as the wife of Brad Ingram among the grandchildren surviving Faye Ryan Alldredge of Oneonta, Alabama, in Alldredge's obituary following her death on November 3, 2026",
+   "source": "Tribute Archive",
+   "url": "https://www.tributearchive.com/obituaries/50091712/willie-faye-alldredge",
+   "anchors": [
+    "Oneonta, Alabama",
+    "Calvary Baptist Church (her husband Brad Ingram is its pastor)"
+   ],
+   "quote": "Faye is survived by her children Steve (Angela) Alldredge, Sharron Smith, Pam (Kevin) Ellis and son-in law Donny Ingram. 8 Grandchildren Brad(Amber) Ingram, Josh (Brittany) Ingram, Tyler (Autumn) Ingram, Nicole Alldredge (Graham Faulk), Jared (Amber) Smith, Alex Smith, Blake (Katie) Ellis and Luke (Sabrina) Ellis.",
+   "missing_gate": "This is about Amber's family, so I always check with you first.",
+   "confidence": 74,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 18,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261215-sf-david-irving-competed-as-an-amateur-disc-golfer-p",
+   "name": "sf:david-irving",
+   "display": "David Perry",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "PDGA results for the Spring Sling Battle of Cadyville list a David Perry of Plattsburgh, New York, PDGA #60066, as an amateur player. His record shows Latitude Bookkeeping sponsored the 2024 Schoolhouse Open disc golf tournament in Canton.",
+   "file_text": "Competed as an amateur disc golfer (PDGA #60066) from Plattsburgh and placed first in the MA2 Intermediate division at the Spring Sling Battle of Cadyville",
+   "source": "PDGA",
+   "url": "https://www.pdga.com/tour/event/50063",
+   "anchors": [
+    "Plattsburgh, New York",
+    "disc golf (Latitude Bookkeeping sponsored the Schoolhouse Open disc golf tournament)"
+   ],
+   "quote": "David Perry #60066\nAmateur\nPlattsburgh, New York, United States",
+   "missing_gate": "The results page names a David Perry of Plattsburgh, but nothing on it ties him to Latitude Bookkeeping.",
+   "confidence": 56,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 22,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261215-sf-james-harmer-was-officially-disabled-from-2012-to",
+   "name": "sf:james-harmer",
+   "display": "James Harmer",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "A Village profile page for James Harmer says he was officially disabled from 2012 to 2018 due to severe epilepsy, which had led to a medical withdrawal from college in 2007, and that he underwent brain surgery in 2017. The page repeats his own profile wording, and the employers on his record match the page.",
+   "file_text": "Was officially disabled from 2012 to 2018 due to severe epilepsy and underwent brain surgery in 2017, after which he regained his health and independence",
+   "source": "Village",
+   "url": "https://village.ai/person/james-harmer-MTUxODY3NDc4",
+   "anchors": [
+    "JH Services",
+    "Indian River Central School District",
+    "Gouverneur, New York"
+   ],
+   "quote": "From 2012 to 2018, I was officially disabled due to severe epilepsy, which had already led to a medical withdrawal from college in my second semester in 2007. In 2017, I underwent brain surgery, which allowed me to regain my health and independence.",
+   "missing_gate": "This is about James's health, so I always check with you first.",
+   "confidence": 53,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 8,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261215-sf-phyllis-paladin-mother-in-law-sally-e-paladin-died-j",
+   "name": "sf:phyllis-paladin",
+   "display": "Phyllis Paladin",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "Sally E. Paladin of White Oak, Pennsylvania died on January 4, 2023, aged 90. Her obituary names her son Lawrence G. Paladin, Jr. and his wife Phyllis among her children. Phyllis's record shows she is married to Lawrence G. Paladin Jr. of White Oak.",
+   "file_text": "Mother-in-law Sally E. Paladin died Jan 4, 2023, in White Oak, PA",
+   "source": "Tribute Archive",
+   "url": "https://www.tributearchive.com/obituaries/26825109/sally-e-paladin/",
+   "anchors": [
+    "husband Lawrence G. Paladin Jr.",
+    "White Oak, Pennsylvania"
+   ],
+   "quote": "Loving and devoted mother of Lawrence G. (Phyllis) Paladin, Jr. of White Oak, Gerald \u201cJerry\u201d (Barbara) Paladin of IN., Gary (Donna) Paladin of Bellevue and Richard \u201cRick\u201d (Natalie) Paladin of Monroeville.",
+   "missing_gate": "This is about Phyllis's family, so I always check with you first.",
+   "confidence": 76,
+   "confidence_parts": {
+    "identity": 42,
+    "source": 18,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261215-oliviamariegrant-named-miss-thousand-islands-2014-and",
+   "name": "oliviamariegrant",
+   "display": "Olivia Grant",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Backstage performer page for an Olivia Grant of Adams, New York says she was Miss Thousand Islands 2014, competed for Miss New York 2014 performing a contemporary vocal talent, and trained in vocal coaching and singing. The page is her own listing.",
+   "file_text": "Named Miss Thousand Islands 2014 and competed for Miss New York 2014, performing a contemporary vocal talent",
+   "source": "Backstage",
+   "url": "https://www.backstage.com/u/oliviagrant/",
+   "anchors": [
+    "voice concentration (vocal talent / singing training)",
+    "northern New York (Adams, NY)"
+   ],
+   "quote": "Miss Thousand Islands 2014, a year of performance and service. Competed for Miss New York 2014 and performed a contemporary vocal talent.",
+   "missing_gate": "The page names an Olivia Grant in Adams, New York, but nothing on it ties her to the Crane School at SUNY Potsdam.",
+   "confidence": 42,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 10,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261215-sf-maddy-cusworth-named-to-suny-canton-s-president-s-l",
+   "name": "sf:maddy-cusworth",
+   "display": "Maddy Cusworth",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "A research pass read SUNY Canton's Fall 2023 honors page as listing Madison Cusworth on the President's List. On a second check, her name falls in the Dean's List part of that page, which matches her record, so the President's List claim did not hold up.",
+   "file_text": "Named to SUNY Canton's President's List for Fall 2023 as an Individual Studies student",
+   "source": "SUNY Canton",
+   "url": "",
+   "anchors": [
+    "SUNY Canton",
+    "Individual Studies"
+   ],
+   "quote": "",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 10,
+   "confidence_parts": {
+    "identity": 5,
+    "source": 3,
+    "detail": 2
+   },
+   "fields": {},
+   "published": "2024-01-12",
+   "novelty": "redundant"
+  },
+  {
+   "id": "lr-20261215-sf-maddy-cusworth-named-to-suny-canton-s-president-s-l",
+   "name": "sf:maddy-cusworth",
+   "display": "Maddy Cusworth",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "A research pass read SUNY Canton's Spring 2024 honors page as listing Madison Cusworth on the President's List. On a second check, her name falls in the Dean's List part of that page, which matches her record, so the President's List claim did not hold up.",
+   "file_text": "Named to SUNY Canton's President's List for Spring 2024 as an Individual Studies student",
+   "source": "SUNY Canton",
+   "url": "",
+   "anchors": [
+    "SUNY Canton",
+    "Individual Studies"
+   ],
+   "quote": "",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 10,
+   "confidence_parts": {
+    "identity": 5,
+    "source": 3,
+    "detail": 2
+   },
+   "fields": {},
+   "published": "2024-06-17",
+   "novelty": "redundant"
   }
  ]
 }
