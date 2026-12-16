@@ -24940,6 +24940,166 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261216-abbydaniels03-identified-as-a-nurse-by-her-brother",
+   "name": "abbydaniels03",
+   "display": "Abigail Daniels",
+   "run_date": "2026-12-16",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "Daniel Paladin said in a Christian Fellowship Center sermon on September 16, 2018 that his sister Abigail Daniels is a nurse. The sermon transcript is marked as AI-generated and may contain errors.",
+   "file_text": "Identified as a nurse by her brother Daniel Paladin in a Christian Fellowship Center sermon, Sep 2018",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2018-09-16-count-it-all-joy/transcript.txt",
+   "anchors": [
+    "Christian Fellowship Center",
+    "Daniel Paladin, her brother"
+   ],
+   "quote": "so my wife and my sister Abby Abigail Daniels is my sister she's a nurse she texted her and showed her a picture and said what do you think and Abby said I'd get him checked out",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 62,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 10,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2018-09-16",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261216-danica-dunphey-led-session-1-embracing-god-s-call-a",
+   "name": "sf:danica-dunphey",
+   "display": "Danica Dunphey",
+   "run_date": "2026-12-16",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "Danica Dunphey led Session 1, 'Embracing God's Call,' at the Christian Fellowship Center women's conference on May 10, 2025. The only record is a transcript of her own talk.",
+   "file_text": "Led Session 1, 'Embracing God's Call,' at the Christian Fellowship Center women's conference, May 2025",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/may-10-2025-session-1-embracing-gods-call/transcript.txt",
+   "anchors": [
+    "Christian Fellowship Center",
+    "Madrid, NY"
+   ],
+   "quote": "My name is Danica Dunphy. I attend the CFC Madrid site.",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 65,
+   "confidence_parts": {
+    "identity": 38,
+    "source": 12,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "2025-05-10",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261216-jillian-chapman-practices-as-a-physician-assistant-p",
+   "name": "sf:jillian-chapman",
+   "display": "Jillian Chapman",
+   "run_date": "2026-12-16",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Colorado Surgical Affiliates in Grand Junction, Colorado lists a Jillian Chapman, PA-C, on its provider pages.",
+   "file_text": "Practices as a physician assistant, PA-C, with Colorado Surgical Affiliates in Grand Junction, Colorado",
+   "source": "Colorado Surgical Affiliates",
+   "url": "https://www.coloradosurgeons.com/copy-of-kristen-ohe-md-2",
+   "anchors": [
+    "Physician Assistant, PA-C"
+   ],
+   "quote": "For Jillian, being a Physician Assistant is both a privilege and a responsibility \u2014 one that allows her to make a real difference not only through treatment, but through the relationships she builds along the way.",
+   "missing_gate": "The page names a Jillian Chapman in Colorado, but nothing on it ties her to Massena or Daemen University.",
+   "confidence": 49,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 22,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261216-isreal-tyler-listed-as-a-dental-hygienist-at-4-co",
+   "name": "sf:isreal-tyler",
+   "display": "Isreal Tyler",
+   "run_date": "2026-12-16",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Intake.Dental lists an Isreal Tyler as a dental hygienist at 4 Commerce Lane in Canton, New York.",
+   "file_text": "Listed as a dental hygienist at 4 Commerce Lane in Canton, NY",
+   "source": "Intake.Dental",
+   "url": "https://intake.dental/dentists/ny/canton",
+   "anchors": [
+    "Canton, NY"
+   ],
+   "quote": "Isreal Tyler Dental Hygienist 4 Commerce Ln (315) 386-1156",
+   "missing_gate": "The page names an Isreal Tyler in Canton, but nothing on it ties him to SUNY Canton or Erie Community College.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 8,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261216-dr-angelesfelix-rhode-island-dental-license-listed-a",
+   "name": "dr.angelesfelix",
+   "display": "Angeles Felix",
+   "run_date": "2026-12-16",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "WebMD lists Dr. Angeles Felix's Rhode Island license as expired in 2026. The same page still lists her as accepting new patients at Dental Associates of Cumberland, so the two parts do not agree.",
+   "file_text": "Rhode Island dental license listed as expired, 2026",
+   "source": "WebMD",
+   "url": "https://doctor.webmd.com/doctor/angeles-felix-7ca5974b-d925-4dbf-b706-74b90e1053a4-overview",
+   "anchors": [
+    "Dental Associates of Cumberland",
+    "Cumberland, RI"
+   ],
+   "quote": "Dr. Felix holds an expired medical license in the state of Rhode Island.",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 10,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261216-zalika-ajamu-served-as-a-resource-advisor-at-mili",
+   "name": "sf:zalika-ajamu",
+   "display": "Zalika Ajamu",
+   "run_date": "2026-12-16",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "A search result suggested Zalika Ajamu held a Resource Advisor title at New York Military and Naval Affairs in 2025. The GovSalaries page itself lists her job title only as 'E', so the title could not be checked.",
+   "file_text": "Served as a Resource Advisor at Military and Naval Affairs, 2025",
+   "source": "GovSalaries",
+   "url": "https://govsalaries.com/salaries/NY/military-and-naval-affairs",
+   "anchors": [
+    "Military and Naval Affairs",
+    "U.S. Army"
+   ],
+   "quote": "| 2025 E Military and Naval Affairs | Zalika Ajamu Z | 2025 | E | Military and Naval Affairs |",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 38,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 8,
+    "detail": 5
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
