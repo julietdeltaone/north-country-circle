@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1799,
+  "total": 1801,
   "dated": 78,
-  "undated": 1721,
-  "placed": 1621,
-  "unplaced": 178,
+  "undated": 1723,
+  "placed": 1622,
+  "unplaced": 179,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 34,
-  "brief_standalone": 45,
+  "brief_attached": 33,
+  "brief_standalone": 46,
   "brief_unresolved": 1
  },
  "items": [
@@ -365,6 +365,18 @@
    "di": 167,
    "display": "Joye Levendusky",
    "text": "Placed seventh at 72 kg at the 2026 U.S. Open Championships in Las Vegas, beating Mikayla Lancaster of Menlo WC 10-0 in the seventh-place match, Apr 2026",
+   "source": "USA Wrestling",
+   "url": "https://www.themat.com/news/2026/april/24/katie-gomez-named-outstanding-wrestler-as-senior-women-s-freestyle-crowns-10-u-s-open-champions",
+   "published": "2026-04-25",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 167,
+   "display": "Joye Levendusky",
+   "text": "Placed 7th at 72 kg at the 2026 U.S. Open Championships in Las Vegas, Apr 2026",
    "source": "USA Wrestling",
    "url": "https://www.themat.com/news/2026/april/24/katie-gomez-named-outstanding-wrestler-as-senior-women-s-freestyle-crowns-10-u-s-open-champions",
    "published": "2026-04-25",
@@ -936,18 +948,6 @@
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
    "place_src": "text"
-  },
-  {
-   "di": 674,
-   "display": "Raymond Persons",
-   "text": "Held the American flag on the peak of Ghar Mountain at the Kabul Military Training Center on May 9, 2008, with Spc. Bill Rose and Staff Sgt. James Waleski, as members of Headquarters and Headquarters Company, 427th Support Battalion (New York Division of Military and Naval Affairs)",
-   "source": "New York Division of Military and Naval Affairs",
-   "url": "https://dmna.ny.gov/units/?unit=1204913129&page=featured",
-   "published": "2008-05-22",
-   "fresh": false,
-   "pid": "43.0481,-76.1474",
-   "place": "Syracuse, NY",
-   "place_src": "profile"
   },
   {
    "di": 419,
@@ -8507,6 +8507,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "St. Lawrence University",
+   "place_src": "text"
+  },
+  {
+   "di": 503,
+   "display": "Greg Lapinski",
+   "text": "Serves as a Director of the Sandstoner Foundation and as an English teacher at Potsdam Central School; gave the commencement address to the Potsdam Central Class of 2024 (Sandstoner Foundation)",
+   "source": "Sandstoner Foundation",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
    "place_src": "text"
   },
   {
@@ -17976,6 +17988,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 674,
+   "display": "Raymond Persons",
+   "text": "Held the American flag on the peak of Ghar Mountain at the Kabul Military Training Center on May 9, 2008, with Spc. Bill Rose and Staff Sgt. James Waleski, as members of Headquarters and Headquarters Company, 427th Support Battalion (New York Division of Military and Naval Affairs)",
+   "source": "New York Division of Military and Naval Affairs",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.0481,-76.1474",
+   "place": "Syracuse, NY",
+   "place_src": "profile"
   },
   {
    "di": 674,
