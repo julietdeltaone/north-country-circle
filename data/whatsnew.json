@@ -3,6 +3,22 @@
  "count": 300,
  "items": [
   {
+   "date": "2026-12-16",
+   "kind": "filed",
+   "display": "Greg Lapinski",
+   "text": "Serves as a Director of the Sandstoner Foundation and as an English teacher at Potsdam Central School; gave the commencement address to the Potsdam Central Class of 2024",
+   "source": "Sandstoner Foundation",
+   "url": "https://sandstonerfoundation.org/board"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "filed",
+   "display": "Joye Levendusky",
+   "text": "Placed 7th at 72 kg at the 2026 U.S. Open Championships in Las Vegas, Apr 2026",
+   "source": "USA Wrestling",
+   "url": "https://www.themat.com/news/2026/april/24/katie-gomez-named-outstanding-wrestler-as-senior-women-s-freestyle-crowns-10-u-s-open-champions"
+  },
+  {
    "date": "2026-12-15",
    "kind": "filed",
    "display": "Ashley Sweeney",
@@ -2385,22 +2401,6 @@
    "text": "Listed on the IETF 127 attendance roster with a Clarkson University affiliation",
    "source": "IETF Datatracker",
    "url": "https://datatracker.ietf.org/meeting/127/session/35999/attendance"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "filed",
-   "display": "Olaolu Olugbenle",
-   "text": "Graduated from Clarkson University with a BS in Electrical and Computer Engineering, May 2025",
-   "source": "ORCID",
-   "url": "https://orcid.org/0009-0008-8365-1955"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "filed",
-   "display": "Ashley Sweeney",
-   "text": "Graduated from Clarkson University in 2015 and earned an MBA there in 2019",
-   "source": "Clarkson University blog",
-   "url": "https://diy.clarkson.edu/apply-to-clarkson/undergraduate-education/clarkson-ignite-new-opportunities-from-a-new-director/"
   }
  ]
 }
