@@ -1,14 +1,14 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1795,
-  "dated": 77,
-  "undated": 1718,
-  "placed": 1617,
+  "total": 1799,
+  "dated": 78,
+  "undated": 1721,
+  "placed": 1621,
   "unplaced": 178,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 33,
+  "brief_attached": 34,
   "brief_standalone": 45,
   "brief_unresolved": 1
  },
@@ -936,6 +936,18 @@
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
    "place_src": "text"
+  },
+  {
+   "di": 674,
+   "display": "Raymond Persons",
+   "text": "Held the American flag on the peak of Ghar Mountain at the Kabul Military Training Center on May 9, 2008, with Spc. Bill Rose and Staff Sgt. James Waleski, as members of Headquarters and Headquarters Company, 427th Support Battalion (New York Division of Military and Naval Affairs)",
+   "source": "New York Division of Military and Naval Affairs",
+   "url": "https://dmna.ny.gov/units/?unit=1204913129&page=featured",
+   "published": "2008-05-22",
+   "fresh": false,
+   "pid": "43.0481,-76.1474",
+   "place": "Syracuse, NY",
+   "place_src": "profile"
   },
   {
    "di": 419,
@@ -5248,6 +5260,18 @@
   {
    "di": 466,
    "display": "Cody Benham",
+   "text": "Finished 6th in MA1 at Start It Up at Sullivan in Chittenango, New York, on Apr 26, 2026, shooting even par (58) (PDGA)",
+   "source": "PDGA",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.9747,-75.9107",
+   "place": "Watertown, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 466,
+   "display": "Cody Benham",
    "text": "Lives in Watertown, New York; hometown Honolulu, Hawaii (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -6545,6 +6569,18 @@
    "di": 688,
    "display": "Debbie Flack",
    "text": "Junior in SUNY Canton's Technological Communications program and works in the SUNY Canton Ready Center (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 688,
+   "display": "Debbie Flack",
+   "text": "Led a SUNY Canton Micro Course Monday session, 'Making Holiday Arrangements,' on Nov 30, 2026 (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
    "published": "",
@@ -11238,6 +11274,18 @@
    "display": "Jennifer-Kevin Blanchard",
    "text": "Advises the undergraduate medicinal plant concentration at Louisiana State University and developed a new course focused on the native indigenous plants of Louisiana, Mar 2025 (Mississippi State University Extension)",
    "source": "Mississippi State University Extension",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 527,
+   "display": "Jennifer-Kevin Blanchard",
+   "text": "Earned a Bachelor's in Environmental Biology from the University of Southern Mississippi in 2006 and a Master's in Earth and Environmental Science from the University of New Orleans in 2009, and worked as a research botanist for The Pollinator Partnership of North America (Crosby Arboretum)",
+   "source": "Crosby Arboretum",
    "url": "",
    "published": "",
    "fresh": false,
