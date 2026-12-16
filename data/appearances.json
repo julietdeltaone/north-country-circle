@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1793,
+  "total": 1795,
   "dated": 77,
-  "undated": 1716,
-  "placed": 1615,
+  "undated": 1718,
+  "placed": 1617,
   "unplaced": 178,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -2586,6 +2586,18 @@
    "display": "Ashley Sweeney",
    "text": "Graduated from Clarkson University in 2015 and earned an MBA there in 2019 (Clarkson University blog)",
    "source": "Clarkson University blog",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 728,
+   "display": "Ashley Sweeney",
+   "text": "Quoted as Director of Clarkson Ignite on Clarkson University's annual Research and Project Showcase (RAPS), co-hosted by Clarkson Ignite, on April 17 (Clarkson University)",
+   "source": "Clarkson University",
    "url": "",
    "published": "",
    "fresh": false,
@@ -11220,6 +11232,18 @@
    "pid": "43.1566,-77.6088",
    "place": "Rochester, New York",
    "place_src": "text"
+  },
+  {
+   "di": 527,
+   "display": "Jennifer-Kevin Blanchard",
+   "text": "Advises the undergraduate medicinal plant concentration at Louisiana State University and developed a new course focused on the native indigenous plants of Louisiana, Mar 2025 (Mississippi State University Extension)",
+   "source": "Mississippi State University Extension",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 527,
