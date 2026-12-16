@@ -4,14 +4,6 @@
  "suggestions": [],
  "auto_apply": [
   {
-   "key": "sf:greg-lapinski",
-   "display": "Greg Lapinski",
-   "field": "specialty",
-   "value": "Teaching",
-   "conf": 90,
-   "id": "pf-7ed0bf102b"
-  },
-  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
