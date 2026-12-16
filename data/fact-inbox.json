@@ -8675,6 +8675,58 @@
    "pattern": "milestone",
    "source": "Federal Communications Commission",
    "url": "https://docs.fcc.gov/public/attachments/DA-10-1483A1.pdf"
+  },
+  {
+   "anchor": "Clarkson Ignite \u00b7 Potsdam",
+   "batch": "PM run + compounding lane \u2014 Dec 15, 2026",
+   "display": "Ashley Sweeney",
+   "fact": "Ashley Sweeney was quoted as Director of Clarkson Ignite on Clarkson University's annual Research and Project Showcase (RAPS), co-hosted by Clarkson Ignite, on April 17.",
+   "id": "fi-20261215-ashley-sweeney-ashley-sweeney-was-quoted-as-director-of",
+   "key": "sf:ashley-sweeney",
+   "learned": "2026-12-15",
+   "name": "sf:ashley-sweeney",
+   "pattern": "milestone",
+   "source": "Clarkson University",
+   "url": "https://www.clarkson.edu/news-events/hundreds-clarkson-students-present-research-annual-showcase"
+  },
+  {
+   "anchor": "Louisiana State University \u00b7 Horticulture",
+   "batch": "PM run + compounding lane \u2014 Dec 15, 2026",
+   "display": "Jennifer-Kevin Blanchard",
+   "fact": "Jennifer Blanchard advises the undergraduate medicinal plant concentration at Louisiana State University and developed a new course focused on the native indigenous plants of Louisiana, in March 2025.",
+   "id": "fi-20261215-jennifer-kevin-blanchard-jennifer-blanchard-advises-the-undergrad",
+   "key": "sf:jennifer-kevin-blanchard",
+   "learned": "2026-12-15",
+   "name": "sf:jennifer-kevin-blanchard",
+   "pattern": "milestone",
+   "source": "Mississippi State University Extension",
+   "url": "https://reg.extension.msstate.edu/reg/event_page.aspx?ek=0081-0004-6db17c10fe7e4b419acce158a53bbed5"
+  },
+  {
+   "anchor": "Louisiana State University \u00b7 Horticulture",
+   "batch": "PM run + compounding lane \u2014 Dec 15, 2026",
+   "display": "Jennifer-Kevin Blanchard",
+   "fact": "Jennifer Blanchard earned a Bachelor's in Environmental Biology from the University of Southern Mississippi in 2006 and a Master's in Earth and Environmental Science from the University of New Orleans in 2009, and worked as a research botanist for The Pollinator Partnership of North America.",
+   "id": "fi-20261215-jennifer-kevin-blanchard-jennifer-blanchard-earned-a-bachelor-s-i",
+   "key": "sf:jennifer-kevin-blanchard",
+   "learned": "2026-12-15",
+   "name": "sf:jennifer-kevin-blanchard",
+   "pattern": "new_credential",
+   "source": "Crosby Arboretum",
+   "url": "http://crosbyarboretum.msstate.edu/events/2024/06/61-medicinal-plants-gardens-southeast"
+  },
+  {
+   "anchor": "U.S. Army \u00b7 Syracuse",
+   "batch": "PM run + compounding lane \u2014 Dec 15, 2026",
+   "display": "Raymond Persons",
+   "fact": "Raymond Persons held the American flag on the peak of Ghar Mountain at the Kabul Military Training Center on May 9, 2008, with Spc. Bill Rose and Staff Sgt. James Waleski, as members of Headquarters and Headquarters Company, 427th Support Battalion.",
+   "id": "fi-20261215-raymond-persons-raymond-persons-held-the-american-flag-o",
+   "key": "sf:raymond-persons",
+   "learned": "2026-12-15",
+   "name": "sf:raymond-persons",
+   "pattern": "milestone",
+   "source": "New York Division of Military and Naval Affairs",
+   "url": "https://dmna.ny.gov/units/?unit=1204913129&page=featured"
   }
  ],
  "patterns": {
