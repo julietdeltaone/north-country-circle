@@ -24755,6 +24755,191 @@
    "fields": {},
    "published": "2024-06-17",
    "novelty": "redundant"
+  },
+  {
+   "id": "lr-20261215-mayaatchan-authored-a-perficient-blog-post-on-r",
+   "name": "mayaatchan",
+   "display": "Maya M. Atchan",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "Maya Atchan wrote a Perficient blog post on real-time journeys in Dynamics 365, published December 11, 2025.",
+   "file_text": "Authored a Perficient blog post on real-time journeys in Dynamics 365, Dec 2025",
+   "source": "Perficient Blogs",
+   "url": "https://blogs.perficient.com/what-makes-real-time-journeys-in-dynamics-365-so-powerful/",
+   "anchors": [
+    "Potsdam, New York"
+   ],
+   "quote": "What Makes Real-Time Journeys in Dynamics 365 So Powerful?",
+   "missing_gate": "The page names a Maya Atchan at Perficient, but nothing on it ties her to Potsdam or SUNY Canton.",
+   "confidence": 38,
+   "confidence_parts": {
+    "identity": 14,
+    "source": 14,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2025-12-11",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261215-sf-scott-hanlin-honored-at-the-ohio-ems-star-of-life",
+   "name": "sf:scott-hanlin",
+   "display": "Scott Hanlin",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Scott Hanlin was a Boardman, Ohio firefighter who treated a heart-attack victim with an AED and was to be honored at the Ohio EMS Star of Life Awards.",
+   "file_text": "Honored at the Ohio EMS Star of Life Awards as a Boardman, Ohio firefighter who treated a heart-attack victim with an AED",
+   "source": "Vindy Archives (The Vindicator)",
+   "url": "https://vindyarchives.com/news/2013/may/15/couple-firefighters-to-receive-award/",
+   "anchors": [
+    "firefighter (Northpole Fire Company)"
+   ],
+   "quote": "Capt. Brian Barber and firefighters Jon Lewis, Jeff Gallimore and Scott Hanlin then treated Hadley with an automated external defibrillator, or an AED.",
+   "missing_gate": "The page names a firefighter Scott Hanlin in Ohio, but nothing on it ties him to the Northpole Fire Company.",
+   "confidence": 34,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 14,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261215-sf-michelle-chartier-family-physician-do-at-munson-health",
+   "name": "sf:michelle-chartier",
+   "display": "Michelle Chartier",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Michelle Chartier, DO is a Michigan family physician at Munson Healthcare Charlevoix Hospital who earned her medical degree from A.T. Still University.",
+   "file_text": "Family physician (DO) at Munson Healthcare Charlevoix Hospital in Michigan, with a medical degree from A.T. Still University",
+   "source": "WebMD",
+   "url": "https://doctor.webmd.com/doctor/michelle-chartier-4e9927df-fb7e-4c8d-a39d-0a6848571b61-overview",
+   "anchors": [
+    "North Bangor, New York"
+   ],
+   "quote": "With 30 years in family medicine, Dr. Michelle Chartier brings extensive experience to her practice at Munson Healthcare Charlevoix Hospital in northern Michigan. She sees patients at locations in Charlevoix and Harbor Springs.",
+   "missing_gate": "The page names a doctor Michelle Chartier in Michigan, but nothing on it ties her to North Bangor or nursing.",
+   "confidence": 25,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 10,
+    "detail": 7
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261215-sf-sam-rusaw-listed-as-a-groomsman-for-kyle-bagge",
+   "name": "sf:sam-rusaw",
+   "display": "Sam Rusaw",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Sam Rusaw was listed as a groomsman for Kyle Baggett on a Zola wedding page that describes a friendship going back to 2002.",
+   "file_text": "Listed as a groomsman for Kyle Baggett",
+   "source": "Zola",
+   "url": "https://www.zola.com/wedding/mandkbaggett/wedding_party",
+   "anchors": [
+    "New Testament Church"
+   ],
+   "quote": "Sam, one of Kyle's closet and longest friendships. These two have been getting themselves into and sometimes out of trouble since 2002.",
+   "missing_gate": "The page names a Sam Rusaw, but nothing on it ties him to New Testament Church or the North Country.",
+   "confidence": 30,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 10,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261215-sf-rosie-hoover-named-to-belmont-university-s-dean-s",
+   "name": "sf:rosie-hoover",
+   "display": "Rosie Hoover",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "A research pass read Belmont University's Spring 2025 Dean's List page as naming Rosie Hoover. On a second check the opened page text did not show her name, so the claim did not hold up.",
+   "file_text": "Named to Belmont University's Dean's List for the Spring 2025 semester",
+   "source": "Belmont University",
+   "url": "",
+   "anchors": [
+    "Belmont University",
+    "Potsdam, New York"
+   ],
+   "quote": "",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 10,
+   "confidence_parts": {
+    "identity": 5,
+    "source": 3,
+    "detail": 2
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261215-sf-cody-benham-finished-9th-in-ma2-at-the-discy-twi",
+   "name": "sf:cody-benham",
+   "display": "Cody Benham",
+   "run_date": "2026-12-15",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "PDGA results list Cody Benham of Watertown, PDGA #288527, as finishing 9th in MA2 at the Discy Twins Classic 1, shooting +7 (62). The event date appears only in PDGA search listings, not on the opened results page.",
+   "file_text": "Finished 9th in MA2 at the Discy Twins Classic 1, shooting +7 (62)",
+   "source": "PDGA",
+   "url": "https://www.pdga.com/tour/event/78527",
+   "anchors": [
+    "Watertown, New York",
+    "PDGA #288527"
+   ],
+   "quote": "Cody Benham #288527 Amateur Watertown, New York, United States | 9 | 8.00 | Cody Benham | 288527 |  | +7 | 62 | 820 | 62 |",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 62,
+   "confidence_parts": {
+    "identity": 38,
+    "source": 16,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261215-ally-dubbioso-employed-at-lakeland-central-schools",
+   "name": "ally.dubbioso",
+   "display": "Ally Dubbioso",
+   "run_date": "2026-12-15",
+   "run_label": "Compounding lane",
+   "category": "source",
+   "claim": "GovSalaries lists an Allison Dubbioso as employed at Lakeland Central Schools in 2026, with reported pay of $2,439. Ally Dubbioso's full first name is Allison, she went to Lakeland High School in Shrub Oak, and she earned a SUNY Potsdam education degree in 2023.",
+   "file_text": "Employed at Lakeland Central Schools in 2026",
+   "source": "GovSalaries",
+   "url": "https://govsalaries.com/dubbioso-allison-224157996",
+   "anchors": [
+    "Lakeland High School in Shrub Oak",
+    "full first name Allison"
+   ],
+   "quote": "Allison Dubbioso in 2026 was employed at Lakeland Central Schools and had a reported pay of $2,439, according to public records.",
+   "missing_gate": "This follows from something already on Ally's record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 58,
+   "confidence_parts": {
+    "identity": 26,
+    "source": 14,
+    "detail": 18
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
