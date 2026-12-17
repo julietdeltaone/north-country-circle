@@ -6,18 +6,10 @@
   {
    "key": "emma_morse315",
    "display": "Emma Morse",
-   "field": "companies",
+   "field": "groups",
    "value": "U.S. Air Force",
-   "conf": 74,
-   "id": "pf-e127ba00fb"
-  },
-  {
-   "key": "noah_adams24",
-   "display": "Noah Adams",
-   "field": "specialty",
-   "value": "Teaching",
-   "conf": 90,
-   "id": "pf-0a48535887"
+   "conf": 100,
+   "id": "pf-1e23f4f81b"
   },
   {
    "key": "sf:murray",
@@ -52,7 +44,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 18,
+   "tentative_floor": 17,
    "shelved": 2,
    "corroboration": 1
   },
@@ -163,16 +155,6 @@
     "display": "Philip Wangerin",
     "field": "location_on_file",
     "value": "Canton, NY",
-    "rules": [
-     "tentative_floor"
-    ]
-   },
-   {
-    "id": "pf-5b6da55f7a",
-    "key": "ct:susan buckley",
-    "display": "Susan Buckley",
-    "field": "location_on_file",
-    "value": "Potsdam, NY",
     "rules": [
      "tentative_floor"
     ]
