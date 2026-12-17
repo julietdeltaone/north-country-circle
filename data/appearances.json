@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1814,
+  "total": 1819,
   "dated": 84,
-  "undated": 1730,
-  "placed": 1634,
+  "undated": 1735,
+  "placed": 1639,
   "unplaced": 180,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -2092,6 +2092,18 @@
   {
    "di": 431,
    "display": "Annika Greco",
+   "text": "Appeared as guest on Stewardship's Active Generosity podcast, Episode 8, 'Generosity as a ministry of reconciliation', Aug 2025 (Stewardship)",
+   "source": "Stewardship",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "53.4084,-2.9916",
+   "place": "Liverpool, England",
+   "place_src": "profile"
+  },
+  {
+   "di": 431,
+   "display": "Annika Greco",
    "text": "Authored 'Be generous: pass on values and vision, not just wealth' for Seen & Unseen, Nov 2025 (Seen & Unseen)",
    "source": "Seen & Unseen",
    "url": "",
@@ -2130,6 +2142,18 @@
    "display": "Annika Greco",
    "text": "Authored 'What connects Thanksgiving, Black Friday, and Giving Tuesday?' for Seen & Unseen, Nov 2026 (Seen & Unseen)",
    "source": "Seen & Unseen",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "53.4084,-2.9916",
+   "place": "Liverpool, England",
+   "place_src": "profile"
+  },
+  {
+   "di": 431,
+   "display": "Annika Greco",
+   "text": "Authored 'What connects generosity and Lent?' for the Evangelical Alliance, Feb 2025 (Evangelical Alliance)",
+   "source": "Evangelical Alliance",
    "url": "",
    "published": "",
    "fresh": false,
@@ -3707,6 +3731,18 @@
    "fresh": false,
    "pid": "44.6942,-75.4863",
    "place": "Ogdensburg, New York",
+   "place_src": "text"
+  },
+  {
+   "di": 448,
+   "display": "Brayden Amo",
+   "text": "Issued a Uniform Traffic Ticket for no/inadequate plate lamps in Potsdam, Jul 31, 2018 (Potsdam Police Department Blotter)",
+   "source": "Potsdam Police Department Blotter",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
    "place_src": "text"
   },
   {
@@ -15137,6 +15173,30 @@
    "di": 573,
    "display": "Maddy Cusworth",
    "text": "Named to SUNY Canton's Dean's List for Spring 2024 as an Individual Studies student (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 573,
+   "display": "Maddy Cusworth",
+   "text": "Named to SUNY Canton's President's List for Fall 2023 as an Individual Studies student (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 573,
+   "display": "Maddy Cusworth",
+   "text": "Named to SUNY Canton's President's List for Spring 2024 as an Individual Studies student (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
    "published": "",
