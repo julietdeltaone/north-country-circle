@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -25367,6 +25367,278 @@
    },
    "fields": {},
    "published": "2025-04",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-sf-brayden-amo-engaged-to-caroline-pinto-with-a-wed",
+   "name": "sf:brayden-amo",
+   "display": "Brayden Amo",
+   "run_date": "2026-12-17",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Zola wedding website for Caroline Pinto and Brayden Amo says the couple met at House Denver, started dating August 13, got engaged October 24, and will marry December 18 at that church. The site is the couple's own and shows no year.",
+   "file_text": "Engaged to Caroline Pinto, with a wedding planned at House Denver in Denver, Colorado",
+   "source": "Zola",
+   "url": "https://www.zola.com/wedding/caroline-brayden",
+   "anchors": [
+    "Brayden Amo (name)",
+    "Denver, Colorado (House Denver)"
+   ],
+   "quote": "We officially started dating on August 13, got engaged on October 24, and on December 18, we will enter into the covenant of marriage right where it all began.",
+   "missing_gate": "The wedding site names a Brayden Amo in Denver, but nothing on it ties him to Ogdensburg or his North Country record.",
+   "confidence": 35,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 8,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-sf-brayden-amo-issued-a-uniform-traffic-ticket-for",
+   "name": "sf:brayden-amo",
+   "display": "Brayden Amo",
+   "run_date": "2026-12-17",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "The Potsdam Village Police blotter for July 31, 2018 lists Brayden D. Amo, 18, of Ogdensburg, as issued a Uniform Traffic Ticket for no/inadequate plate lamps.",
+   "file_text": "Issued a Uniform Traffic Ticket for no/inadequate plate lamps in Potsdam, Jul 31, 2018",
+   "source": "Potsdam Police Department Blotter",
+   "url": "https://www.scribd.com/document/385187367/Potsdam-Village-Police-Dept-blotter-July-31-2018",
+   "anchors": [
+    "Brayden D. Amo (name)",
+    "Ogdensburg, New York (hometown)"
+   ],
+   "quote": "The above listed subject was issued a Uniform Traffic Ticket for the above listed charge after patrol observed the defendant traveling on Elm Street with no/inadequate plate lamps.",
+   "missing_gate": "This is a police blotter item from when Brayden was 18, so I always check with you first.",
+   "confidence": 70,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 18,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2018-07-31",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-sf-grace-lapointe-graduated-from-stonehill-college-wit",
+   "name": "sf:grace-lapointe",
+   "display": "Grace LaPointe",
+   "run_date": "2026-12-17",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "The main Grace Lapointe found on the web is a disability writer who graduated from Stonehill College with a B.A. in English in 2011. Nothing found ties her to the Vermont Air National Guard or Fairfax Rescue facts on this record.",
+   "file_text": "Graduated from Stonehill College with a B.A. in English in 2011",
+   "source": "The Deaf Poets Society",
+   "url": "https://www.deafpoetssociety.com/author-artist-biographies-issue-3",
+   "anchors": [
+    "Grace Lapointe (name only)"
+   ],
+   "quote": "She graduated from Stonehill College with a B. A. in English in 2011.",
+   "missing_gate": "The page names a Grace Lapointe at Stonehill College, but nothing on it ties her to the Guard or rescue facts on this record.",
+   "confidence": 20,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 8,
+    "detail": 4
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-noah-adams24-played-defense-for-st-lawrence-centr",
+   "name": "noah_adams24",
+   "display": "Noah Adams",
+   "run_date": "2026-12-17",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Elite Prospects lists a Noah Adams, born 2002 in New York, as a defenseman for St. Lawrence Central High in 2019-20, with 82 games, 12 goals, 38 assists, and 50 points.",
+   "file_text": "Played defense for St. Lawrence Central High hockey in 2019-20, with 12 goals and 38 assists in 82 games",
+   "source": "Elite Prospects",
+   "url": "https://www.eliteprospects.com/team/23508/st-lawrence-central-high/2019-2020",
+   "anchors": [
+    "Noah Adams (name)",
+    "St. Lawrence Central High, Brasher Falls, New York"
+   ],
+   "quote": "Noah Adams (D) | 82 | 12 | 38 | 50",
+   "missing_gate": "The page names a Noah Adams at a Brasher Falls school, but nothing on it ties him to New Testament Church, the one fact on this record.",
+   "confidence": 35,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 12,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-noah-adams24-appointed-as-a-teacher-aide-by-brash",
+   "name": "noah_adams24",
+   "display": "Noah Adams",
+   "run_date": "2026-12-17",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Brasher Falls Central School District board minutes from August 21, 2023 appoint a Noah Adams as a Teacher Aide effective September 1, 2023.",
+   "file_text": "Appointed as a Teacher Aide by Brasher Falls Central School District, effective Sep 1, 2023",
+   "source": "Brasher Falls Central School District",
+   "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2250/BFCSD/3556900/Agenda.8-21-23.pdf",
+   "anchors": [
+    "Noah Adams (name)",
+    "Brasher Falls Central School District"
+   ],
+   "quote": "Motion that the Board of Education, upon the recommendation of Mr. Rose, Superintendent of Schools, appoints the following individuals as Teacher Aides, effective September 1, 2023, with salary according to the Teamsters\u2019 Contract:",
+   "missing_gate": "The minutes name a Noah Adams in Brasher Falls, but nothing on them ties him to New Testament Church, the one fact on this record.",
+   "confidence": 35,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 14,
+    "detail": 6
+   },
+   "fields": {},
+   "published": "2023-08-21",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-emily-g-ramer-listed-as-a-tennessee-senior-in-the",
+   "name": "emily_g_ramer",
+   "display": "Emily Ramer",
+   "run_date": "2026-12-17",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "The 2018 Home Life Academy Senior Yearbook lists an Emily Ramer of Tennessee among its seniors, on page 73.",
+   "file_text": "Listed as a Tennessee senior in the Home Life Academy Senior Yearbook, 2018",
+   "source": "Home Life Academy Senior Yearbook",
+   "url": "https://online.flipbuilder.com/prfm/xmqx/files/basic-html/page73.html",
+   "anchors": [
+    "Emily Ramer (name)",
+    "Home Life Academy",
+    "Tennessee"
+   ],
+   "quote": "Eden Rainey, Tennessee Emily Ramer, Tennessee Breanna Ramirez, Tennessee Garrett Ramsey, Tennessee Anisa Randall, Tennessee Aubrey Rathbun, Tennessee Trevor Reader, Florida",
+   "missing_gate": "The yearbook names an Emily Ramer in Tennessee, but nothing on the page ties her to Memphis or the University of Memphis.",
+   "confidence": 45,
+   "confidence_parts": {
+    "identity": 22,
+    "source": 13,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2018",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-dgruneisen-son-of-erwin-william-gruneisen-and-e",
+   "name": "dgruneisen",
+   "display": "Don Gruneisen",
+   "run_date": "2026-12-17",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "PraBook's page on Donald W. Gruneisen, born in Gouverneur, New York, names his parents as Erwin William Gruneisen and Elaine A. (Reynolds) Gruneisen.",
+   "file_text": "Son of Erwin William Gruneisen and Elaine A. (Reynolds) Gruneisen",
+   "source": "PraBook",
+   "url": "https://prabook.com/web/donald_w.gruneisen/3555294",
+   "anchors": [
+    "Gouverneur, New York hometown",
+    "Clarkson University degrees",
+    "Nicholville Telephone Company"
+   ],
+   "quote": "Gruneisen, Donald W. was born in Gouverneur, New York, United States. Son of Erwin William and Elaine A. (Reynolds) Gruneisen.",
+   "missing_gate": "This is about Don's family, so I always check with you first.",
+   "confidence": 75,
+   "confidence_parts": {
+    "identity": 42,
+    "source": 15,
+    "detail": 18
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-sf-caleb-froats-son-of-jason-froats-and-katie-logan",
+   "name": "sf:caleb-froats",
+   "display": "Caleb Froats",
+   "run_date": "2026-12-17",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "The Madrid-Waddington June 2022 newsletter names Caleb Froats's parents and stepparents: his father Jason Froats and mother Katie Logan, and stepparents Sandra Froats and Jason Curran.",
+   "file_text": "Son of Jason Froats and Katie Logan, and stepson of Sandra Froats and Jason Curran",
+   "source": "Madrid-Waddington Central School",
+   "url": "https://www.mwcsk12.org/Downloads/June(1)%202022.pdf",
+   "anchors": [
+    "Madrid-Waddington Central School Class of 2022",
+    "Crane School of Music at SUNY Potsdam, Music Business"
+   ],
+   "quote": "Caleb is the son of Jason Froats and Katie Logan and the stepson of Sandra Froats and Jason Curran.",
+   "missing_gate": "This is about Caleb's family, so I always check with you first.",
+   "confidence": 90,
+   "confidence_parts": {
+    "identity": 46,
+    "source": 26,
+    "detail": 18
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-benlevendusky-taught-gym-every-friday-at-christian",
+   "name": "benlevendusky",
+   "display": "Ben Levendusky",
+   "run_date": "2026-12-17",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "In his own CFC sermons, Ben Levendusky said he pastored on staff in Gallupville for about 14 years before a September 2010 call to Madrid, and that in 2019 he taught gym every Friday at Christian Fellowship Academy. Both claims come only from his own sermon testimony, so they did not pass checking.",
+   "file_text": "Taught gym every Friday at Christian Fellowship Academy, 2019",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/may-26-2024-radical-obedience/transcript.txt",
+   "anchors": [
+    "Ben Levendusky (name)",
+    "Christian Fellowship Center Madrid",
+    "Christian Fellowship Academy"
+   ],
+   "quote": "But I remember in September 2010, the Lord spoke to me out of Genesis 12, leave your father's country and go to a land I'll show you. And, you know, at that point I was in my father's country. I was in Gallupville. I'd been in a ministry and on staff there pastoring for 14 years in 2010 already and 14, 13, 14 years.",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 4,
+    "detail": 6
+   },
+   "fields": {},
+   "published": "2024-05-26",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-sf-nanette-yervasi-holt-listed-as-medical-support-staff-at-p",
+   "name": "sf:nanette-yervasi-holt",
+   "display": "Nanette Yervasi Holt",
+   "run_date": "2026-12-17",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "A GovSalaries search snippet suggested Nanette Holt worked as Medical Support Staff at Potsdam Central Schools in 2026. The page itself lists her job title as N/A, so the claim did not hold up.",
+   "file_text": "Listed as Medical Support Staff at Potsdam Central Schools in 2026",
+   "source": "GovSalaries",
+   "url": "https://govsalaries.com/salaries/NY/potsdam-central-schools?page=2",
+   "anchors": [
+    "Nanette Holt (name)",
+    "Potsdam Central Schools (employer)"
+   ],
+   "quote": "| 2026 N/A Potsdam Central Schools | Nanette Holt E | 2026 | N/A | Potsdam Central Schools |",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 15,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 4,
+    "detail": 3
+   },
+   "fields": {},
+   "published": "",
    "novelty": "new"
   }
  ]
