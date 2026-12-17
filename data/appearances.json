@@ -1,11 +1,11 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1819,
+  "total": 1838,
   "dated": 84,
-  "undated": 1735,
-  "placed": 1639,
-  "unplaced": 180,
+  "undated": 1754,
+  "placed": 1656,
+  "unplaced": 182,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 36,
@@ -1922,6 +1922,18 @@
    "place_src": "text"
   },
   {
+   "di": 427,
+   "display": "Amber Ingram",
+   "text": "Named as the wife of Brad Ingram among the grandchildren surviving Faye Ryan Alldredge of Oneonta, Alabama, in Alldredge's obituary following her death on November 3, 2026 (Tribute Archive)",
+   "source": "Tribute Archive",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 682,
    "display": "Andrew Fox",
    "text": "Organized the July 2018 U-Haul unload welcome for Eric Trelease’s return to the North Country at Christian Fellowship Center in Madrid (Email, Jul 2018)",
@@ -3724,6 +3736,18 @@
   {
    "di": 448,
    "display": "Brayden Amo",
+   "text": "Engaged to Caroline Pinto, with a wedding planned at House Denver in Denver, Colorado (Zola)",
+   "source": "Zola",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "39.7392,-104.9903",
+   "place": "Denver",
+   "place_src": "text"
+  },
+  {
+   "di": 448,
+   "display": "Brayden Amo",
    "text": "Hometown Ogdensburg, New York; lives in Denver, Colorado (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -4504,6 +4528,18 @@
   {
    "di": 726,
    "display": "Caleb Froats",
+   "text": "Son of Jason Froats and Katie Logan, and stepson of Sandra Froats and Jason Curran (Madrid-Waddington Central School)",
+   "source": "Madrid-Waddington Central School",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid",
+   "place_src": "text"
+  },
+  {
+   "di": 726,
+   "display": "Caleb Froats",
    "text": "Worked as a shop helper for Northern Mechanicals, Inc. while at Madrid-Waddington, and served his community by singing the National Anthem at local sporting events and umpiring Little League baseball in Madrid and Waddington (Madrid-Waddington Central School)",
    "source": "Madrid-Waddington Central School",
    "url": "",
@@ -4619,6 +4655,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 456,
+   "display": "Carol Harris Huckle",
+   "text": "Listed as the wife of Alan Huckle, son of Bing Huckle, former Clarkson University director of campus safety, in Bing Huckle's obituary, Aug 2025 (QRZ Forums (Legacy.com obituary))",
+   "source": "",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
    "place_src": "text"
   },
   {
@@ -5417,6 +5465,18 @@
    "di": 466,
    "display": "Cody Benham",
    "text": "Finished 6th in MA1 at Start It Up at Sullivan in Chittenango, New York, on Apr 26, 2026, shooting even par (58) (PDGA)",
+   "source": "PDGA",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.9747,-75.9107",
+   "place": "Watertown, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 466,
+   "display": "Cody Benham",
+   "text": "Finished 9th in MA2 at the Discy Twins Classic 1, shooting +7 (62) (PDGA)",
    "source": "PDGA",
    "url": "",
    "published": "",
@@ -6268,6 +6328,18 @@
   {
    "di": 695,
    "display": "Danica Dunphey",
+   "text": "Led Session 1, 'Embracing God's Call,' at the Christian Fellowship Center women's conference, May 2025 (Christian Fellowship Center)",
+   "source": "Christian Fellowship Center",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 695,
+   "display": "Danica Dunphey",
    "text": "Son Jameson finished high school (Danica Dunphey's blog)",
    "source": "Danica Dunphey's blog",
    "url": "",
@@ -6456,6 +6528,18 @@
    "pid": "44.6995,-73.4529",
    "place": "Plattsburgh, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 477,
+   "display": "David Perry",
+   "text": "Competed as an amateur disc golfer (PDGA #60066) from Plattsburgh and placed first in the MA2 Intermediate division at the Spring Sling Battle of Cadyville (PDGA)",
+   "source": "PDGA",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6995,-73.4529",
+   "place": "Plattsburgh",
+   "place_src": "text"
   },
   {
    "di": 477,
@@ -9964,6 +10048,18 @@
   {
    "di": 516,
    "display": "Isreal Tyler",
+   "text": "Listed as a dental hygienist at 4 Commerce Lane in Canton, NY (Intake.Dental)",
+   "source": "Intake.Dental",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton, NY",
+   "place_src": "text"
+  },
+  {
+   "di": 516,
+   "display": "Isreal Tyler",
    "text": "Lives in Canton, New York; hometown Canton, New York (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -10818,6 +10914,18 @@
    "display": "James Harmer",
    "text": "Was disabled from 2012 to 2018 and afterwards returned to recording and mixing work (AirGigs)",
    "source": "AirGigs",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.3369,-75.4658",
+   "place": "Gouverneur, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 523,
+   "display": "James Harmer",
+   "text": "Was officially disabled from 2012 to 2018 due to severe epilepsy and underwent brain surgery in 2017, after which he regained his health and independence (Village)",
+   "source": "Village",
    "url": "",
    "published": "",
    "fresh": false,
@@ -11754,6 +11862,18 @@
    "display": "Jillian Chapman",
    "text": "Practices as a physician assistant at St. Mary's Regional Hospital in Grand Junction, Colorado, part of Intermountain Health, with the medical group Colorado Surgical Affiliates (Dmand AI)",
    "source": "Dmand AI",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "39.0639,-108.5506",
+   "place": "Grand Junction",
+   "place_src": "text"
+  },
+  {
+   "di": 532,
+   "display": "Jillian Chapman",
+   "text": "Practices as a physician assistant, PA-C, with Colorado Surgical Affiliates in Grand Junction, Colorado (Colorado Surgical Affiliates)",
+   "source": "Colorado Surgical Affiliates",
    "url": "",
    "published": "",
    "fresh": false,
@@ -13019,6 +13139,18 @@
    "fresh": false,
    "pid": "36.1627,-86.7816",
    "place": "Nashville",
+   "place_src": "text"
+  },
+  {
+   "di": 546,
+   "display": "Kara Ferguson",
+   "text": "Spotlighted as a graduate adjunct educator by Clarkson University Graduate School, Nov 2026 (Clarkson University Graduate School (LinkedIn))",
+   "source": "",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
    "place_src": "text"
   },
   {
@@ -15602,6 +15734,18 @@
    "place_src": "text"
   },
   {
+   "di": 731,
+   "display": "Martha Kitui",
+   "text": "Member of the TE Labs team listed as a Top Scorer in Undergraduate Oral Projects at Clarkson University's Ignite Project Expo (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
    "di": 579,
    "display": "Martha Martin",
    "text": "Co-founded Martin's Country Store (Martin's Country Store)",
@@ -16072,6 +16216,18 @@
   {
    "di": 587,
    "display": "Michelle Chartier",
+   "text": "Family physician (DO) at Munson Healthcare Charlevoix Hospital in Michigan, with a medical degree from A.T. Still University (WebMD)",
+   "source": "WebMD",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.8419,-74.5553",
+   "place": "North Bangor, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 587,
+   "display": "Michelle Chartier",
    "text": "Lives in North Bangor, New York; hometown North Bangor, New York (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -16512,6 +16668,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 592,
+   "display": "Nanette Yervasi Holt",
+   "text": "Listed as Medical Support Staff at Potsdam Central Schools in 2026 (GovSalaries)",
+   "source": "GovSalaries",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
+   "place_src": "text"
   },
   {
    "di": 592,
@@ -17848,6 +18016,18 @@
   {
    "di": 602,
    "display": "Phyllis Paladin",
+   "text": "Mother-in-law Sally E. Paladin died Jan 4, 2023, in White Oak, PA (Tribute Archive)",
+   "source": "Tribute Archive",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "40.4406,-79.9959",
+   "place": "Pittsburgh, PA",
+   "place_src": "profile"
+  },
+  {
+   "di": 602,
+   "display": "Phyllis Paladin",
    "text": "Named as a surviving sister of Judith Marie Huber of Trafford, Pennsylvania, living in White Oak, Pennsylvania, in Huber's 2020 obituary (Bacha Funeral Home)",
    "source": "Bacha Funeral Home",
    "url": "",
@@ -17952,6 +18132,18 @@
    "pid": "42.2808,-83.7430",
    "place": "Ann Arbor",
    "place_src": "text"
+  },
+  {
+   "di": 604,
+   "display": "Rachel Kushner",
+   "text": "Listed as a Boston Public Schools researcher on the University of Michigan Education Policy Initiative Boston partnership staff page (University of Michigan Education Policy Initiative)",
+   "source": "University of Michigan Education Policy Initiative",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "42.2808,-83.7430",
+   "place": "Ann Arbor, MI",
+   "place_src": "profile"
   },
   {
    "di": 604,
@@ -18822,6 +19014,18 @@
    "display": "Rosie Hoover",
    "text": "Named to Belmont University's Dean's List for the Spring 2024 semester (Merit Pages)",
    "source": "Merit Pages",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 707,
+   "display": "Rosie Hoover",
+   "text": "Named to Belmont University's Dean's List for the Spring 2025 semester (Belmont University)",
+   "source": "Belmont University",
    "url": "",
    "published": "",
    "fresh": false,
@@ -19842,6 +20046,18 @@
    "display": "Scott Hanlin",
    "text": "Firefighter with the Northpole Fire Company (Facebook)",
    "source": "Facebook",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 621,
+   "display": "Scott Hanlin",
+   "text": "Honored at the Ohio EMS Star of Life Awards as a Boardman, Ohio firefighter who treated a heart-attack victim with an AED (Vindy Archives (The Vindicator))",
+   "source": "",
    "url": "",
    "published": "",
    "fresh": false,
@@ -21606,6 +21822,18 @@
    "display": "Zalika Ajamu",
    "text": "Promoted to Master Sergeant in the New York Army National Guard at Camp Arifjan, Kuwait, March 2, 2023 (DVIDS)",
    "source": "DVIDS",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 659,
+   "display": "Zalika Ajamu",
+   "text": "Served as a Resource Advisor at Military and Naval Affairs, 2025 (GovSalaries)",
+   "source": "GovSalaries",
    "url": "",
    "published": "",
    "fresh": false,
