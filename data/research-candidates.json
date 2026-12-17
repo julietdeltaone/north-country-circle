@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -25099,6 +25099,274 @@
    },
    "fields": {},
    "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261216-karijmoulton-works-as-a-technology-instructional",
+   "name": "karijmoulton",
+   "display": "Kari Moulton",
+   "run_date": "2026-12-16",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Kari Moulton is a Technology Instructional Coach with the Bourbonnais School District in Illinois, quoted in an August 2025 Vivi press release.",
+   "file_text": "Works as a Technology Instructional Coach with the Bourbonnais School District in Illinois, Aug 2025",
+   "source": "Vivi",
+   "url": "https://www.vivi.io/blog/stream-to-students-press-release/",
+   "anchors": [
+    "Kari Moulton (name only)"
+   ],
+   "quote": "Kari Moulton, a Technology Instructional Coach with the Bourbonnais School District in Illinois states, \u201cStream to Students changes the way teachers interact with their students.",
+   "missing_gate": "The page names a Kari Moulton in Illinois, but nothing on it ties her to Potsdam or her Southern New Hampshire University degree.",
+   "confidence": 30,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 12,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "2025-08-19",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261216-emma-morse315-completed-a-remote-summer-internship",
+   "name": "emma_morse315",
+   "display": "Emma Morse",
+   "run_date": "2026-12-16",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A SUNY Potsdam computer science page about 'Emily Morse '21', president of the Association for Computing Machinery, says she completed a remote summer 2020 internship with the Air Force Research Laboratory in Rome, New York, building a geocoding application, supported by the Haden Land Endowed Scholarship.",
+   "file_text": "Completed a remote summer internship with the Air Force Research Laboratory in Rome, NY, building a geocoding application, 2020",
+   "source": "SUNY Potsdam",
+   "url": "https://www.potsdam.edu/academics/AAS/depts/CS/EmilyMorse",
+   "anchors": [
+    "SUNY Potsdam",
+    "President of the Association for Computing Machinery (ACM)",
+    "Computer science major, class of 2021"
+   ],
+   "quote": "Morse was selected for the internship and completed it remotely throughout the summer, working closely with her AFRL mentor, Collen Roller '15 \u2013 yet another computer science alumnus.",
+   "missing_gate": "The page names her 'Emily Morse' while this record is 'Emma Morse'; the school, club, and class year match, but the first name does not.",
+   "confidence": 62,
+   "confidence_parts": {
+    "identity": 32,
+    "source": 20,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261216-ct-david-hartman-addressed-the-village-of-canton-boar",
+   "name": "ct:david hartman",
+   "display": "David Hartman",
+   "run_date": "2026-12-16",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A David Hartman spoke at a September 22, 2021 Village of Canton board public hearing on cannabis dispensary opt-out, saying he had met with Gouverneur and Potsdam officials about state cannabis license types.",
+   "file_text": "Addressed the Village of Canton board's September 22, 2021 cannabis opt-out hearing, saying he had met with Gouverneur and Potsdam officials about state license types",
+   "source": "Village of Canton",
+   "url": "https://cms3.revize.com/revize/canton/Documents/Goverment/Village Boards And Committees/Village Board/2021/Minutes/2021-09-22-Special-Village-Board-Meeting-Minutes.pdf",
+   "anchors": [
+    "David Hartman",
+    "Canton, New York"
+   ],
+   "quote": "David Hartman said he has actually had meetings with both Gouverneur and Potsdam.",
+   "missing_gate": "The minutes name a David Hartman in Canton, but nothing on them ties him to Rensselaer Falls, SUNY Canton, or Legal Studies.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 16,
+    "source": 16,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "2021-09-22",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261216-cloutlord-420-ordained-as-a-minister-by-american-m",
+   "name": "cloutlord_420",
+   "display": "Avery Criscitello",
+   "run_date": "2026-12-16",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "Avery Marc Criscitello was ordained by American Marriage Ministries on January 2, 2025.",
+   "file_text": "Ordained as a minister by American Marriage Ministries on January 2, 2025",
+   "source": "American Marriage Ministries",
+   "url": "https://theamm.org/ministers/1423926/profile",
+   "anchors": [
+    "full name Avery Marc Criscitello",
+    "New York location (state only)"
+   ],
+   "quote": "Avery lives in New York and was ordained by American Marriage Ministries on January 2nd, 2025.",
+   "missing_gate": "The page ties the full name only to New York state, with no Potsdam, From the Heart Cabinetry, or family tie to confirm it is him.",
+   "confidence": 45,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 15,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261216-sf-cassandra-fernandez-appointed-to-a-probationary-social-s",
+   "name": "sf:cassandra-fernandez",
+   "display": "Cassandra Fernandez",
+   "run_date": "2026-12-16",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Cassandra Fernandez was appointed to a probationary Social Studies position in the Pittsford Central School District, effective September 1, 2026.",
+   "file_text": "Appointed to a probationary Social Studies position in the Pittsford Central School District, effective Sep 1, 2026",
+   "source": "Pittsford Central School District",
+   "url": "https://resources.finalsite.net/images/v1781707346/pittsfordschoolsorg/sk1o2d8sg3yu44bb3hev/Minutes-May122026.pdf",
+   "anchors": [
+    "Cassandra Fernandez",
+    "Pittsford Central School District"
+   ],
+   "quote": "Name:  Cassandra Fernandez\n\nPosition:  TBD Social Studies\n\nType of Position:  Probationary\n\nTenure Area: Social Studies\n\nProbationary Period:  09/12/2025 \u2013 09/13/2029",
+   "missing_gate": "The page ties the name only to Pittsford schools, with nothing matching her Syracuse, Army National Guard, or university record.",
+   "confidence": 25,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 12,
+    "detail": 5
+   },
+   "fields": {},
+   "published": "2026-05-12",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261216-jamiesinclair-jamie-sinclair-and-his-wife-katie-ha",
+   "name": "jamiesinclair",
+   "display": "Jamie Sinclair",
+   "run_date": "2026-12-16",
+   "run_label": "Daily rotation (PM)",
+   "category": "sensitive",
+   "claim": "Jamie Sinclair and his wife Katie had a baby in November 2026, about five pounds nine ounces, home from the hospital in Syracuse by November 22, 2026, announced by his father Rick in a CFC sermon.",
+   "file_text": "Jamie Sinclair and his wife Katie had a baby in Nov 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-11-22-a-thankful-heart/transcript.txt",
+   "anchors": [
+    "Jamie Sinclair (son of Rick Sinclair)",
+    "CFC Canton / Canton, NY",
+    "wife Katie"
+   ],
+   "quote": "Darlene and I were in Canton last week at CFC Canton. Our son Jamie and his wife had a baby, so we were there covering and Carson was here. And Jamie and Katie, Jamie's wife Katie, are doing well. And the baby's doing good. And a tiny little baby, five pounds, nine ounces, something like that.",
+   "missing_gate": "This is about Jamie's family, so I always check with you first.",
+   "confidence": 90,
+   "confidence_parts": {
+    "identity": 46,
+    "source": 26,
+    "detail": 18
+   },
+   "fields": {},
+   "published": "2026-11-22",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261216-hjlevendusky-listed-as-an-assistant-principal-wit",
+   "name": "hjlevendusky",
+   "display": "Heidi Jo Levendusky",
+   "run_date": "2026-12-16",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "A research pass read a GovSalaries search snippet as listing Heidi Levendusky as a 2025 Assistant Principal in the Clarksville-Montgomery County School District. The page itself lists her as Sub Tier in 2025, which is already on her record, so the promotion claim did not hold up.",
+   "file_text": "Listed as an Assistant Principal with the Clarksville-Montgomery County School District in 2025",
+   "source": "GovSalaries",
+   "url": "https://govsalaries.com/salaries/TN/clarksville-montgomery-county-school-district?page=94",
+   "anchors": [
+    "Heidi Levendusky (name)",
+    "Clarksville-Montgomery County School District (employer)"
+   ],
+   "quote": "2025 Sub Tier Clarksville-Montgomery County School District | Heidi Levendusky | 2025 | Sub Tier | Clarksville-Montgomery County School District",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 15,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 4,
+    "detail": 3
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261216-sf-martha-kitui-member-of-the-te-labs-team-listed-as",
+   "name": "sf:martha-kitui",
+   "display": "Martha Kitui",
+   "run_date": "2026-12-16",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "Martha Kitui was a member of the TE Labs team listed among Top Scorers in Undergraduate Oral Projects (Engineering & Society) at Clarkson University's Ignite Project Expo & RAPS.",
+   "file_text": "Member of the TE Labs team listed as a Top Scorer in Undergraduate Oral Projects at Clarkson University's Ignite Project Expo",
+   "source": "Clarkson University",
+   "url": "https://www.clarkson.edu/student-life/clarkson-ignite/ignite-project-expo-raps",
+   "anchors": [
+    "Martha Kitui + Clarkson University"
+   ],
+   "quote": "TE Labs (Brian Nordman, Marjani August, Zachary Henderson, Martha Kitui, & Marcello Vona)",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 20,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261216-hulton2moulton-inducted-into-sigma-theta-tau-by-vcu",
+   "name": "hulton2moulton",
+   "display": "Jenna Moulton",
+   "run_date": "2026-12-16",
+   "run_label": "Compounding lane",
+   "category": "source",
+   "claim": "Jenna Hulton was inducted into Sigma Theta Tau by Virginia Commonwealth University School of Nursing's Gamma Omega Chapter on November 13, 2013, per the VCU School of Nursing news archive.",
+   "file_text": "Inducted into Sigma Theta Tau by VCU School of Nursing's Gamma Omega Chapter on Nov 13, 2013",
+   "source": "VCU School of Nursing News Archive",
+   "url": "https://blogs.vcu.edu/nursing/2013/11/19/sigma-theta-tau-inducts-67-new-members/",
+   "anchors": [
+    "Virginia Commonwealth University"
+   ],
+   "quote": "Jenny Finck Jenna Hulton Ashley Shultz",
+   "missing_gate": "This follows from something already on Jenna's record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 58,
+   "confidence_parts": {
+    "identity": 28,
+    "source": 18,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2013-11-19",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261216-max-ferran06-named-a-finalist-for-the-matthew-e-m",
+   "name": "max_ferran06",
+   "display": "Max Ferran",
+   "run_date": "2026-12-16",
+   "run_label": "Compounding lane",
+   "category": "identity",
+   "claim": "A Max Ferran was a finalist for the Matthew E. Minor Memorial Scholarship in April 2025, per the Bold.org scholarship page, which shows his name only.",
+   "file_text": "Named a finalist for the Matthew E. Minor Memorial Scholarship, Apr 2025",
+   "source": "Bold.org",
+   "url": "https://bold.org/scholarships/matthew-e-minor-memorial-scholarship/",
+   "anchors": [
+    "Max Ferran name only on page"
+   ],
+   "quote": "Max Ferran",
+   "missing_gate": "The page shows the name Max Ferran only, with nothing tying him to Clarkson or Niskayuna High School.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 15,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2025-04",
    "novelty": "new"
   }
  ]
