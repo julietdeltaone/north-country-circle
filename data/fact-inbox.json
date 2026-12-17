@@ -8727,6 +8727,45 @@
    "pattern": "milestone",
    "source": "New York Division of Military and Naval Affairs",
    "url": "https://dmna.ny.gov/units/?unit=1204913129&page=featured"
+  },
+  {
+   "anchor": "North Country Public Radio \u00b7 Development Coordinator",
+   "batch": "PM run + compounding lane \u2014 Dec 16, 2026",
+   "display": "Kayle McCormick",
+   "fact": "Started as Development Coordinator at North Country Public Radio, Jul 2026",
+   "id": "fi-20261216-kaylemmccormick-started-as-development-coordinator-at-no",
+   "key": "ig:kaylemmccormick",
+   "learned": "2026-12-16",
+   "name": "ig:kaylemmccormick",
+   "pattern": "employer_change",
+   "source": "Current",
+   "url": "https://current.org/2026/07/comings-and-goings-twin-cities-pbs-appoints-leaders-kera-coo-leaving-station/"
+  },
+  {
+   "anchor": "Potsdam High School \u00b7 Track",
+   "batch": "PM run + compounding lane \u2014 Dec 16, 2026",
+   "display": "Hannah Holt",
+   "fact": "As a Potsdam High School senior, placed 7th in the 800m (2:44.00) at the 95th Annual Van Dusen Memorial, May 19, 2018",
+   "id": "fi-20261216-hholt-777-as-a-potsdam-high-school-senior-placed-7",
+   "key": "ig:hholt_777",
+   "learned": "2026-12-16",
+   "name": "ig:hholt_777",
+   "pattern": "milestone",
+   "source": "MileSplit NY",
+   "url": "https://ny.milesplit.com/meets/321814-95th-annual-van-dusen-memorial-2018/teams/11602"
+  },
+  {
+   "anchor": "Lowville Academy \u00b7 Music",
+   "batch": "PM run + compounding lane \u2014 Dec 16, 2026",
+   "display": "Elizabeth Kelly Zehr",
+   "fact": "As Lowville Academy's musical director, directed the school's production of Annie, performed Mar 5-7, 2026",
+   "id": "fi-20261216-liz-zehr-as-lowville-academy-s-musical-director-d",
+   "key": "ig:liz.zehr",
+   "learned": "2026-12-16",
+   "name": "ig:liz.zehr",
+   "pattern": "milestone",
+   "source": "Lowville Central School District",
+   "url": "https://files.smartsites.parentsquare.com/4459/board_meeting_materials_2-9-2026.pdf"
   }
  ],
  "patterns": {
