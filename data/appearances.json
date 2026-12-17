@@ -1,18 +1,30 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1801,
-  "dated": 78,
-  "undated": 1723,
-  "placed": 1622,
+  "total": 1809,
+  "dated": 85,
+  "undated": 1724,
+  "placed": 1630,
   "unplaced": 179,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 33,
-  "brief_standalone": 46,
+  "brief_attached": 34,
+  "brief_standalone": 52,
   "brief_unresolved": 1
  },
  "items": [
+  {
+   "di": 7,
+   "display": "Adria Tebo",
+   "text": "Had 2 goals and 2 assists for 4 points in 9 games through Dec 6, 2026, in her 2026-27 senior season for the University of New England",
+   "source": "College Hockey Index",
+   "url": "https://collegehockeyindex.com/womens-d3/team/u-new-england?report=home",
+   "published": "2026-12-06",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton, NY",
+   "place_src": "profile"
+  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -107,6 +119,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 729,
+   "display": "Olaolu Olugbenle",
+   "text": "Co-authored the SOPSim bioRxiv preprint on simulating sensory bristle patterning in fruit flies, published Nov 4, 2026, under a Clarkson University Department of Electrical and Computer Engineering affiliation in Potsdam (bioRxiv)",
+   "source": "bioRxiv",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764402v1",
+   "published": "2026-11-04",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
    "place_src": "text"
   },
   {
@@ -314,6 +338,18 @@
    "place_src": "profile"
   },
   {
+   "di": 199,
+   "display": "Kayle McCormick",
+   "text": "Started as Development Coordinator at North Country Public Radio, Jul 2026",
+   "source": "Current",
+   "url": "https://current.org/2026/07/comings-and-goings-twin-cities-pbs-appoints-leaders-kera-coo-leaving-station/",
+   "published": "2026-07-13",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 97,
    "display": "Ethan Flamand",
    "text": "Named a Presidential Scholar at Clarkson University for the Spring 2026 semester, as a senior majoring in Engineering and Management from Ware",
@@ -374,12 +410,12 @@
    "place_src": ""
   },
   {
-   "di": 167,
-   "display": "Joye Levendusky",
-   "text": "Placed 7th at 72 kg at the 2026 U.S. Open Championships in Las Vegas, Apr 2026",
-   "source": "USA Wrestling",
-   "url": "https://www.themat.com/news/2026/april/24/katie-gomez-named-outstanding-wrestler-as-senior-women-s-freestyle-crowns-10-u-s-open-champions",
-   "published": "2026-04-25",
+   "di": 92,
+   "display": "Daniel Paladin",
+   "text": "Preached 'Matthew 26: The Passion of Jesus' at Christian Fellowship Center, Mar 29, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-03-29-matthew-26-the-passion-of-jesus/transcript.txt",
+   "published": "2026-03-29",
    "fresh": false,
    "pid": "",
    "place": "",
@@ -395,6 +431,18 @@
    "fresh": false,
    "pid": "43.9747,-75.9107",
    "place": "Watertown, New York",
+   "place_src": "text"
+  },
+  {
+   "di": 216,
+   "display": "Elizabeth Kelly Zehr",
+   "text": "As Lowville Academy's musical director, directed the school's production of Annie, performed Mar 5-7, 2026",
+   "source": "Lowville Central School District",
+   "url": "https://files.smartsites.parentsquare.com/4459/board_meeting_materials_2-9-2026.pdf",
+   "published": "2026-02-09",
+   "fresh": false,
+   "pid": "43.7865,-75.4919",
+   "place": "Lowville",
    "place_src": "text"
   },
   {
@@ -902,6 +950,18 @@
    "place_src": "profile"
   },
   {
+   "di": 140,
+   "display": "Hannah Holt",
+   "text": "As a Potsdam High School senior, placed 7th in the 800m (2:44.00) at the 95th Annual Van Dusen Memorial, May 19, 2018",
+   "source": "MileSplit NY",
+   "url": "https://ny.milesplit.com/meets/321814-95th-annual-van-dusen-memorial-2018/teams/11602",
+   "published": "2018-05-19",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
+   "place_src": "text"
+  },
+  {
    "di": 276,
    "display": "Jeff McGrath",
    "text": "Was President of Nicholville Telephone Company, Inc. in 2017",
@@ -948,6 +1008,30 @@
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
    "place_src": "text"
+  },
+  {
+   "di": 145,
+   "display": "Jenna Moulton",
+   "text": "Named Liberty League Women's Track Performer of the Year for 2011-12, winning the league mile in 5:08.42 and anchoring St. Lawrence's school-record distance medley relay",
+   "source": "Liberty League Athletics",
+   "url": "https://libertyleagueathletics.com/news/2012/3/24/MTRACK_0324120937.aspx",
+   "published": "2012-03-24",
+   "fresh": false,
+   "pid": "40.7128,-74.0060",
+   "place": "New York, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 145,
+   "display": "Jenna Moulton",
+   "text": "Won the New York State Collegiate Track and Field Conference women's cross country meet on Oct 24, 2009, and was named Most Outstanding Runner of the Year",
+   "source": "The Herald-Courier",
+   "url": "https://www.herald-courier.com/2009/11/02/?post_type=oht_article",
+   "published": "2009-11-02",
+   "fresh": false,
+   "pid": "40.7128,-74.0060",
+   "place": "New York, NY",
+   "place_src": "profile"
   },
   {
    "di": 419,
@@ -14244,6 +14328,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 562,
+   "display": "Lennart Johns",
+   "text": "Presented the BRAIN-STEM Teachers Toolkit session for Clarkson University at the Collaborative Educators Summit (Collaborative Educators Summit)",
+   "source": "Collaborative Educators Summit",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
   },
   {
    "di": 562,
