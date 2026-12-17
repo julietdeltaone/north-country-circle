@@ -372,11 +372,11 @@
   },
   {
    "added": "2026-11-02",
-   "evidence": "Instagram profile picture of @amber_ingram (display name 'Amber Ingram').",
+   "evidence": "Instagram profile picture of @amber_ingram (display name 'Amber Ingram'). JD flagged Dec 17, 2026: he believes this photo is incorrect — demoted from confirmed to possible pending a correct replacement; do not re-confirm without JD.",
    "name": "Amber Ingram",
    "photo_url": "photos/amber-ingram.jpg",
    "source_page": "https://www.instagram.com/amber_ingram",
-   "status": "confirmed",
+   "status": "possible",
    "type": "Instagram profile picture"
   },
   {
@@ -7931,5 +7931,5 @@
   }
  ],
  "total": 708,
- "updated": "2026-11-30"
+ "updated": "2026-12-17"
 }
