@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -25770,6 +25770,162 @@
     "identity": 44,
     "source": 16,
     "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261218-ct-julia-sinclair-released-the-single-no-going-back-fr",
+   "name": "ct:julia sinclair",
+   "display": "Julia Sinclair",
+   "run_date": "2026-12-18",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A singer named Sinclair released the single 'NO GOING BACK' from the album 'WAS I WRONG?' on November 30, 2026, listed on Anghami.",
+   "file_text": "Released the single 'NO GOING BACK' from the album 'WAS I WRONG?', Nov 30, 2026",
+   "source": "Anghami",
+   "url": "https://play.anghami.com/song/1316564182",
+   "anchors": [
+    "Sinclair (stage name)"
+   ],
+   "quote": "Sinclair \u00b7 song \u00b7 2026",
+   "missing_gate": "The listing credits only the name Sinclair, and nothing on it ties the release to the Nashville artist from Madrid on this record.",
+   "confidence": 47,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 18,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "2026-11-30",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261218-philiplloydpaige-has-a-kayak-rental-company-at-his-pl",
+   "name": "philiplloydpaige",
+   "display": "Philip Lloyd Paige",
+   "run_date": "2026-12-18",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "An Anchorspace Potsdam page about retreats says a member named Philip Lloyd Page has a kayak rental company at his place in Madrid, linked to Madrid Mercantile outdoor rentals.",
+   "file_text": "Has a kayak rental company at his place in Madrid, linked to Madrid Mercantile outdoor rentals",
+   "source": "Anchorspace Potsdam",
+   "url": "https://anchorspacepotsdam.com/retreats/",
+   "anchors": [
+    "Madrid, NY"
+   ],
+   "quote": "Anchorspace member Philip Lloyd Page also has a kayak rental company at his place in Madrid: https://www.madridmercantile.com/outdoor-rentals",
+   "missing_gate": "The page spells the last name Page, not Paige, and ties him only to Madrid, so I am not sure it is this Philip.",
+   "confidence": 53,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 15,
+    "detail": 13
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261218-aidantruth-enrolled-at-worcester-polytechnic-in",
+   "name": "aidantruth",
+   "display": "Aidan Daniels",
+   "run_date": "2026-12-18",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Worcester Polytechnic Institute's Merit page says an Aidan Daniels enrolled there as a member of the Class of 2029.",
+   "file_text": "Enrolled at Worcester Polytechnic Institute as a member of the Class of 2029",
+   "source": "Worcester Polytechnic Institute Merit Pages",
+   "url": "https://wpi.meritpages.com/stories/Aidan-Daniels-Enrolled-at-Worcester-Polytechnic-Institute/164090553",
+   "anchors": [
+    "Aidan Daniels (name)"
+   ],
+   "quote": "welcomed Aidan Daniels , one of over 1,300 students to enroll as a member of the Class of 2029.",
+   "missing_gate": "The page names an Aidan Daniels at WPI, but nothing on it ties him to the Norwood or Clarkson facts on this record.",
+   "confidence": 43,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 18,
+    "detail": 13
+   },
+   "fields": {},
+   "published": "2025-08-18",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261218-vale-zhuu-listed-as-a-biologist-at-saratov-sta",
+   "name": "vale_zhuu",
+   "display": "Valeria Zhukova",
+   "run_date": "2026-12-18",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "An ORCID record for a Valeria Zhukova lists her as a biologist at Saratov State University in Russia from January 2025.",
+   "file_text": "Listed as a biologist at Saratov State University from Jan 2025",
+   "source": "ORCID",
+   "url": "https://orcid.org/0009-0000-0971-9765",
+   "anchors": [
+    "Valeria Zhukova (name)"
+   ],
+   "quote": "Saratov State University: Saratov, Saratov Oblast, RU",
+   "missing_gate": "The record names a Valeria Zhukova in Saratov, but nothing on it ties her to the Manhattan or Clarkson facts on this record.",
+   "confidence": 30,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 12,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261218-sf-christa-scott-joined-ceratizit-as-customer-service",
+   "name": "sf:christa-scott",
+   "display": "Christa Scott",
+   "run_date": "2026-12-18",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "CERATIZIT announced that a Christa Scott joined the company as Customer Service Manager for the U.S. and Canada on August 31, 2026.",
+   "file_text": "Joined CERATIZIT as Customer Service Manager for the U.S. and Canada, Aug 31, 2026",
+   "source": "CERATIZIT",
+   "url": "https://cuttingtools.ceratizit.com/us/en/machining-know-how/news/ceratizit-names-scott-as-customer-service-manager-for-us-and-can.html",
+   "anchors": [
+    "Christa Scott (name)"
+   ],
+   "quote": "CERATIZIT announced that Christa Scott has joined the company as the Customer Service Manager for the U.S. and Canada",
+   "missing_gate": "Nothing on the page ties this Christa Scott to Beaver Camp or De Kalb Junction, and her career history points to a different person.",
+   "confidence": 46,
+   "confidence_parts": {
+    "identity": 6,
+    "source": 24,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "2026-08-31",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261218-sf-rachael-marshall-named-a-2025-2026-outstanding-facult",
+   "name": "sf:rachael-marshall",
+   "display": "Rachael Marshall",
+   "run_date": "2026-12-18",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Sacramento State's Outstanding Faculty Awards page lists a Rachael Marshall in Graduate and Professional Studies as a 2025-2026 Community Service award recipient.",
+   "file_text": "Named a 2025-2026 Outstanding Faculty Awards Community Service recipient at Sacramento State",
+   "source": "Sacramento State Outstanding Faculty Awards",
+   "url": "https://www.csus.edu/college/education/internal/outstanding-faculty-awards.html",
+   "anchors": [
+    "Rachael Marshall (name)"
+   ],
+   "quote": "Rachael Marshall - Graduate and Professional Studies",
+   "missing_gate": "Nothing on the page ties this Rachael Marshall to Watertown or Taylorsville on this record, and she appears to be a different person.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 6,
+    "source": 22,
+    "detail": 12
    },
    "fields": {},
    "published": "",
