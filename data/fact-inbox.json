@@ -8883,6 +8883,71 @@
    "pattern": "milestone",
    "source": "SUNY Canton",
    "url": "https://www.canton.edu/news/2024/honors-fall23.php"
+  },
+  {
+   "anchor": "Christian Fellowship Center \u00b7 Potsdam, NY",
+   "batch": "AM run \u2014 Dec 18, 2026",
+   "display": "Rick Sinclair",
+   "fact": "Preached 'Behold the Maidservant: Mary's Heart' at Christian Fellowship Center, Nov 29, 2026",
+   "id": "fi-20261218-ig-richardsinclair-preached-behold-the-maidservant-mary-s-h",
+   "key": "ig:richardsinclair",
+   "learned": "2026-12-18",
+   "name": "ig:richardsinclair",
+   "pattern": "milestone",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-11-29-behold-the-maidservant-marys-heart/transcript.txt"
+  },
+  {
+   "anchor": "SUNY Canton \u00b7 Criminal Justice",
+   "batch": "AM run \u2014 Dec 18, 2026",
+   "display": "Benjamin Horner",
+   "fact": "Named to SUNY Canton's President's List for Spring 2021 as a Criminal Justice student",
+   "id": "fi-20261218-sf-benjamin-horner-named-to-suny-canton-s-president-s-list",
+   "key": "sf:benjamin-horner",
+   "learned": "2026-12-18",
+   "name": "sf:benjamin-horner",
+   "pattern": "milestone",
+   "source": "SUNY Canton",
+   "url": "https://canton.edu/news/2021/honorss21.php"
+  },
+  {
+   "anchor": "Royal Rangers \u00b7 Norwood, NY",
+   "batch": "AM run \u2014 Dec 18, 2026",
+   "display": "Johnny Martin",
+   "fact": "Earned the Royal Rangers Trail of the Saber award (TS2016-006) in the New York district, Jun 2016",
+   "id": "fi-20261218-ig-johnnny-martinnn-earned-the-royal-rangers-trail-of-the-sa",
+   "key": "ig:johnnny_martinnn_",
+   "learned": "2026-12-18",
+   "name": "ig:johnnny_martinnn_",
+   "pattern": "new_credential",
+   "source": "Royal Rangers",
+   "url": "https://royalrangers.com/connect/~/~/~/~/~/~/~/-/media/2C647F5DE2D74EC1B85501FA259D7153.ashx"
+  },
+  {
+   "anchor": "Massena High School \u00b7 Spanish teacher",
+   "batch": "AM run \u2014 Dec 18, 2026",
+   "display": "Joseph Boyle",
+   "fact": "Led Massena Central School District's first Seal of Biliteracy program, through which three students graduated with the designation in 2020",
+   "id": "fi-20261218-ig-joetherockboyle-led-massena-central-school-district-s-fi",
+   "key": "ig:joetherockboyle",
+   "learned": "2026-12-18",
+   "name": "ig:joetherockboyle",
+   "pattern": "milestone",
+   "source": "Massena Central School District",
+   "url": "https://4.files.edl.io/3ec3/07/29/21/174350-1ed12ac7-70a1-4e56-afe1-7d8be7d05ddf.pdf"
+  },
+  {
+   "anchor": "Massena High School \u00b7 Spanish teacher",
+   "batch": "AM run \u2014 Dec 18, 2026",
+   "display": "Joseph Boyle",
+   "fact": "Was scheduled to present plans for the Massena High School Spanish Club's proposed Costa Rica trip for spring break 2024 at the April 18, 2023 board meeting",
+   "id": "fi-20261218-ig-joetherockboyle-was-scheduled-to-present-plans-for-the-m",
+   "key": "ig:joetherockboyle",
+   "learned": "2026-12-18",
+   "name": "ig:joetherockboyle",
+   "pattern": "milestone",
+   "source": "Massena Central School District",
+   "url": "https://4.files.edl.io/9c08/04/17/23/120856-b211bfe7-819e-48a6-b28e-ff99d9dd41ea.pdf"
   }
  ],
  "patterns": {
