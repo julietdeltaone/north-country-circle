@@ -8857,6 +8857,32 @@
    "pattern": "milestone",
    "source": "SUNY Canton",
    "url": "https://www.canton.edu/news/2020/honors2020.php"
+  },
+  {
+   "anchor": "ECU Health \u00b7 Greenville, NC",
+   "batch": "PM run \u2014 Dec 17, 2026",
+   "display": "Ashlin Elliott",
+   "fact": "Serves as ECU Health Public Relations and Reputation Management Specialist in Greenville, NC",
+   "id": "fi-20261217-sf-ashlin-elliott-serves-as-ecu-health-public-relations-an",
+   "key": "sf:ashlin-elliott",
+   "learned": "2026-12-17",
+   "name": "sf:ashlin-elliott",
+   "pattern": "title_change",
+   "source": "The Daily Reflector",
+   "url": "https://www.reflector.com/apgstate/davis-touts-bill-to-help-rural-hospitals/article_e6446132-af4b-5600-adb6-9a7c1f812a13.html"
+  },
+  {
+   "anchor": "SUNY Canton \u00b7 Graphic and Multimedia Design",
+   "batch": "PM run \u2014 Dec 17, 2026",
+   "display": "Colleen Cheney",
+   "fact": "Named to SUNY Canton's Dean's List for Fall 2023 as a Graphic and Multimedia Design student",
+   "id": "fi-20261217-colleendcheney-named-to-suny-canton-s-dean-s-list-for-f",
+   "key": "ig:colleendcheney",
+   "learned": "2026-12-17",
+   "name": "ig:colleendcheney",
+   "pattern": "milestone",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2024/honors-fall23.php"
   }
  ],
  "patterns": {
