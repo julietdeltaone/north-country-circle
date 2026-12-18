@@ -25640,6 +25640,140 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-hnnbraun-thanked-for-laboratory-assistance-in",
+   "name": "hnnbraun",
+   "display": "Hannah Braun",
+   "run_date": "2026-12-17",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A 2026 Frontiers in Cell and Developmental Biology paper on multiscale imaging of polarity in bovine oviductal organoids thanks Hannah Braun for laboratory assistance.",
+   "file_text": "Thanked for laboratory assistance in a 2026 Frontiers in Cell and Developmental Biology paper on multiscale imaging of polarity in bovine oviductal organoids",
+   "source": "Frontiers in Cell and Developmental Biology",
+   "url": "https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2026.1859547/full",
+   "anchors": [
+    "Hannah Braun (name)",
+    "bovine reproductive research field"
+   ],
+   "quote": "The authors thank Hannah Braun for laboratory assistance and Atlas Meat Company for providing oviductal tissue for this study.",
+   "missing_gate": "The paper thanks a Hannah Braun, but nothing on the page ties her to the Barfield Lab or Colorado State facts on this record.",
+   "confidence": 54,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 22,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-sf-zvi-szafran-named-in-the-december-2026-new-york",
+   "name": "sf:zvi-szafran",
+   "display": "Zvi Szafran",
+   "run_date": "2026-12-17",
+   "run_label": "Daily rotation (PM)",
+   "category": "sensitive",
+   "claim": "Inside Higher Ed, reporting on the December 2026 New York Inspector General report, says Zvi Szafran was present as SUNY Canton president at the provost's 2021 meeting confronting Professor Rajiv Narula over the Acorns extra-credit assignment.",
+   "file_text": "Named in the December 2026 New York Inspector General report as present, as SUNY Canton president, at the provost's 2021 meeting confronting Professor Rajiv Narula over the Acorns extra-credit assignment",
+   "source": "Inside Higher Ed",
+   "url": "https://www.insidehighered.com/news/faculty/teaching/2026/12/11/suny-canton-professor-boosted-grades-money",
+   "anchors": [
+    "SUNY Canton",
+    "President of SUNY Canton"
+   ],
+   "quote": "When the provost confronted Narula about this in a meeting with him and SUNY Canton President Zvi Szafran, Narula \u201cclaimed that students were not required to participate and could sign up for an Acorns account without paying a fee,\u201d the report states.",
+   "missing_gate": "This names Zvi in an Inspector General report about his college, so I always check with you first.",
+   "confidence": 86,
+   "confidence_parts": {
+    "identity": 46,
+    "source": 24,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "2026-12-11",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-colleendcheney-named-to-suny-canton-s-president-s-l",
+   "name": "colleendcheney",
+   "display": "Colleen Cheney",
+   "run_date": "2026-12-17",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "SUNY Canton's Fall 2021 honors list names a Colleen Cheney, Undeclared Major, on the President's List.",
+   "file_text": "Named to SUNY Canton's President's List for Fall 2021 as an Undeclared Major student",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2022/honorsf21.php",
+   "anchors": [
+    "Colleen Cheney (name)",
+    "SUNY Canton"
+   ],
+   "quote": "- Colleen Cheney, Undeclared Major.",
+   "missing_gate": "The Fall 2021 list names a Colleen Cheney as an Undeclared Major, but nothing on it ties her to the Graphic and Multimedia Design program on this record.",
+   "confidence": 68,
+   "confidence_parts": {
+    "identity": 28,
+    "source": 26,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "2022-01-10",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-sf-alicia-taillon-the-blue-house-restaurant-in-madrid",
+   "name": "sf:alicia-taillon",
+   "display": "Alicia Taillon",
+   "run_date": "2026-12-17",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A race page for the Maple Run Half Marathon and 5K in Canton says the Blue Line concessions, presented by The Blue House Restaurant of Madrid, were open on Saturday, April 18, 2026.",
+   "file_text": "The Blue House restaurant in Madrid presented the Blue Line concessions at the Maple Run Half Marathon and 5K in Canton on April 18, 2026",
+   "source": "Find a Race",
+   "url": "https://findarace.com/us/events/the-maple-run-half-marathon-and-5k-2",
+   "anchors": [
+    "The Blue House, Madrid, NY"
+   ],
+   "quote": "THE BLUE LINE CONCESSIONS, PRESENTED BY THE BLUE HOUSE RESTAURANT, MADRID, WILL BE OPEN FROM 10:30 AM TO 12:30 PM ON SATURDAY, APRIL 18.",
+   "missing_gate": "The page names only The Blue House restaurant, not Alicia herself, so I am not sure it belongs on her record.",
+   "confidence": 44,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 14,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261217-sf-dale-fournier-co-authoring-a-new-continuous-score",
+   "name": "sf:dale-fournier",
+   "display": "Dale Fournier",
+   "run_date": "2026-12-17",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "Clarkson professor Prashant Athavale's publications list shows a paper in preparation by Dale Fournier and Prashant Athavale, 'A new continuous score for diffuse idiopathic skeletal hyperostosis,' expected 2025.",
+   "file_text": "Co-authoring 'A new continuous score for diffuse idiopathic skeletal hyperostosis' with Clarkson mathematician Prashant Athavale (manuscript in preparation)",
+   "source": "Clarkson University",
+   "url": "https://webspace.clarkson.edu/~pathaval/Publications_2025.pdf",
+   "anchors": [
+    "Clarkson University",
+    "DISH research"
+   ],
+   "quote": "Journal Articles in Preparation/Near Submission \u25e6 Dale Fournier, Prashant Athavale, A new continuous score for diffuse idiopathic skeletal hyperostosis , expected 2025",
+   "missing_gate": "This is your call: the paper is still in preparation and has not been published yet.",
+   "confidence": 70,
+   "confidence_parts": {
+    "identity": 44,
+    "source": 16,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
