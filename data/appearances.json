@@ -1,18 +1,42 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1840,
-  "dated": 82,
-  "undated": 1758,
-  "placed": 1658,
+  "total": 1847,
+  "dated": 85,
+  "undated": 1762,
+  "placed": 1665,
   "unplaced": 182,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 36,
-  "brief_standalone": 47,
+  "brief_attached": 34,
+  "brief_standalone": 52,
   "brief_unresolved": 1
  },
  "items": [
+  {
+   "di": 58,
+   "display": "Charlie Garrelts",
+   "text": "Reported that Ogdensburg International Airport reached 26,512 Breeze Airways boardings through October 2026, already past its 2019 total and up 127 percent from the same point in 2025, on track for about 30,000 boardings in a record year, Dec 2026",
+   "source": "ClickNNY",
+   "url": "https://clicknny.com/news/ogdensburg-airport-closing-in-on-30000-boardings-in-record-year-5c3a",
+   "published": "2026-12-15",
+   "fresh": false,
+   "pid": "44.6942,-75.4863",
+   "place": "Ogdensburg",
+   "place_src": "text"
+  },
+  {
+   "di": 286,
+   "display": "Rick Sinclair",
+   "text": "Preached 'Behold the Maidservant: Mary's Heart' at Christian Fellowship Center, Nov 29, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-11-29-behold-the-maidservant-marys-heart/transcript.txt",
+   "published": "2026-11-29",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -290,18 +314,6 @@
    "place_src": "text"
   },
   {
-   "di": 439,
-   "display": "Baxter Brown",
-   "text": "Played viola in the NIU Philharmonic concert on October 9, 2026, at Boutell Memorial Concert Hall (Northern Illinois University)",
-   "source": "Northern Illinois University",
-   "url": "https://niuarts.com/author/adolan95/page/13/",
-   "published": "2026-10-01",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
-  },
-  {
    "di": 719,
    "display": "Raedyn Spademan",
    "text": "Recorded a hat trick in Clarkson's 8-1 win over RIT at Cheel Arena, Sep 26, 2026 (Clarkson University Athletics)",
@@ -324,6 +336,18 @@
    "pid": "43.0019,-75.2731",
    "place": "Sauquoit, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 82,
+   "display": "David Tulloch",
+   "text": "Preached 'Desperate Faith: Jairus, the Bleeding Woman, and Trusting Jesus' at Christian Fellowship Center in Canton, Jun 14, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-06-14-desperate-faith-jairus-the-bleeding-woman-and-trusting-jesus/transcript.txt",
+   "published": "2026-06-14",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton",
+   "place_src": "text"
   },
   {
    "di": 97,
@@ -578,18 +602,6 @@
    "place_src": "text"
   },
   {
-   "di": 422,
-   "display": "Alexis Sullivan",
-   "text": "Named to SUNY Canton's President's List for Spring 2025 in the Bachelor of Science in Nursing program (SUNY Canton)",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2024/honors-spring24.php",
-   "published": "2024-06-17",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
-   "place_src": "text"
-  },
-  {
    "di": 230,
    "display": "Mallory Greene",
    "text": "Received the Carbary Scholarship at SUNY Potsdam's School of Education & Professional Studies Honors Convocation on May 7, 2024",
@@ -626,18 +638,6 @@
    "place_src": "text"
   },
   {
-   "di": 65,
-   "display": "Colleen Cheney",
-   "text": "Named to SUNY Canton's Dean's List for Fall 2023 as a Graphic and Multimedia Design student",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2024/honors-fall23.php",
-   "published": "2024-01-12",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
-   "place_src": "text"
-  },
-  {
    "di": 422,
    "display": "Alexis Sullivan",
    "text": "Played four years of women's soccer and two years of women's basketball at SUNY Canton, starting all 14 soccer games she appeared in as a senior, Dec 2023 (SUNY Canton Athletics)",
@@ -662,18 +662,6 @@
    "place_src": "profile"
   },
   {
-   "di": 314,
-   "display": "Shannon Boyle",
-   "text": "Was the subject of Jason Hunter's photograph 'Framing Music', which won Best in Category in the single-image category at the 2023 SUNYCUAD Awards for Excellence in Photography, Jun 2023",
-   "source": "SUNY Potsdam",
-   "url": "https://www.potsdam.edu/news/JasonHunterSUNYCUADAwards",
-   "published": "2023-06-27",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
-  },
-  {
    "di": 499,
    "display": "Grace Cicchinelli",
    "text": "Her work was featured in St. Lawrence University's Art & Music Video Installation, Apr 28, 2023 (St. Lawrence University)",
@@ -683,6 +671,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "St. Lawrence University",
+   "place_src": "text"
+  },
+  {
+   "di": 169,
+   "display": "Joseph Boyle",
+   "text": "Was scheduled to present plans for the Massena High School Spanish Club's proposed Costa Rica trip for spring break 2024 at the April 18, 2023 board meeting",
+   "source": "Massena Central School District",
+   "url": "https://4.files.edl.io/9c08/04/17/23/120856-b211bfe7-819e-48a6-b28e-ff99d9dd41ea.pdf",
+   "published": "2023-04-14",
+   "fresh": false,
+   "pid": "44.9281,-74.8919",
+   "place": "Massena",
    "place_src": "text"
   },
   {
@@ -734,24 +734,24 @@
    "place_src": "text"
   },
   {
+   "di": 279,
+   "display": "Philip Lloyd Paige",
+   "text": "Ran for Madrid Town Supervisor in the November 8, 2022 general election, receiving 246 votes for the three-year unexpired term against Anthony A. Cooper's 326",
+   "source": "St. Lawrence County Board of Canvassers",
+   "url": "https://stlawco.gov/sites/default/files/BoardofElections/GE22%20Countywide%20statement%20of%20canvass.pdf",
+   "published": "2022-11-08",
+   "fresh": false,
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid",
+   "place_src": "text"
+  },
+  {
    "di": 69,
    "display": "Leslie Perri",
    "text": "Named to SUNY Canton's President's List for the Spring 2022 semester as a Criminal Investigation major",
    "source": "SUNY Canton",
    "url": "https://www.canton.edu/news/2022/honors-s22.php",
    "published": "2022-06-22",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
-   "place_src": "text"
-  },
-  {
-   "di": 422,
-   "display": "Alexis Sullivan",
-   "text": "Named a SUNY Canton Honors Convocation academic award recipient in Health & Fitness Promotion, Apr 2022 (SUNY Canton)",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2022/honors-awards.php",
-   "published": "2022-04-20",
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
@@ -767,6 +767,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 279,
+   "display": "Philip Lloyd Paige",
+   "text": "Was the first person to report that Tree 103, a roughly 160-foot white pine near Paul Smith's College once thought to be New York's tallest tree, had fallen, Dec 2021",
+   "source": "ADK Taste",
+   "url": "https://www.adktaste.com/blog/farewell-tree-103",
+   "published": "2022-03-26",
+   "fresh": false,
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid, NY",
    "place_src": "profile"
   },
   {
@@ -830,6 +842,18 @@
    "place_src": "profile"
   },
   {
+   "di": 444,
+   "display": "Benjamin Horner",
+   "text": "Named to SUNY Canton's President's List for Spring 2022 as a Criminal Investigation student (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "https://canton.edu/news/2021/honorss21.php",
+   "published": "2021-06-11",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
    "di": 76,
    "display": "Daniel Manor",
    "text": "Named to the St. Lawrence-Lewis BOCES Seaway Career and Technical Center second-quarter honor roll for 2020-2021 in Building Trades 1, listed as Daniel Manor III",
@@ -851,6 +875,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 169,
+   "display": "Joseph Boyle",
+   "text": "Led Massena Central School District's first Seal of Biliteracy program, through which three students graduated with the designation in 2020",
+   "source": "Massena Central School District",
+   "url": "https://4.files.edl.io/3ec3/07/29/21/174350-1ed12ac7-70a1-4e56-afe1-7d8be7d05ddf.pdf",
+   "published": "2020-10-09",
+   "fresh": false,
+   "pid": "44.9281,-74.8919",
+   "place": "Massena",
    "place_src": "text"
   },
   {
@@ -1300,6 +1336,18 @@
   {
    "di": 422,
    "display": "Alexis Sullivan",
+   "text": "Named a SUNY Canton Honors Convocation academic award recipient in Health & Fitness Promotion, Apr 2022 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 422,
+   "display": "Alexis Sullivan",
    "text": "Named to SUNY Canton's Dean's List for Fall 2023 as a Bachelor of Science in Nursing student (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
@@ -1325,6 +1373,18 @@
    "di": 422,
    "display": "Alexis Sullivan",
    "text": "Named to SUNY Canton's President's List for Spring 2024 as a Bachelor of Science in Nursing student, Jun 2024 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 422,
+   "display": "Alexis Sullivan",
+   "text": "Named to SUNY Canton's President's List for Spring 2025 in the Bachelor of Science in Nursing program (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
    "published": "",
@@ -3076,6 +3136,18 @@
   {
    "di": 439,
    "display": "Baxter Brown",
+   "text": "Played viola in the NIU Philharmonic concert on October 9, 2026, at Boutell Memorial Concert Hall (Northern Illinois University)",
+   "source": "Northern Illinois University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 439,
+   "display": "Baxter Brown",
    "text": "Played viola in the Northern Illinois University Philharmonic Orchestra's '¡Vamos!: A Latino Heritage Month Concert' on September 27, 2024, at Boutell Memorial Concert Hall (Northern Illinois University)",
    "source": "Northern Illinois University",
    "url": "",
@@ -3328,7 +3400,7 @@
   {
    "di": 444,
    "display": "Benjamin Horner",
-   "text": "Named to SUNY Canton's President's List for Spring 2022 as a Criminal Investigation student (SUNY Canton)",
+   "text": "Named to SUNY Canton's President's List for Spring 2021 as a Criminal Justice student (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
    "published": "",
@@ -13097,6 +13169,18 @@
    "di": 721,
    "display": "Kaitlyn Mallette",
    "text": "Played for RINK Hockey Academy Kelowna in the CSSHL before Clarkson (Clarkson University Athletics)",
+   "source": "Clarkson University Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 721,
+   "display": "Kaitlyn Mallette",
+   "text": "Played in all 22 of Clarkson's games through Dec 5, 2026, with 1 goal, 19 shots, a +12 rating and 9 blocked shots in the 2026-27 season (Clarkson University Athletics)",
    "source": "Clarkson University Athletics",
    "url": "",
    "published": "",
