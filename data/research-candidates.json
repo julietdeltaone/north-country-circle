@@ -25930,6 +25930,86 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261218-ct-jack-kessler-runs-jack-s-mobile-detailing-with-ex",
+   "name": "ct:jack kessler",
+   "display": "Jack Kessler",
+   "run_date": "2026-12-18",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Square booking page for Jack's Mobile Detailing lists a full price menu: exterior basics from $35, interior basics from $55, combo packages at $85 to $99, and premium details at $190 to $205.",
+   "file_text": "Runs Jack's Mobile Detailing, with exterior basics from $35, interior basics from $55, combo packages at $85-$99, and premium details at $190-$205",
+   "source": "Square Appointments",
+   "url": "https://book.squareup.com/appointments/0i5rdamozm7rhy/location/L8PA9NVC8W82P/services",
+   "anchors": [
+    "Car detailing business"
+   ],
+   "quote": "Premium (large vehicles) Ext/Int Basic + All add-ons $205.00 \u30fb 5 hr",
+   "missing_gate": "The booking page gives no location or last name, so I am not sure this Jack's Mobile Detailing is his.",
+   "confidence": 58,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 22,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261218-instabellaphoebe-worked-with-the-u-s-geological-surve",
+   "name": "instabellaphoebe",
+   "display": "Isabella Phoebe",
+   "run_date": "2026-12-18",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A U.S. Geological Survey staff page credits an Isabella Lucia with GNSS surveying near Lake Placid, New York, in May 2021. Isabella's record lists her under the name Isabella Lucia and as a SUNY Potsdam geology major.",
+   "file_text": "Worked with the U.S. Geological Survey on GNSS surveying near Lake Placid, New York, May 2021",
+   "source": "U.S. Geological Survey",
+   "url": "https://www.usgs.gov/staff-profiles/joshua-woda",
+   "anchors": [
+    "Isabella Lucia (name on file)",
+    "SUNY Potsdam geology major"
+   ],
+   "quote": "Global Navigation Satellite System (GNSS) Surveying at USGS 04273996 W BR AUSABLE R TRIB 1 ABV ST HW 86 NR LK PLACID NY (Credit: Isabella Lucia, USGS",
+   "missing_gate": "The USGS page credits an Isabella Lucia, but nothing on it ties her to SUNY Potsdam, so I am not sure it is her.",
+   "confidence": 68,
+   "confidence_parts": {
+    "identity": 28,
+    "source": 26,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261218-stefaniiabulakh-praised-by-name-in-a-vintage-doors-c",
+   "name": "stefaniiabulakh",
+   "display": "Stefaniia Bulakh",
+   "run_date": "2026-12-18",
+   "run_label": "Compounding lane",
+   "category": "identity",
+   "claim": "A Vintage Doors customer review on Houzz praises a worker named Stephanie at the Hammond shop as polite and helpful with a six-door purchase. Stefaniia's record has her working at Vintage Doors in Hammond, and her SUNY Potsdam profile spells her name Stephanie.",
+   "file_text": "Praised by name in a Vintage Doors customer review on Houzz for help with a six-door purchase",
+   "source": "Houzz",
+   "url": "https://www.houzz.com/professionals/door-sales-and-installation/vintage-doors-pfvwus-pf~59428886",
+   "anchors": [
+    "Vintage Doors, Hammond",
+    "Stephanie (spelling used in her SUNY Potsdam profile)"
+   ],
+   "quote": "i purchase 6 doors from vintage and stephanie was so polite and helpful i deal with customers and company`s everyday and it was so nice to speak to someone that was pleasant.",
+   "missing_gate": "The review names only a first name, Stephanie, so I am not sure the Vintage Doors worker is her.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 12,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
