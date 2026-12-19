@@ -1,360 +1,318 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "checked": [
   {
-   "name": "sf:ann-parow-mackey",
-   "display": "Ann Parow Mackey"
+   "name": "sf:morgan-arquette",
+   "display": "Morgan Arquette"
   },
   {
-   "name": "sf:emma-kormanyos",
-   "display": "Emma Kormanyos"
+   "name": "ct:colby criscitello",
+   "display": "Colby Criscitello"
   },
   {
-   "name": "sf:eliza-sullivan",
-   "display": "Eliza Sullivan"
+   "name": "katrina.cutler",
+   "display": "Katrina Lee Cutler"
   },
   {
-   "name": "big_dawg_j",
-   "display": "Jason Deschaine"
+   "name": "sf:isa-goettl",
+   "display": "Isa Goettl"
   },
   {
-   "name": "mdknaebel",
-   "display": "Mike Knaebel"
+   "name": "sf:kayla-ervin",
+   "display": "Kayla Ervin"
   },
   {
-   "name": "jamesondunphey",
-   "display": "Jameson Dunphey"
+   "name": "sf:thomas-quant",
+   "display": "Thomas Quant"
   },
   {
-   "name": "ct:brian hanlin",
-   "display": "Brian Hanlin"
+   "name": "sf:janice-dane",
+   "display": "Janice Dane"
   },
   {
-   "name": "sf:caleb-dollinger",
-   "display": "Caleb Dollinger"
+   "name": "nabil.o3",
+   "display": "Nabil El-labban"
   },
   {
-   "name": "emilywangerin",
-   "display": "Emily Wangerin"
+   "name": "sf:heather-ramsdell",
+   "display": "Heather Ramsdell"
   },
   {
-   "name": "sf:raedyn-spademan",
-   "display": "Raedyn Spademan"
+   "name": "ct:susan brown",
+   "display": "Susan Brown"
   },
   {
-   "name": "goodrowolivia",
-   "display": "Olivia Goodrow"
+   "name": "sf:katie-wolstenholme",
+   "display": "Katie Wolstenholme"
   },
   {
-   "name": "ryanpdaniels",
-   "display": "Ryan Daniels"
+   "name": "kathy.moulton",
+   "display": "Kathy Moulton"
   },
   {
-   "name": "meganrconverse",
-   "display": "Megan Converse"
+   "name": "sf:marissa-carl",
+   "display": "Marissa Carl"
   },
   {
-   "name": "stephanieadamss",
-   "display": "Stephanie Adams"
+   "name": "sf:jennifer-meyer",
+   "display": "Jennifer Meyer"
   },
   {
-   "name": "sf:adepegba",
-   "display": "Ray Adepegba"
+   "name": "sf:ilene-lashomb",
+   "display": "Ilene Lashomb"
   },
   {
-   "name": "ria.amo",
-   "display": "Ria Amo"
+   "name": "sf:luke-boyle",
+   "display": "Luke Boyle"
   },
   {
-   "name": "melody_maurer",
-   "display": "Melody Maurer"
+   "name": "sf:ujuu-tate",
+   "display": "Ujuu Tate"
   },
   {
-   "name": "ct:jack kessler",
-   "display": "Jack Kessler"
+   "name": "ct:cayden stickney",
+   "display": "Cayden Stickney"
   },
   {
-   "name": "kale_hitchman",
-   "display": "Kale Hitchman"
+   "name": "sf:rina-nicole",
+   "display": "Rina Nicole"
   },
   {
-   "name": "courtney_delosh",
-   "display": "Courtney Delosh"
+   "name": "ct:mike coventry",
+   "display": "Mike Coventry"
   },
   {
-   "name": "vivian_de_voe",
-   "display": "Vivian De Voe"
+   "name": "lena_musiienko",
+   "display": "Olena Musiienko"
   },
   {
-   "name": "tom_nate_ford",
-   "display": "Nathaniel Tomford"
+   "name": "lochlan_bower",
+   "display": "Lochlan Bower"
   },
   {
-   "name": "meggreg4",
-   "display": "Meg Lapinski"
+   "name": "sf:christine-sinicropi-anderson",
+   "display": "Christine Sinicropi Anderson"
   },
   {
-   "name": "sf:joshua-dsouza",
-   "display": "Joshua Dsouza"
+   "name": "ct:blake burr",
+   "display": "Blake Burr"
   },
   {
-   "name": "sarahchristinehaller",
-   "display": "Sarah Haller"
+   "name": "sf:eli-larson",
+   "display": "Eli Larson"
   },
   {
-   "name": "sf:megan-eurto",
-   "display": "Megan Eurto"
+   "name": "ct:mark dehoff",
+   "display": "Mark Dehoff"
   },
   {
-   "name": "katerina_islost",
-   "display": "Katerina Cavellos"
+   "name": "sf:ethan-thompson",
+   "display": "Ethan Thompson"
   },
   {
-   "name": "ct:libby thomas",
-   "display": "Libby Thomas"
+   "name": "sf:brittney-carnicelli",
+   "display": "Brittney Carnicelli"
   },
   {
-   "name": "krlap315",
-   "display": "Katie Lapinski"
+   "name": "sf:sian-miller",
+   "display": "Sian Miller"
   },
   {
-   "name": "ariannamason91",
-   "display": "Arianna Mason"
+   "name": "sf:joseph-baxter",
+   "display": "Joseph Baxter"
   },
   {
-   "name": "cadencolbert",
-   "display": "Caden Colbert"
+   "name": "ct:mike tomford",
+   "display": "Mike Tomford"
   },
   {
-   "name": "instabellaphoebe",
-   "display": "Isabella Phoebe"
+   "name": "sf:martha-martin",
+   "display": "Martha Martin"
   },
   {
-   "name": "rosalie_page_smith",
-   "display": "Rosalie Smith"
+   "name": "ct:brian patraw",
+   "display": "Brian Patraw"
   },
   {
-   "name": "norahpease",
-   "display": "Norah Pease"
+   "name": "heatherjdowling",
+   "display": "Heather Dowling"
   },
   {
-   "name": "sf:joelle-kowalka",
-   "display": "Joelle Kowalka"
+   "name": "sarahdarah34",
+   "display": "Sarah Dahar"
   },
   {
-   "name": "ct:mark wentworth",
-   "display": "Mark Wentworth"
+   "name": "sf:wisdom",
+   "display": "Rojanni Wisdom"
   },
   {
-   "name": "daniveteree",
-   "display": "Danielle Vetere"
+   "name": "ct:justin cardinal",
+   "display": "Justin Cardinal"
   },
   {
-   "name": "ct:irvin otero",
-   "display": "Irvin Otero"
+   "name": "sf:karen-hoover",
+   "display": "Karen Hoover"
   },
   {
-   "name": "sf:samantha-marocco",
-   "display": "Samantha Marocco"
+   "name": "sf:willow-rosemarie",
+   "display": "Willow Edwards"
   },
   {
-   "name": "cashhyyy",
-   "display": "Cashlynn Colbert"
+   "name": "vinnyvetere",
+   "display": "Vinny Vetere"
   },
   {
-   "name": "ct:alexis donnely",
-   "display": "Alexis Donnely"
+   "name": "ct:olivia huntly",
+   "display": "Olivia Huntly"
   },
   {
-   "name": "muno_khosa",
-   "display": "Khosa Muno"
+   "name": "sf:ryan-blount",
+   "display": "Ryan Blount"
   },
   {
-   "name": "_lanie_brown",
-   "display": "Elena Brown"
+   "name": "sf:jared-thibodeau",
+   "display": "Jared Thibodeau"
   },
   {
-   "name": "jjcyph",
-   "display": "Jon Cyphers"
+   "name": "sf:kenna-leigh",
+   "display": "Kenna Leigh"
   },
   {
-   "name": "karajdaniels",
-   "display": "Kara Daniels"
+   "name": "ellie.jent",
+   "display": "Ellie Jent"
   },
   {
-   "name": "ct:gabriel wangerin",
-   "display": "Gabriel Wangerin"
+   "name": "sf:jenna-smellie",
+   "display": "Jenna Smellie"
   },
   {
-   "name": "ct:ethan ryan",
-   "display": "Ethan Ryan"
+   "name": "mckinley.22",
+   "display": "McKinley Heather Belle Boyer"
   },
   {
-   "name": "ct:christine sutter",
-   "display": "Christine Sutter"
+   "name": "sf:grace-zehr-cassulis",
+   "display": "Grace Zehr Cassulis"
   },
   {
-   "name": "lafaverspainting",
-   "display": "Nathan LaFaver"
+   "name": "sf:morgan-williams",
+   "display": "Morgan Williams"
   },
   {
-   "name": "sf:julie-rose-lashomb",
-   "display": "Julie Rose LaShomb"
+   "name": "sf:hudson-brown",
+   "display": "Hudson Brown"
   },
   {
-   "name": "mr_writers_block",
-   "display": "Merrick Sinclair"
+   "name": "sarah.ellabb",
+   "display": "Sarah El-Labban"
   },
   {
-   "name": "joshua_white3",
-   "display": "Joshua White"
+   "name": "ct:karle mccormick",
+   "display": "Karle McCormick"
   },
   {
-   "name": "havenfern",
-   "display": "Haven Fern"
+   "name": "sf:kelsey-wilbur",
+   "display": "Kelsey Wilbur"
   },
   {
-   "name": "sf:rumbidzai-mushamba",
-   "display": "Rumbidzai Mushamba"
+   "name": "sf:rohallah-hakimvand",
+   "display": "Rohallah Hakimvand"
   },
   {
-   "name": "ambikab.09",
-   "display": "Ambika Banavara"
+   "name": "katiie.huestis",
+   "display": "Katie Huestis"
   },
   {
-   "name": "ct:tim parker",
-   "display": "Tim Parker"
+   "name": "sf:joann-duclos",
+   "display": "Joann Duclos"
   },
   {
-   "name": "gab20n",
-   "display": "Gabriela Melendez"
+   "name": "fdb:b._ryan_dunphey",
+   "display": "B. Ryan Dunphey"
   },
   {
-   "name": "mark.it5",
-   "display": "Mark Miller"
+   "name": "ct:brooke larrabee",
+   "display": "Brooke Larrabee"
   },
   {
-   "name": "sf:skyler-trumble",
-   "display": "Skyler Trumble"
+   "name": "sf:kailee paige",
+   "display": "Kailee Paige"
   },
   {
-   "name": "sf:alex-koberda",
-   "display": "Alex Koberda"
+   "name": "sf:courtney-kelly",
+   "display": "Courtney Kelly"
   },
   {
-   "name": "sf:jessica-atindama",
-   "display": "Jessica Atindama"
+   "name": "ct:katelyn tomford",
+   "display": "Katelyn Tomford"
   },
   {
-   "name": "summerdorrphoto",
-   "display": "Summer Dorr"
+   "name": "kylgot",
+   "display": "Kyle Gotham"
   },
   {
-   "name": "sf:pete-molinero",
-   "display": "Pete Molinero"
+   "name": "samwangerin",
+   "display": "Sam Wangerin"
   },
   {
-   "name": "katepersun",
-   "display": "Katelyn Persun"
+   "name": "ginnylou507",
+   "display": "Ginny L. Hunter"
   },
   {
-   "name": "jordynbrothers5",
-   "display": "Jordyn Brothers"
+   "name": "mbartell99",
+   "display": "Mason Bartell"
   },
   {
-   "name": "jamesphilipm",
-   "display": "James Meyers"
+   "name": "ct:danielle mcpherson",
+   "display": "Danielle McPherson"
   },
   {
-   "name": "sf:emily-zimmer",
-   "display": "Emily Zimmer"
+   "name": "gabeockrin",
+   "display": "Gabriel Ockrin"
   },
   {
-   "name": "sf:jacinta-gomes",
-   "display": "Jacinta Gomes"
+   "name": "grace.serene",
+   "display": "Grace Serene"
   },
   {
-   "name": "eli.e.thomas",
-   "display": "Eli Thomas"
+   "name": "cyrusking.47",
+   "display": "Judah Pare"
   },
   {
-   "name": "m4gali3",
-   "display": "Magalie Filion-Maponda"
+   "name": "debbiegordon7",
+   "display": "Debbie Gordon"
   },
   {
-   "name": "sf:colin-mackey",
-   "display": "Colin Mackey"
+   "name": "haller.paula",
+   "display": "Paula Haller"
   },
   {
-   "name": "sf:jacob-bellucci",
-   "display": "Jacob Bellucci"
+   "name": "sf:hunter-woodrow",
+   "display": "Hunter Woodrow"
   },
   {
-   "name": "savannah2416",
-   "display": "Savannah Newtown"
+   "name": "sf:bob-dale",
+   "display": "Bob Dale"
   },
   {
-   "name": "sf:ethan-hackett",
-   "display": "Ethan Hackett"
+   "name": "sf:julie-cardinal",
+   "display": "Julie Cardinal"
   },
   {
-   "name": "sf:brenden-vanhorn",
-   "display": "Brenden Vanhorn"
+   "name": "bree.rogers545",
+   "display": "Bree Rogers"
   }
  ],
  "filed": [
   {
-   "name": "krlap315",
-   "display": "Katie Lapinski",
+   "name": "debbiegordon7",
+   "display": "Debbie Gordon",
    "facts": [
     {
-     "text": "Persuaded her best friend Murphy Newman to meet Coach Lauren Bruce and join SUNY Potsdam's women's lacrosse team in 2015",
-     "source": "SUNY Potsdam Athletics",
-     "url": "https://potsdambears.com/news/2026/9/29/newman_hof092926.aspx",
-     "novelty": "expands",
-     "published": "2026-09-29",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "summerdorrphoto",
-   "display": "Summer Dorr",
-   "facts": [
-    {
-     "text": "Contributed photography to The Sun Magazine, Issue 577, Dec 2023",
-     "source": "The Sun Magazine",
-     "url": "https://www.thesunmagazine.org/articles/28448-contributors-issue-577",
-     "novelty": "expands",
-     "published": "2023-12-31",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "sf:luke-boyle",
-   "display": "Luke Boyle",
-   "facts": [
-    {
-     "text": "Received the Excellence in Finance award at SUNY Potsdam's School of Education and Professional Studies Honors Convocation, May 10, 2022",
-     "source": "SUNY Potsdam",
-     "url": "https://view.publitas.com/47848/1472192/pdfs/d1ca4cd8-b1be-4035-9d03-4db0dd32f38f.pdf?response-content-disposition=attachment%3B",
+     "text": "Retired as a reading teacher at Potsdam Central School, effective Jun 30, 2021, after 18 years of service to the district",
+     "source": "Potsdam Central School District",
+     "url": "https://4.files.edl.io/d6f6/06/19/21/133420-b4ada9e8-30f7-4564-8dd6-c5e91d9e4977.pdf",
      "novelty": "new",
-     "published": "2022-05-10",
-     "fresh": false
-    }
-   ]
-  },
-  {
-   "name": "sf:kayleigh-clary",
-   "display": "Kayleigh Clary",
-   "facts": [
-    {
-     "text": "Also earned an A.A.S. in Individual Studies from SUNY Canton in 2026, listed as Kayleigh Peets alongside her Health Care Management degree",
-     "source": "SUNY Canton",
-     "url": "https://canton.edu/news/2026/graduates.php",
-     "novelty": "expands",
-     "published": "2026-07-09",
+     "published": "2021-06-08",
      "fresh": false
     }
    ]
@@ -375,36 +333,36 @@
    "display": "Annabelle Boudreau"
   },
   {
-   "name": "fdb:b._ryan_dunphey",
-   "display": "B. Ryan Dunphey"
-  },
-  {
-   "name": "ct:blake burr",
-   "display": "Blake Burr"
-  },
-  {
-   "name": "sf:bob-dale",
-   "display": "Bob Dale"
-  },
-  {
    "name": "sf:breanne-sapp",
    "display": "Breanne Sapp"
-  },
-  {
-   "name": "bree.rogers545",
-   "display": "Bree Rogers"
-  },
-  {
-   "name": "ct:brian patraw",
-   "display": "Brian Patraw"
   },
   {
    "name": "sf:brittany-fountain-sharlow",
    "display": "Brittany Fountain Sharlow"
   },
   {
-   "name": "sf:brittney-carnicelli",
-   "display": "Brittney Carnicelli"
+   "name": "sf:carol-harris-huckle",
+   "display": "Carol Harris Huckle"
+  },
+  {
+   "name": "sf:catherine-m-thomas",
+   "display": "Catherine M Thomas"
+  },
+  {
+   "name": "ct:destiny snyder",
+   "display": "Destiny Snyder"
+  },
+  {
+   "name": "sf:devon-sutton",
+   "display": "Devon Sutton"
+  },
+  {
+   "name": "sf:dianalyn-martin",
+   "display": "Dianalyn Martin"
+  },
+  {
+   "name": "ct:elena trempe",
+   "display": "Elena Trempe"
   }
  ],
  "unchecked_remaining": 0,
@@ -417,5 +375,5 @@
   "oldest": "2026-12-14"
  },
  "hot": [],
- "note": "PM run: 75 checked (61 from the 2026-12-13 tier and 14 from the 2026-12-14 tier, shuffled within tiers). Filed 4 bullets across 4 people, each verified on its source page by the parent and read back in the Sheet exactly once: Katie Lapinski (persuaded her best friend Murphy Newman to meet Coach Lauren Bruce and join SUNY Potsdam's women's lacrosse team in 2015 \u2014 SUNY Potsdam Athletics, pub. Sep 29, 2026), Summer Dorr (contributed photography to The Sun Magazine, Issue 577, Dec 2023 \u2014 The Sun Magazine), Luke Boyle (compounding lane: Excellence in Finance award at SUNY Potsdam's School of Education and Professional Studies Honors Convocation, May 10, 2022 \u2014 SUNY Potsdam), and Kayleigh Clary (compounding lane: also earned an A.A.S. in Individual Studies from SUNY Canton in 2026, listed as Kayleigh Peets alongside her Health Care Management degree \u2014 SUNY Canton, pub. Jul 9, 2026; her blank Degrees field was filled). Fresh sweep: none found \u2014 a dedicated Nov 27 \u2013 Dec 18 sweep across North Country Now, NCPR, NNY360, WWNY, ClickNNY, the four colleges' news and athletics, honors announcements, and health-system news found no in-window item reporting something new about a directory member; the only directory name in fresh coverage was Richard Haller, as an NCPR byline and photo credit in his already-on-file reporter role. Hot list is empty: no filed fact was published Dec 17 or 18. 3 candidates added to Research Command (ledger 993): identity holds for Jack Kessler (a Square booking page for Jack's Mobile Detailing with no location or last name tying it to him), Isabella Phoebe (a USGS page crediting an Isabella Lucia with GNSS surveying near Lake Placid, with no SUNY Potsdam tie on the page), and Stefaniia Bulakh (compounding lane: a Houzz review praising a first-name-only Stephanie at Vintage Doors in Hammond). Julie Rose LaShomb's Diocese of Ogdensburg Living Stones Planning Committee listing matched her pending November 10 card at the fingerprint check and was logged as a second source for that card instead of a new one. Not returned: the Jason Deschaine Oasis Grower Solutions claim was found again on the same Greenhouse Grower page JD already dismissed it from, so it stays dismissed and no card was created. Logged in the run log only, no card (per the category rules): Jameson Dunphey's family-blog job note, Samantha Marocco's consortium service on her own Clarkson bio, Jon Cyphers' artist-supplied Nashville spotlight, Rumbidzai Mushamba's self-asserted ORCID roles, and Colin Mackey's single-anchor MVCC CliftonStrengths listing. 0 of JD's console 'file' decisions were pending reconciliation into changes.json. Photo leads you flagged remain unharvested: Brayden Amo, Christine Sutter, Emily Criscitello, Emmanuel Atindama, Jale -, Joann Duclos, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Hettel, Max Ferran, Maya M. Atchan, Megan Converse, Richard Tacchino. Lane: 5 compounded; 2 new facts filed; 1 candidates; 0 corrections flagged; 10 loop closures; 9 discards. Inbox: 2 appended; 2 suppressed (read pattern / near-duplicate)."
+ "note": "AM run: 75 checked (all from the 2026-12-14 tier, shuffled within the tier). Filed 1 bullet across 1 person, verified on its source page by the parent and read back in the Sheet exactly once: Debbie Gordon (retired as a reading teacher at Potsdam Central School, effective Jun 30, 2021, after 18 years of service to the district \u2014 Potsdam Central School District board proceedings, Jun 8, 2021). Three more leads the batches verified were already on their Sheet footprints \u2014 filed through another lane since the local copy was made \u2014 so they were not filed again: Isa Goettl (game-winning goal in Clarkson's 7-1 win at Syracuse, Nov 24, 2026, and helping create the opening goal in the 4-2 win over Colgate, Dec 5, 2026), Karen Hoover (OT-SECC co-presentation at Seton Hall's 2025 symposium), and Jenna Smellie (started the 2026-27 season unavailable to play). Fresh sweep: none found \u2014 a dedicated Nov 28 \u2013 Dec 19 sweep across North Country Now, NCPR, NNY360, WWNY, ClickNNY, the four colleges' news and athletics, honors announcements, and health-system news found no in-window item reporting something new about a directory member; the only directory name in fresh coverage was Richard Haller, bylined and photo-credited in his already-on-file NCPR reporter role. Hot list is empty: no filed fact was published Dec 18 or 19. 7 candidates added to Research Command (ledger 1000): identity holds for Heather Dowling and Morgan Williams; a sensitive hold for Ryan Dunphey; a close call for Ellie Jent; and verification/source records for Colby Criscitello, Kailee Paige, and Grace Serene. Two more leads matched cards already pending at the fingerprint check and were logged as second sources instead of new cards: Sarah Dahar's Corning process-engineer page and Katelyn Tomford's Margaret Home donor listing. 0 of JD's console 'file' decision points reconciled into changes.json (2635 entries). Photo leads you flagged remain unharvested: Brayden Amo, Christine Sutter, Emily Criscitello, Emmanuel Atindama, Jale -, Joe Charlebois, Jon Cyphers, Katelyn Tomford, Kayla Watkins, Max Ferran, Maya Atchan, Megan Converse, Richard Tacchino, Joann Duclos."
 }
