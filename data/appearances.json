@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1844,
-  "dated": 81,
-  "undated": 1763,
+  "total": 1843,
+  "dated": 78,
+  "undated": 1765,
   "placed": 1661,
-  "unplaced": 183,
+  "unplaced": 182,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 35,
-  "brief_standalone": 47,
+  "brief_attached": 33,
+  "brief_standalone": 46,
   "brief_unresolved": 1
  },
  "items": [
@@ -290,18 +290,6 @@
    "place_src": "text"
   },
   {
-   "di": 204,
-   "display": "Katie Lapinski",
-   "text": "Persuaded her best friend Murphy Newman to meet Coach Lauren Bruce and join SUNY Potsdam's women's lacrosse team in 2015",
-   "source": "SUNY Potsdam Athletics",
-   "url": "https://potsdambears.com/news/2026/9/29/newman_hof092926.aspx",
-   "published": "2026-09-29",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "SUNY Potsdam",
-   "place_src": "text"
-  },
-  {
    "di": 719,
    "display": "Raedyn Spademan",
    "text": "Recorded a hat trick in Clarkson's 8-1 win over RIT at Cheel Arena, Sep 26, 2026 (Clarkson University Athletics)",
@@ -324,18 +312,6 @@
    "pid": "43.0019,-75.2731",
    "place": "Sauquoit, NY",
    "place_src": "profile"
-  },
-  {
-   "di": 552,
-   "display": "Kayleigh Clary",
-   "text": "Also earned an A.A.S. in Individual Studies from SUNY Canton in 2026, listed as Kayleigh Peets alongside her Health Care Management degree (SUNY Canton)",
-   "source": "SUNY Canton",
-   "url": "https://canton.edu/news/2026/graduates.php",
-   "published": "2026-07-09",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
-   "place_src": "text"
   },
   {
    "di": 97,
@@ -626,18 +602,6 @@
    "place_src": "text"
   },
   {
-   "di": 305,
-   "display": "Summer Dorr",
-   "text": "Contributed photography to The Sun Magazine, Issue 577, Dec 2023",
-   "source": "The Sun Magazine",
-   "url": "https://www.thesunmagazine.org/articles/28448-contributors-issue-577",
-   "published": "2023-12-31",
-   "fresh": false,
-   "pid": "",
-   "place": "",
-   "place_src": ""
-  },
-  {
    "di": 422,
    "display": "Alexis Sullivan",
    "text": "Played four years of women's soccer and two years of women's basketball at SUNY Canton, starting all 14 soccer games she appeared in as a senior, Dec 2023 (SUNY Canton Athletics)",
@@ -734,18 +698,6 @@
    "place_src": "text"
   },
   {
-   "di": 569,
-   "display": "Luke Boyle",
-   "text": "Received the Excellence in Finance award at SUNY Potsdam's School of Education and Professional Studies Honors Convocation, May 10, 2022 (SUNY Potsdam)",
-   "source": "SUNY Potsdam",
-   "url": "https://view.publitas.com/47848/1472192/pdfs/d1ca4cd8-b1be-4035-9d03-4db0dd32f38f.pdf?response-content-disposition=attachment%3B",
-   "published": "2022-05-10",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "SUNY Potsdam",
-   "place_src": "text"
-  },
-  {
    "di": 617,
    "display": "Sara Badeau",
    "text": "Tied for ninth in the high jump with a 1.40m clearance and ran on Alfred University's 4x100m relay team that finished seventh in 55.63 at SUNY Geneseo, Apr 2022 (Alfred University Athletics)",
@@ -816,6 +768,18 @@
    "pid": "36.1627,-86.7816",
    "place": "Nashville, TN",
    "place_src": "profile"
+  },
+  {
+   "di": 85,
+   "display": "Debbie Gordon",
+   "text": "Retired as a reading teacher at Potsdam Central School, effective Jun 30, 2021, after 18 years of service to the district",
+   "source": "Potsdam Central School District",
+   "url": "https://4.files.edl.io/d6f6/06/19/21/133420-b4ada9e8-30f7-4564-8dd6-c5e91d9e4977.pdf",
+   "published": "2021-06-08",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
+   "place_src": "text"
   },
   {
    "di": 76,
@@ -13828,6 +13792,18 @@
   {
    "di": 552,
    "display": "Kayleigh Clary",
+   "text": "Also earned an A.A.S. in Individual Studies from SUNY Canton in 2026, listed as Kayleigh Peets alongside her Health Care Management degree (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 552,
+   "display": "Kayleigh Clary",
    "text": "Cashier at McDonald's (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -15162,6 +15138,18 @@
    "display": "Luke Boyle",
    "text": "Public profile lists him as Inbound Investment Advisor at Edelman Financial Engines with Series 7 credentials, noting SUNY Potsdam and ex-Morgan Stanley (LinkedIn)",
    "source": "LinkedIn",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 569,
+   "display": "Luke Boyle",
+   "text": "Received the Excellence in Finance award at SUNY Potsdam's School of Education and Professional Studies Honors Convocation, May 10, 2022 (SUNY Potsdam)",
+   "source": "SUNY Potsdam",
    "url": "",
    "published": "",
    "fresh": false,
