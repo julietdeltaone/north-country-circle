@@ -26010,6 +26010,192 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261219-colby-criscitello-works-as-marketing-director-at-team",
+   "name": "ct:colby criscitello",
+   "display": "Colby Criscitello",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "LinkedIn search results list a Colby Criscitello as Marketing Director at Team Hilbert at Keller Williams Realty in Rochester, New York. The company pages themselves did not show his name when opened, so the listing could not be checked on the page.",
+   "file_text": "Works as Marketing Director at Team Hilbert at Keller Williams Realty in Rochester, NY",
+   "source": "LinkedIn",
+   "url": "",
+   "anchors": [
+    "Rochester, NY"
+   ],
+   "quote": "",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 45,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 5,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261219-heatherjdowling-serves-as-village-of-richville-tax-c",
+   "name": "heatherjdowling",
+   "display": "Heather Dowling",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "St. Lawrence County's 2026 tax collector directory lists a Heather Dowling as the Village of Richville Tax Collector.",
+   "file_text": "Serves as Village of Richville Tax Collector, 2026",
+   "source": "St. Lawrence County",
+   "url": "https://www.stlawco.gov/sites/default/files/RealProperty/Tax%20collectors/Directory%20-%20Village-City%20Tax%20Collectors%202026%20-%20PUBLIC%20USE.pdf",
+   "anchors": [
+    "Richville, NY"
+   ],
+   "quote": "Village of Richville Heather Dowling P.O. Box 285  Richville, NY 13681  315-535-4134 Tax Collector 315-289-5768",
+   "missing_gate": "The page names a Heather Dowling in Richville, but nothing on it ties her to Christian Fellowship Center.",
+   "confidence": 65,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 25,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "2026-05-21",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261219-ellie-jent-provided-the-historical-research-and",
+   "name": "ellie.jent",
+   "display": "Ellie Jent",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation",
+   "category": "close",
+   "claim": "Sun Community News says its JCEO 60th-anniversary feature, published June 18, 2026, was supported with extensive historical research and content provided by JCEO Chief Development Officer Ellie Jent.",
+   "file_text": "Provided the historical research and content for Sun Community News' JCEO 60th-anniversary feature, Jun 2026",
+   "source": "Sun Community News",
+   "url": "https://suncommunitynews.com/news/126170/going-strong-at-60-jceo-marks-a-milestone/",
+   "anchors": [
+    "Joint Council for Economic Opportunity (JCEO)",
+    "Chief Development Officer"
+   ],
+   "quote": "Reporter's note: This news feature was supported with extensive historical research and content provided by JCEO Chief Development Officer Ellie Jent.",
+   "missing_gate": "This one is your call: it is a work credit in her known role, not a change.",
+   "confidence": 85,
+   "confidence_parts": {
+    "identity": 45,
+    "source": 25,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "2026-06-18",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261219-kailee-paige-named-in-suny-potsdam-s-2026-departm",
+   "name": "sf:kailee paige",
+   "display": "Kailee Paige",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "SUNY Potsdam's 206th Commencement program (May 16, 2026) places Kailee Paige's name in the 2026 Departmental Scholars, Merit & Honors Awards section, in the column block headed Biology. The program's columns run together in the text copy, so the exact award wording cannot be read cleanly.",
+   "file_text": "Named in SUNY Potsdam's 2026 departmental scholars, merit and honors awards in the Biology column of the commencement program, May 2026",
+   "source": "SUNY Potsdam",
+   "url": "https://view.publitas.com/47848/3074007/pdfs/8f32b3d1-3c77-4bc4-becc-dabbccd3866a.pdf?response-content-disposition=attachment%3B",
+   "anchors": [
+    "SUNY Potsdam",
+    "Biology"
+   ],
+   "quote": "| Kailee Paige |  | Criminal Justice Studies |",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 68,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 25,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "2026-05-16",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261219-b-ryan-dunphey-serves-as-an-elder-at-christian-fell",
+   "name": "fdb:b._ryan_dunphey",
+   "display": "B. Ryan Dunphey",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "In a talk transcript, Ryan Dunphey says he is an elder at Christian Fellowship Center, that he is married to Danica Sinclair, the oldest child of Pastor Rick Sinclair, and that they have seven children. The only source is a transcript of his own talk.",
+   "file_text": "Serves as an elder at Christian Fellowship Center",
+   "source": "Otter.ai",
+   "url": "https://otter.ai/u/B55PbObZ4XE2Q8MMBTgdA5reCcY",
+   "anchors": [
+    "Christian Fellowship Center",
+    "Danica Sinclair"
+   ],
+   "quote": "I'm an elder here. I've been an elder here for a few years. And this is my first time sharing. This is my first time maybe sharing at CFC.",
+   "missing_gate": "This is about Ryan's family, so I always check with you first.",
+   "confidence": 60,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 8,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261219-morgan-williams-spent-summer-2026-interning-with-chi",
+   "name": "sf:morgan-williams",
+   "display": "Morgan Williams",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A SUNY Potsdam page profiles a Morgan Williams, class of 2027, an exercise science major and Potsdam Bears women's soccer player who spent summer 2026 interning with ChildVision in Dublin, Ireland, doing equine therapy.",
+   "file_text": "Spent summer 2026 interning with ChildVision in Dublin, Ireland, doing equine therapy, as a SUNY Potsdam exercise science major and women's soccer player",
+   "source": "SUNY Potsdam",
+   "url": "https://www.potsdam.edu/academics/SOEPS/department-kinesiology-and-human-performance/MorganWilliams",
+   "anchors": [
+    "SUNY Potsdam"
+   ],
+   "quote": "It's all part of her summer internship in Dublin, where the SUNY Potsdam exercise science major spent eight weeks working with horses and children with special needs.",
+   "missing_gate": "The page names a Morgan Williams at SUNY Potsdam, but nothing on it ties her to Norfolk or Healey Medical Practice.",
+   "confidence": 50,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 25,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261219-grace-serene-billed-with-wiley-for-a-may-16-perfo",
+   "name": "grace.serene",
+   "display": "Grace Serene",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation",
+   "category": "source",
+   "claim": "A Nashville events newsletter lists 'WILEY W/ GRACE SERENE' for a 6:30 p.m. May 16 performance at Dee's Country Cocktail Lounge in Nashville. No year is printed on the listing, and no second source for the show could be opened.",
+   "file_text": "Billed with Wiley for a May 16 performance at Dee's Country Cocktail Lounge in Nashville",
+   "source": "Nashville events newsletter (MailerLite)",
+   "url": "https://preview.mailerlite.io/preview/2076830/emails/186900955239810505",
+   "anchors": [
+    "Nashville, TN",
+    "Grace Serene stage name"
+   ],
+   "quote": "WILEY W/ GRACE SERENE",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 60,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 10,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "expands"
   }
  ]
 }
