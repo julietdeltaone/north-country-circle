@@ -8950,30 +8950,30 @@
    "url": "https://4.files.edl.io/9c08/04/17/23/120856-b211bfe7-819e-48a6-b28e-ff99d9dd41ea.pdf"
   },
   {
+   "anchor": "SUNY Potsdam \u00b7 Women's lacrosse",
+   "batch": "PM run \u2014 Dec 18, 2026",
+   "display": "Katie Lapinski",
+   "fact": "Persuaded her best friend Murphy Newman to meet Coach Lauren Bruce and join SUNY Potsdam's women's lacrosse team in 2015",
    "id": "fi-20261218-ig-krlap315-persuaded-her-best-friend-murphy-newman",
    "key": "ig:krlap315",
+   "learned": "2026-12-18",
    "name": "ig:krlap315",
-   "display": "Katie Lapinski",
-   "anchor": "SUNY Potsdam \u00b7 Women's lacrosse",
-   "fact": "Persuaded her best friend Murphy Newman to meet Coach Lauren Bruce and join SUNY Potsdam's women's lacrosse team in 2015",
    "pattern": "milestone",
    "source": "SUNY Potsdam Athletics",
-   "url": "https://potsdambears.com/news/2026/9/29/newman_hof092926.aspx",
-   "learned": "2026-12-18",
-   "batch": "PM run \u2014 Dec 18, 2026"
+   "url": "https://potsdambears.com/news/2026/9/29/newman_hof092926.aspx"
   },
   {
+   "anchor": "Edelman Financial Engines \u00b7 Potsdam, NY",
+   "batch": "PM run + compounding lane \u2014 Dec 18, 2026",
+   "display": "Luke Boyle",
+   "fact": "Received the Excellence in Finance award at SUNY Potsdam's School of Education and Professional Studies Honors Convocation, May 10, 2022",
    "id": "fi-20261218-sf-luke-boyle-received-the-excellence-in-finance-award",
    "key": "sf:luke-boyle",
+   "learned": "2026-12-18",
    "name": "sf:luke-boyle",
-   "display": "Luke Boyle",
-   "anchor": "Edelman Financial Engines \u00b7 Potsdam, NY",
-   "fact": "Received the Excellence in Finance award at SUNY Potsdam's School of Education and Professional Studies Honors Convocation, May 10, 2022",
    "pattern": "milestone",
    "source": "SUNY Potsdam",
-   "url": "https://view.publitas.com/47848/1472192/pdfs/d1ca4cd8-b1be-4035-9d03-4db0dd32f38f.pdf?response-content-disposition=attachment%3B",
-   "learned": "2026-12-18",
-   "batch": "PM run + compounding lane \u2014 Dec 18, 2026"
+   "url": "https://view.publitas.com/47848/1472192/pdfs/d1ca4cd8-b1be-4035-9d03-4db0dd32f38f.pdf?response-content-disposition=attachment%3B"
   }
  ],
  "patterns": {
