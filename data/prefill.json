@@ -4,20 +4,12 @@
  "suggestions": [],
  "auto_apply": [
   {
-   "key": "sf:hunter-woodrow",
-   "display": "Hunter Woodrow",
-   "field": "first_contact",
-   "value": "2026-12-13",
-   "conf": 93,
-   "id": "pf-4dea95445b"
-  },
-  {
    "key": "sf:luke-boyle",
    "display": "Luke Boyle",
-   "field": "churches",
+   "field": "groups",
    "value": "Christian Fellowship Center",
-   "conf": 74,
-   "id": "pf-8ba84945de"
+   "conf": 100,
+   "id": "pf-f903d7f2da"
   },
   {
    "key": "sf:murray",
