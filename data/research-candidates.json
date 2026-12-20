@@ -26196,6 +26196,267 @@
    "fields": {},
    "published": "",
    "novelty": "expands"
+  },
+  {
+   "id": "lr-20261219-sf-breanne-sapp-listed-as-a-deputy-sheriff-with-the",
+   "name": "sf:breanne-sapp",
+   "display": "Breanne Sapp",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation (PM)",
+   "category": "source",
+   "claim": "GovSalaries' 2026 St. Lawrence County salary listing shows a Breanne Sapp as a Deputy Sheriff / Undersheriff with the St. Lawrence County Sheriff's Office in 2026.",
+   "file_text": "Listed as a Deputy Sheriff with the St. Lawrence County Sheriff's Office, 2026",
+   "source": "GovSalaries",
+   "url": "https://govsalaries.com/salaries/NY/st-lawrence?page=4",
+   "anchors": [
+    "St. Lawrence County Sheriff's Office"
+   ],
+   "quote": "2026 Deputy Sheriff /Undersheriff St. Lawrence | Breanne Sapp A | 2026 | Deputy Sheriff /Undersheriff | St. Lawrence",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 49,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 10,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261219-sf-kevin-lynch-spoke-as-slicfiber-ceo-on-stl-tech-s",
+   "name": "sf:kevin-lynch",
+   "display": "Kevin Lynch",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation (PM)",
+   "category": "source",
+   "claim": "STL Tech lists Kevin Lynch, CEO of SLICFiber, as a speaker on its webinar 'Solving the FDH Bottleneck: Lower Costs, Faster Turn-Up,' held September 29, 2026. His CEO title and SLICFiber role are already on his record; the page names nothing else about him.",
+   "file_text": "Spoke as SLICFiber CEO on STL Tech's 'Solving the FDH Bottleneck' webinar, Sep 2026",
+   "source": "STL Tech",
+   "url": "https://stl.tech/events/solving-the-fdh-bottleneck-lower-costs-faster-turn-up/",
+   "anchors": [
+    "SLICFiber"
+   ],
+   "quote": "Kevin Lynch\n##### CEO SLICFiber",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 73,
+   "confidence_parts": {
+    "identity": 45,
+    "source": 18,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2026-09-29",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261219-sf-kaylee-gilbert-launched-an-online-booking-website-f",
+   "name": "sf:kaylee-gilbert",
+   "display": "Kaylee Gilbert",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A booking website for 'Kaptured by Kaylee Photography' on ShootCal offers outdoor natural photo sessions with online booking. Kaptured by Kaylee is the photography business name on Kaylee Gilbert's record, but the site gives no last name and no town.",
+   "file_text": "Launched an online booking website for Kaptured by Kaylee Photography on ShootCal, 2026",
+   "source": "ShootCal",
+   "url": "http://sites.shootcal.com/kapturedbykayleephotography07/",
+   "anchors": [
+    "Kaptured by Kaylee photography business"
+   ],
+   "quote": "I love to capture outdoor natural sessions. Whether its growing families' genuine moments or celebrating life just because.",
+   "missing_gate": "The booking page gives no last name or town, so I am not sure this Kaptured by Kaylee page is hers.",
+   "confidence": 38,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 8,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261219-ct-katie-mcgrath-baptized-at-northridge-church-in-roc",
+   "name": "ct:katie mcgrath",
+   "display": "Katie McGrath",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Katie McGrath appears in the baptisms list in Northridge Church's (Rochester, NY) Annual Impact Report covering October 15, 2023 to October 15, 2024.",
+   "file_text": "Baptized at Northridge Church in Rochester, 2023-2024",
+   "source": "Northridge Church Annual Impact Report",
+   "url": "https://static1.squarespace.com/static/62e97fbd6b4b89381a2d0151/t/6762d35dc50c2e71d6b9e3a7/1734529907289/Annual Impact Report - Final (1).pdf",
+   "anchors": [
+    "Rochester, NY"
+   ],
+   "quote": "| Lori Dentino | Katie McGrath | Violet Sones | Kay Mcguire |",
+   "missing_gate": "The report names a Katie McGrath in Rochester, but nothing on it ties her to the church and family on Katie's record.",
+   "confidence": 42,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 20,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261219-sf-gabby-olivia-class-of-2017-president-at-brasher-f",
+   "name": "sf:gabby-olivia",
+   "display": "Gabby Olivia",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "Brasher Falls Central School District board minutes for October 17, 2016 name Gabrielle Ramsdell as Class of 2017 President, reporting that the class voted to go to Cleveland, Ohio for its senior trip. Gabrielle Ramsdell is the other name on Gabby Olivia's record.",
+   "file_text": "Class of 2017 President at Brasher Falls Central School (St. Lawrence Central), reported Oct 2016",
+   "source": "Brasher Falls Central School District",
+   "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/2250/BFCSD/3393761/10-17-16.Min.pdf",
+   "anchors": [
+    "Gabrielle Ramsdell (other name on file)"
+   ],
+   "quote": "Gabrielle Ramsdell, Class of 2017 President, stated the class voted to go to Cleveland, Ohio.",
+   "missing_gate": "The minutes use her other name, but nothing on them ties her to the school or town on Gabby's record.",
+   "confidence": 58,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 24,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "2016-10-17",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261219-sf-john-molinero-created-the-book-cover-and-artwork-f",
+   "name": "sf:john-molinero",
+   "display": "John Molinero",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "The 2026 novel 'Six Sides of a Chimera' by Nina R. Schluntz credits 'Book cover and artwork by John Molinero' on its Everand page. John Molinero's record lists freelance illustration work, but the page gives no town or other detail about him.",
+   "file_text": "Created the book cover and artwork for Nina R. Schluntz's novel 'Six Sides of a Chimera', 2026",
+   "source": "Everand",
+   "url": "https://www.everand.com/book/1040681027/Six-Sides-of-a-Chimera",
+   "anchors": [
+    "Freelance illustrator"
+   ],
+   "quote": "Six Sides of a Chimera \u2014 Copyright \u00a9 2026 Nina R Schluntz \u2014 Book cover and artwork by John Molinero \u2014 Issued 2026",
+   "missing_gate": "The book page names a John Molinero, but nothing on it ties him to the town or work on John's record.",
+   "confidence": 54,
+   "confidence_parts": {
+    "identity": 22,
+    "source": 18,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261219-ct-meg-howard-no-longer-listed-on-suny-canton-s-wo",
+   "name": "ct:meg howard",
+   "display": "Meg Howard",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "A coaching-staff listing site (CoachReach, checked December 8, 2026) lists SUNY Canton's current women's lacrosse staff as Adam Todd, Aayliah White, Dave Bradman, Erin Grandaw, Morgan Montgomery and Olivia Scott. Meg Howard is not on the list, though her official SUNY Canton bio page still shows her 2024-25 assistant coach bio.",
+   "file_text": "No longer listed on SUNY Canton's women's lacrosse coaching staff, Dec 2026",
+   "source": "CoachReach",
+   "url": "https://coachreach.app/colleges/suny-canton/lacrosse",
+   "anchors": [
+    "SUNY Canton women's lacrosse",
+    "Canton, NY"
+   ],
+   "quote": "Women's Lacrosse staff \u2014 Adam Todd, Head Women's Lacrosse Coach; Aayliah White; Dave Bradman (In Memoriam); Erin Grandaw; Morgan Montgomery; Olivia Scott \u2014 Coaches last checked December 8, 2026 on the college's official staff page",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 10,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261219-ig-jessicaeevans-named-a-madrid-waddington-central-sc",
+   "name": "ig:jessicaeevans",
+   "display": "Jess Evans",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Jessica Evans is named among the Madrid-Waddington Central School Class of 2021 Honor Graduates in the district's May 2021 budget newsletter. Jess Evans grew up in Waddington, but the newsletter's three-column layout makes her exact honor level hard to read.",
+   "file_text": "Named a Madrid-Waddington Central School Class of 2021 Honor Graduate, Jun 2021",
+   "source": "Madrid-Waddington Central School",
+   "url": "https://www.mwcsk12.org/Downloads/May%2020212.pdf",
+   "anchors": [
+    "Waddington, NY upbringing"
+   ],
+   "quote": "Congratulations to our Class of 2021 Honor Graduates\n\nThe Class of 2021 Honor Graduates will be recognized at the June 10, 2021 Honors Banquet, to be held at 6:00 pm, Madrid-Waddington Central School.",
+   "missing_gate": "The newsletter names a Jessica Evans, but nothing on it ties her to Jess beyond growing up in Waddington.",
+   "confidence": 54,
+   "confidence_parts": {
+    "identity": 22,
+    "source": 22,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2021-05-01",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261219-sf-janelle-evans-recorded-an-assist-in-clarkson-s-3-2",
+   "name": "sf:janelle-evans",
+   "display": "Janelle Evans",
+   "run_date": "2026-12-19",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "A Clarkson Athletics stats sheet for the October 2, 2026 game at UConn (Clarkson lost 3-2) credits Janelle Evans with an assist on Kate Manness's first-period goal. The sheet itself was not opened this run; the line comes from search-result text on an unofficial mirror site.",
+   "file_text": "Recorded an assist in Clarkson's 3-2 loss at UConn, Oct 2, 2026",
+   "source": "Clarkson University Athletics (via clarksonhockey.com stats PDF)",
+   "url": "",
+   "anchors": [
+    "Clarkson University women's hockey team"
+   ],
+   "quote": "",
+   "missing_gate": "I could not double-check this, so I want you to decide. No source page was opened this run, so there is no link or quote.",
+   "confidence": 60,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 8,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2026-10-02",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261219-sf-mark-cornett-represented-precise-biometrics-at-is",
+   "name": "sf:mark-cornett",
+   "display": "Mark Cornett",
+   "run_date": "2026-12-19",
+   "run_label": "Compounding lane",
+   "category": "source",
+   "claim": "A Precise Biometrics post about ISC West 2026 names Mark Cornett as one of the two colleagues representing the company at the show in Las Vegas in March 2026, launching Palm Access Pro.",
+   "file_text": "Represented Precise Biometrics at ISC West in Las Vegas, Mar 2026",
+   "source": "Precise Biometrics (LinkedIn)",
+   "url": "https://www.linkedin.com/posts/precise-biometrics_precise-biometrics-nationalid-activity-7452728769745903617-jMOY",
+   "anchors": [
+    "Precise Biometrics"
+   ],
+   "quote": "If you're attending ISC West in Las Vegas starting today, come experience it live. Reach out to our colleagues Mark Cornett or Sarandis Kalogeropoulos at the show.",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 60,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 16,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
