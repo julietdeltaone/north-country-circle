@@ -4,14 +4,6 @@
  "suggestions": [],
  "auto_apply": [
   {
-   "key": "sf:luke-boyle",
-   "display": "Luke Boyle",
-   "field": "groups",
-   "value": "Christian Fellowship Center",
-   "conf": 100,
-   "id": "pf-f903d7f2da"
-  },
-  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
