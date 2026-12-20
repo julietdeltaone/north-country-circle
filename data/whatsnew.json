@@ -3,6 +3,22 @@
  "count": 300,
  "items": [
   {
+   "date": "2026-12-20",
+   "kind": "filed",
+   "display": "Jennifer-Kevin Blanchard",
+   "text": "PhD student at Louisiana State University, researching the extraction of natural plant products for use in industry, Jun 2024",
+   "source": "Crosby Arboretum",
+   "url": "http://crosbyarboretum.msstate.edu/events/2024/06/61-medicinal-plants-gardens-southeast"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "filed",
+   "display": "Jennifer-Kevin Blanchard",
+   "text": "Organized the 'Medicinal Plants and Ethnobotany of the Southern United States' workshop at Botany 2025, Jul 2025",
+   "source": "Botany 2025",
+   "url": "https://www.xcdsystem.com/botany/program/ZmY14oR/index.cfm?pgid=3702"
+  },
+  {
    "date": "2026-12-19",
    "kind": "filed",
    "display": "Heather Foster-Barrigar",
@@ -2385,22 +2401,6 @@
    "text": "Presented the New York State Senate Liberty Award to Lake Durant caretaker Kristen Cummins for her Jun 6, 2026 water rescue, Sep 2026",
    "source": "New York State Senate",
    "url": "https://www.nysenate.gov/newsroom/press-releases/2026/mark-walczyk/lake-durant-caretaker-kristen-cummins-honored-new-york"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "filed",
-   "display": "Mike Tomford",
-   "text": "Installed as Associate Pastor at Christian Fellowship Center in 1994, as a graduate of RHEMA Bible Training Center",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/history/"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "filed",
-   "display": "Mike Tomford",
-   "text": "North Country Christian Fellowship in Gouverneur, the church he leads, completed a multi-year building addition in 2025",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/history/"
   }
  ]
 }
