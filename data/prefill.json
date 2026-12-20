@@ -4,6 +4,22 @@
  "suggestions": [],
  "auto_apply": [
   {
+   "key": "sf:hunter-woodrow",
+   "display": "Hunter Woodrow",
+   "field": "first_contact",
+   "value": "2026-12-13",
+   "conf": 93,
+   "id": "pf-4dea95445b"
+  },
+  {
+   "key": "sf:luke-boyle",
+   "display": "Luke Boyle",
+   "field": "churches",
+   "value": "Christian Fellowship Center",
+   "conf": 74,
+   "id": "pf-8ba84945de"
+  },
+  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
@@ -36,7 +52,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 17,
+   "tentative_floor": 18,
    "shelved": 2,
    "corroboration": 1
   },
@@ -47,6 +63,16 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-a4c989c515",
+    "key": "cashhyyy",
+    "display": "Cashlynn Colbert",
+    "field": "location_on_file",
+    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
