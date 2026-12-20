@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1847,
-  "dated": 78,
-  "undated": 1769,
-  "placed": 1665,
+  "total": 1848,
+  "dated": 82,
+  "undated": 1766,
+  "placed": 1666,
   "unplaced": 182,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 33,
-  "brief_standalone": 46,
+  "brief_attached": 36,
+  "brief_standalone": 47,
   "brief_unresolved": 1
  },
  "items": [
@@ -268,6 +268,18 @@
   {
    "di": 717,
    "display": "Janelle Evans",
+   "text": "Scored a goal and finished with three points in Clarkson's 7-0 win over Franklin Pierce, Oct 17, 2026 (Clarkson University Athletics)",
+   "source": "Clarkson University Athletics",
+   "url": "https://clarksonathletics.com/news/2026/10/17/womens-hockey-knights-offense-erupts-for-seven-goals-in-runaway-win-over-franklin-pierce.aspx",
+   "published": "2026-10-17",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 717,
+   "display": "Janelle Evans",
    "text": "Scored a power-play goal in Clarkson's 3-1 win over Franklin Pierce, Oct 16, 2026 (Franklin Pierce University)",
    "source": "Franklin Pierce University",
    "url": "https://fpuravens.com/news/2026/10/16/womens-ice-hockey-ravens-fall-to-clarkson-despite-lawns-53-saves.aspx",
@@ -276,6 +288,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 717,
+   "display": "Janelle Evans",
+   "text": "Scored a goal and added an assist in Clarkson's 4-0 win at St. Lawrence, Oct 8, 2026 (Clarkson University Athletics)",
+   "source": "Clarkson University Athletics",
+   "url": "https://clarksonathletics.com/news/2026/10/8/womens-hockey-knights-blank-slu-4-0-in-first-meeting-of-2026-27.aspx",
+   "published": "2026-10-08",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
   },
   {
    "di": 212,
@@ -311,6 +335,30 @@
    "fresh": false,
    "pid": "43.0019,-75.2731",
    "place": "Sauquoit, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 701,
+   "display": "Heather Foster-Barrigar",
+   "text": "Reappointed as St. Lawrence County Personnel Officer for a first full six-year term, Aug 2026 (St. Lawrence County)",
+   "source": "St. Lawrence County",
+   "url": "https://stlawrencecounty.myopennewyork.org/meetings/2026-08-10-operations-committee-aug-10-2026-4cdacc49-dfbd-4498-a2fc-7b289282a235",
+   "published": "2026-08-10",
+   "fresh": false,
+   "pid": "44.7194,-74.8553",
+   "place": "Winthrop, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 53,
+   "display": "Eric Trelease",
+   "text": "Preached 'Fight Like a Christian: Living by Faith' at Christian Fellowship Center, Jul 26, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-07-26-fight-like-a-christian-living-by-faith/transcript.txt",
+   "published": "2026-07-26",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
    "place_src": "profile"
   },
   {
@@ -770,18 +818,6 @@
    "place_src": "profile"
   },
   {
-   "di": 85,
-   "display": "Debbie Gordon",
-   "text": "Retired as a reading teacher at Potsdam Central School, effective Jun 30, 2021, after 18 years of service to the district",
-   "source": "Potsdam Central School District",
-   "url": "https://4.files.edl.io/d6f6/06/19/21/133420-b4ada9e8-30f7-4564-8dd6-c5e91d9e4977.pdf",
-   "published": "2021-06-08",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam",
-   "place_src": "text"
-  },
-  {
    "di": 76,
    "display": "Daniel Manor",
    "text": "Named to the St. Lawrence-Lewis BOCES Seaway Career and Technical Center second-quarter honor roll for 2020-2021 in Building Trades 1, listed as Daniel Manor III",
@@ -935,6 +971,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 60,
+   "display": "Chelsea McGrath",
+   "text": "Wrote as a staff writer for The Hill News, St. Lawrence University's student newspaper, Nov 2014",
+   "source": "The Hill News",
+   "url": "https://thehillnews.org/features/oliviawhite/anonymous-social-networking-friend-or-foe/",
+   "published": "2014-11-03",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "St. Lawrence University",
    "place_src": "text"
   },
   {
@@ -8992,18 +9040,6 @@
   {
    "di": 701,
    "display": "Heather Foster-Barrigar",
-   "text": "Reappointed as St. Lawrence County Personnel Officer for a first full six-year term, Aug 2026 (St. Lawrence County)",
-   "source": "St. Lawrence County",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "44.7194,-74.8553",
-   "place": "Winthrop, NY",
-   "place_src": "profile"
-  },
-  {
-   "di": 701,
-   "display": "Heather Foster-Barrigar",
    "text": "Was appointed to the St. Lawrence County Legislature (St. Lawrence County Legislature)",
    "source": "St. Lawrence County Legislature",
    "url": "",
@@ -11189,30 +11225,6 @@
    "di": 717,
    "display": "Janelle Evans",
    "text": "Scored Clarkson's fourth goal in its 5-1 win over Cornell at Cheel Arena, Dec 4, 2026 (Clarkson University Athletics)",
-   "source": "Clarkson University Athletics",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Clarkson University",
-   "place_src": "text"
-  },
-  {
-   "di": 717,
-   "display": "Janelle Evans",
-   "text": "Scored a goal and added an assist in Clarkson's 4-0 win at St. Lawrence, Oct 8, 2026 (Clarkson University Athletics)",
-   "source": "Clarkson University Athletics",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Clarkson University",
-   "place_src": "text"
-  },
-  {
-   "di": 717,
-   "display": "Janelle Evans",
-   "text": "Scored a goal and finished with three points in Clarkson's 7-0 win over Franklin Pierce, Oct 17, 2026 (Clarkson University Athletics)",
    "source": "Clarkson University Athletics",
    "url": "",
    "published": "",
