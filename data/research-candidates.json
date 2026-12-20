@@ -26457,6 +26457,111 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261220-sf-tasha-bernard-inducted-into-the-psi-chi-psychology",
+   "name": "sf:tasha-bernard",
+   "display": "",
+   "run_date": "2026-12-20",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Houghton University inducted Tasha Bernard of Potsdam, NY into Psi Chi Apr 24 2025; she graduated May 08 2026.",
+   "file_text": "Inducted into the Psi Chi psychology honor society at Houghton University, Apr 2025",
+   "source": "Houghton University",
+   "url": "https://www.houghton.edu/news/historic-milestone-for-houghtons-psi-chi-chapter/",
+   "anchors": [
+    "Potsdam, NY"
+   ],
+   "quote": "Tasha Bernard (Potsdam, New York)",
+   "missing_gate": "The source ties this Tasha Bernard only to Potsdam, NY; none of the profile anchors (North Country Savings Bank, SUNY Canton, Madrid-Waddington High School) are matched, so identity is unconfirmed and she is likely a namesake.",
+   "confidence": 58,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 24,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "2025-04-29",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261220-sf-renee-lia-de-voe-works-as-a-functional-assessor-for-j",
+   "name": "sf:renee-lia-de-voe",
+   "display": "",
+   "run_date": "2026-12-20",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Johnson County, Kansas CDDO contact list Sept 2025 names Renee De Voe as Functional Assessor, Kansas City metro, matching profile location.",
+   "file_text": "Works as a Functional Assessor for Johnson County CDDO (Kansas City metro area)",
+   "source": "Johnson County, Kansas (jocogov.org)",
+   "url": "https://www.jocogov.org/sites/default/files/files/2025-09/CDDO%20Contact%20Information.pptx",
+   "anchors": [
+    "Kansas City metro area location"
+   ],
+   "quote": "Functional Assessor, Renee De Voe Renee.DeVoe@jocogov.org",
+   "missing_gate": "The county source ties her only to the Kansas City metro area; no second profile anchor appears, so identity is not confirmed to the two-anchor standard.",
+   "confidence": 60,
+   "confidence_parts": {
+    "identity": 22,
+    "source": 26,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261220-sf-alexander-hacker-listed-with-the-new-york-army-nation",
+   "name": "sf:alexander-hacker",
+   "display": "",
+   "run_date": "2026-12-20",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "TheOrg search snippet listed Alexander Hacker at the New York Army National Guard.",
+   "file_text": "Listed with the New York Army National Guard",
+   "source": "TheOrg",
+   "url": "",
+   "anchors": [
+    "U.S. Army"
+   ],
+   "quote": "",
+   "missing_gate": "Verification failed: the claim appeared only in a search-result snippet from an aggregator directory, and the name could not be found when the directory page itself was opened, so no source page could be verified.",
+   "confidence": 33,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 10,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261220-ct-matthew-tomford-employer-jewett-automation-rebranded",
+   "name": "ct:matthew tomford",
+   "display": "Matthew Tomford",
+   "run_date": "2026-12-20",
+   "run_label": "Daily rotation",
+   "category": "source",
+   "claim": "Matthew Tomford's employer Jewett Automation, where his profile lists him as Director of Sales since May 2026, rebranded as THRYVE Automation in June 2026; the company's LinkedIn page lists him as a Director of Sales key executive under the new brand.",
+   "file_text": "Employer Jewett Automation rebranded as THRYVE Automation, Jun 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/company/jewett-automation",
+   "anchors": [
+    "Jewett Automation (profile employer)",
+    "Director of Sales title (per profile)"
+   ],
+   "quote": "Jewett Automation is now THRYVE Automation.",
+   "missing_gate": "The rebrand is well documented (PR Newswire, Jun 18, 2026), but the only source tying Tomford himself to the renamed company is the employer's own LinkedIn company page key-executives listing; no independent page opened names him at THRYVE Automation.",
+   "confidence": 60,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 16,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "2026-06-18",
+   "novelty": "new"
   }
  ]
 }
