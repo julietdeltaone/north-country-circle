@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1848,
+  "total": 1850,
   "dated": 82,
-  "undated": 1766,
-  "placed": 1666,
+  "undated": 1768,
+  "placed": 1668,
   "unplaced": 182,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -11664,6 +11664,30 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, New York",
    "place_src": "text"
+  },
+  {
+   "di": 527,
+   "display": "Jennifer-Kevin Blanchard",
+   "text": "Organized the 'Medicinal Plants and Ethnobotany of the Southern United States' workshop at Botany 2025, Jul 2025 (Botany 2025)",
+   "source": "Botany 2025",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 527,
+   "display": "Jennifer-Kevin Blanchard",
+   "text": "PhD student at Louisiana State University, researching the extraction of natural plant products for use in industry, Jun 2024 (Crosby Arboretum)",
+   "source": "Crosby Arboretum",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 528,
