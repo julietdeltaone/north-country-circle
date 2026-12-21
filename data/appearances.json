@@ -1,18 +1,30 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1853,
-  "dated": 77,
-  "undated": 1776,
-  "placed": 1671,
+  "total": 1854,
+  "dated": 83,
+  "undated": 1771,
+  "placed": 1672,
   "unplaced": 182,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 33,
-  "brief_standalone": 45,
+  "brief_attached": 38,
+  "brief_standalone": 46,
   "brief_unresolved": 1
  },
  "items": [
+  {
+   "di": 466,
+   "display": "Cody Benham",
+   "text": "Served as League director for the PBC Disc Golf League's Merry Discmas Glow Night in Watertown, Dec 2026 (UDisc)",
+   "source": "UDisc",
+   "url": "https://udisc.com/events/pbc-disc-golf-league-merry-discmas-glow-night-L6A7aL/about",
+   "published": "2026-12-15",
+   "fresh": false,
+   "pid": "43.9747,-75.9107",
+   "place": "Watertown",
+   "place_src": "text"
+  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -374,6 +386,18 @@
    "place_src": ""
   },
   {
+   "di": 728,
+   "display": "Ashley Sweeney",
+   "text": "Worked with Ignite Presidential Fellow Daniel Galko to manufacture four 3D-printed ice resurfacer replicas for Clarkson donor David F. Glenn '82, Mar 2026 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "https://engage.clarkson.edu/blog/good-knights-guild/from-ice-to-innovation-a-gift-that-goes-beyond-the-rink/",
+   "published": "2026-03-30",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
    "di": 466,
    "display": "Cody Benham",
    "text": "Finished 3rd in the General division at the PBC Disc Golf Mini Glow Night in Watertown, New York, Mar 18, 2026, shooting even par (UDisc)",
@@ -384,6 +408,18 @@
    "pid": "43.9747,-75.9107",
    "place": "Watertown, New York",
    "place_src": "text"
+  },
+  {
+   "di": 627,
+   "display": "Stephanie Elisa",
+   "text": "Presented 'Extending an MRI simulator for education (eduMRIsim) with realistically simulated artefacts' at the ISMRM Benelux Chapter Meeting in Antwerp, Jan 2026 (ISMRM Benelux)",
+   "source": "ISMRM Benelux",
+   "url": "https://www.ismrm-benelux.org/wp-content/uploads/2026/01/Benelux_Program_2026_compressed.pdf",
+   "published": "2026-01-30",
+   "fresh": false,
+   "pid": "52.0907,5.1214",
+   "place": "Utrecht",
+   "place_src": "profile"
   },
   {
    "di": 168,
@@ -626,6 +662,18 @@
    "place_src": "profile"
   },
   {
+   "di": 65,
+   "display": "Colleen Cheney",
+   "text": "Named to the President's List at SUNY Canton for Spring 2023 as a Graphic and Multimedia Design student",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2023/honorss23.php",
+   "published": "2023-06-16",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
    "di": 499,
    "display": "Grace Cicchinelli",
    "text": "Her work was featured in St. Lawrence University's Art & Music Video Installation, Apr 28, 2023 (St. Lawrence University)",
@@ -794,6 +842,18 @@
    "place_src": "text"
   },
   {
+   "di": 464,
+   "display": "Christopher Towler",
+   "text": "Co-authored a Journal of Experimental Biology study on lateral bending moments and microstructure in bovine caudal intervertebral discs, Oct 2020 (PubMed)",
+   "source": "PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32958522/",
+   "published": "2020-10-29",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 704,
    "display": "Donovan Patraw",
    "text": "Graduated from SUNY Canton in spring 2020 with a Bachelor of Technology in Criminal Investigation (SUNY Canton)",
@@ -920,6 +980,18 @@
    "source": "SUNY Potsdam Athletics",
    "url": "https://potsdambears.com/story.aspx?filename=wlaxvssjcli031217&file_date=3-12-2017",
    "published": "2017-03-12",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 564,
+   "display": "Lindsey Elaine",
+   "text": "Scored her first career points for SUNY Potsdam women's basketball, hitting a jump shot at SUNY Oneonta, Feb 17, 2017 (SUNY Potsdam Athletics)",
+   "source": "SUNY Potsdam Athletics",
+   "url": "https://potsdambears.com/news/2017/2/17/wbbvsone021717.aspx",
+   "published": "2017-02-17",
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
@@ -2694,18 +2766,6 @@
    "display": "Ashley Sweeney",
    "text": "Serves as Co-Director of Clarkson's PEAK initiative at Clarkson University (USASBE)",
    "source": "USASBE",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Clarkson University",
-   "place_src": "text"
-  },
-  {
-   "di": 728,
-   "display": "Ashley Sweeney",
-   "text": "Worked with Ignite Presidential Fellow Daniel Galko to manufacture four 3D-printed ice resurfacer replicas for Clarkson donor David F. Glenn '82, Mar 2026 (Clarkson University)",
-   "source": "Clarkson University",
    "url": "",
    "published": "",
    "fresh": false,
@@ -5344,18 +5404,6 @@
   {
    "di": 464,
    "display": "Christopher Towler",
-   "text": "Co-authored a Journal of Experimental Biology study on lateral bending moments and microstructure in bovine caudal intervertebral discs, Oct 2020 (PubMed)",
-   "source": "PubMed",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "Canton, NY",
-   "place_src": "profile"
-  },
-  {
-   "di": 464,
-   "display": "Christopher Towler",
    "text": "Earned a DPT from Clarkson University in 2009 and a BS in Biology from Clarkson University in 2006 (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
@@ -5531,18 +5579,6 @@
    "fresh": false,
    "pid": "43.9747,-75.9107",
    "place": "Watertown, New York",
-   "place_src": "text"
-  },
-  {
-   "di": 466,
-   "display": "Cody Benham",
-   "text": "Served as League director for the PBC Disc Golf League's Merry Discmas Glow Night in Watertown, Dec 2026 (UDisc)",
-   "source": "UDisc",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "43.9747,-75.9107",
-   "place": "Watertown",
    "place_src": "text"
   },
   {
@@ -14800,18 +14836,6 @@
   {
    "di": 564,
    "display": "Lindsey Elaine",
-   "text": "Scored her first career points for SUNY Potsdam women's basketball, hitting a jump shot at SUNY Oneonta, Feb 17, 2017 (SUNY Potsdam Athletics)",
-   "source": "SUNY Potsdam Athletics",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "SUNY Potsdam",
-   "place_src": "text"
-  },
-  {
-   "di": 564,
-   "display": "Lindsey Elaine",
    "text": "Work includes Lexington High School (Massachusetts), Karma Asian Fusion, Team Operations Intern with the Hurricane Junior Golf Tour, Inside Sales Representative at Bay State Pool Supplies, Teaching Assistant at The Arc of Essex County, and waitress at Denny's (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -20718,18 +20742,6 @@
    "display": "Stephanie Elisa",
    "text": "Lives in Utrecht; hometown Groningen (Facebook)",
    "source": "Facebook",
-   "url": "",
-   "published": "",
-   "fresh": false,
-   "pid": "52.0907,5.1214",
-   "place": "Utrecht",
-   "place_src": "profile"
-  },
-  {
-   "di": 627,
-   "display": "Stephanie Elisa",
-   "text": "Presented 'Extending an MRI simulator for education (eduMRIsim) with realistically simulated artefacts' at the ISMRM Benelux Chapter Meeting in Antwerp, Jan 2026 (ISMRM Benelux)",
-   "source": "ISMRM Benelux",
    "url": "",
    "published": "",
    "fresh": false,
