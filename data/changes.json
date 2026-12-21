@@ -1,6 +1,86 @@
 {
  "entries": [
   {
+   "filed": "2026-12-21",
+   "name": "Elizabeth Deschaine",
+   "what": "Took part in Midwestern University's White Coat Ceremony as a Physician Assistant Program Class of 2028 student, Sep 26, 2026",
+   "source": "Midwestern University",
+   "url": "https://www.midwestern.edu/documents/az-sept-2026-chs-white-coat-program",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-21",
+   "name": "Peyton Sheehan",
+   "what": "Graduated from SUNY Canton with an Associate of Applied Science degree in Physical Therapist Assistant, May 9, 2026",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2026/graduates.php",
+   "novelty": "expands"
+  },
+  {
+   "filed": "2026-12-21",
+   "name": "Jason Sweet",
+   "what": "Named to the President's List at SUNY Canton for Spring 2023 as an Information Technology student",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2023/honorss23.php",
+   "novelty": "expands"
+  },
+  {
+   "filed": "2026-12-21",
+   "name": "Lennart Johns",
+   "what": "Provided registration support for the 2025 Associated Colleges Teaching Effectiveness Conference at SUNY Potsdam, Nov 15, 2025",
+   "source": "Associated Colleges of the St. Lawrence Valley",
+   "url": "https://cdnc.heyzine.com/files/uploaded/v3/fbc8b3cebdc5a7151d5bf112b721c5f81140e5e8.pdf",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-21",
+   "name": "Danica Dunphey",
+   "what": "Delivered 'The Power of the Holy Spirit' sermon at Christian Fellowship Center, Sep 22, 2024",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/september-22-2024-the-power-of-the-holy-spirit/transcript.txt",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-21",
+   "name": "Olaolu Olugbenle",
+   "what": "Took third place in the Undergraduate Pitch-Off and was a Top Scorer in Undergraduate Oral Presentations for 'App Development for Bio-Simulations' at Clarkson University's Ignite Project Expo & RAPS, 2025",
+   "source": "Clarkson University",
+   "url": "https://www.clarkson.edu/student-life/clarkson-ignite/ignite-project-expo-raps",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-21",
+   "name": "Olaolu Olugbenle",
+   "what": "Won the STEM QuESTS Grand Prize with Justin Bouchard for 'StemTronics' at Clarkson University's Ignite Project Expo & RAPS, 2025",
+   "source": "Clarkson University",
+   "url": "https://www.clarkson.edu/student-life/clarkson-ignite/ignite-project-expo-raps",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-21",
+   "name": "Olaolu Olugbenle",
+   "what": "Listed as an MS student in Clarkson University's CoSiNe Lab, led by Professor Mahesh K. Banavar",
+   "source": "Clarkson University CoSiNe Lab",
+   "url": "https://sites.google.com/clarkson.edu/cu-cosine-lab/home",
+   "novelty": "expands"
+  },
+  {
+   "filed": "2026-12-21",
+   "name": "Sam Mace",
+   "what": "Joined St. Lawrence University's Safety Committee as a new member, Feb 2025",
+   "source": "St. Lawrence University",
+   "url": "https://www.stlawu.edu/offices/environmental-health-and-safety/february-2025-safety-committee-minutes",
+   "novelty": "expands"
+  },
+  {
+   "filed": "2026-12-21",
+   "name": "Nicholas Oddey",
+   "what": "Listed as a member of Alpha Phi Sigma, the National Honor Society for Students in Criminal Justice, at SUNY Canton, Apr 2024",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/media/pdf/HonConv24.pdf",
+   "novelty": "new"
+  },
+  {
    "filed": "2026-12-20",
    "name": "Ashley Sweeney",
    "what": "Worked with Ignite Presidential Fellow Daniel Galko to manufacture four 3D-printed ice resurfacer replicas for Clarkson donor David F. Glenn '82, Mar 2026",
@@ -21425,5 +21505,5 @@
    "key": "ig:ms_dior.gor"
   }
  ],
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }
