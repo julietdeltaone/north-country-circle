@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1848,
+  "total": 1853,
   "dated": 77,
-  "undated": 1771,
-  "placed": 1666,
+  "undated": 1776,
+  "placed": 1671,
   "unplaced": 182,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -2702,6 +2702,18 @@
    "place_src": "text"
   },
   {
+   "di": 728,
+   "display": "Ashley Sweeney",
+   "text": "Worked with Ignite Presidential Fellow Daniel Galko to manufacture four 3D-printed ice resurfacer replicas for Clarkson donor David F. Glenn '82, Mar 2026 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
    "di": 436,
    "display": "Ashlin Elliott",
    "text": "Ashlin Elliott competed on Alfred University's equestrian team as a senior, coming from Massena Central in Massena, New York. (Alfred University Saxons)",
@@ -5332,6 +5344,18 @@
   {
    "di": 464,
    "display": "Christopher Towler",
+   "text": "Co-authored a Journal of Experimental Biology study on lateral bending moments and microstructure in bovine caudal intervertebral discs, Oct 2020 (PubMed)",
+   "source": "PubMed",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 464,
+   "display": "Christopher Towler",
    "text": "Earned a DPT from Clarkson University in 2009 and a BS in Biology from Clarkson University in 2006 (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
@@ -5507,6 +5531,18 @@
    "fresh": false,
    "pid": "43.9747,-75.9107",
    "place": "Watertown, New York",
+   "place_src": "text"
+  },
+  {
+   "di": 466,
+   "display": "Cody Benham",
+   "text": "Served as League director for the PBC Disc Golf League's Merry Discmas Glow Night in Watertown, Dec 2026 (UDisc)",
+   "source": "UDisc",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.9747,-75.9107",
+   "place": "Watertown",
    "place_src": "text"
   },
   {
@@ -14764,6 +14800,18 @@
   {
    "di": 564,
    "display": "Lindsey Elaine",
+   "text": "Scored her first career points for SUNY Potsdam women's basketball, hitting a jump shot at SUNY Oneonta, Feb 17, 2017 (SUNY Potsdam Athletics)",
+   "source": "SUNY Potsdam Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 564,
+   "display": "Lindsey Elaine",
    "text": "Work includes Lexington High School (Massachusetts), Karma Asian Fusion, Team Operations Intern with the Hurricane Junior Golf Tour, Inside Sales Representative at Bay State Pool Supplies, Teaching Assistant at The Arc of Essex County, and waitress at Denny's (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -20670,6 +20718,18 @@
    "display": "Stephanie Elisa",
    "text": "Lives in Utrecht; hometown Groningen (Facebook)",
    "source": "Facebook",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "52.0907,5.1214",
+   "place": "Utrecht",
+   "place_src": "profile"
+  },
+  {
+   "di": 627,
+   "display": "Stephanie Elisa",
+   "text": "Presented 'Extending an MRI simulator for education (eduMRIsim) with realistically simulated artefacts' at the ISMRM Benelux Chapter Meeting in Antwerp, Jan 2026 (ISMRM Benelux)",
+   "source": "ISMRM Benelux",
    "url": "",
    "published": "",
    "fresh": false,
