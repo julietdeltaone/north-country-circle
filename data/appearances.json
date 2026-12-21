@@ -1,11 +1,11 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1874,
+  "total": 1878,
   "dated": 84,
-  "undated": 1790,
-  "placed": 1692,
-  "unplaced": 182,
+  "undated": 1794,
+  "placed": 1695,
+  "unplaced": 183,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 36,
@@ -1224,6 +1224,18 @@
    "pid": "30.4383,-84.2807",
    "place": "Tallahassee, FL",
    "place_src": "profile"
+  },
+  {
+   "di": 669,
+   "display": "Alexander Hacker",
+   "text": "Listed with the New York Army National Guard (TheOrg)",
+   "source": "TheOrg",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 422,
@@ -3912,6 +3924,18 @@
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
    "place_src": "text"
+  },
+  {
+   "di": 722,
+   "display": "Breanne Sapp",
+   "text": "Listed as a Deputy Sheriff with the St. Lawrence County Sheriff's Office, 2026 (GovSalaries)",
+   "source": "GovSalaries",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 722,
@@ -11284,6 +11308,18 @@
   {
    "di": 717,
    "display": "Janelle Evans",
+   "text": "Recorded an assist in Clarkson's 3-2 loss at UConn, Oct 2, 2026 (Clarkson University Athletics (via clarksonhockey.com stats PDF))",
+   "source": "",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 717,
+   "display": "Janelle Evans",
    "text": "Recorded an assist in Clarkson's 4-2 win over Colgate, Dec 5, 2026 (College Hockey Index)",
    "source": "College Hockey Index",
    "url": "",
@@ -16002,6 +16038,18 @@
    "display": "Mark Cornett",
    "text": "Represented Precise Biometrics at CES in Las Vegas, Jan 2024, demonstrating automotive fingerprint identification with Infineon; the company's release lists his title as U.S. sales manager (Precise Biometrics)",
    "source": "Precise Biometrics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 684,
+   "display": "Mark Cornett",
+   "text": "Represented Precise Biometrics at ISC West in Las Vegas, Mar 2026 (Precise Biometrics (LinkedIn))",
+   "source": "",
    "url": "",
    "published": "",
    "fresh": false,
