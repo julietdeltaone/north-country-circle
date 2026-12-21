@@ -7930,8 +7930,18 @@
    "source_page": "https://diy.clarkson.edu/apply-to-clarkson/clarkson-golden-knights-history-and-traditions/a-clarkson-brothership-miles-owen-compani/",
    "status": "possible",
    "type": "article photo (pair)"
+  },
+  {
+   "added": "2026-12-21",
+   "evidence": "Facebook profile picture (outdoor selfie, glasses). Two Facebook profiles share the name Gabriel Wangerin (born 2002 and 2005) and neither listed the on-file Norwood / SUNY Canton anchors, so the sweep held it as ambiguous; JD identified this profile (gabriel.wangerin.98, born July 2, 2005) as Gabe Wangerin on 2026-12-21.",
+   "key": "ct:gabriel wangerin",
+   "name": "Gabriel Wangerin",
+   "photo_url": "photos/gabriel-wangerin-fb.jpg",
+   "source_page": "https://facebook.com/gabriel.wangerin.98",
+   "status": "confirmed",
+   "type": "Facebook profile picture"
   }
  ],
- "total": 708,
+ "total": 709,
  "updated": "2026-12-21"
 }
