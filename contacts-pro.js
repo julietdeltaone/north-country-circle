@@ -20,7 +20,7 @@ var WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbwZli1Dv07iWBpR3Oz4jD4
 /* App version — one number shared by both apps (Contacts Pro + explorer); scheme
    and changelog live in VERSION.md at the repo root. MAJOR = design era
    (3 = Clear glass), MINOR = feature batch, PATCH = fixes and small tweaks. */
-var APP_VERSION = '4.31.1';
+var APP_VERSION = '4.31.2';
 
 /* ---- Clear glass theme: mode x gradient scheme (V3.0.0) ----
    The boot script in the HTML head sets data-mode / data-scheme on
@@ -8658,7 +8658,11 @@ function hmHeroStatsHTML(){
     return '<span class="gm-bub-ini" style="--tc:' + tierCol(D.directory[p.di]) + '">' + esc(ini) + '</span>';
   }
   function bubHTML(p){
-    return '<a class="gm-bub' + (p.in7 ? ' w7' : '') + '" href="#/p/' + encodeURIComponent(personId(D.directory[p.di])) + '" aria-label="' + esc(p.name) + ' — in person ' + fmtD(p.last) + '">' + bubFace(p) +
+    /* V4.31.2: the face sits in a .gm-bub-face clip wrapper — a
+       framed photo (phFrameStyle scale) otherwise blows out of
+       its circle and overlaps the neighbouring bubbles, because
+       the anchor itself must stay unclipped for the tooltip. */
+    return '<a class="gm-bub' + (p.in7 ? ' w7' : '') + '" href="#/p/' + encodeURIComponent(personId(D.directory[p.di])) + '" aria-label="' + esc(p.name) + ' — in person ' + fmtD(p.last) + '"><span class="gm-bub-face">' + bubFace(p) + '</span>' +
       '<span class="gm-bub-tip"><b>' + esc(p.name) + '</b><span>In person &middot; ' + fmtD(p.last) + '</span></span></a>';
   }
   var dtOk = (typeof DT !== 'undefined' && DT && DT.freshness);
