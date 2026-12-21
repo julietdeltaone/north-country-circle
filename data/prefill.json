@@ -4,12 +4,28 @@
  "suggestions": [],
  "auto_apply": [
   {
+   "key": "sf:lennart-johns",
+   "display": "Lennart Johns",
+   "field": "universities",
+   "value": "SUNY Potsdam",
+   "conf": 74,
+   "id": "pf-637b6190a5"
+  },
+  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
    "value": "Army National Guard",
    "conf": 100,
    "id": "pf-76ead40583"
+  },
+  {
+   "key": "sf:olaolu-olugbenle",
+   "display": "Olaolu Olugbenle",
+   "field": "specialty",
+   "value": "Teaching",
+   "conf": 90,
+   "id": "pf-1cc835d952"
   }
  ],
  "shelved": [
