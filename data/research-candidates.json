@@ -26562,6 +26562,113 @@
    "fields": {},
    "published": "2026-06-18",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261220-briettapaladin-husband-daniel-paladin-is-leaving-th",
+   "name": "briettapaladin",
+   "display": "Brietta Paladin",
+   "run_date": "2026-12-20",
+   "run_label": "Daily rotation (PM)",
+   "category": "sensitive",
+   "claim": "A Christian Fellowship Center member email from Rick Sinclair announced that Daniel Paladin, Alan Daniels, and Paul Brown are leaving the ministry and making plans to plant a church in another state. Daniel Paladin is Brietta's husband.",
+   "file_text": "Husband Daniel Paladin is leaving the CFC ministry to plant a church in another state",
+   "source": "Christian Fellowship Center",
+   "url": "https://us2.campaign-archive.com/?u=a662b588b426076a9576affca&id=5b065747a7",
+   "anchors": [
+    "Christian Fellowship Center",
+    "Daniel Paladin (husband on file)"
+   ],
+   "quote": "We announced that Daniel Paladin, Alan Daniels, and Paul Brown are leaving the ministry and making plans to plant a church in another state.",
+   "missing_gate": "This is about Brietta's family, so I always check with you first.",
+   "confidence": 70,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 23,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261220-brendan-bombard-19-worked-as-a-general-employee-for-nor",
+   "name": "brendan.bombard_19",
+   "display": "Brendan Bombard",
+   "run_date": "2026-12-20",
+   "run_label": "Daily rotation (PM)",
+   "category": "source",
+   "claim": "GovSalaries' listing for Norwood, NY shows a Brendan Bombard A as a 2025 General Employee of the Village/Town of Norwood.",
+   "file_text": "Worked as a general employee for Norwood, NY in 2025",
+   "source": "GovSalaries",
+   "url": "https://govsalaries.com/salaries/NY/norwood",
+   "anchors": [
+    "Norwood, NY area"
+   ],
+   "quote": "| 2025 General Employee Norwood | Brendan Bombard A | 2025 | General Employee | Norwood |",
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 44,
+   "confidence_parts": {
+    "identity": 22,
+    "source": 10,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261220-sf-evan-dimakas-listed-among-the-military-personnel",
+   "name": "sf:evan-dimakas",
+   "display": "Evan Dimakas",
+   "run_date": "2026-12-20",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "The Church of Saint Luke in Stroudsburg, PA (Diocese of Scranton) listed a Capt. Evan Dimakas among the military personnel the parish prayed for in its March 27-28, 2021 bulletin.",
+   "file_text": "Listed among the military personnel prayed for by the Church of Saint Luke in the Diocese of Scranton, Mar 2021",
+   "source": "Church of Saint Luke",
+   "url": "https://static1.squarespace.com/static/5e78eedc48e8012438adb0a5/t/605e44007beef25773ba706d/1616790536743/March+28%2C+2021+Bulletin.pdf",
+   "anchors": [
+    "U.S. Army Captain",
+    "Diocese of Scranton area"
+   ],
+   "quote": "Pvt. Matthew Boesze  Sgt. Zachary Long  LCpl. Andrew C. Schneider Sgt. Ryan Combs  Cpl. David Long  Major. Kristen Torma Capt. Evan Dimakas  Capt. Tim Moore",
+   "missing_gate": "The bulletin names a Capt. Evan Dimakas, but nothing on it ties him to the unit or school on Evan's record.",
+   "confidence": 48,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 18,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2021-03-27",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261220-sf-christopher-towler-co-authored-a-jor-spine-study-on-inc",
+   "name": "sf:christopher-towler",
+   "display": "Christopher Towler",
+   "run_date": "2026-12-20",
+   "run_label": "Compounding lane",
+   "category": "verification",
+   "claim": "A JOR Spine study on increased lumbar spinal column laxity from low-angle, low-load cyclic flexion lists Christopher Towler as a co-author from Clarkson University's Department of Physical Therapy, 2018.",
+   "file_text": "Co-authored a JOR Spine study on increased lumbar spinal column laxity from low-angle, low-load cyclic flexion, 2018",
+   "source": "JOR Spine (PMC full text)",
+   "url": "",
+   "anchors": [
+    "Clarkson University",
+    "Department of Physical Therapy, Potsdam, NY"
+   ],
+   "quote": "",
+   "missing_gate": "I could not double-check this: the paper showed in search results only and its page was not opened this run.",
+   "confidence": 66,
+   "confidence_parts": {
+    "identity": 42,
+    "source": 10,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "2018-10-29",
+   "novelty": "new"
   }
  ]
 }
