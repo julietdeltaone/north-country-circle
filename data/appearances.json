@@ -1,11 +1,11 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1863,
+  "total": 1874,
   "dated": 84,
-  "undated": 1779,
-  "placed": 1682,
-  "unplaced": 181,
+  "undated": 1790,
+  "placed": 1692,
+  "unplaced": 182,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 36,
@@ -1504,6 +1504,18 @@
   {
    "di": 423,
    "display": "Alicia Taillon",
+   "text": "The Blue House restaurant in Madrid presented the Blue Line concessions at the Maple Run Half Marathon and 5K in Canton on April 18, 2026 (Find a Race)",
+   "source": "Find a Race",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid",
+   "place_src": "text"
+  },
+  {
+   "di": 423,
+   "display": "Alicia Taillon",
    "text": "The Blue House, the Madrid restaurant she co-owns with her husband Josh, was severely damaged by an early-morning fire in May 2023; no one was in the building and no one was injured (North Country Public Radio)",
    "source": "North Country Public Radio",
    "url": "",
@@ -2994,6 +3006,18 @@
    "display": "B. Ryan Dunphey",
    "text": "Named with Gabe Ockrin as a business owner in the Park Bros. coffee business (The Hill News)",
    "source": "The Hill News",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 438,
+   "display": "B. Ryan Dunphey",
+   "text": "Serves as an elder at Christian Fellowship Center (Otter.ai)",
+   "source": "Otter.ai",
    "url": "",
    "published": "",
    "fresh": false,
@@ -5428,6 +5452,18 @@
   {
    "di": 464,
    "display": "Christopher Towler",
+   "text": "Co-authored a JOR Spine study on increased lumbar spinal column laxity from low-angle, low-load cyclic flexion, 2018 (JOR Spine (PMC full text))",
+   "source": "",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 464,
+   "display": "Christopher Towler",
    "text": "Co-authored a Journal of Experimental Biology study on lateral bending moments and microstructure in bovine caudal intervertebral discs, Oct 2020 (PubMed)",
    "source": "PubMed",
    "url": "",
@@ -6245,6 +6281,18 @@
    "di": 475,
    "display": "Dale Fournier",
    "text": "Co-authored a 2020 Lymphatic Research and Biology study using microcomputed tomography to characterize lymph nodes and lymphatic vessels (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 475,
+   "display": "Dale Fournier",
+   "text": "Co-authoring 'A new continuous score for diffuse idiopathic skeletal hyperostosis' with Clarkson mathematician Prashant Athavale (manuscript in preparation) (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
    "published": "",
@@ -8543,6 +8591,18 @@
    "fresh": false,
    "pid": "44.9281,-74.8919",
    "place": "Massena",
+   "place_src": "text"
+  },
+  {
+   "di": 418,
+   "display": "Gabby Olivia",
+   "text": "Class of 2017 President at Brasher Falls Central School (St. Lawrence Central), reported Oct 2016 (Brasher Falls Central School District)",
+   "source": "Brasher Falls Central School District",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.8097,-74.7758",
+   "place": "Brasher Falls",
    "place_src": "text"
   },
   {
@@ -13144,6 +13204,18 @@
   {
    "di": 545,
    "display": "Kailee Paige",
+   "text": "Named in SUNY Potsdam's 2026 departmental scholars, merit and honors awards in the Biology column of the commencement program, May 2026 (SUNY Potsdam)",
+   "source": "SUNY Potsdam",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 545,
+   "display": "Kailee Paige",
    "text": "Named to SUNY Potsdam's President's List in multiple semesters, including listings in January 2025, June 2025, January 2026, and June 2026 (SUNY Potsdam · Merit Pages)",
    "source": "SUNY Potsdam · Merit Pages",
    "url": "",
@@ -14274,6 +14346,18 @@
    "display": "Kevin Lynch",
    "text": "Shown as Chief Executive Officer of SLICFiber in sources from Feb 2026 onward, after serving as Chief Operating Officer in May 2025 (Glens Falls Business Journal)",
    "source": "Glens Falls Business Journal",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 555,
+   "display": "Kevin Lynch",
+   "text": "Spoke as SLICFiber CEO on STL Tech's 'Solving the FDH Bottleneck' webinar, Sep 2026 (STL Tech)",
+   "source": "STL Tech",
    "url": "",
    "published": "",
    "fresh": false,
@@ -16835,6 +16919,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, New York",
+   "place_src": "text"
+  },
+  {
+   "di": 591,
+   "display": "Morgan Williams",
+   "text": "Spent summer 2026 interning with ChildVision in Dublin, Ireland, doing equine therapy, as a SUNY Potsdam exercise science major and women's soccer player (SUNY Potsdam)",
+   "source": "SUNY Potsdam",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
    "place_src": "text"
   },
   {
@@ -21002,6 +21098,18 @@
    "place_src": "text"
   },
   {
+   "di": 629,
+   "display": "Susan Blewett",
+   "text": "Listed with Robert Blewett as a donor to Cal Poly Rose Float (Cal Poly Rose Float)",
+   "source": "Cal Poly Rose Float",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "33.9792,-118.0328",
+   "place": "Whittier, CA",
+   "place_src": "profile"
+  },
+  {
    "di": 630,
    "display": "Tammy Monroe",
    "text": "Administrative Coordinator in Physician Assistant Studies at Clarkson’s Lewis School of Health Sciences (Clarkson University)",
@@ -21072,6 +21180,18 @@
    "pid": "44.9281,-74.8919",
    "place": "Massena, New York",
    "place_src": "text"
+  },
+  {
+   "di": 631,
+   "display": "Tasha Bernard",
+   "text": "Inducted into the Psi Chi psychology honor society at Houghton University, Apr 2025 (Houghton University)",
+   "source": "Houghton University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.9281,-74.8919",
+   "place": "Massena, NY",
+   "place_src": "profile"
   },
   {
    "di": 631,
@@ -22271,6 +22391,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "Canton, New York",
+   "place_src": "text"
+  },
+  {
+   "di": 649,
+   "display": "Zvi Szafran",
+   "text": "Named in the December 2026 New York Inspector General report as present, as SUNY Canton president, at the provost's 2021 meeting confronting Professor Rajiv Narula over the Acorns extra-credit assignment (Inside Higher Ed)",
+   "source": "Inside Higher Ed",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
    "place_src": "text"
   },
   {
