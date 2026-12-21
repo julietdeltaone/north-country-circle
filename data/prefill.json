@@ -4,6 +4,14 @@
  "suggestions": [],
  "auto_apply": [
   {
+   "key": "sf:morgan-williams",
+   "display": "Morgan Williams",
+   "field": "universities",
+   "value": "SUNY Potsdam",
+   "conf": 92,
+   "id": "pf-8ba2ac2f5c"
+  },
+  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
