@@ -8974,6 +8974,71 @@
    "pattern": "milestone",
    "source": "SUNY Potsdam",
    "url": "https://view.publitas.com/47848/1472192/pdfs/d1ca4cd8-b1be-4035-9d03-4db0dd32f38f.pdf?response-content-disposition=attachment%3B"
+  },
+  {
+   "anchor": "Clarkson University \u00b7 Director of Clarkson Ignite",
+   "batch": "PM run \u2014 Dec 20, 2026",
+   "display": "Ashley Sweeney",
+   "fact": "Worked with Ignite Presidential Fellow Daniel Galko to manufacture four 3D-printed ice resurfacer replicas for Clarkson donor David F. Glenn '82, Mar 2026",
+   "id": "fi-20261220-sf-ashley-sweeney-worked-with-ignite-presi",
+   "key": "sf:ashley-sweeney",
+   "learned": "2026-12-20",
+   "name": "sf:ashley-sweeney",
+   "pattern": "milestone",
+   "source": "Clarkson University",
+   "url": "https://engage.clarkson.edu/blog/good-knights-guild/from-ice-to-innovation-a-gift-that-goes-beyond-the-rink/"
+  },
+  {
+   "anchor": "Eindhoven University of Technology \u00b7 doctoral candidate",
+   "batch": "PM run \u2014 Dec 20, 2026",
+   "display": "Stephanie Elisa",
+   "fact": "Presented 'Extending an MRI simulator for education (eduMRIsim) with realistically simulated artefacts' at the ISMRM Benelux Chapter Meeting in Antwerp, Jan 2026",
+   "id": "fi-20261220-sf-stephanie-elisa-presented-extending-an-m",
+   "key": "sf:stephanie-elisa",
+   "learned": "2026-12-20",
+   "name": "sf:stephanie-elisa",
+   "pattern": "milestone",
+   "source": "ISMRM Benelux",
+   "url": "https://www.ismrm-benelux.org/wp-content/uploads/2026/01/Benelux_Program_2026_compressed.pdf"
+  },
+  {
+   "anchor": "PBC Disc Golf League \u00b7 Watertown, NY",
+   "batch": "PM run \u2014 Dec 20, 2026",
+   "display": "Cody Benham",
+   "fact": "Served as League director for the PBC Disc Golf League's Merry Discmas Glow Night in Watertown, Dec 2026",
+   "id": "fi-20261220-sf-cody-benham-served-as-league-directo",
+   "key": "sf:cody-benham",
+   "learned": "2026-12-20",
+   "name": "sf:cody-benham",
+   "pattern": "title_change",
+   "source": "UDisc",
+   "url": "https://udisc.com/events/pbc-disc-golf-league-merry-discmas-glow-night-L6A7aL/about"
+  },
+  {
+   "anchor": "Kevin Daniels Agency \u00b7 Potsdam, NY",
+   "batch": "PM run \u2014 Dec 20, 2026",
+   "display": "Kevin Daniels",
+   "fact": "Kevin Daniels Agency in Potsdam is a Nationwide Premier Level, On Your Side Farm Certified agency",
+   "id": "fi-20261220-ig-kevindaniels7-kevin-daniels-agency-in",
+   "key": "ig:kevindaniels7",
+   "learned": "2026-12-20",
+   "name": "ig:kevindaniels7",
+   "pattern": "milestone",
+   "source": "Nationwide",
+   "url": "https://agency.nationwide.com/ny/potsdam/13676/kevin-daniels-agency"
+  },
+  {
+   "anchor": "SUNY Potsdam \u00b7 women's basketball",
+   "batch": "PM run \u2014 Dec 20, 2026",
+   "display": "Lindsey Elaine",
+   "fact": "Scored her first career points for SUNY Potsdam women's basketball, hitting a jump shot at SUNY Oneonta, Feb 17, 2017",
+   "id": "fi-20261220-sf-lindsey-elaine-scored-her-first-career",
+   "key": "sf:lindsey-elaine",
+   "learned": "2026-12-20",
+   "name": "sf:lindsey-elaine",
+   "pattern": "milestone",
+   "source": "SUNY Potsdam Athletics",
+   "url": "https://potsdambears.com/news/2017/2/17/wbbvsone021717.aspx"
   }
  ],
  "patterns": {
