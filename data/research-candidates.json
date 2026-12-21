@@ -26669,6 +26669,133 @@
    "fields": {},
    "published": "2018-10-29",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261221-sf-susan-blewett-listed-with-robert-blewett-as-a-dono",
+   "name": "sf:susan-blewett",
+   "display": "Susan Blewett",
+   "run_date": "2026-12-21",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "The Cal Poly Rose Float donor page lists Robert Blewett and Susan Blewett together as donors.",
+   "file_text": "Listed with Robert Blewett as a donor to Cal Poly Rose Float",
+   "source": "Cal Poly Rose Float",
+   "url": "https://www.rosefloat.org/donors",
+   "anchors": [
+    "Cal Poly Pomona"
+   ],
+   "quote": "Robert Blewett and Susan Blewett",
+   "missing_gate": "The page names a Susan Blewett as a donor, but nothing on it ties her to Whittier or La Serna, the other facts on her record.",
+   "confidence": 48,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 18,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261221-sf-isabelle-westerman-featured-telling-her-new-hampshire-f",
+   "name": "sf:isabelle-westerman",
+   "display": "Isabelle Westerman",
+   "run_date": "2026-12-21",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "Episode 182 of the MyMaine Birth podcast, published Dec 12, 2026, features an Isabelle telling her New Hampshire freebirth story and discussing traditional midwifery education.",
+   "file_text": "Featured telling her New Hampshire freebirth story on the MyMaine Birth podcast, Dec 2026",
+   "source": "MyMaine Birth (Buzzsprout)",
+   "url": "https://www.buzzsprout.com/2151269/episodes/20262764",
+   "anchors": [
+    "New Hampshire",
+    "Traditional midwifery"
+   ],
+   "quote": "In this episode I sit down with Isabelle as she tells the full story of her New Hampshire freebirth, from the moment she realizes she's pregnant to the quiet, determined way she plans a wild pregnancy without the usual medical checkpoints.",
+   "missing_gate": "This is about Isabelle's family, so I always check with you first.",
+   "confidence": 57,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 20,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2026-12-12",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261221-sf-tracy-lynn-stowe-works-as-manager-of-the-discharge-lo",
+   "name": "sf:tracy-lynn-stowe",
+   "display": "Tracy Lynn Stowe",
+   "run_date": "2026-12-21",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Texas Health Resources careers story names Tracy Stowe, M.S.N., R.N., NE-BC, as manager of the Discharge Lounge, Clinical Decision Unit and float pool at Texas Health.",
+   "file_text": "Works as manager of the Discharge Lounge, Clinical Decision Unit and float pool at Texas Health",
+   "source": "Texas Health Resources",
+   "url": "https://jobs.texashealth.org/nurse-in-systems-first-residency-class-builds-career/",
+   "anchors": [
+    "Registered nurse"
+   ],
+   "quote": "After completing her residency, Williamson eventually wound up working in the hospital's Discharge Lounge and was inspired to continue her education by Tracy Stowe, M.S.N., R.N., NE-BC, manager, Discharge Lounge, Clinical Decision Unit and float pool",
+   "missing_gate": "The page names a nurse called Tracy Stowe in Texas, but nothing on it ties her to Canton or South Colton on her record.",
+   "confidence": 47,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 20,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261221-daniel-ursus-arctos-works-as-advisor-and-senior-manager",
+   "name": "daniel_ursus_arctos",
+   "display": "Daniel Moulton",
+   "run_date": "2026-12-21",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "The Federal Reserve Bank of Philadelphia's people page names a Daniel Moulton as Advisor and Senior Manager for Data Science and Engineering in its Consumer Finance Institute, with a Princeton mathematics degree.",
+   "file_text": "Works as Advisor and Senior Manager, Data Science and Engineering, at the Federal Reserve Bank of Philadelphia",
+   "source": "Federal Reserve Bank of Philadelphia",
+   "url": "https://www.philadelphiafed.org/our-people/moulton-daniel",
+   "anchors": [],
+   "quote": "Daniel Moulton brings his combined love of history and data to work every day as the advisor and senior manager of data science and engineering for the Consumer Finance Institute (CFI).",
+   "missing_gate": "The page names a Daniel Moulton in Philadelphia, but nothing on it ties him to Winthrop or SUNY Canton on his record.",
+   "confidence": 44,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 26,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261221-morse-like-the-code-works-as-a-dance-instructor-with-ame",
+   "name": "morse_like_the_code",
+   "display": "Morgan Morse",
+   "run_date": "2026-12-21",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "The American Dance Training Camps page names a Morgan Morse as a dance instructor from Perrysburg, Ohio, in her ninth year with the camps in 2026.",
+   "file_text": "Works as a dance instructor with American Dance Training Camps in Ohio",
+   "source": "American Dance Training Camps",
+   "url": "https://americandancetrainingcamp.com/adtc-dance-classes/hiphop/",
+   "anchors": [],
+   "quote": "Morgan Morse is a dancer in Ohio. She grew up taking ballet, pointe, jazz, musical theatre, tap, modern, lyrical and hip hop at Perrysburg Dance Academy.",
+   "missing_gate": "The page names a Morgan Morse in Ohio, but nothing on it ties her to Gouverneur or SUNY Potsdam on her record.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 18,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
