@@ -10,14 +10,6 @@
    "value": "Army National Guard",
    "conf": 100,
    "id": "pf-76ead40583"
-  },
-  {
-   "key": "sf:martha-kitui",
-   "display": "Martha Kitui",
-   "field": "location_on_file",
-   "value": "Potsdam, NY",
-   "conf": 91,
-   "id": "pf-0c69b610f3"
   }
  ],
  "shelved": [
