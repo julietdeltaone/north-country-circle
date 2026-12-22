@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1880,
-  "dated": 82,
+  "total": 1877,
+  "dated": 79,
   "undated": 1798,
-  "placed": 1696,
-  "unplaced": 184,
+  "placed": 1694,
+  "unplaced": 183,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 34,
-  "brief_standalone": 49,
+  "brief_attached": 35,
+  "brief_standalone": 45,
   "brief_unresolved": 1
  },
  "items": [
@@ -26,15 +26,15 @@
    "place_src": "text"
   },
   {
-   "di": 322,
-   "display": "Mark C Walczyk",
-   "text": "Introduced Senate bill S10754 to establish an e-commerce certified New York manufacturer credit, Dec 2026",
-   "source": "New York State Senate",
-   "url": "https://www.nysenate.gov/senators/mark-walczyk/legislation",
-   "published": "2026-12-11",
-   "fresh": false,
-   "pid": "43.9747,-75.9107",
-   "place": "Watertown, NY",
+   "di": 611,
+   "display": "Robin DiPasquale",
+   "text": "Featured as a guest on The GRAVE Truth forensic anthropology podcast, Dec 2026 (The GRAVE Truth Podcast)",
+   "source": "The GRAVE Truth Podcast",
+   "url": "https://open.spotify.com/episode/1joTgnntIyzkH7rSLMtMFc",
+   "published": "2026-12-18",
+   "fresh": true,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
    "place_src": "profile"
   },
   {
@@ -410,18 +410,6 @@
    "place_src": "text"
   },
   {
-   "di": 92,
-   "display": "Daniel Paladin",
-   "text": "Preached 'Matthew 21-22: Don't Be the Opposing Party' at Christian Fellowship Center, Mar 15, 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-03-15-matthew-21-22-dont-be-the-opposing-party/transcript.txt",
-   "published": "2026-03-15",
-   "fresh": false,
-   "pid": "",
-   "place": "",
-   "place_src": ""
-  },
-  {
    "di": 168,
    "display": "Jocelyn Daniels",
    "text": "Named to SUNY Canton's President's List for the Fall 2025 semester as an Individual Studies student, Jan 2026",
@@ -527,18 +515,6 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
-   "place_src": "text"
-  },
-  {
-   "di": 212,
-   "display": "Liam Miller-Lynch",
-   "text": "Quoted as a Potsdam Sandstoners running back in WWNY's report on Potsdam's undefeated 5-0 start, Oct 2024",
-   "source": "WWNY",
-   "url": "https://gray-wwny-prod.cdn.arcpublishing.com/2024/10/09/sandstoners-undefeated-gridiron/",
-   "published": "2024-10-09",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam",
    "place_src": "text"
   },
   {
@@ -947,18 +923,6 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
-   "place_src": "profile"
-  },
-  {
-   "di": 118,
-   "display": "Julia Fulton",
-   "text": "Studied abroad at Université Rennes 2 in Rennes, France, through CIEE as a Hope College student, spring 2017",
-   "source": "CIEE",
-   "url": "https://www.ciee.org/go-abroad/college-study-abroad/blog/separate-worlds-my-encounter-french-education-system",
-   "published": "2017-03-30",
-   "fresh": false,
-   "pid": "44.5531,-74.9394",
-   "place": "Colton, NY",
    "place_src": "profile"
   },
   {
