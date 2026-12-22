@@ -1,18 +1,42 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1878,
-  "dated": 84,
-  "undated": 1794,
-  "placed": 1695,
-  "unplaced": 183,
+  "total": 1880,
+  "dated": 82,
+  "undated": 1798,
+  "placed": 1696,
+  "unplaced": 184,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 36,
+  "brief_attached": 34,
   "brief_standalone": 49,
   "brief_unresolved": 1
  },
  "items": [
+  {
+   "di": 649,
+   "display": "Zvi Szafran",
+   "text": "Announced his retirement as SUNY Canton president, effective at the end of the academic year, Dec 2026 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2026/szafran.php",
+   "published": "2026-12-21",
+   "fresh": true,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 322,
+   "display": "Mark C Walczyk",
+   "text": "Introduced Senate bill S10754 to establish an e-commerce certified New York manufacturer credit, Dec 2026",
+   "source": "New York State Senate",
+   "url": "https://www.nysenate.gov/senators/mark-walczyk/legislation",
+   "published": "2026-12-11",
+   "fresh": false,
+   "pid": "43.9747,-75.9107",
+   "place": "Watertown, NY",
+   "place_src": "profile"
+  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -302,18 +326,6 @@
    "place_src": "text"
   },
   {
-   "di": 104,
-   "display": "Elizabeth Deschaine",
-   "text": "Took part in Midwestern University's White Coat Ceremony as a Physician Assistant Program Class of 2028 student, Sep 26, 2026",
-   "source": "Midwestern University",
-   "url": "https://www.midwestern.edu/documents/az-sept-2026-chs-white-coat-program",
-   "published": "2026-09-26",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
-  },
-  {
    "di": 468,
    "display": "Colin Mackey",
    "text": "Named Treasurer of Mohawk Valley Community College's Board of Trustees for the 2026-2027 academic year, Aug 2026 (Mohawk Valley Community College)",
@@ -324,18 +336,6 @@
    "pid": "43.0019,-75.2731",
    "place": "Sauquoit, NY",
    "place_src": "profile"
-  },
-  {
-   "di": 277,
-   "display": "Peyton Sheehan",
-   "text": "Graduated from SUNY Canton with an Associate of Applied Science degree in Physical Therapist Assistant, May 9, 2026",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2026/graduates.php",
-   "published": "2026-07-09",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
-   "place_src": "text"
   },
   {
    "di": 97,
@@ -410,6 +410,18 @@
    "place_src": "text"
   },
   {
+   "di": 92,
+   "display": "Daniel Paladin",
+   "text": "Preached 'Matthew 21-22: Don't Be the Opposing Party' at Christian Fellowship Center, Mar 15, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-03-15-matthew-21-22-dont-be-the-opposing-party/transcript.txt",
+   "published": "2026-03-15",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
    "di": 168,
    "display": "Jocelyn Daniels",
    "text": "Named to SUNY Canton's President's List for the Fall 2025 semester as an Individual Studies student, Jan 2026",
@@ -432,18 +444,6 @@
    "pid": "",
    "place": "",
    "place_src": ""
-  },
-  {
-   "di": 562,
-   "display": "Lennart Johns",
-   "text": "Provided registration support for the 2025 Associated Colleges Teaching Effectiveness Conference at SUNY Potsdam, Nov 15, 2025 (Associated Colleges of the St. Lawrence Valley)",
-   "source": "Associated Colleges of the St. Lawrence Valley",
-   "url": "https://cdnc.heyzine.com/files/uploaded/v3/fbc8b3cebdc5a7151d5bf112b721c5f81140e5e8.pdf",
-   "published": "2025-11-15",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "SUNY Potsdam",
-   "place_src": "text"
   },
   {
    "di": 164,
@@ -506,18 +506,6 @@
    "place_src": ""
   },
   {
-   "di": 291,
-   "display": "Sam Mace",
-   "text": "Joined St. Lawrence University's Safety Committee as a new member, Feb 2025",
-   "source": "St. Lawrence University",
-   "url": "https://www.stlawu.edu/offices/environmental-health-and-safety/february-2025-safety-committee-minutes",
-   "published": "2025-02-07",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "St. Lawrence University",
-   "place_src": "text"
-  },
-  {
    "di": 582,
    "display": "Megan Eddy",
    "text": "Named to SUNY Canton's Dean's List for Fall 2024 as a Bachelor of Science in Nursing student (SUNY Canton)",
@@ -542,16 +530,16 @@
    "place_src": "text"
   },
   {
-   "di": 695,
-   "display": "Danica Dunphey",
-   "text": "Delivered 'The Power of the Holy Spirit' sermon at Christian Fellowship Center, Sep 22, 2024 (Christian Fellowship Center)",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/september-22-2024-the-power-of-the-holy-spirit/transcript.txt",
-   "published": "2024-09-22",
+   "di": 212,
+   "display": "Liam Miller-Lynch",
+   "text": "Quoted as a Potsdam Sandstoners running back in WWNY's report on Potsdam's undefeated 5-0 start, Oct 2024",
+   "source": "WWNY",
+   "url": "https://gray-wwny-prod.cdn.arcpublishing.com/2024/10/09/sandstoners-undefeated-gridiron/",
+   "published": "2024-10-09",
    "fresh": false,
-   "pid": "44.7497,-75.1282",
-   "place": "Madrid, NY",
-   "place_src": "profile"
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
+   "place_src": "text"
   },
   {
    "di": 92,
@@ -650,18 +638,6 @@
    "place_src": "text"
   },
   {
-   "di": 712,
-   "display": "Nicholas Oddey",
-   "text": "Listed as a member of Alpha Phi Sigma, the National Honor Society for Students in Criminal Justice, at SUNY Canton, Apr 2024 (SUNY Canton)",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/media/pdf/HonConv24.pdf",
-   "published": "2024-04-24",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
-   "place_src": "text"
-  },
-  {
    "di": 552,
    "display": "Kayleigh Clary",
    "text": "Named to SUNY Canton's President's List for Fall 2025 as a Health Care Management student (listed as Kayleigh Peets), Jan 2026 (SUNY Canton)",
@@ -696,18 +672,6 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
-  },
-  {
-   "di": 379,
-   "display": "Jason Sweet",
-   "text": "Named to the President's List at SUNY Canton for Spring 2023 as an Information Technology student",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2023/honorss23.php",
-   "published": "2023-06-16",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
-   "place_src": "text"
   },
   {
    "di": 499,
@@ -983,6 +947,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 118,
+   "display": "Julia Fulton",
+   "text": "Studied abroad at Université Rennes 2 in Rennes, France, through CIEE as a Hope College student, spring 2017",
+   "source": "CIEE",
+   "url": "https://www.ciee.org/go-abroad/college-study-abroad/blog/separate-worlds-my-encounter-french-education-system",
+   "published": "2017-03-30",
+   "fresh": false,
+   "pid": "44.5531,-74.9394",
+   "place": "Colton, NY",
    "place_src": "profile"
   },
   {
@@ -6520,6 +6496,18 @@
   {
    "di": 695,
    "display": "Danica Dunphey",
+   "text": "Delivered 'The Power of the Holy Spirit' sermon at Christian Fellowship Center, Sep 22, 2024 (Christian Fellowship Center)",
+   "source": "Christian Fellowship Center",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 695,
+   "display": "Danica Dunphey",
    "text": "Delivered meals through Meal Train for Madrid, NY area families in 2025 (Meal Train)",
    "source": "Meal Train",
    "url": "",
@@ -7284,6 +7272,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 704,
+   "display": "Donovan Patraw",
+   "text": "Started as a Facility Operations Assistant 1 in the Physical Plant at SUNY Potsdam, effective Jun 17, 2019 (SUNY Potsdam)",
+   "source": "SUNY Potsdam",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
   },
   {
    "di": 704,
@@ -14884,6 +14884,18 @@
   {
    "di": 562,
    "display": "Lennart Johns",
+   "text": "Provided registration support for the 2025 Associated Colleges Teaching Effectiveness Conference at SUNY Potsdam, Nov 15, 2025 (Associated Colleges of the St. Lawrence Valley)",
+   "source": "Associated Colleges of the St. Lawrence Valley",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 562,
+   "display": "Lennart Johns",
    "text": "Received the New York State Association for Rural Health's Outstanding Rural Health Program of the Year Award among its 2022 Rural Health Award recipients (New York State Association for Rural Health)",
    "source": "New York State Association for Rural Health",
    "url": "",
@@ -17346,6 +17358,18 @@
    "display": "Nicholas Oddey",
    "text": "Earned President's List honors at SUNY Canton for Spring 2024 (in addition to Spring 2022, Fall 2022, Spring 2023 and Fall 2023) (Merit Pages)",
    "source": "Merit Pages",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 712,
+   "display": "Nicholas Oddey",
+   "text": "Listed as a member of Alpha Phi Sigma, the National Honor Society for Students in Criminal Justice, at SUNY Canton, Apr 2024 (SUNY Canton)",
+   "source": "SUNY Canton",
    "url": "",
    "published": "",
    "fresh": false,
