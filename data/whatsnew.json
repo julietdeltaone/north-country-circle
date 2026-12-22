@@ -3,12 +3,12 @@
  "count": 300,
  "items": [
   {
-   "date": "2026-12-21",
-   "kind": "hot",
-   "display": "Zvi Szafran",
-   "text": "Announced his retirement as SUNY Canton president, effective at the end of the academic year, Dec 2026",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2026/szafran.php"
+   "date": "2026-12-22",
+   "kind": "filed",
+   "display": "Robin DiPasquale",
+   "text": "Featured as a guest on The GRAVE Truth forensic anthropology podcast, Dec 2026",
+   "source": "The GRAVE Truth Podcast",
+   "url": "https://open.spotify.com/episode/1joTgnntIyzkH7rSLMtMFc"
   },
   {
    "date": "2026-12-21",
@@ -225,6 +225,14 @@
    "text": "Class of 2017 President at Brasher Falls Central School (St. Lawrence Central), reported Oct 2016",
    "source": "Brasher Falls Central School District",
    "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/2250/BFCSD/3393761/10-17-16.Min.pdf"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "filed",
+   "display": "Zvi Szafran",
+   "text": "Announced his retirement as SUNY Canton president, effective at the end of the academic year, Dec 2026",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2026/szafran.php"
   },
   {
    "date": "2026-12-21",
@@ -2392,14 +2400,6 @@
    "display": "Jeeves Green",
    "text": "Online contact (2026-12-12, iMessage): exchanged messages — JD asked Jeeves to repeat a code that had timed out and Jeeves replied with it (code content not filed)",
    "source": "iMessage Contacts Report",
-   "url": ""
-  },
-  {
-   "date": "2026-12-13",
-   "kind": "filed",
-   "display": "Chidiogor Ofodum",
-   "text": "Online contact (2026-12-13, Instagram): exchanged messages — asked JD whether he went to church today, said she would tell her, and liked a message from JD (reaction); JD replied about a 30-minute timing and that lighting is weather dependent",
-   "source": "Instagram",
    "url": ""
   }
  ]
