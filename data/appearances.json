@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1877,
+  "total": 1878,
   "dated": 79,
-  "undated": 1798,
-  "placed": 1694,
+  "undated": 1799,
+  "placed": 1695,
   "unplaced": 183,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -2118,6 +2118,18 @@
    "display": "Annika Greco",
    "text": "Authored 'Generosity: The secret resource in wielding power God's way' for Stewardship, Apr 2026 (Stewardship)",
    "source": "Stewardship",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "53.4084,-2.9916",
+   "place": "Liverpool, England",
+   "place_src": "profile"
+  },
+  {
+   "di": 431,
+   "display": "Annika Greco",
+   "text": "Authored 'Moving Clients Towards Impact informed Philanthropy: A Case Study' for Philanthropy Impact Magazine, Summer 2026 (Philanthropy Impact Magazine)",
+   "source": "Philanthropy Impact Magazine",
    "url": "",
    "published": "",
    "fresh": false,
