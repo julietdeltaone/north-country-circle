@@ -26796,6 +26796,113 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261221-micahmcculley-placed-9th-in-the-men-s-8k-25-49-8-a",
+   "name": "micahmcculley_",
+   "display": "Micah McCulley",
+   "run_date": "2026-12-21",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "TFRRS results list Micah McCulley (JR-3, SUNY Geneseo) placing 9th in the men's 8K in 25:49.8 at the SUNYAC Cross Country Championships.",
+   "file_text": "Placed 9th in the men's 8K (25:49.8) at the SUNYAC Cross Country Championships as a SUNY Geneseo junior",
+   "source": "TFRRS",
+   "url": "https://tfrrs.org/results/xc/23128/SUNYAC_Cross_Country_Championships",
+   "anchors": [
+    "SUNY Geneseo",
+    "Micah McCulley (name)"
+   ],
+   "quote": "| 9 | Micah McCulley | JR-3 | SUNY Geneseo | 5:11.8 | 25:49.8 | 9 |",
+   "missing_gate": "The opened TFRRS results page shows no meet date, so the result could not be dated for filing.",
+   "confidence": 85,
+   "confidence_parts": {
+    "identity": 48,
+    "source": 27,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261221-sf-annika-greco-authored-moving-clients-towards-impa",
+   "name": "sf:annika-greco",
+   "display": "Annika Greco",
+   "run_date": "2026-12-21",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "Annika Greco Thompson authored 'Moving Clients Towards Impact informed Philanthropy: A Case Study' on page 21 of Philanthropy Impact Magazine, Summer Edition Issue 34 Part 2 (2026), in her role as Stewardship's Growth and Relationships Manager.",
+   "file_text": "Authored 'Moving Clients Towards Impact informed Philanthropy: A Case Study' for Philanthropy Impact Magazine, Summer 2026",
+   "source": "Philanthropy Impact Magazine",
+   "url": "",
+   "anchors": [
+    "Stewardship (employer on file)",
+    "Growth and Relationships Manager title on file"
+   ],
+   "quote": "",
+   "missing_gate": "Only Stewardship and colleague LinkedIn posts mention the article; the magazine page itself could not be opened to confirm the byline, so no url is recorded.",
+   "confidence": 58,
+   "confidence_parts": {
+    "identity": 38,
+    "source": 12,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261221-jamiesinclair-preached-the-prince-of-peace-peace-f",
+   "name": "jamiesinclair",
+   "display": "Jamie Sinclair",
+   "run_date": "2026-12-21",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "A Christian Fellowship Center sermon page titled 'The Prince of Peace: Peace for Us and All Creation' was published on 2026-12-20 and search indexing associated it with speaker Jamie Sinclair.",
+   "file_text": "Preached 'The Prince of Peace: Peace for Us and All Creation' at Christian Fellowship Center, Dec 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-12-20-the-prince-of-peace-peace-for-us-and-all-creation/",
+   "anchors": [
+    "Christian Fellowship Center",
+    "Canton, NY"
+   ],
+   "quote": "Published: 2026-12-20",
+   "missing_gate": "The opened sermon page shows the title and date but does not name Jamie Sinclair as the speaker, so the speaker could not be verified on the source page.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 15,
+    "detail": 5
+   },
+   "fields": {},
+   "published": "2026-12-20",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261221-philiplloydpaige-served-on-the-six-member-board-of-ad",
+   "name": "philiplloydpaige",
+   "display": "Philip Lloyd Paige",
+   "run_date": "2026-12-21",
+   "run_label": "Compounding lane",
+   "category": "identity",
+   "claim": "The Northern New York Community Foundation's page on the Rock Charitable Fund lists Philip Paige of Madrid as one of the fund's six advisors in 2020.",
+   "file_text": "Served on the six-member board of advisors for the Northern New York Community Foundation's Rock Charitable Fund, representing Madrid, 2020",
+   "source": "Northern New York Community Foundation",
+   "url": "https://nnycf.org/rock-charitable-fund-support/",
+   "anchors": [
+    "Madrid, NY (profile location)"
+   ],
+   "quote": "The advisors include: Ruth McWilliams, South Colton; Sarah Maneely, Canton; Fred Hanss, Hannawa Falls; Keith Zimmerman, Canton; Erik Backus, Potsdam; and Philip Paige, Madrid,",
+   "missing_gate": "This follows from something already on Philip's record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 59,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 22,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
