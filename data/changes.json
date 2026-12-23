@@ -1,6 +1,14 @@
 {
  "entries": [
   {
+   "filed": "2026-12-23",
+   "name": "David Tulloch",
+   "what": "Preached 'Extravagant Worship: The Sinful Woman's Faith and Forgiveness' at Christian Fellowship Center in Canton, Jun 7, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-06-07-extravagant-worship-the-sinful-womans-faith-and-forgiveness/transcript.txt",
+   "novelty": "new"
+  },
+  {
    "filed": "2026-12-22",
    "name": "Philip Lloyd Paige",
    "what": "Served on the six-member board of advisors for the Northern New York Community Foundation's Rock Charitable Fund, representing Madrid, 2020",
@@ -422,6 +430,22 @@
    "what": "Listed as a member of Alpha Phi Sigma, the National Honor Society for Students in Criminal Justice, at SUNY Canton, Apr 2024",
    "source": "SUNY Canton",
    "url": "https://www.canton.edu/media/pdf/HonConv24.pdf",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-21",
+   "name": "Tasha Bernard",
+   "what": "Inducted into the Psi Chi psychology honor society at Houghton University, Apr 2025",
+   "source": "Houghton University",
+   "url": "https://www.houghton.edu/news/historic-milestone-for-houghtons-psi-chi-chapter/",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-21",
+   "name": "Alexander Hacker",
+   "what": "Listed with the New York Army National Guard",
+   "source": "TheOrg",
+   "url": "",
    "novelty": "new"
   },
   {
@@ -22083,5 +22107,5 @@
    "key": "ig:the_harpist"
   }
  ],
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }
