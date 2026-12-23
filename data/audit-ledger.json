@@ -38227,30 +38227,74 @@
     "first_seen": "2026-12-05T23:57:00Z",
     "source": "New profile"
    }
+  },
+  "fdb:virginia.wagler.9": {
+   "tier": {
+    "state": "open",
+    "class": "new",
+    "first_seen": "2026-12-23T17:52:00Z",
+    "source": "New profile"
+   },
+   "loc": {
+    "state": "open",
+    "class": "new",
+    "first_seen": "2026-12-23T17:52:00Z",
+    "source": "New profile"
+   },
+   "rel": {
+    "state": "open",
+    "class": "new",
+    "first_seen": "2026-12-23T17:52:00Z",
+    "source": "New profile"
+   },
+   "years": {
+    "state": "open",
+    "class": "new",
+    "first_seen": "2026-12-23T17:52:00Z",
+    "source": "New profile"
+   },
+   "phone": {
+    "state": "open",
+    "class": "new",
+    "first_seen": "2026-12-23T17:52:00Z",
+    "source": "New profile"
+   },
+   "orgs": {
+    "state": "open",
+    "class": "new",
+    "first_seen": "2026-12-23T17:52:00Z",
+    "source": "New profile"
+   },
+   "skills": {
+    "state": "open",
+    "class": "new",
+    "first_seen": "2026-12-23T17:52:00Z",
+    "source": "New profile"
+   }
   }
  },
  "lanes": {
   "tier": {
-   "open": 1,
-   "new": 0,
+   "open": 2,
+   "new": 1,
    "regressed": 1,
    "cleared_at": null
   },
   "loc": {
-   "open": 3,
-   "new": 3,
+   "open": 4,
+   "new": 4,
    "regressed": 0,
    "cleared_at": "2026-11-03T15:18:00Z"
   },
   "rel": {
-   "open": 8,
-   "new": 8,
+   "open": 9,
+   "new": 9,
    "regressed": 0,
    "cleared_at": "2026-11-03T00:17:00Z"
   },
   "years": {
-   "open": 0,
-   "new": 0,
+   "open": 1,
+   "new": 1,
    "regressed": 0,
    "cleared_at": "2026-11-03T00:17:00Z"
   },
@@ -38261,20 +38305,20 @@
    "cleared_at": null
   },
   "phone": {
-   "open": 8,
-   "new": 8,
+   "open": 9,
+   "new": 9,
    "regressed": 0,
    "cleared_at": "2026-11-03T16:50:00Z"
   },
   "orgs": {
-   "open": 1,
-   "new": 1,
+   "open": 2,
+   "new": 2,
    "regressed": 0,
    "cleared_at": "2026-11-05T02:52:00Z"
   },
   "skills": {
-   "open": 1,
-   "new": 1,
+   "open": 2,
+   "new": 2,
    "regressed": 0,
    "cleared_at": "2026-11-03T16:50:00Z"
   },
@@ -42150,5 +42194,5 @@
    "source": "Photo filed"
   }
  },
- "updated": "2026-12-23T17:42:00Z"
+ "updated": "2026-12-23T17:52:00Z"
 }
