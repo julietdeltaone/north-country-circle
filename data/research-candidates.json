@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -27063,6 +27063,32 @@
    "fields": {},
    "published": "",
    "novelty": "expands"
+  },
+  {
+   "id": "lr-20261223-sf-julie-rose-lashomb-served-on-the-diocese-of-ogdensburg",
+   "name": "sf:julie-rose-lashomb",
+   "display": "Julie Rose LaShomb",
+   "run_date": "2026-12-23",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Julie LaShomb is listed as a member of the Diocese of Ogdensburg's Living Stones Planning Committee, a group that has met since September 2014.",
+   "file_text": "Served on the Diocese of Ogdensburg's Living Stones Planning Committee, from Sep 2014",
+   "source": "Diocese of Ogdensburg",
+   "url": "https://www.rcdony.org/planning/living.html",
+   "anchors": [
+    "Diocese of Ogdensburg / North Country region"
+   ],
+   "quote": "Members of the committee, reflecting broad representation from across the Diocese with a mix of clergy, religious and laity, are: Gary West (Chairperson), Rev. James W. Seymour (Vice Chair), Rev. Christopher C. Carrara, Rev. Christopher J. Looby, Rev. Joseph A. Morgan, Rev. Kevin J. O'Brien, Rev. Martin E. Cline, Rev. Scott R. Seymour, Rev. Lukas Gruber, Dcn. Nicholas Haas, Dcn. Peter Woolschlager, Anita Soltero, Sr. M Gregory Munger, Starr Burke, McKenna O'Neil, Ben Wake, Lori Hanno, Julie LaShomb, Anthony Marra, Christina Corey, Sarah West and Jackie Black.",
+   "missing_gate": "The page names a Julie LaShomb in the Ogdensburg diocese, but nothing on it ties her to Parishville or Canton-Potsdam Hospital.",
+   "confidence": 56,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 24,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2023-12-14",
+   "novelty": "new"
   }
  ]
 }
