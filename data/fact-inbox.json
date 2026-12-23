@@ -9143,6 +9143,71 @@
    "pattern": "milestone",
    "source": "Northern New York Community Foundation",
    "url": "https://nnycf.org/rock-charitable-fund-support/"
+  },
+  {
+   "anchor": "Christian Fellowship Center \u00b7 Madrid, NY",
+   "batch": "PM run + compounding lane \u2014 Dec 22, 2026",
+   "display": "Ben Levendusky",
+   "fact": "Preached 'Behold Jesus: Seeing Christ in Revelation' at Christian Fellowship Center, Madrid, Nov 15, 2026",
+   "id": "fi-20261222-ig-benlevendusky-preached-behold-jesus-se",
+   "key": "ig:benlevendusky",
+   "learned": "2026-12-22",
+   "name": "ig:benlevendusky",
+   "pattern": "milestone",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-11-15-behold-jesus-seeing-christ-in-revelation/transcript.txt"
+  },
+  {
+   "anchor": "Calvary Baptist Church \u00b7 Canton, NY",
+   "batch": "PM run + compounding lane \u2014 Dec 22, 2026",
+   "display": "Brad Ingram",
+   "fact": "Officiated the graveside service for David Joseph Punt Sr. in Canton, NY, on December 18, 2026",
+   "id": "fi-20261222-ct-brad-ingram-officiated-the-graveside",
+   "key": "ct:brad ingram",
+   "learned": "2026-12-22",
+   "name": "ct:brad ingram",
+   "pattern": "milestone",
+   "source": "Lawrence Funeral Home",
+   "url": "https://www.lawrencefuneralhome.org/obituaries/David-Joseph-Punt-Sr?obId=50704491"
+  },
+  {
+   "anchor": "SUNY Canton \u00b7 Criminal Investigation",
+   "batch": "PM run + compounding lane \u2014 Dec 22, 2026",
+   "display": "Tori Brunet",
+   "fact": "Named to SUNY Canton's Dean's List for the Spring 2022 semester as a Criminal Investigation student",
+   "id": "fi-20261222-sf-tori-brunet-named-to-suny-canton-s-d",
+   "key": "sf:tori-brunet",
+   "learned": "2026-12-22",
+   "name": "sf:tori-brunet",
+   "pattern": "new_credential",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2022/honors-s22.php"
+  },
+  {
+   "anchor": "Alfred State College \u00b7 English & Humanities",
+   "batch": "PM run + compounding lane \u2014 Dec 22, 2026",
+   "display": "Summer Dorr",
+   "fact": "Served as a Faculty Senate Nominations and Elections Governance (NEG) member at Alfred State College, Apr 2025",
+   "id": "fi-20261222-ig-summerdorrphoto-served-as-a-faculty-sena",
+   "key": "ig:summerdorrphoto",
+   "learned": "2026-12-22",
+   "name": "ig:summerdorrphoto",
+   "pattern": "milestone",
+   "source": "Alfred State College",
+   "url": "https://announce.alfredstate.edu/facstaff/archive/2025-04-04"
+  },
+  {
+   "anchor": "Saint-Gobain NorPro \u00b7 Houston, TX",
+   "batch": "PM run + compounding lane \u2014 Dec 22, 2026",
+   "display": "Salako Gbenga Oladoyin",
+   "fact": "Lives in the Houston metropolitan area with his family",
+   "id": "fi-20261222-sf-salako-gbenga-oladoyin-lives-in-the-houston-met",
+   "key": "sf:salako-gbenga-oladoyin",
+   "learned": "2026-12-22",
+   "name": "sf:salako-gbenga-oladoyin",
+   "pattern": "correction",
+   "source": "Michael Taiwo Scholarships",
+   "url": "https://mtscholarships.org/team-members/salako-gbenga/"
   }
  ],
  "patterns": {
