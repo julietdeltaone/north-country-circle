@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1878,
-  "dated": 79,
-  "undated": 1799,
-  "placed": 1695,
+  "total": 1880,
+  "dated": 80,
+  "undated": 1800,
+  "placed": 1697,
   "unplaced": 183,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 35,
-  "brief_standalone": 45,
+  "brief_standalone": 46,
   "brief_unresolved": 1
  },
  "items": [
@@ -24,18 +24,6 @@
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
    "place_src": "text"
-  },
-  {
-   "di": 611,
-   "display": "Robin DiPasquale",
-   "text": "Featured as a guest on The GRAVE Truth forensic anthropology podcast, Dec 2026 (The GRAVE Truth Podcast)",
-   "source": "The GRAVE Truth Podcast",
-   "url": "https://open.spotify.com/episode/1joTgnntIyzkH7rSLMtMFc",
-   "published": "2026-12-18",
-   "fresh": true,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
   },
   {
    "di": 719,
@@ -60,6 +48,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 32,
+   "display": "Ben Levendusky",
+   "text": "Preached 'Behold Jesus: Seeing Christ in Revelation' at Christian Fellowship Center, Madrid, Nov 15, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-11-15-behold-jesus-seeing-christ-in-revelation/transcript.txt",
+   "published": "2026-11-15",
+   "fresh": false,
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid",
+   "place_src": "text"
   },
   {
    "di": 717,
@@ -704,6 +704,18 @@
    "source": "SUNY Canton",
    "url": "https://www.canton.edu/news/2023/honorsf22.php",
    "published": "2023-01-06",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 639,
+   "display": "Tori Brunet",
+   "text": "Named to SUNY Canton's Dean's List for the Spring 2022 semester as a Criminal Investigation student (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2022/honors-s22.php",
+   "published": "2022-06-22",
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
@@ -19290,6 +19302,18 @@
    "display": "Robin DiPasquale",
    "text": "Co-authored the report on the 2025 field campaign at Susani – Grămurada de la Jupani in Romania, published in Ziridava. Studia Archaeologica 39 (2025), covering the Jun 23 to Aug 1, 2025 excavation of a two-room sunken structure used for cremated remains and ritual activity (Ziridava. Studia Archaeologica)",
    "source": "Ziridava. Studia Archaeologica",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 611,
+   "display": "Robin DiPasquale",
+   "text": "Featured as a guest on The GRAVE Truth forensic anthropology podcast, Dec 2026 (The GRAVE Truth Podcast)",
+   "source": "The GRAVE Truth Podcast",
    "url": "",
    "published": "",
    "fresh": false,
