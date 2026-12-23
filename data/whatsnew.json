@@ -3,6 +3,14 @@
  "count": 300,
  "items": [
   {
+   "date": "2026-12-23",
+   "kind": "filed",
+   "display": "David Tulloch",
+   "text": "Preached 'Extravagant Worship: The Sinful Woman's Faith and Forgiveness' at Christian Fellowship Center in Canton, Jun 7, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-06-07-extravagant-worship-the-sinful-womans-faith-and-forgiveness/transcript.txt"
+  },
+  {
    "date": "2026-12-22",
    "kind": "filed",
    "display": "Philip Lloyd Paige",
@@ -513,6 +521,22 @@
    "text": "Listed as a member of Alpha Phi Sigma, the National Honor Society for Students in Criminal Justice, at SUNY Canton, Apr 2024",
    "source": "SUNY Canton",
    "url": "https://www.canton.edu/media/pdf/HonConv24.pdf"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "filed",
+   "display": "Tasha Bernard",
+   "text": "Inducted into the Psi Chi psychology honor society at Houghton University, Apr 2025",
+   "source": "Houghton University",
+   "url": "https://www.houghton.edu/news/historic-milestone-for-houghtons-psi-chi-chapter/"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "filed",
+   "display": "Alexander Hacker",
+   "text": "Listed with the New York Army National Guard",
+   "source": "TheOrg",
+   "url": ""
   },
   {
    "date": "2026-12-21",
@@ -2377,30 +2401,6 @@
    "text": "Built PyEBSD-SEM, an open-source toolkit for EBSD data processing, during his Clarkson PhD",
    "source": "Emmanuel Atindama (personal site)",
    "url": "https://emmanuelatindama.github.io/"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "filed",
-   "display": "Heidi Jo Levendusky",
-   "text": "Leads HopeYouth on Wednesdays at Redeeming Hope in Clarksville with Derek Levendusky, 2026",
-   "source": "Pastors.ai",
-   "url": "https://pastors.ai/church/@redeeminghopetn"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "filed",
-   "display": "Heidi Jo Levendusky",
-   "text": "Listed as a Sub Tier employee of the Clarksville-Montgomery County School District in 2025",
-   "source": "GovSalaries",
-   "url": "https://govsalaries.com/salaries/TN/clarksville-montgomery-county-school-district?page=94"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "filed",
-   "display": "Isa Luciano Criscitello",
-   "text": "Listed as a $259-$499 donor in the United Way of Southington 2025 annual report donor roll",
-   "source": "United Way of Southington",
-   "url": "https://www.unitedwayofsouthington.org/application/files/3717/6478/2688/UW.Annual_Report_2025_IA_Donor_Pages.pdf"
   }
  ]
 }
