@@ -2,29 +2,17 @@
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
   "total": 1880,
-  "dated": 80,
-  "undated": 1800,
+  "dated": 78,
+  "undated": 1802,
   "placed": 1697,
   "unplaced": 183,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 35,
+  "brief_attached": 33,
   "brief_standalone": 46,
   "brief_unresolved": 1
  },
  "items": [
-  {
-   "di": 649,
-   "display": "Zvi Szafran",
-   "text": "Announced his retirement as SUNY Canton president, effective at the end of the academic year, Dec 2026 (SUNY Canton)",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2026/szafran.php",
-   "published": "2026-12-21",
-   "fresh": true,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
-   "place_src": "text"
-  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -48,18 +36,6 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
-  },
-  {
-   "di": 32,
-   "display": "Ben Levendusky",
-   "text": "Preached 'Behold Jesus: Seeing Christ in Revelation' at Christian Fellowship Center, Madrid, Nov 15, 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-11-15-behold-jesus-seeing-christ-in-revelation/transcript.txt",
-   "published": "2026-11-15",
-   "fresh": false,
-   "pid": "44.7497,-75.1282",
-   "place": "Madrid",
-   "place_src": "text"
   },
   {
    "di": 717,
@@ -347,6 +323,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 82,
+   "display": "David Tulloch",
+   "text": "Preached 'Extravagant Worship: The Sinful Woman's Faith and Forgiveness' at Christian Fellowship Center in Canton, Jun 7, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-06-07-extravagant-worship-the-sinful-womans-faith-and-forgiveness/transcript.txt",
+   "published": "2026-06-07",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton",
    "place_src": "text"
   },
   {
@@ -704,18 +692,6 @@
    "source": "SUNY Canton",
    "url": "https://www.canton.edu/news/2023/honorsf22.php",
    "published": "2023-01-06",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
-   "place_src": "text"
-  },
-  {
-   "di": 639,
-   "display": "Tori Brunet",
-   "text": "Named to SUNY Canton's Dean's List for the Spring 2022 semester as a Criminal Investigation student (SUNY Canton)",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2022/honors-s22.php",
-   "published": "2022-06-22",
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
@@ -21724,6 +21700,18 @@
   {
    "di": 639,
    "display": "Tori Brunet",
+   "text": "Named to SUNY Canton's Dean's List for the Spring 2022 semester as a Criminal Investigation student (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 639,
+   "display": "Tori Brunet",
    "text": "She was approved by the Gouverneur Central School District board as a returning substitute teacher for the 2026-27 school year. (Gouverneur Central School District)",
    "source": "Gouverneur Central School District",
    "url": "",
@@ -22344,6 +22332,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 649,
+   "display": "Zvi Szafran",
+   "text": "Announced his retirement as SUNY Canton president, effective at the end of the academic year, Dec 2026 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
   },
   {
    "di": 649,
