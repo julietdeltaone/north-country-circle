@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1880,
+  "total": 1882,
   "dated": 78,
-  "undated": 1802,
-  "placed": 1697,
+  "undated": 1804,
+  "placed": 1699,
   "unplaced": 183,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -13154,6 +13154,18 @@
    "place_src": "text"
   },
   {
+   "di": 544,
+   "display": "Julie Rose LaShomb",
+   "text": "Served on the Diocese of Ogdensburg's Living Stones Planning Committee, from Sep 2014 (Diocese of Ogdensburg)",
+   "source": "Diocese of Ogdensburg",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6942,-75.4863",
+   "place": "Ogdensburg",
+   "place_src": "text"
+  },
+  {
    "di": 545,
    "display": "Kailee Paige",
    "text": "Announced as graduating summa cum laude from SUNY Potsdam in May 2026 with a Bachelor of Science in Biomedical Sciences (SUNY Potsdam · Merit Pages)",
@@ -19632,6 +19644,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 614,
+   "display": "Salako Gbenga Oladoyin",
+   "text": "Lives in the Houston metropolitan area with his family (Michael Taiwo Scholarships)",
+   "source": "Michael Taiwo Scholarships",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "29.7604,-95.3698",
+   "place": "Houston",
+   "place_src": "text"
   },
   {
    "di": 614,
