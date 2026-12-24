@@ -4,14 +4,6 @@
  "suggestions": [],
  "auto_apply": [
   {
-   "key": "sf:joe-n-lydia-moore",
-   "display": "Joe Moore",
-   "field": "churches",
-   "value": "Christian Fellowship Center",
-   "conf": 74,
-   "id": "pf-9df8db38e4"
-  },
-  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
