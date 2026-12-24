@@ -3,6 +3,62 @@
  "count": 300,
  "items": [
   {
+   "date": "2026-12-24",
+   "kind": "filed",
+   "display": "Peter Johnson",
+   "text": "Co-authored two papers accepted to IEEE/IAPR IJCB 2026 with Clarkson biometrics researcher Stephanie Schuckers: 'MORSE-Face Dataset' and 'Long-Range Video Presentation Attack Detection'",
+   "source": "IEEE/IAPR IJCB 2026",
+   "url": "https://ijcb2026.ieee-biometrics.org/accepted-papers/"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "filed",
+   "display": "Joe Moore",
+   "text": "Runs the children's ministry at a Chinese church in the Albany area, Dec 2024",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/december-22-2024-embrace-the-legacy/transcript.txt"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "filed",
+   "display": "Morgan Williams",
+   "text": "Named one of four captains of the SUNY Potsdam women's soccer team for the 2026 season, Aug 2026",
+   "source": "SUNY Potsdam Athletics",
+   "url": "https://potsdambears.com/news/2026/8/28/FallPreview082826.aspx?print=true"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "filed",
+   "display": "Ellie Jent",
+   "text": "Scheduled to speak as JCEO Chief Development Officer at DFCU's NextGen Ambassadors Council session on nonprofits in Plattsburgh, Jan 14, 2027",
+   "source": "Dannemora Federal Credit Union",
+   "url": "https://www.dfcu.net/learn/student-resources/nextgen-ambassadors-council.html"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "filed",
+   "display": "Mike Tomford",
+   "text": "Preached at CFC Moira in the Christian Fellowship Center pastors' pulpit swap, Oct 25, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-10-18-the-sixth-commandment-murder-imago-dei-and-the-call-to-love/transcript.txt"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "filed",
+   "display": "Jordyn Hill",
+   "text": "Competed at 125 lbs for Onondaga Community College at the Jamestown Open, Jan 2026",
+   "source": "Gannon University Athletics",
+   "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gannonsports.com/documents/2026/1/25/Jamestown_Open.docx"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "filed",
+   "display": "Sarah Dahar",
+   "text": "Won a $4,000 Compass Credit Union college scholarship as an Oswego High School graduate, Jul 2017",
+   "source": "Compass Federal Credit Union",
+   "url": "https://www.compassfcu.com/media/obxnuu5i/july-2017-newsletter.pdf"
+  },
+  {
    "date": "2026-12-23",
    "kind": "filed",
    "display": "Summer Dorr",
@@ -2345,62 +2401,6 @@
    "text": "Played in the University of New England's 4-2 loss at No. 14 Colby on Dec 1, 2026, recording three shots on goal and two blocked shots",
    "source": "Colby College Athletics",
    "url": "https://colbyathletics.com/sidearmstats/whockey/print-stats"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "filed",
-   "display": "Ashlin Elliott",
-   "text": "Works in public relations at ECU Health in Greenville, NC, Nov 2026",
-   "source": "Greenville-Pitt Chamber of Commerce",
-   "url": "https://www.greenvillenc.org/news/details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=462&cHash=e29473bc18d97387727af5dc106ecba2"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "filed",
-   "display": "Beth Randall",
-   "text": "Oversaw two Clarkson occupational therapy students partnering with engineering colleagues on assistive-technology work, Apr 2023",
-   "source": "Study International",
-   "url": "https://studyinternational.com/news/a-collaborative-career-readying-education-in-occupational-therapy/"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "filed",
-   "display": "Brianna Hammond",
-   "text": "Received the Dorothy B. Carpenter '34 Memorial Scholarship at SUNY Potsdam, May 2024",
-   "source": "SUNY Potsdam",
-   "url": "https://view.publitas.com/47848/1912232/pdfs/30de926b-b20c-4416-b64e-1f25071344dd.pdf?response-content-disposition=attachment%3B"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "filed",
-   "display": "Christine Sutter",
-   "text": "Listed on TherapyDen as specializing in sexual trauma, license #113035",
-   "source": "TherapyDen",
-   "url": "https://www.therapyden.com/therapists/us/ny/name/c"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "filed",
-   "display": "Connor Caldwell",
-   "text": "Placed ninth in the boys 55-meter dash prelims for Canton at the Section 10 State Qualifier, Feb 15, 2013",
-   "source": "MileSplit",
-   "url": "https://ny.milesplit.com/meets/134928-section-10-state-qualifier-2013/teams/15315"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "filed",
-   "display": "Cory Williams",
-   "text": "Railroad Productions named a Technical Service Partner of Cornell Cooperative Extension of St. Lawrence County's Regional Food Business Incubator, Nov 2026",
-   "source": "Cornell Cooperative Extension of St. Lawrence County",
-   "url": "http://stlawrence.cce.cornell.edu/agriculture-natural-resources/regional-food-business-incubator"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "filed",
-   "display": "Courtney Delosh",
-   "text": "Named to St. Lawrence University's Spring 2022 Dean's List as a junior",
-   "source": "St. Lawrence University",
-   "url": "https://www.stlawu.edu/offices/academic-affairs/deans-list-spring-2022"
   }
  ]
 }
