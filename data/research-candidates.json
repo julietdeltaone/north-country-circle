@@ -27361,6 +27361,59 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261224-sf-frederick-laud-amoah-darko-jr-listed-as-a-director-of-ambassadors",
+   "name": "sf:frederick-laud-amoah-darko-jr",
+   "display": "Frederick Laud Amoah-Darko Jr.",
+   "run_date": "2026-12-24",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "ReconForce's profile of Ambassadors For Christ International Ltd (Lilburn, GA), sourced from the organization's IRS Form 990 for tax year 2024, lists a Frederick Amoah-Darko as a Director on its governing board.",
+   "file_text": "Listed as a Director of Ambassadors For Christ International Ltd on its tax year 2024 IRS Form 990",
+   "source": "ReconForce",
+   "url": "https://reconforce.org/organizations/582655669",
+   "anchors": [
+    "Frederick Amoah-Darko (exact name)"
+   ],
+   "quote": "Christopher Kardohely, Director, $0, Hrs/Wk, 1, Compensation, $0, Related Orgs, $0, Other, $0, Total Compensation $0, Frederick Amoah-Darko, Director, $0, Hrs/Wk, 1, Compensation, $0, Related Orgs, $0, Other, $0, Total Compensation $0",
+   "missing_gate": "The 990 listing gives only the name, with no Clarkson, Rochester, or mathematics tie to confirm it is this profile's Frederick Amoah-Darko Jr.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 20,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261224-sarahdarah34-planned-to-attend-geneva-college-to",
+   "name": "sarahdarah34",
+   "display": "Sarah Dahar",
+   "run_date": "2026-12-24",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "Compass FCU's July 2017 newsletter says Sarah Dahar, daughter of Gary and Jacqueline Dahar, would attend Geneva College to study applied mathematics, which conflicts with her profile's Clarkson University chemical engineering record (Dean's List Spring 2018).",
+   "file_text": "Planned to attend Geneva College to study applied mathematics, Jul 2017",
+   "source": "Compass Federal Credit Union",
+   "url": "https://www.compassfcu.com/media/obxnuu5i/july-2017-newsletter.pdf",
+   "anchors": [
+    "Oswego High School",
+    "Oswego, New York"
+   ],
+   "quote": "Dahar, daughter of Gary and Jacqueline Dahar, will be attending Geneva College and plans to study applied mathematics.",
+   "missing_gate": "The Geneva College plan conflicts with the Clarkson chemical engineering record already on file and could not be reconciled.",
+   "confidence": 58,
+   "confidence_parts": {
+    "identity": 38,
+    "source": 15,
+    "detail": 5
+   },
+   "fields": {},
+   "published": "2017-07-01",
+   "novelty": "new"
   }
  ]
 }
