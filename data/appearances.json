@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1892,
-  "dated": 82,
-  "undated": 1810,
-  "placed": 1709,
-  "unplaced": 183,
+  "total": 1894,
+  "dated": 81,
+  "undated": 1813,
+  "placed": 1710,
+  "unplaced": 184,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 34,
-  "brief_standalone": 49,
+  "brief_attached": 35,
+  "brief_standalone": 47,
   "brief_unresolved": 1
  },
  "items": [
@@ -266,28 +266,16 @@
    "place_src": "profile"
   },
   {
-   "di": 286,
-   "display": "Rick Sinclair",
-   "text": "Preached 'The Sixth Commandment: Murder, Imago Dei, and the Call to Love' at Christian Fellowship Center, Oct 18, 2026",
+   "di": 364,
+   "display": "Mike Tomford",
+   "text": "Preached at CFC Moira in the Christian Fellowship Center pastors' pulpit swap, Oct 25, 2026",
    "source": "Christian Fellowship Center",
    "url": "https://www.cfconline.org/sermons/2026-10-18-the-sixth-commandment-murder-imago-dei-and-the-call-to-love/transcript.txt",
    "published": "2026-10-18",
    "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
-  },
-  {
-   "di": 362,
-   "display": "Jonathan Puglia",
-   "text": "Preached 'The True Meaning of 'Thou Shalt Not Murder'' at Christian Fellowship Center, Oct 18, 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-10-18-the-true-meaning-of-thou-shalt-not-murder/transcript.txt",
-   "published": "2026-10-18",
-   "fresh": false,
-   "pid": "44.5081,-74.8786",
-   "place": "South Colton, NY",
-   "place_src": "profile"
+   "pid": "44.8131,-74.5419",
+   "place": "Moira",
+   "place_src": "text"
   },
   {
    "di": 717,
@@ -326,27 +314,15 @@
    "place_src": "text"
   },
   {
-   "di": 53,
-   "display": "Eric Trelease",
-   "text": "Preached 'Be Human: Embracing Our God-Given Image in the Age of AI' at Christian Fellowship Center, Sep 20, 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-09-20-be-human-embracing-our-god-given-image-in-the-age-of-ai/transcript.txt",
-   "published": "2026-09-20",
+   "di": 591,
+   "display": "Morgan Williams",
+   "text": "Named one of four captains of the SUNY Potsdam women's soccer team for the 2026 season, Aug 2026 (SUNY Potsdam Athletics)",
+   "source": "SUNY Potsdam Athletics",
+   "url": "https://potsdambears.com/news/2026/8/28/FallPreview082826.aspx?print=true",
+   "published": "2026-08-28",
    "fresh": false,
    "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
-  },
-  {
-   "di": 286,
-   "display": "Rick Sinclair",
-   "text": "Preached 'You Must Be Born Again' at Christian Fellowship Center Potsdam, Sep 6, 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-09-06-you-must-be-born-again/transcript.txt",
-   "published": "2026-09-06",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam",
+   "place": "SUNY Potsdam",
    "place_src": "text"
   },
   {
@@ -539,6 +515,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 536,
+   "display": "Joe Moore",
+   "text": "Runs the children's ministry at a Chinese church in the Albany area, Dec 2024 (Christian Fellowship Center)",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/december-22-2024-embrace-the-legacy/transcript.txt",
+   "published": "2024-12-22",
+   "fresh": false,
+   "pid": "42.6526,-73.7562",
+   "place": "Albany",
    "place_src": "text"
   },
   {
@@ -938,6 +926,18 @@
    "place_src": "profile"
   },
   {
+   "di": 296,
+   "display": "Sarah Dahar",
+   "text": "Won a $4,000 Compass Credit Union college scholarship as an Oswego High School graduate, Jul 2017",
+   "source": "Compass Federal Credit Union",
+   "url": "https://www.compassfcu.com/media/obxnuu5i/july-2017-newsletter.pdf",
+   "published": "2017-07-01",
+   "fresh": false,
+   "pid": "43.4553,-76.5105",
+   "place": "Oswego",
+   "place_src": "text"
+  },
+  {
    "di": 276,
    "display": "Jeff McGrath",
    "text": "Was President of Nicholville Telephone Company, Inc. in 2017",
@@ -983,18 +983,6 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
-   "place_src": "text"
-  },
-  {
-   "di": 703,
-   "display": "Nicholas Matott",
-   "text": "Competed for Potsdam High School at the Section 10 State Qualifier on Jun 4, 2010, placing 22nd in the boys 400m dash (1:02.64) and 15th in the long jump (15-6.5) (MileSplit NY)",
-   "source": "MileSplit NY",
-   "url": "https://ny.milesplit.com/meets/73845-section-10-state-qualifier-2010/teams/11602",
-   "published": "2010-06-04",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam",
    "place_src": "text"
   },
   {
@@ -12676,6 +12664,18 @@
   {
    "di": 671,
    "display": "Jordyn Hill",
+   "text": "Competed at 125 lbs for Onondaga Community College at the Jamestown Open, Jan 2026 (Gannon University Athletics)",
+   "source": "Gannon University Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 671,
+   "display": "Jordyn Hill",
    "text": "Information technology specialist with HHC, 27th IBCT; trained on the L3Harris Falcon III AN/PRC-160(V) radio at Exercise African Lion, Tantan, Morocco, May 29, 2024 (DVIDS)",
    "source": "DVIDS",
    "url": "",
@@ -17368,6 +17368,18 @@
   {
    "di": 703,
    "display": "Nicholas Matott",
+   "text": "Competed for Potsdam High School at the Section 10 State Qualifier on Jun 4, 2010, placing 22nd in the boys 400m dash (1:02.64) and 15th in the long jump (15-6.5) (MileSplit NY)",
+   "source": "MileSplit NY",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 703,
+   "display": "Nicholas Matott",
    "text": "Named to SUNY Canton's President's List for fall 2022 as a Legal Studies student (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
@@ -18408,6 +18420,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 600,
+   "display": "Peter Johnson",
+   "text": "Co-authored two papers accepted to IEEE/IAPR IJCB 2026 with Clarkson biometrics researcher Stephanie Schuckers: 'MORSE-Face Dataset' and 'Long-Range Video Presentation Attack Detection' (IEEE/IAPR IJCB 2026)",
+   "source": "IEEE/IAPR IJCB 2026",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 600,
