@@ -27089,6 +27089,278 @@
    "fields": {},
    "published": "2023-12-14",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261223-sf-samantha-marocco-her-daughter-olivia-performed-as-the",
+   "name": "sf:samantha-marocco",
+   "display": "Samantha Marocco",
+   "run_date": "2026-12-23",
+   "run_label": "Daily rotation (PM)",
+   "category": "sensitive",
+   "claim": "A Pendragon Theatre Founders Day fundraising page carries a testimonial signed 'Joe and Samantha Marocco' saying they honeymooned in Saranac Lake in 1995, moved there in 1998, and that their daughter Olivia performed in Pendragon productions and interned for Circle Mirror Transformation.",
+   "file_text": "Her daughter Olivia performed as the wind-up ballerina in Pendragon Theatre's The Velveteen Rabbit and the Camp Pendragon production of Frozen Jr., and interned for its Circle Mirror Transformation production",
+   "source": "Pendragon Theatre (Qgiv)",
+   "url": "https://secure.qgiv.com/event/pendragontheatrefoundersday/donate/",
+   "anchors": [
+    "Samantha Marocco (name)",
+    "husband Joe Marocco",
+    "Saranac Lake residence"
+   ],
+   "quote": "In 1998 we returned and have lived here ever since. Recently, our daughter Olivia performed as the wind-up ballerina in The Velveteen Rabbit, the Camp Pendragon production of Frozen Jr. and worked as an intern for Circle Mirror Transformation.",
+   "missing_gate": "The claim is about her daughter, a family matter held for JD, and rests on a self-reported fundraising testimonial rather than an independent source.",
+   "confidence": 70,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 18,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261223-ct-maggie-lapinski-finished-4th-in-the-maple-run-in-can",
+   "name": "ct:maggie lapinski",
+   "display": "Maggie Lapinski",
+   "run_date": "2026-12-23",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Maggie Lapinski, age 29, finished 4th in The Maple Run 2021 in Canton, NY with a time of 1:27:55.",
+   "file_text": "Finished 4th in The Maple Run in Canton, New York, Apr 2021",
+   "source": "Webscorer",
+   "url": "https://www.webscorer.com/racedetails?raceid=238411&did=273402",
+   "anchors": [
+    "Canton, NY"
+   ],
+   "quote": "Maggie Lapinski | 29 | F | 1:27:55",
+   "missing_gate": "The result lists only a name, age and a Canton race location, with no second anchor tying this runner to the Christian Fellowship Center profile.",
+   "confidence": 35,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 12,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261223-sf-adepegba-finished-the-2025-yukan-grand-tour-s",
+   "name": "sf:adepegba",
+   "display": "Ray Adepegba",
+   "run_date": "2026-12-23",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "RunSignup's 2025 YuKan Grand Tour overall results list a Ray Adepegba, male 38, M35-39, from Schenectady, NY, with 271 points.",
+   "file_text": "Finished the 2025 YuKan Grand Tour series listed from Schenectady, NY, with 271 points",
+   "source": "RunSignup",
+   "url": "https://runsignup.com/Series/YuKanGrandTour2025/OverallResults?page=22",
+   "anchors": [
+    "Schenectady, NY"
+   ],
+   "quote": "| 2,125 | Ray | Adepegba | Male | 38 | M35-39 | Schenectady, NY US | 271 |",
+   "missing_gate": "The listing ties only the name and a Capital District hometown to the profile, with no Army National Guard anchor to confirm it is the HHC first sergeant.",
+   "confidence": 35,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 12,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261223-sf-peter-michael-graduated-from-jefferson-community-c",
+   "name": "sf:peter-michael",
+   "display": "Peter Michael",
+   "run_date": "2026-12-23",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Peter Pease of Hammond, New York, is listed among Jefferson Community College's fall commencement graduates with an A.S. in Individual Studies; the profile's Facebook handle (peter.pease.35) suggests Peter Michael's surname may be Pease, but no opened source directly ties Peter Pease of Hammond to the Madrid profile.",
+   "file_text": "Graduated from Jefferson Community College in Watertown with an A.S. in Individual Studies",
+   "source": "Linking Lewis County",
+   "url": "https://linkinglewiscounty.com/001912/JCC-Holds-Fall-Commencement-Ceremony.html",
+   "anchors": [
+    "Hammond, NY (hometown)",
+    "first name Peter"
+   ],
+   "quote": "Peter Pease - A.S. Individual Studies",
+   "missing_gate": "The graduate is named Peter Pease while the profile is Peter Michael; only the Facebook handle peter.pease.35 links the surname, so identity is not confirmed by two independent anchors.",
+   "confidence": 62,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 22,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261223-catchandtrelease-serves-as-international-director-of",
+   "name": "catchandtrelease",
+   "display": "Eric Trelease",
+   "run_date": "2026-12-23",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "Christian Fellowship Center's Missions page, under People International, says to support Eric in his role as the international director, with a prayer-update link for eric-jennifer-t.",
+   "file_text": "Serves as international director of People International, partnered with Christian Fellowship Center",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/missions/",
+   "anchors": [
+    "Christian Fellowship Center",
+    "People International"
+   ],
+   "quote": "Support Eric in his role as the international director",
+   "missing_gate": "The missions page gives only the first name Eric, so the full surname is tied only through the linked eric-jennifer-t prayer-update address and his known CFC missions history, not stated in full on the page.",
+   "confidence": 75,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 25,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261223-sf-brittany-disalvo-brittany-disalvo-co-presented-launch",
+   "name": "sf:brittany-disalvo",
+   "display": "Brittany DiSalvo",
+   "run_date": "2026-12-23",
+   "run_label": "Compounding lane",
+   "category": "identity",
+   "claim": "DiSalvo, B. was a co-presenter on the November 2023 Nexus Lightning Talk 'Launching IPE at Clarkson University: Adaptation and Implementation of Team Care Planning'",
+   "file_text": "Brittany DiSalvo co-presented 'Launching IPE at Clarkson University: Adaptation and Implementation of Team Care Planning' as a Nexus Lightning Talk in November 2023 with Graveline, Salzman, King, Sicks, Herge and Liskov.",
+   "source": "Clarkson University",
+   "url": "https://www.clarkson.edu/people/ashleigh-graveline",
+   "anchors": [
+    "DiSalvo, B + Clarkson OT",
+    "DiSalvo, B + Clarkson University"
+   ],
+   "quote": "Graveline, A., DiSalvo, B, Salzman, B, King, A, Sicks, S, Herge, E, & Liskov, J. (2023, November). Presenter, Launching IPE at Clarkson University: Adaptation and Implementation of Team Care Planning, nexus Lightening Talk",
+   "missing_gate": "This follows from something already on Brittany's record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 78,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 23,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261223-sf-ilene-lashomb-ilene-lashomb-appears-in-the-backsta",
+   "name": "sf:ilene-lashomb",
+   "display": "Ilene Lashomb",
+   "run_date": "2026-12-23",
+   "run_label": "Compounding lane",
+   "category": "identity",
+   "claim": "A Backstage/Mandy actor talent profile exists under the name Ilene Lashomb.",
+   "file_text": "Ilene Lashomb appears in the Backstage (Mandy) Talent Profile Directory under the Actor category, suggesting she maintains an actor talent profile there.",
+   "source": "Backstage",
+   "url": "https://www.mandy.com/talent/seo-directory-listing/page/118/",
+   "anchors": [
+    "Ilene Lashomb",
+    "Actor / community theater"
+   ],
+   "quote": "## Actor \u2014 Ilene Lashomb",
+   "missing_gate": "This follows from something already on Ilene's record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 50,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 15,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261223-sf-kaitlyn-mallette-kaitlyn-mallette-told-her-father-kri",
+   "name": "sf:kaitlyn-mallette",
+   "display": "Kaitlyn Mallette",
+   "run_date": "2026-12-23",
+   "run_label": "Compounding lane",
+   "category": "identity",
+   "claim": "Kaitlyn Mallette expressed interest in coaching if not playing, and a possible PWHL path after her Clarkson degree, as reported by her father Kris Mallette in January 2024.",
+   "file_text": "Kaitlyn Mallette told her father Kris that if she is not playing hockey, maybe it is coaching, and after four years at Clarkson and obtaining her degree she could join the PWHL.",
+   "source": "RocketFAN",
+   "url": "https://rocketfan.ca/2024/01/19/rockets-head-coach-watching-womens-professional-league-with-interest/",
+   "anchors": [
+    "Kaitlyn Mallette",
+    "Clarkson University",
+    "RINK Academy in Kelowna"
+   ],
+   "quote": "She told me if it is not playing hockey, maybe it is coaching",
+   "missing_gate": "This follows from something already on Kaitlyn's record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 77,
+   "confidence_parts": {
+    "identity": 47,
+    "source": 19,
+    "detail": 11
+   },
+   "fields": {},
+   "published": "2024-01-19",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261223-sf-nicholas-matott-nicholas-matott-earned-president-s-l",
+   "name": "sf:nicholas-matott",
+   "display": "Nicholas Matott",
+   "run_date": "2026-12-23",
+   "run_label": "Compounding lane",
+   "category": "identity",
+   "claim": "Before SUNY Canton, Matott was a President's List student at Onondaga Community College (Fall 2020 and Spring 2021) and transferred to SUNY Canton in Fall 2021. His own Merit Pages profile (headed 'Majoring in Legal Studies', SUNY Canton, 'From Canton, NY') states this, and OCC's official Spring 2021 honorees page does list a Nicholas Matott on its President's List \u2014 but that OCC page sorts honorees by community of residence and places him under Syracuse, with no Canton, SUNY Canton, Legal Studies, or Potsdam anchor, so the OCC page alone cannot independently tie that honoree to this Nicholas Matott.",
+   "file_text": "Nicholas Matott earned President's List honors at Onondaga Community College in Fall 2020 and Spring 2021 before transferring to SUNY Canton in Fall 2021.",
+   "source": "Merit Pages",
+   "url": "https://meritpages.com/nicholasmatott",
+   "anchors": [
+    "SUNY Canton",
+    "Legal Studies",
+    "Canton, NY"
+   ],
+   "quote": "As a student at Onondaga Community College, I earned academic recognition on the Presidents List in both Fall 2020 and Spring 2021 semesters.",
+   "missing_gate": "This follows from something already on Nicholas's record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 62,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 19,
+    "detail": 13
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261223-sf-nicholas-matott-nicholas-matott-was-on-the-honors-li",
+   "name": "sf:nicholas-matott",
+   "display": "Nicholas Matott",
+   "run_date": "2026-12-23",
+   "run_label": "Compounding lane",
+   "category": "identity",
+   "claim": "Matott's self-added Merit Pages achievement says he made the Potsdam High School Honors List on every quarterly report card and finished high school in three years. The Merit profile itself is anchored to him (SUNY Canton, Legal Studies, From Canton, NY), but the Potsdam claim is self-reported there and no independent Potsdam High School page confirming it was found.",
+   "file_text": "Nicholas Matott was on the Honors List on each quarterly report card at Potsdam High School and completed high school in three years.",
+   "source": "Merit Pages",
+   "url": "https://meritpages.com/nicholasmatott",
+   "anchors": [
+    "Potsdam High School",
+    "SUNY Canton",
+    "Canton, NY"
+   ],
+   "quote": "I achieved recognition on each quarterly report card at Potsdam High School for maintaining my position on the Honors List. Additionally, I completed High School in theee years.",
+   "missing_gate": "This follows from something already on Nicholas's record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 58,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 12,
+    "detail": 11
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
