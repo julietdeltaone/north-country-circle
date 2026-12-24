@@ -1,6 +1,62 @@
 {
  "entries": [
   {
+   "filed": "2026-12-24",
+   "name": "Peter Johnson",
+   "what": "Co-authored two papers accepted to IEEE/IAPR IJCB 2026 with Clarkson biometrics researcher Stephanie Schuckers: 'MORSE-Face Dataset' and 'Long-Range Video Presentation Attack Detection'",
+   "source": "IEEE/IAPR IJCB 2026",
+   "url": "https://ijcb2026.ieee-biometrics.org/accepted-papers/",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-24",
+   "name": "Joe Moore",
+   "what": "Runs the children's ministry at a Chinese church in the Albany area, Dec 2024",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/december-22-2024-embrace-the-legacy/transcript.txt",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-24",
+   "name": "Morgan Williams",
+   "what": "Named one of four captains of the SUNY Potsdam women's soccer team for the 2026 season, Aug 2026",
+   "source": "SUNY Potsdam Athletics",
+   "url": "https://potsdambears.com/news/2026/8/28/FallPreview082826.aspx?print=true",
+   "novelty": "expands"
+  },
+  {
+   "filed": "2026-12-24",
+   "name": "Ellie Jent",
+   "what": "Scheduled to speak as JCEO Chief Development Officer at DFCU's NextGen Ambassadors Council session on nonprofits in Plattsburgh, Jan 14, 2027",
+   "source": "Dannemora Federal Credit Union",
+   "url": "https://www.dfcu.net/learn/student-resources/nextgen-ambassadors-council.html",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-24",
+   "name": "Mike Tomford",
+   "what": "Preached at CFC Moira in the Christian Fellowship Center pastors' pulpit swap, Oct 25, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-10-18-the-sixth-commandment-murder-imago-dei-and-the-call-to-love/transcript.txt",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-24",
+   "name": "Jordyn Hill",
+   "what": "Competed at 125 lbs for Onondaga Community College at the Jamestown Open, Jan 2026",
+   "source": "Gannon University Athletics",
+   "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gannonsports.com/documents/2026/1/25/Jamestown_Open.docx",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-24",
+   "name": "Sarah Dahar",
+   "what": "Won a $4,000 Compass Credit Union college scholarship as an Oswego High School graduate, Jul 2017",
+   "source": "Compass Federal Credit Union",
+   "url": "https://www.compassfcu.com/media/obxnuu5i/july-2017-newsletter.pdf",
+   "novelty": "new"
+  },
+  {
    "filed": "2026-12-23",
    "name": "Summer Dorr",
    "what": "Served as a Faculty Senate Nominations and Elections Governance (NEG) member at Alfred State College, Apr 2025",
@@ -22326,5 +22382,5 @@
    "key": "fdb:virginia.wagler.9"
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }
