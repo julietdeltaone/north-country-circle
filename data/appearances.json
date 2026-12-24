@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1882,
-  "dated": 78,
-  "undated": 1804,
-  "placed": 1699,
+  "total": 1892,
+  "dated": 82,
+  "undated": 1810,
+  "placed": 1709,
   "unplaced": 183,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 33,
-  "brief_standalone": 46,
+  "brief_attached": 34,
+  "brief_standalone": 49,
   "brief_unresolved": 1
  },
  "items": [
@@ -266,6 +266,30 @@
    "place_src": "profile"
   },
   {
+   "di": 286,
+   "display": "Rick Sinclair",
+   "text": "Preached 'The Sixth Commandment: Murder, Imago Dei, and the Call to Love' at Christian Fellowship Center, Oct 18, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-10-18-the-sixth-commandment-murder-imago-dei-and-the-call-to-love/transcript.txt",
+   "published": "2026-10-18",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 362,
+   "display": "Jonathan Puglia",
+   "text": "Preached 'The True Meaning of 'Thou Shalt Not Murder'' at Christian Fellowship Center, Oct 18, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-10-18-the-true-meaning-of-thou-shalt-not-murder/transcript.txt",
+   "published": "2026-10-18",
+   "fresh": false,
+   "pid": "44.5081,-74.8786",
+   "place": "South Colton, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 717,
    "display": "Janelle Evans",
    "text": "Scored a power-play goal in Clarkson's 3-1 win over Franklin Pierce, Oct 16, 2026 (Franklin Pierce University)",
@@ -302,6 +326,30 @@
    "place_src": "text"
   },
   {
+   "di": 53,
+   "display": "Eric Trelease",
+   "text": "Preached 'Be Human: Embracing Our God-Given Image in the Age of AI' at Christian Fellowship Center, Sep 20, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-09-20-be-human-embracing-our-god-given-image-in-the-age-of-ai/transcript.txt",
+   "published": "2026-09-20",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 286,
+   "display": "Rick Sinclair",
+   "text": "Preached 'You Must Be Born Again' at Christian Fellowship Center Potsdam, Sep 6, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-09-06-you-must-be-born-again/transcript.txt",
+   "published": "2026-09-06",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
+   "place_src": "text"
+  },
+  {
    "di": 468,
    "display": "Colin Mackey",
    "text": "Named Treasurer of Mohawk Valley Community College's Board of Trustees for the 2026-2027 academic year, Aug 2026 (Mohawk Valley Community College)",
@@ -323,18 +371,6 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
-   "place_src": "text"
-  },
-  {
-   "di": 82,
-   "display": "David Tulloch",
-   "text": "Preached 'Extravagant Worship: The Sinful Woman's Faith and Forgiveness' at Christian Fellowship Center in Canton, Jun 7, 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-06-07-extravagant-worship-the-sinful-womans-faith-and-forgiveness/transcript.txt",
-   "published": "2026-06-07",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "Canton",
    "place_src": "text"
   },
   {
@@ -947,6 +983,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 703,
+   "display": "Nicholas Matott",
+   "text": "Competed for Potsdam High School at the Section 10 State Qualifier on Jun 4, 2010, placing 22nd in the boys 400m dash (1:02.64) and 15th in the long jump (15-6.5) (MileSplit NY)",
+   "source": "MileSplit NY",
+   "url": "https://ny.milesplit.com/meets/73845-section-10-state-qualifier-2010/teams/11602",
+   "published": "2010-06-04",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
    "place_src": "text"
   },
   {
@@ -4084,8 +4132,32 @@
   {
    "di": 451,
    "display": "Brittany DiSalvo",
+   "text": "Advisor to Pi Theta Epsilon, the occupational therapy honor society, at Clarkson University since 2022 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 451,
+   "display": "Brittany DiSalvo",
    "text": "Brittany DiSalvo's Clarkson University office is listed as 3212 Clarkson Hall (CU Box 5883) in her role as Clinical Associate Professor of Occupational Therapy. (Clarkson University Organization Chart)",
    "source": "Clarkson University Organization Chart",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 451,
+   "display": "Brittany DiSalvo",
+   "text": "Chair and co-developer of Clarkson OT's Mentorship Program since 2021, and Chair of the OT Competency Committee since 2020 (Clarkson University)",
+   "source": "Clarkson University",
    "url": "",
    "published": "",
    "fresh": false,
@@ -4163,6 +4235,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 451,
+   "display": "Brittany DiSalvo",
+   "text": "Mentored two Clarkson MS OT projects in 2022-2023, Melissa Curtin's speed-matching student-matching project and Anna Dickinson and Stephanie Johnson's exposure-model IPE project (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
    "place_src": "text"
   },
   {
@@ -13396,7 +13480,31 @@
   {
    "di": 721,
    "display": "Kaitlyn Mallette",
+   "text": "Recorded a +12 plus-minus through 21 games in the first half of the 2026-27 season, ranked in the top 8% of Women's D1 skaters (College Hockey Index)",
+   "source": "College Hockey Index",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 721,
+   "display": "Kaitlyn Mallette",
    "text": "Recorded three assists, 31 shots and 24 blocked shots in her freshman season at Clarkson in 2025-26 (Clarkson University Athletics)",
+   "source": "Clarkson University Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 721,
+   "display": "Kaitlyn Mallette",
+   "text": "Tallied 13 points (2 goals, 11 assists) in 30 games for RINK Hockey Academy Kelowna in the 2023-24 CSSHL season (Clarkson University Athletics)",
    "source": "Clarkson University Athletics",
    "url": "",
    "published": "",
@@ -18264,6 +18372,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, New York",
    "place_src": "text"
+  },
+  {
+   "di": 599,
+   "display": "Pete Molinero",
+   "text": "Serves as Website Manager for the Jules of Life Foundation (Jules of Life Foundation)",
+   "source": "Jules of Life Foundation",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 600,
