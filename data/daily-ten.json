@@ -2,378 +2,494 @@
  "date": "2026-12-23",
  "checked": [
   {
-   "name": "jonah_black01",
-   "display": "Jonah Black"
+   "name": "fdb:virginia.wagler.9",
+   "display": "Virginia Wagler"
   },
   {
-   "name": "haashaus",
-   "display": "Jen Haas"
+   "name": "sf:jim-wing",
+   "display": "Jim Wing"
   },
   {
-   "name": "margaretnordberg",
-   "display": "Margaret Nordberg"
+   "name": "sf:ian-blunt",
+   "display": "Ian Blunt"
   },
   {
-   "name": "sf:alex-koberda",
-   "display": "Alex Koberda"
+   "name": "jennakesner",
+   "display": "Jenna White"
   },
   {
-   "name": "aspecthammy_",
-   "display": "Hamza Hmyene"
+   "name": "instabellaphoebe",
+   "display": "Isabella Phoebe"
   },
   {
-   "name": "ct:libby thomas",
-   "display": "Libby Thomas"
+   "name": "doriejreiter",
+   "display": "Dorie Colbert Reiter"
   },
   {
-   "name": "krlap315",
-   "display": "Katie Lapinski"
+   "name": "daniveteree",
+   "display": "Danielle Vetere"
   },
   {
-   "name": "sf:caleb-dollinger",
-   "display": "Caleb Dollinger"
+   "name": "tom_nate_ford",
+   "display": "Nathaniel Tomford"
   },
   {
-   "name": "sf:raedyn-spademan",
-   "display": "Raedyn Spademan"
+   "name": "ria.amo",
+   "display": "Ria Amo"
   },
   {
-   "name": "aidantruth",
-   "display": "Aidan Daniels"
+   "name": "sf:skyler-trumble",
+   "display": "Skyler Trumble"
   },
   {
-   "name": "gracyn_elizabeth",
-   "display": "Gracyn Denny"
+   "name": "sf:jacinta-gomes",
+   "display": "Jacinta Gomes"
   },
   {
-   "name": "sf:grace-martin",
-   "display": "Grace Martin"
-  },
-  {
-   "name": "pmurphy_00",
-   "display": "Patrick Murphy"
-  },
-  {
-   "name": "cashhyyy",
-   "display": "Cashlynn Colbert"
-  },
-  {
-   "name": "sf:julie-rose-lashomb",
-   "display": "Julie Rose LaShomb"
-  },
-  {
-   "name": "ct:ethan ryan",
-   "display": "Ethan Ryan"
-  },
-  {
-   "name": "sf:megan-eurto",
-   "display": "Megan Eurto"
-  },
-  {
-   "name": "sf:ashley-lafay",
-   "display": "Ashley LaFay"
-  },
-  {
-   "name": "jamesphilipm",
-   "display": "James Meyers"
-  },
-  {
-   "name": "ct:julia andryuk",
-   "display": "Julia Andryuk"
-  },
-  {
-   "name": "norahpease",
-   "display": "Norah Pease"
-  },
-  {
-   "name": "sf:jessica-atindama",
-   "display": "Jessica Atindama"
-  },
-  {
-   "name": "max_ferran06",
-   "display": "Max Ferran"
-  },
-  {
-   "name": "emilywangerin",
-   "display": "Emily Wangerin"
-  },
-  {
-   "name": "sf:sarah-diederich",
-   "display": "Sarah Diederich"
-  },
-  {
-   "name": "sf:rachael-marshall",
-   "display": "Rachael Marshall"
-  },
-  {
-   "name": "sf:kaitlyn-mallette",
-   "display": "Kaitlyn Mallette"
-  },
-  {
-   "name": "ct:christine sutter",
-   "display": "Christine Sutter"
-  },
-  {
-   "name": "ct:paige alves",
-   "display": "Paige Alves"
-  },
-  {
-   "name": "sf:ellen-m-miller",
-   "display": "Ellen M Miller"
-  },
-  {
-   "name": "marissa.k19",
-   "display": "Marissa Kelley"
-  },
-  {
-   "name": "stephanieadamss",
-   "display": "Stephanie Adams"
-  },
-  {
-   "name": "sf:stephen-blackwood-smith",
-   "display": "Stephen Blackwood Smith"
-  },
-  {
-   "name": "joshcparker_",
-   "display": "Josh Parker"
-  },
-  {
-   "name": "ct:alexis donnely",
-   "display": "Alexis Donnely"
-  },
-  {
-   "name": "sf:joelle-kowalka",
-   "display": "Joelle Kowalka"
-  },
-  {
-   "name": "ct:richard tacchino",
-   "display": "Richard Tacchino"
-  },
-  {
-   "name": "ct:jonathan daniels",
-   "display": "Jonathan Daniels"
-  },
-  {
-   "name": "ct:gabriel wangerin",
-   "display": "Gabriel Wangerin"
-  },
-  {
-   "name": "jjcyph",
-   "display": "Jon Cyphers"
-  },
-  {
-   "name": "m4gali3",
-   "display": "Magalie Filion-Maponda"
-  },
-  {
-   "name": "kale_hitchman",
-   "display": "Kale Hitchman"
-  },
-  {
-   "name": "ct:mark wentworth",
-   "display": "Mark Wentworth"
-  },
-  {
-   "name": "sf:joshua-dsouza",
-   "display": "Joshua Dsouza"
-  },
-  {
-   "name": "sf:benjamin-emmanuel",
-   "display": "Benjamin Emmanuel"
-  },
-  {
-   "name": "jamesondunphey",
-   "display": "Jameson Dunphey"
-  },
-  {
-   "name": "sf:alycia-miller-lynch",
-   "display": "Alycia Miller-Lynch"
-  },
-  {
-   "name": "david.tulloch.10",
-   "display": "David Tulloch"
-  },
-  {
-   "name": "sf:emma-kormanyos",
-   "display": "Emma Kormanyos"
-  },
-  {
-   "name": "ryanpdaniels",
-   "display": "Ryan Daniels"
-  },
-  {
-   "name": "sf:lisa-criscitello",
-   "display": "Lisa Criscitello"
-  },
-  {
-   "name": "sf:jacob-bellucci",
-   "display": "Jacob Bellucci"
-  },
-  {
-   "name": "joshua_white3",
-   "display": "Joshua White"
-  },
-  {
-   "name": "gab20n",
-   "display": "Gabriela Melendez"
-  },
-  {
-   "name": "ct:tim parker",
-   "display": "Tim Parker"
-  },
-  {
-   "name": "melody_maurer",
-   "display": "Melody Maurer"
-  },
-  {
-   "name": "chiara.frasc",
-   "display": "Chiara"
-  },
-  {
-   "name": "lafaverspainting",
-   "display": "Nathan LaFaver"
-  },
-  {
-   "name": "ct:danielle guimond",
-   "display": "Danielle Guimond"
-  },
-  {
-   "name": "trentondaniels4",
-   "display": "Trenton Daniels"
-  },
-  {
-   "name": "sf:emily-zimmer",
-   "display": "Emily Zimmer"
-  },
-  {
-   "name": "vivian_de_voe",
-   "display": "Vivian De Voe"
-  },
-  {
-   "name": "eli.e.thomas",
-   "display": "Eli Thomas"
-  },
-  {
-   "name": "gabi_paige",
-   "display": "Gabi White"
-  },
-  {
-   "name": "meggreg4",
-   "display": "Meg Lapinski"
-  },
-  {
-   "name": "sf:mackenzie-leigh",
-   "display": "Mackenzie Leigh"
-  },
-  {
-   "name": "mdknaebel",
-   "display": "Mike Knaebel"
-  },
-  {
-   "name": "sf:theresa-smith",
-   "display": "Theresa Smith"
-  },
-  {
-   "name": "rosalie_page_smith",
-   "display": "Rosalie Smith"
-  },
-  {
-   "name": "meganrconverse",
-   "display": "Megan Converse"
-  },
-  {
-   "name": "philiplloydpaige",
-   "display": "Philip Lloyd Paige"
-  },
-  {
-   "name": "dillynngrant16",
-   "display": "Dillynn Grant"
-  },
-  {
-   "name": "demers_st.hilaire",
-   "display": "Haydn Demers-St.Hilaire"
-  },
-  {
-   "name": "sf:emma turell",
-   "display": "Emma Turell"
-  },
-  {
-   "name": "tcriscitello",
-   "display": "Timothy Criscitello"
-  }
- ],
- "filed": [
-  {
-   "name": "david.tulloch.10",
-   "display": "David Tulloch",
-   "facts": [
-    {
-     "text": "Preached 'Extravagant Worship: The Sinful Woman's Faith and Forgiveness' at Christian Fellowship Center in Canton, Jun 7, 2026",
-     "source": "Christian Fellowship Center",
-     "url": "https://www.cfconline.org/sermons/2026-06-07-extravagant-worship-the-sinful-womans-faith-and-forgiveness/transcript.txt",
-     "novelty": "new",
-     "published": "2026-06-07",
-     "fresh": false
-    }
-   ]
-  }
- ],
- "coverage": {
-  "checked_total": 736,
-  "of": 736,
-  "window_days": 30
- },
- "next_up": [
-  {
-   "name": "askinnerusa",
-   "display": "Aeriel Skinner"
+   "name": "sf:samantha-marocco",
+   "display": "Samantha Marocco"
   },
   {
    "name": "ambikab.09",
    "display": "Ambika Banavara"
   },
   {
+   "name": "jalesturkishdelights",
+   "display": "Jale -"
+  },
+  {
+   "name": "sf:jesse-braun",
+   "display": "Jesse Braun"
+  },
+  {
+   "name": "sarahchristinehaller",
+   "display": "Sarah Haller"
+  },
+  {
    "name": "andrea247_",
    "display": "Andrea Vetere"
   },
   {
-   "name": "sf:ann-parow-mackey",
-   "display": "Ann Parow Mackey"
+   "name": "ct:sarah darabon",
+   "display": "Sarah Darabon"
   },
   {
-   "name": "ariannamason91",
-   "display": "Arianna Mason"
+   "name": "vale_zhuu",
+   "display": "Valeria Zhukova"
   },
   {
-   "name": "sf:ashley-stdenis",
-   "display": "Ashley StDenis"
+   "name": "askinnerusa",
+   "display": "Aeriel Skinner"
   },
   {
-   "name": "sf:benjamin-horner",
-   "display": "Benjamin Horner"
+   "name": "summerdorrphoto",
+   "display": "Summer Dorr"
   },
   {
    "name": "sf:beth-randall",
    "display": "Beth Randall"
   },
   {
+   "name": "maliahwright",
+   "display": "Maliah Wright"
+  },
+  {
+   "name": "mr_writers_block",
+   "display": "Merrick Sinclair"
+  },
+  {
+   "name": "sf:krysten-emily",
+   "display": "Krysten Emily"
+  },
+  {
+   "name": "ct:julia sinclair",
+   "display": "Julia Sinclair"
+  },
+  {
+   "name": "courtney_delosh",
+   "display": "Courtney Delosh"
+  },
+  {
+   "name": "ct:maggie lapinski",
+   "display": "Maggie Lapinski"
+  },
+  {
+   "name": "taylorchudyk",
+   "display": "Taylor Chudyk"
+  },
+  {
+   "name": "big_dawg_j",
+   "display": "Jason Deschaine"
+  },
+  {
+   "name": "sf:toni-squires",
+   "display": "Toni Squires"
+  },
+  {
+   "name": "ct:brian hanlin",
+   "display": "Brian Hanlin"
+  },
+  {
+   "name": "charlie_garrelts",
+   "display": "Charlie Garrelts"
+  },
+  {
+   "name": "savannah2416",
+   "display": "Savannah Newtown"
+  },
+  {
+   "name": "katerina_islost",
+   "display": "Katerina Cavellos"
+  },
+  {
+   "name": "havenfern",
+   "display": "Haven Fern"
+  },
+  {
+   "name": "sf:ethan-hackett",
+   "display": "Ethan Hackett"
+  },
+  {
+   "name": "ariannamason91",
+   "display": "Arianna Mason"
+  },
+  {
+   "name": "sf:adepegba",
+   "display": "Ray Adepegba"
+  },
+  {
+   "name": "sf:pete-molinero",
+   "display": "Pete Molinero"
+  },
+  {
+   "name": "sf:eliza-sullivan",
+   "display": "Eliza Sullivan"
+  },
+  {
+   "name": "richardsinclair",
+   "display": "Rick Sinclair"
+  },
+  {
+   "name": "karajdaniels",
+   "display": "Kara Daniels"
+  },
+  {
+   "name": "_lanie_brown",
+   "display": "Elena Brown"
+  },
+  {
+   "name": "d_grant234",
+   "display": "Derek Grant"
+  },
+  {
+   "name": "katepersun",
+   "display": "Katelyn Persun"
+  },
+  {
+   "name": "sf:jim-holt",
+   "display": "Jim Holt"
+  },
+  {
+   "name": "ct:jack kessler",
+   "display": "Jack Kessler"
+  },
+  {
+   "name": "goodrowolivia",
+   "display": "Olivia Goodrow"
+  },
+  {
+   "name": "sf:rumbidzai-mushamba",
+   "display": "Rumbidzai Mushamba"
+  },
+  {
    "name": "sf:bob-blewett",
    "display": "Bob Blewett"
   },
   {
+   "name": "ct:irvin otero",
+   "display": "Irvin Otero"
+  },
+  {
+   "name": "sf:ashley-stdenis",
+   "display": "Ashley StDenis"
+  },
+  {
+   "name": "muno_khosa",
+   "display": "Khosa Muno"
+  },
+  {
    "name": "sf:brenden-vanhorn",
    "display": "Brenden Vanhorn"
+  },
+  {
+   "name": "levi_white90",
+   "display": "Levi White"
+  },
+  {
+   "name": "libbycriscitello",
+   "display": "Libby Criscitello"
+  },
+  {
+   "name": "sf:benjamin-horner",
+   "display": "Benjamin Horner"
+  },
+  {
+   "name": "sf:peter-michael",
+   "display": "Peter Michael"
+  },
+  {
+   "name": "sf:ann-parow-mackey",
+   "display": "Ann Parow Mackey"
+  },
+  {
+   "name": "sf:maddie-morgan",
+   "display": "Maddie Morgan"
+  },
+  {
+   "name": "joetherockboyle",
+   "display": "Joseph Boyle"
+  },
+  {
+   "name": "sf:courtney-kelly",
+   "display": "Courtney Kelly"
+  },
+  {
+   "name": "jdmeyers_",
+   "display": "JD Meyers"
+  },
+  {
+   "name": "catchandtrelease",
+   "display": "Eric Trelease"
+  },
+  {
+   "name": "sf:christine-sinicropi-anderson",
+   "display": "Christine Sinicropi Anderson"
+  },
+  {
+   "name": "sf:mel-zeallor",
+   "display": "Mel Zeallor"
+  },
+  {
+   "name": "ct:emilee mcadoo",
+   "display": "Emilee McAdoo"
+  },
+  {
+   "name": "ct:jonathan puglia",
+   "display": "Jonathan Puglia"
+  },
+  {
+   "name": "lochlan_bower",
+   "display": "Lochlan Bower"
+  },
+  {
+   "name": "ct:meg howard",
+   "display": "Meg Howard"
+  },
+  {
+   "name": "sf:james-harmer",
+   "display": "James Harmer"
+  },
+  {
+   "name": "heatherjdowling",
+   "display": "Heather Dowling"
+  },
+  {
+   "name": "lena_musiienko",
+   "display": "Olena Musiienko"
+  },
+  {
+   "name": "mbartell99",
+   "display": "Mason Bartell"
+  }
+ ],
+ "filed": [
+  {
+   "name": "richardsinclair",
+   "display": "Rick Sinclair",
+   "facts": [
+    {
+     "text": "Preached 'You Must Be Born Again' at Christian Fellowship Center Potsdam, Sep 6, 2026",
+     "source": "Christian Fellowship Center",
+     "url": "https://www.cfconline.org/sermons/2026-09-06-you-must-be-born-again/transcript.txt",
+     "novelty": "new",
+     "published": "2026-09-06",
+     "fresh": false
+    },
+    {
+     "text": "Preached 'The Sixth Commandment: Murder, Imago Dei, and the Call to Love' at Christian Fellowship Center, Oct 18, 2026",
+     "source": "Christian Fellowship Center",
+     "url": "https://www.cfconline.org/sermons/2026-10-18-the-sixth-commandment-murder-imago-dei-and-the-call-to-love/transcript.txt",
+     "novelty": "new",
+     "published": "2026-10-18",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "ct:jonathan puglia",
+   "display": "Jonathan Puglia",
+   "facts": [
+    {
+     "text": "Preached 'The True Meaning of 'Thou Shalt Not Murder'' at Christian Fellowship Center, Oct 18, 2026",
+     "source": "Christian Fellowship Center",
+     "url": "https://www.cfconline.org/sermons/2026-10-18-the-true-meaning-of-thou-shalt-not-murder/transcript.txt",
+     "novelty": "new",
+     "published": "2026-10-18",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "catchandtrelease",
+   "display": "Eric Trelease",
+   "facts": [
+    {
+     "text": "Preached 'Be Human: Embracing Our God-Given Image in the Age of AI' at Christian Fellowship Center, Sep 20, 2026",
+     "source": "Christian Fellowship Center",
+     "url": "https://www.cfconline.org/sermons/2026-09-20-be-human-embracing-our-god-given-image-in-the-age-of-ai/transcript.txt",
+     "novelty": "new",
+     "published": "2026-09-20",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "sf:pete-molinero",
+   "display": "Pete Molinero",
+   "facts": [
+    {
+     "text": "Serves as Website Manager for the Jules of Life Foundation",
+     "source": "Jules of Life Foundation",
+     "url": "https://www.julesoflife.org/about/our-team",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "sf:brittany-disalvo",
+   "display": "Brittany DiSalvo",
+   "facts": [
+    {
+     "text": "Advisor to Pi Theta Epsilon, the occupational therapy honor society, at Clarkson University since 2022",
+     "source": "Clarkson University",
+     "url": "https://clarkson.edu/sites/default/files/2024-02/Brittany%20DiSalvo.pdf",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    },
+    {
+     "text": "Chair and co-developer of Clarkson OT's Mentorship Program since 2021, and Chair of the OT Competency Committee since 2020",
+     "source": "Clarkson University",
+     "url": "https://clarkson.edu/sites/default/files/2024-02/Brittany%20DiSalvo.pdf",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    },
+    {
+     "text": "Mentored two Clarkson MS OT projects in 2022-2023, Melissa Curtin's speed-matching student-matching project and Anna Dickinson and Stephanie Johnson's exposure-model IPE project",
+     "source": "Clarkson University",
+     "url": "https://clarkson.edu/sites/default/files/2024-02/Brittany%20DiSalvo.pdf",
+     "novelty": "new",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "sf:kaitlyn-mallette",
+   "display": "Kaitlyn Mallette",
+   "facts": [
+    {
+     "text": "Tallied 13 points (2 goals, 11 assists) in 30 games for RINK Hockey Academy Kelowna in the 2023-24 CSSHL season",
+     "source": "Clarkson University Athletics",
+     "url": "https://clarksonathletics.com/sports/womens-ice-hockey/roster/kaitlyn-mallette/9474",
+     "novelty": "expands",
+     "published": "",
+     "fresh": false
+    },
+    {
+     "text": "Recorded a +12 plus-minus through 21 games in the first half of the 2026-27 season, ranked in the top 8% of Women's D1 skaters",
+     "source": "College Hockey Index",
+     "url": "https://collegehockeyindex.com/womens-d1/player/3481/wrapped",
+     "novelty": "expands",
+     "published": "",
+     "fresh": false
+    }
+   ]
+  },
+  {
+   "name": "sf:nicholas-matott",
+   "display": "Nicholas Matott",
+   "facts": [
+    {
+     "text": "Competed for Potsdam High School at the Section 10 State Qualifier on Jun 4, 2010, placing 22nd in the boys 400m dash (1:02.64) and 15th in the long jump (15-6.5)",
+     "source": "MileSplit NY",
+     "url": "https://ny.milesplit.com/meets/73845-section-10-state-qualifier-2010/teams/11602",
+     "novelty": "expands",
+     "published": "2010-06-04",
+     "fresh": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "checked_total": 737,
+  "of": 737,
+  "window_days": 30
+ },
+ "next_up": [
+  {
+   "name": "alexfornyassembly_",
+   "display": "Alex Hammond"
+  },
+  {
+   "name": "sf:alisha-ohl",
+   "display": "Alisha Ohl"
+  },
+  {
+   "name": "ct:annabelle boudreau",
+   "display": "Annabelle Boudreau"
+  },
+  {
+   "name": "fdb:b._ryan_dunphey",
+   "display": "B. Ryan Dunphey"
+  },
+  {
+   "name": "sf:bartlomiej-brodzki",
+   "display": "Bartlomiej Brodzki"
+  },
+  {
+   "name": "ct:blake burr",
+   "display": "Blake Burr"
+  },
+  {
+   "name": "sf:bob-dale",
+   "display": "Bob Dale"
+  },
+  {
+   "name": "sf:breanne-sapp",
+   "display": "Breanne Sapp"
+  },
+  {
+   "name": "bree.rogers545",
+   "display": "Bree Rogers"
+  },
+  {
+   "name": "ct:brian patraw",
+   "display": "Brian Patraw"
   }
  ],
  "unchecked_remaining": 0,
  "freshness": {
-  "d7": 736,
+  "d7": 737,
   "d30": 0,
   "d90": 0,
   "older": 0,
   "never": 0,
-  "oldest": "2026-12-18"
+  "oldest": "2026-12-19"
  },
  "hot": [],
- "note": "AM run: 75 checked (all from the 2026-12-18 tier, shuffled within the tier). Filed 1 bullet across 1 person, verified on its source page by the parent and read back in the Sheet exactly once: David Tulloch (preached 'Extravagant Worship: The Sinful Woman's Faith and Forgiveness' at Christian Fellowship Center in Canton, Jun 7, 2026; his Jun 14 sermon from the same batch was already on file). Fresh sweep: none found (the Dec 2-23 window's only directory match, Zvi Szafran's retirement, was already filed Dec 22; every other in-window item was about non-directory people). Most batch 'fileable' claims were already on the live Sheet footprints and were discarded: Norah Pease's 90-Miler, Max Ferran's NYSACAC scholarship and Ignite top-scorer award, Sarah Diederich's Noble Knight recognition, Kaitlyn Mallette's freshman-season line, Nathan LaFaver's Potsdam Presbyterian painting job, Danielle Guimond's Fall 2019 and Spring 2020 Dean's List terms, Dillynn Grant's Snowflake Invitational win, and Raedyn Spademan's RIT hat trick. 1 candidate added to Research Command (ledger 1034: an identity hold for Julie Rose LaShomb \u2014 a Julie LaShomb on the Diocese of Ogdensburg's Living Stones Planning Committee, with no Parishville tie on the page). Kept out at the fingerprint check: Alexis Donnely's husband/deacon item, Katie Lapinski's 100-point total, and Alex Koberda's Punkin Chunkin team are all already on file; the Eli Thomas Madrid-Waddington claim is the one JD marked incorrect on Dec 1, and the Paige Alves Fresno State talk is the one JD dismissed on Nov 2, so neither returned. Logged, not candidated: Jon Cyphers's self-reported NashvilleVoyager interview, Timothy Criscitello's undated PDGA event page, Philip Lloyd Paige's Homes.com listing and 2021 Madrid Town Clerk canvass (search snippets only, pages not opened), and Haydn Demers-St.Hilaire's NuMed scholarship (aggregator snippet only). 2 of JD's console 'file' decisions reconciled into changes.json (Tasha Bernard and Alexander Hacker, both decided Dec 21). Unharvested photo leads flagged by JD: Brayden Amo (Zola), Christine Sutter (UConn Today), Emily Criscitello (Tulum dive operator), Emmanuel Atindama (Emmanuel Atindama (own website)), Jale - (Jale's Turkish Delights), Joe Charlebois (Hockey records), Jon Cyphers (Jesus Freak Hideout), Katelyn Tomford (Zola), Kayla Hettel (Puget Sound Birth Center), Max Ferran (Bold.org), Maya M. Atchan (Perficient Blogs), Megan Converse (Merit Pages), Richard Tacchino (S.T.E.P. by S.T.E.P., Inc.), Joann Duclos (Army.mil)."
+ "note": "PM run: 75 checked (61 from the 2026-12-18 tier, 13 from 2026-12-19, 1 never-checked). Filed 11 bullets across 7 people, each verified on its source page by the parent and read back in the Sheet exactly once: Rick Sinclair x2 and Jonathan Puglia and Eric Trelease (Christian Fellowship Center sermons, Sep-Oct 2026), Pete Molinero (Website Manager, Jules of Life Foundation), plus compounding-lane filings for Brittany DiSalvo x3 (Clarkson OT service roles and MS OT mentoring, from her Clarkson CV), Kaitlyn Mallette x2 (RINK Kelowna 2023-24 line; +12 plus-minus through 21 games in the first half of 2026-27, top 8% of Women's D1 skaters) and Nicholas Matott (Potsdam High School, Section 10 State Qualifier, Jun 2010). The Mallette plus-minus bullet also settles a correction: College Hockey Index through Dec 20 credits her with 21 games, not the 22 games played that her record carried from Clarkson Athletics through Dec 5; the new bullet stands beside the old one. Fresh sweep: none found (the Dec 2-23 window's directory items were already filed, about non-directory people, or known-role renewals only; Megan Eurto's Dec 18 Canton village reappointment restates roles already on her file). Lane discards included Ilene Lashomb's org-chart listing (her Clarkson admissions role is already on file) and Nicholas Matott's January 2011 indoor-track result (same MileSplit pattern as the filed item). Stephanie Regan's seed rests on LinkedIn/Facebook only, so her lane produced closures and discards but no filings. 10 candidates added to Research Command (ledger 1044). Unharvested photo leads flagged by JD: Brayden Amo (Zola), Christine Sutter (UConn Today), Emily Criscitello (Tulum dive operator), Emmanuel Atindama (Emmanuel Atindama (own website)), Jale - (Jale's Turkish Delights), Joe Charlebois (Hockey records), Jon Cyphers (Jesus Freak Hideout), Katelyn Tomford (Zola), Kayla Hettel (Puget Sound Birth Center), Max Ferran (Bold.org), Maya M. Atchan (Perficient Blogs), Megan Converse (Merit Pages), Richard Tacchino (S.T.E.P. by S.T.E.P., Inc.), Joann Duclos (Army.mil)."
 }
