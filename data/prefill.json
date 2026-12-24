@@ -36,7 +36,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 16,
+   "tentative_floor": 17,
    "shelved": 2,
    "corroboration": 1
   },
@@ -52,9 +52,29 @@
     ]
    },
    {
+    "id": "pf-a4c989c515",
+    "key": "cashhyyy",
+    "display": "Cashlynn Colbert",
+    "field": "location_on_file",
+    "value": "Fort Covington, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
     "id": "pf-5e102198ad",
     "key": "chiara.frasc",
     "display": "Chiara",
+    "field": "location_on_file",
+    "value": "Potsdam, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-316cf540f7",
+    "key": "eli.e.thomas",
+    "display": "Eli Thomas",
     "field": "location_on_file",
     "value": "Potsdam, NY",
     "rules": [
@@ -137,16 +157,6 @@
     "display": "Philip Wangerin",
     "field": "location_on_file",
     "value": "Canton, NY",
-    "rules": [
-     "tentative_floor"
-    ]
-   },
-   {
-    "id": "pf-5b6da55f7a",
-    "key": "ct:susan buckley",
-    "display": "Susan Buckley",
-    "field": "location_on_file",
-    "value": "Potsdam, NY",
     "rules": [
      "tentative_floor"
     ]
