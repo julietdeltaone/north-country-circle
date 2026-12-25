@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1894,
-  "dated": 81,
-  "undated": 1813,
-  "placed": 1710,
+  "total": 1893,
+  "dated": 78,
+  "undated": 1815,
+  "placed": 1709,
   "unplaced": 184,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 35,
-  "brief_standalone": 47,
+  "brief_attached": 34,
+  "brief_standalone": 45,
   "brief_unresolved": 1
  },
  "items": [
@@ -266,18 +266,6 @@
    "place_src": "profile"
   },
   {
-   "di": 364,
-   "display": "Mike Tomford",
-   "text": "Preached at CFC Moira in the Christian Fellowship Center pastors' pulpit swap, Oct 25, 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-10-18-the-sixth-commandment-murder-imago-dei-and-the-call-to-love/transcript.txt",
-   "published": "2026-10-18",
-   "fresh": false,
-   "pid": "44.8131,-74.5419",
-   "place": "Moira",
-   "place_src": "text"
-  },
-  {
    "di": 717,
    "display": "Janelle Evans",
    "text": "Scored a power-play goal in Clarkson's 3-1 win over Franklin Pierce, Oct 16, 2026 (Franklin Pierce University)",
@@ -314,18 +302,6 @@
    "place_src": "text"
   },
   {
-   "di": 591,
-   "display": "Morgan Williams",
-   "text": "Named one of four captains of the SUNY Potsdam women's soccer team for the 2026 season, Aug 2026 (SUNY Potsdam Athletics)",
-   "source": "SUNY Potsdam Athletics",
-   "url": "https://potsdambears.com/news/2026/8/28/FallPreview082826.aspx?print=true",
-   "published": "2026-08-28",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "SUNY Potsdam",
-   "place_src": "text"
-  },
-  {
    "di": 468,
    "display": "Colin Mackey",
    "text": "Named Treasurer of Mohawk Valley Community College's Board of Trustees for the 2026-2027 academic year, Aug 2026 (Mohawk Valley Community College)",
@@ -347,6 +323,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 688,
+   "display": "Debbie Flack",
+   "text": "Works as an Administrative Assistant 1 in SUNY Canton's Ready Center, Jun 2026 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2026/president-meritorious.php",
+   "published": "2026-06-11",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
    "place_src": "text"
   },
   {
@@ -515,18 +503,6 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
-   "place_src": "text"
-  },
-  {
-   "di": 536,
-   "display": "Joe Moore",
-   "text": "Runs the children's ministry at a Chinese church in the Albany area, Dec 2024 (Christian Fellowship Center)",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/december-22-2024-embrace-the-legacy/transcript.txt",
-   "published": "2024-12-22",
-   "fresh": false,
-   "pid": "42.6526,-73.7562",
-   "place": "Albany",
    "place_src": "text"
   },
   {
@@ -924,18 +900,6 @@
    "pid": "44.5531,-74.9394",
    "place": "Colton, NY",
    "place_src": "profile"
-  },
-  {
-   "di": 296,
-   "display": "Sarah Dahar",
-   "text": "Won a $4,000 Compass Credit Union college scholarship as an Oswego High School graduate, Jul 2017",
-   "source": "Compass Federal Credit Union",
-   "url": "https://www.compassfcu.com/media/obxnuu5i/july-2017-newsletter.pdf",
-   "published": "2017-07-01",
-   "fresh": false,
-   "pid": "43.4553,-76.5105",
-   "place": "Oswego",
-   "place_src": "text"
   },
   {
    "di": 276,
@@ -12494,6 +12458,18 @@
    "place_src": "text"
   },
   {
+   "di": 536,
+   "display": "Joe Moore",
+   "text": "Runs the children's ministry at a Chinese church in the Albany area, Dec 2024 (Christian Fellowship Center)",
+   "source": "Christian Fellowship Center",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "42.6526,-73.7562",
+   "place": "Albany",
+   "place_src": "text"
+  },
+  {
    "di": 537,
    "display": "Joelle Kowalka",
    "text": "Earned a BS in Communication from Clarkson University in June 2018, full name Joelle Elizabeth Kowalka (Clarkson University · Merit Pages)",
@@ -17063,6 +17039,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, New York",
+   "place_src": "text"
+  },
+  {
+   "di": 591,
+   "display": "Morgan Williams",
+   "text": "Named one of four captains of the SUNY Potsdam women's soccer team for the 2026 season, Aug 2026 (SUNY Potsdam Athletics)",
+   "source": "SUNY Potsdam Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
    "place_src": "text"
   },
   {
