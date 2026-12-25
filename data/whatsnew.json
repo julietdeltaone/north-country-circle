@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "count": 300,
  "items": [
+  {
+   "date": "2026-12-24",
+   "kind": "filed",
+   "display": "Debbie Flack",
+   "text": "Works as an Administrative Assistant 1 in SUNY Canton's Ready Center, Jun 2026",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2026/president-meritorious.php"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "filed",
+   "display": "Megan Furner",
+   "text": "Earned a bachelor's degree in psychology from Colgate University",
+   "source": "Meeting Management Associates",
+   "url": "https://www.mma-inc.com/about/"
+  },
   {
    "date": "2026-12-24",
    "kind": "filed",
@@ -2385,22 +2401,6 @@
    "text": "Served as an associate pastor at a local church for eight years, where he was also in charge of the bookkeeping, before founding Latitude Bookkeeping Services in 2018",
    "source": "Melio",
    "url": "https://melio.com/case-studies/latitude/"
-  },
-  {
-   "date": "2026-12-15",
-   "kind": "filed",
-   "display": "John Meyers",
-   "text": "Online contact (2026-12-14, iMessage): exchanged messages — discussed his available rental lofts and finding tenants for them, his website and SEO and submitting its pages to Google, and JD passing his contact information to the PA program admin for students looking for housing",
-   "source": "iMessage Contacts Report",
-   "url": ""
-  },
-  {
-   "date": "2026-12-15",
-   "kind": "filed",
-   "display": "Elisa Meyers",
-   "text": "Online contact (2026-12-14, iMessage): exchanged messages — asked JD to bring the present to wrap it",
-   "source": "iMessage Contacts Report",
-   "url": ""
   }
  ]
 }
