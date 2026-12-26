@@ -3,6 +3,14 @@
  "count": 300,
  "items": [
   {
+   "date": "2026-12-26",
+   "kind": "filed",
+   "display": "Carson Hayes Ryan",
+   "text": "Named to the Franklin-Essex-Hamilton BOCES Adirondack Educational Center Honor Roll for Quarter 3 of 2021-22 as a Building Trades student from Saranac Lake",
+   "source": "Franklin-Essex-Hamilton BOCES",
+   "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/863/Franklin_Essex_Hamilton_BOCES/2034926/21-22_Q3_AEC_Honor_Roll.pdf"
+  },
+  {
    "date": "2026-12-25",
    "kind": "filed",
    "display": "Susan Buckley",
@@ -2393,14 +2401,6 @@
    "text": "Quoted as Director of Clarkson Ignite on Clarkson University's annual Research and Project Showcase (RAPS), co-hosted by Clarkson Ignite, on April 17",
    "source": "Clarkson University",
    "url": "https://www.clarkson.edu/news-events/hundreds-clarkson-students-present-research-annual-showcase"
-  },
-  {
-   "date": "2026-12-15",
-   "kind": "filed",
-   "display": "Jennifer-Kevin Blanchard",
-   "text": "Advises the undergraduate medicinal plant concentration at Louisiana State University and developed a new course focused on the native indigenous plants of Louisiana, Mar 2025",
-   "source": "Mississippi State University Extension",
-   "url": "https://reg.extension.msstate.edu/reg/event_page.aspx?ek=0081-0004-6db17c10fe7e4b419acce158a53bbed5"
   }
  ]
 }
