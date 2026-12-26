@@ -9364,6 +9364,19 @@
    "pattern": "title_change",
    "source": "SUNY Canton",
    "url": "https://www.canton.edu/media/pdf/Academy_Registration.pdf"
+  },
+  {
+   "anchor": "Saranac Lake \u00b7 FEH BOCES Building Trades",
+   "batch": "AM run \u2014 Dec 26, 2026",
+   "display": "Carson Hayes Ryan",
+   "fact": "Named to the Franklin-Essex-Hamilton BOCES Adirondack Educational Center Honor Roll for Quarter 3 of 2021-22 as a Building Trades student from Saranac Lake",
+   "id": "fi-20261226-sf-carson-hayes-ryan-boces-honor-roll-quarter-3",
+   "key": "sf:carson-hayes-ryan",
+   "learned": "2026-12-26",
+   "name": "sf:carson-hayes-ryan",
+   "pattern": "milestone",
+   "source": "Franklin-Essex-Hamilton BOCES",
+   "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/863/Franklin_Essex_Hamilton_BOCES/2034926/21-22_Q3_AEC_Honor_Roll.pdf"
   }
  ],
  "patterns": {
