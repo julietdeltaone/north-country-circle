@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1893,
+  "total": 1894,
   "dated": 77,
-  "undated": 1816,
-  "placed": 1709,
+  "undated": 1817,
+  "placed": 1710,
   "unplaced": 184,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -4901,6 +4901,18 @@
    "di": 458,
    "display": "Carson Hayes Ryan",
    "text": "Named to the Franklin-Essex-Hamilton BOCES Adirondack Educational Center Honor Roll for Quarter 1 of 2021-22 as a Building Trades student from Saranac Lake (Franklin-Essex-Hamilton BOCES)",
+   "source": "Franklin-Essex-Hamilton BOCES",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.3290,-74.1313",
+   "place": "Saranac Lake",
+   "place_src": "text"
+  },
+  {
+   "di": 458,
+   "display": "Carson Hayes Ryan",
+   "text": "Named to the Franklin-Essex-Hamilton BOCES Adirondack Educational Center Honor Roll for Quarter 3 of 2021-22 as a Building Trades student from Saranac Lake (Franklin-Essex-Hamilton BOCES)",
    "source": "Franklin-Essex-Hamilton BOCES",
    "url": "",
    "published": "",
