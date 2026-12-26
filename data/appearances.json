@@ -2,13 +2,13 @@
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
   "total": 1893,
-  "dated": 78,
-  "undated": 1815,
+  "dated": 77,
+  "undated": 1816,
   "placed": 1709,
   "unplaced": 184,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 34,
+  "brief_attached": 33,
   "brief_standalone": 45,
   "brief_unresolved": 1
  },
@@ -323,18 +323,6 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
-   "place_src": "text"
-  },
-  {
-   "di": 688,
-   "display": "Debbie Flack",
-   "text": "Works as an Administrative Assistant 1 in SUNY Canton's Ready Center, Jun 2026 (SUNY Canton)",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2026/president-meritorious.php",
-   "published": "2026-06-11",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
    "place_src": "text"
   },
   {
@@ -7068,6 +7056,18 @@
    "pid": "44.5956,-75.1691",
    "place": "Canton, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 688,
+   "display": "Debbie Flack",
+   "text": "Works as an Administrative Assistant 1 in SUNY Canton's Ready Center, Jun 2026 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
   },
   {
    "di": 479,
