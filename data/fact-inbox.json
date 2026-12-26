@@ -9351,6 +9351,19 @@
    "pattern": "milestone",
    "source": "MileSplit NY",
    "url": "https://ny.milesplit.com/meets/73845-section-10-state-qualifier-2010/teams/11602"
+  },
+  {
+   "anchor": "SUNY Canton \u00b7 Criminal Justice",
+   "batch": "PM run + compounding lane \u2014 Dec 25, 2026",
+   "display": "Susan Buckley",
+   "fact": "Serves as Curriculum Coordinator for SUNY Canton College students at the David Sullivan / St. Lawrence County Law Enforcement Academy, overseeing their academic requirements and liaising between the Academy Board of Directors and SUNY Canton",
+   "id": "fi-20261225-ct-susan-buckley-curriculum-coordinator-law-enforcement-academy",
+   "key": "ct:susan buckley",
+   "learned": "2026-12-25",
+   "name": "ct:susan buckley",
+   "pattern": "title_change",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/media/pdf/Academy_Registration.pdf"
   }
  ],
  "patterns": {
