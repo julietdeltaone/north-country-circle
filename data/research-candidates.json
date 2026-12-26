@@ -27414,6 +27414,30 @@
    "fields": {},
    "published": "2017-07-01",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261226-ig-colleenhackett-began-a-nau-funded-hotel-shelter-int",
+   "name": "ig:colleenhackett",
+   "display": "Colleen Hackett",
+   "run_date": "2026-12-26",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "You dismissed this before. It's back because a stronger source turned up: Northern Arizona University. The university's own directory lists a Dr. Colleen Hackett as principal investigator on a $10,000 NAU-funded study of hotel shelters for people experiencing homelessness, running January 1, 2026 to January 31, 2027.",
+   "file_text": "Began a $10,000 NAU-funded hotel-shelter intervention study as principal investigator, Jan 2026",
+   "source": "Northern Arizona University",
+   "url": "https://directory.nau.edu/departments?id=10800&person=ch433",
+   "anchors": [],
+   "quote": "Evaluating Hotel Shelters as an Intervention for People Experiencing Homelessness: A Study on the Legal, Health, and Wellbeing Impacts, Funded by NAU School of Social and Behavioral Sciences Scholarship, Research, and Creative Activity Fellow Program (January 1, 2026 - January 31, 2027) ($10,000.00), Funded - In Progress, Spring 2026, PI Colleen Hackett",
+   "missing_gate": "Colleen's record has nothing on file at all, so nothing on the page can be matched to her.",
+   "confidence": 48,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 24,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
