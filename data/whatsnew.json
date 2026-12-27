@@ -3,6 +3,22 @@
  "count": 300,
  "items": [
   {
+   "date": "2026-12-27",
+   "kind": "filed",
+   "display": "Adria Tebo",
+   "text": "Named to the University of New England Dean's List for Fall 2025",
+   "source": "University of New England",
+   "url": "https://www.une.edu/news/2026/university-new-england-students-named-fall-2025-deans-list"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "filed",
+   "display": "Rob Larrabee",
+   "text": "Serves on the Canton Central School District Board of Education for a term running through 2028",
+   "source": "Ballotpedia",
+   "url": "https://ballotpedia.org/Canton_Central_School_District,_New_York,_elections"
+  },
+  {
    "date": "2026-12-26",
    "kind": "filed",
    "display": "Maggie Ecker",
@@ -2385,22 +2401,6 @@
    "text": "Her MidwifeSunday Wellness and Birth Center in Potsdam was designated a Triple Aim Best Practice and a 4 Core Best Practice in the American College of Nurse-Midwives' 2024 Benchmarking Project",
    "source": "American Association of Birth Centers",
    "url": "https://www.birthcenters.org/news/aabc-member-birth-centers-recognized-in-acnms-2024-benchmarking-project-"
-  },
-  {
-   "date": "2026-12-16",
-   "kind": "filed",
-   "display": "Olaolu Olugbenle",
-   "text": "Co-authored the SOPSim bioRxiv preprint on simulating sensory bristle patterning in fruit flies, published Nov 4, 2026, under a Clarkson University Department of Electrical and Computer Engineering affiliation in Potsdam",
-   "source": "bioRxiv",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764402v1"
-  },
-  {
-   "date": "2026-12-16",
-   "kind": "filed",
-   "display": "Hannah Holt",
-   "text": "As a Potsdam High School senior, placed 7th in the 800m (2:44.00) at the 95th Annual Van Dusen Memorial, May 19, 2018",
-   "source": "MileSplit NY",
-   "url": "https://ny.milesplit.com/meets/321814-95th-annual-van-dusen-memorial-2018/teams/11602"
   }
  ]
 }
