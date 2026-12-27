@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1894,
-  "dated": 77,
-  "undated": 1817,
-  "placed": 1710,
-  "unplaced": 184,
+  "total": 1901,
+  "dated": 83,
+  "undated": 1818,
+  "placed": 1716,
+  "unplaced": 185,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 33,
-  "brief_standalone": 45,
+  "brief_attached": 36,
+  "brief_standalone": 48,
   "brief_unresolved": 1
  },
  "items": [
@@ -362,6 +362,18 @@
    "place_src": ""
   },
   {
+   "di": 164,
+   "display": "Jessica Hurlbut",
+   "text": "Released Episode 104 of the Full Spectrum Parent Podcast, 'Seen, Known, Loved, the Story Behind the Movie, Learning You,' with filmmaker Tyler Sansom, May 2026",
+   "source": "RedCircle",
+   "url": "https://redcircle.com/shows/0c147e4a-fb5d-4736-98ae-d22c7eeb7782",
+   "published": "2026-05-07",
+   "fresh": false,
+   "pid": "44.9281,-74.8919",
+   "place": "Massena, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 167,
    "display": "Joye Levendusky",
    "text": "Placed seventh at 72 kg at the 2026 U.S. Open Championships in Las Vegas, beating Mikayla Lancaster of Menlo WC 10-0 in the seventh-place match, Apr 2026",
@@ -422,6 +434,18 @@
    "place_src": "profile"
   },
   {
+   "di": 547,
+   "display": "Karen Hoover",
+   "text": "Holds the CHSE (Certified Healthcare Simulation Educator) credential, listed in her American Journal of Occupational Therapy byline, Nov 2025 (American Journal of Occupational Therapy)",
+   "source": "American Journal of Occupational Therapy",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40977044/",
+   "published": "2025-11-01",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 164,
    "display": "Jessica Hurlbut",
    "text": "Was a guest on episode 117 of the Growing Home Together Podcast, 'Finding Your Ministry in the Season of Motherhood,' Oct 2025",
@@ -468,6 +492,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 431,
+   "display": "Annika Greco",
+   "text": "Authored 'How a DAF helped to give with greater purpose' for Stewardship, Apr 2025 (Stewardship)",
+   "source": "Stewardship",
+   "url": "https://www.stewardship.org.uk/topics/charitable-giving/giving-methods",
+   "published": "2025-04-11",
+   "fresh": false,
+   "pid": "53.4084,-2.9916",
+   "place": "Liverpool, England",
+   "place_src": "profile"
   },
   {
    "di": 582,
@@ -794,6 +830,18 @@
    "place_src": "text"
   },
   {
+   "di": 582,
+   "display": "Megan Eddy",
+   "text": "Named to SUNY Canton's President's List for Fall 2020 as a Nursing student (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2021/honorsf20.php",
+   "published": "2021-01-15",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
    "di": 704,
    "display": "Donovan Patraw",
    "text": "Graduated from SUNY Canton in spring 2020 with a Bachelor of Technology in Criminal Investigation (SUNY Canton)",
@@ -852,6 +900,18 @@
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
    "place_src": "text"
+  },
+  {
+   "di": 228,
+   "display": "Maggie Ecker",
+   "text": "Got engaged to Jared Thibodeau, announced at Christian Fellowship Center, Jun 2019",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2019-06-30-comparison-trap/transcript.txt",
+   "published": "2019-06-30",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 118,
@@ -920,6 +980,18 @@
    "source": "SUNY Potsdam Athletics",
    "url": "https://potsdambears.com/story.aspx?filename=wlaxvssjcli031217&file_date=3-12-2017",
    "published": "2017-03-12",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 264,
+   "display": "Nancy Hull",
+   "text": "Served as collaborative piano for the Crane Chorus in Brahms's A German Requiem at Hosmer Hall, SUNY Potsdam, May 2, 2015",
+   "source": "SUNY Potsdam",
+   "url": "http://potsdam.edu/sites/default/files/inline-files/CraneChorus_BrahmsReq_Program_Web.pdf",
+   "published": "2015-05-02",
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
@@ -17495,6 +17567,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 712,
+   "display": "Nicholas Oddey",
+   "text": "Played varsity boys basketball at Franklin Academy in Malone in the 2019-20 season, averaging 1.4 rebounds per game (MaxPreps)",
+   "source": "MaxPreps",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.8487,-74.3250",
+   "place": "Malone",
    "place_src": "text"
   },
   {
