@@ -3,6 +3,22 @@
  "count": 300,
  "items": [
   {
+   "date": "2026-12-28",
+   "kind": "filed",
+   "display": "Owen Kennedy",
+   "text": "Listed the rental at 1001 Congress St, Unit 2, Schenectady, NY at $1,200/month with Empire Real Estate Firm, Dec 2026",
+   "source": "Compass",
+   "url": "https://mobile-api.compass.com/homedetails/1001-Congress-St-Unit-2-Schenectady-NY-12303/2LD3I1_pid/"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "filed",
+   "display": "Luann Bailey",
+   "text": "Runs Grace and Liliko'i, a polymer clay earrings business in Williston, VT, sold at stores around Chittenden County including Vivid Coffee, Apr 2024",
+   "source": "WCAX",
+   "url": "https://gray-wcax-prod.cdn.arcpublishing.com/2024/04/01/made-vermont-grace-lilikoi/"
+  },
+  {
    "date": "2026-12-27",
    "kind": "filed",
    "display": "Ben Hull",
@@ -2385,22 +2401,6 @@
    "text": "Online contact (2026-12-16, Instagram): exchanged messages — shared a reel with JD (share), liked a post JD shared (reaction), and replied 'That’s disgusting'",
    "source": "Instagram",
    "url": ""
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "Elizabeth Deschaine",
-   "text": "Online contact (2026-12-16, Instagram): exchanged messages — shared a reel with JD (share)",
-   "source": "Instagram",
-   "url": ""
-  },
-  {
-   "date": "2026-12-16",
-   "kind": "filed",
-   "display": "Kayle McCormick",
-   "text": "Started as Development Coordinator at North Country Public Radio, Jul 2026",
-   "source": "Current",
-   "url": "https://current.org/2026/07/comings-and-goings-twin-cities-pbs-appoints-leaders-kera-coo-leaving-station/"
   }
  ]
 }
