@@ -4,15 +4,27 @@
   "total": 1901,
   "dated": 79,
   "undated": 1822,
-  "placed": 1717,
-  "unplaced": 184,
+  "placed": 1716,
+  "unplaced": 185,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 33,
-  "brief_standalone": 47,
+  "brief_attached": 34,
+  "brief_standalone": 46,
   "brief_unresolved": 1
  },
  "items": [
+  {
+   "di": 596,
+   "display": "Owen Kennedy",
+   "text": "Listed the rental at 1001 Congress St, Unit 2, Schenectady, NY at $1,200/month with Empire Real Estate Firm, Dec 2026 (Compass)",
+   "source": "Compass",
+   "url": "https://mobile-api.compass.com/homedetails/1001-Congress-St-Unit-2-Schenectady-NY-12303/2LD3I1_pid/",
+   "published": "2026-12-03",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -314,30 +326,6 @@
    "place_src": "profile"
   },
   {
-   "di": 339,
-   "display": "Ben Hull",
-   "text": "Completed his Juris Doctor degree at Syracuse University, passed the bar exam, and was admitted as an attorney in New York, Jul 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-07-05-government-gods-idea-and-our-assignment/transcript.txt",
-   "published": "2026-07-05",
-   "fresh": false,
-   "pid": "43.0481,-76.1474",
-   "place": "Syracuse",
-   "place_src": "text"
-  },
-  {
-   "di": 339,
-   "display": "Ben Hull",
-   "text": "Accepted into the U.S. Air Force JAG officer training program, shipping out Jul 26, 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-07-05-government-gods-idea-and-our-assignment/transcript.txt",
-   "published": "2026-07-05",
-   "fresh": false,
-   "pid": "44.7497,-75.1282",
-   "place": "Madrid, NY",
-   "place_src": "profile"
-  },
-  {
    "di": 97,
    "display": "Ethan Flamand",
    "text": "Named a Presidential Scholar at Clarkson University for the Spring 2026 semester, as a senior majoring in Engineering and Management from Ware",
@@ -611,6 +599,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 218,
+   "display": "Luann Bailey",
+   "text": "Runs Grace and Liliko'i, a polymer clay earrings business in Williston, VT, sold at stores around Chittenden County including Vivid Coffee, Apr 2024",
+   "source": "WCAX",
+   "url": "https://gray-wcax-prod.cdn.arcpublishing.com/2024/04/01/made-vermont-grace-lilikoi/",
+   "published": "2024-04-01",
+   "fresh": false,
+   "pid": "44.4372,-73.0685",
+   "place": "Williston, VT",
    "place_src": "text"
   },
   {
