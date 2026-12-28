@@ -1,8 +1,16 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "count": 0,
  "suggestions": [],
  "auto_apply": [
+  {
+   "key": "ct:ben hull",
+   "display": "Ben Hull",
+   "field": "universities",
+   "value": "Syracuse University",
+   "conf": 74,
+   "id": "pf-bb87327cb9"
+  },
   {
    "key": "sf:murray",
    "display": "Murray",
@@ -36,7 +44,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 17,
+   "tentative_floor": 16,
    "shelved": 2,
    "corroboration": 1
   },
@@ -147,16 +155,6 @@
     "display": "Philip Wangerin",
     "field": "location_on_file",
     "value": "Canton, NY",
-    "rules": [
-     "tentative_floor"
-    ]
-   },
-   {
-    "id": "pf-5b6da55f7a",
-    "key": "ct:susan buckley",
-    "display": "Susan Buckley",
-    "field": "location_on_file",
-    "value": "Potsdam, NY",
     "rules": [
      "tentative_floor"
     ]
