@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1899,
-  "dated": 77,
+  "total": 1901,
+  "dated": 79,
   "undated": 1822,
-  "placed": 1715,
+  "placed": 1717,
   "unplaced": 184,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 33,
-  "brief_standalone": 45,
+  "brief_standalone": 47,
   "brief_unresolved": 1
  },
  "items": [
@@ -311,6 +311,30 @@
    "fresh": false,
    "pid": "43.0019,-75.2731",
    "place": "Sauquoit, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 339,
+   "display": "Ben Hull",
+   "text": "Completed his Juris Doctor degree at Syracuse University, passed the bar exam, and was admitted as an attorney in New York, Jul 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-07-05-government-gods-idea-and-our-assignment/transcript.txt",
+   "published": "2026-07-05",
+   "fresh": false,
+   "pid": "43.0481,-76.1474",
+   "place": "Syracuse",
+   "place_src": "text"
+  },
+  {
+   "di": 339,
+   "display": "Ben Hull",
+   "text": "Accepted into the U.S. Air Force JAG officer training program, shipping out Jul 26, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-07-05-government-gods-idea-and-our-assignment/transcript.txt",
+   "published": "2026-07-05",
+   "fresh": false,
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid, NY",
    "place_src": "profile"
   },
   {
