@@ -9481,6 +9481,32 @@
    "pattern": "new_credential",
    "source": "American Journal of Occupational Therapy",
    "url": "https://pubmed.ncbi.nlm.nih.gov/40977044/"
+  },
+  {
+   "anchor": "Former St. Lawrence County legislator \u00b7 Madrid, NY",
+   "batch": "PM run + compounding lane \u2014 Dec 27, 2026",
+   "display": "Ben Hull",
+   "fact": "Completed his Juris Doctor degree at Syracuse University, passed the bar exam, and was admitted as an attorney in New York in July 2026.",
+   "id": "fi-20261227-ct-ben-hull-completed-his-juris-doctor",
+   "key": "ct:ben hull",
+   "learned": "2026-12-27",
+   "name": "ct:ben hull",
+   "pattern": "new_credential",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-07-05-government-gods-idea-and-our-assignment/transcript.txt"
+  },
+  {
+   "anchor": "Former St. Lawrence County legislator \u00b7 Madrid, NY",
+   "batch": "PM run + compounding lane \u2014 Dec 27, 2026",
+   "display": "Ben Hull",
+   "fact": "Accepted into the U.S. Air Force JAG officer training program, shipping out July 26, 2026.",
+   "id": "fi-20261227-ct-ben-hull-accepted-into-the-u-s-air-force-jag",
+   "key": "ct:ben hull",
+   "learned": "2026-12-27",
+   "name": "ct:ben hull",
+   "pattern": "employer_change",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-07-05-government-gods-idea-and-our-assignment/transcript.txt"
   }
  ],
  "patterns": {
