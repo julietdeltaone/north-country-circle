@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -27623,6 +27623,84 @@
     "identity": 30,
     "source": 22,
     "detail": 16
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261228-sregan1717-physical-therapist-at-davis-pt-rehab",
+   "name": "sregan1717",
+   "display": "Stephanie Regan",
+   "run_date": "2026-12-28",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "The Davis PT + Rehab team page lists a physical therapist named only Stephanie, DPT, with postgraduate training in vestibular rehab and the McKenzie method. A worker this run said this might be Stephanie Regan.",
+   "file_text": "Physical therapist at Davis PT + Rehab",
+   "source": "Davis PT + Rehab",
+   "url": "",
+   "anchors": [
+    "First name Stephanie only"
+   ],
+   "quote": "",
+   "missing_gate": "I could not double-check this: the team page gives a first name only, with no surname, town, or school, so there is no source page to show you.",
+   "confidence": 22,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 8,
+    "detail": 6
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261228-emma-bortnick5-ticket-sales-representative-for-the",
+   "name": "emma_bortnick5",
+   "display": "Emma Bortnick",
+   "run_date": "2026-12-28",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "A DePaul sports business blog lists an Emma Bortnick (BUS '25) as a Ticket Sales Representative for the Chicago Cubs. A worker this run checked whether this was the Emma Bortnick on file.",
+   "file_text": "Ticket Sales Representative for the Chicago Cubs",
+   "source": "DePaul Sports Business Blog",
+   "url": "",
+   "anchors": [
+    "Name only"
+   ],
+   "quote": "",
+   "missing_gate": "I checked this and it is a different person: a DePaul graduate in Chicago, not the SUNY Canton nursing graduate from Canton, NY. Recorded so the miss stays visible.",
+   "confidence": 8,
+   "confidence_parts": {
+    "identity": 2,
+    "source": 4,
+    "detail": 2
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261228-sf-caleb-dollinger-football-tight-end-at-marian-univers",
+   "name": "sf:caleb-dollinger",
+   "display": "Caleb Dollinger",
+   "run_date": "2026-12-28",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "Marian University in Indiana lists a Caleb Dollinger as a football tight end from Indianapolis. A worker this run checked whether this was the Caleb Dollinger on file.",
+   "file_text": "Football tight end at Marian University in Indiana",
+   "source": "Marian University",
+   "url": "",
+   "anchors": [
+    "Name only"
+   ],
+   "quote": "",
+   "missing_gate": "I checked this and it is a different person: an Indianapolis football player, not the Colton, NY profile tied to SUNY Canton. Recorded so the miss stays visible.",
+   "confidence": 8,
+   "confidence_parts": {
+    "identity": 2,
+    "source": 4,
+    "detail": 2
    },
    "fields": {},
    "published": "",
