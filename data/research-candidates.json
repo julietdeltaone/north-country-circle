@@ -27600,6 +27600,33 @@
    "fields": {},
    "published": "",
    "novelty": "expands"
+  },
+  {
+   "id": "lr-20261227-sf-alisha-ohl-co-principal-investigator-on-a-funde",
+   "name": "sf:alisha-ohl",
+   "display": "Alisha Ohl",
+   "run_date": "2026-12-27",
+   "run_label": "Compounding lane",
+   "category": "identity",
+   "claim": "The Culture, Family, Child Development Lab funding page at Clarkson lists Alisha Ohl as a Co-Principal Investigator, with Ying Zhang, on a funded Clarkson University Team Science Projects Planning Grant about machine learning and childhood self-regulation. The same page lists her as a Co-Principal Investigator on a National Science Foundation Developmental Sciences proposal about how self-regulation develops in early life.",
+   "file_text": "Co-Principal Investigator on a funded Clarkson University Team Science Projects Planning Grant on machine learning and childhood self-regulation ;; Co-Principal Investigator on a National Science Foundation Developmental Sciences proposal on the developmental mechanisms of self-regulation in early life",
+   "source": "Culture, Family, Child Development Lab (Clarkson University)",
+   "url": "https://www.culturefamilylab.org/blank-5",
+   "anchors": [
+    "Director of Clarkson's Occupational Therapy program, on file",
+    "David Schelly, named on the page, is a Clarkson colleague"
+   ],
+   "quote": "Clarkson University \u2013 Team Science Projects Planning Grant (Funded) Leveraging Machine Learning for Health and Development: Mapping Optimal Pathways of Childhood Self-Regulation Principal Investigator: Ying Zhang; Co-PIs: Soumyabrata Dey, David Schelly, Alisha Ohl, Rachel Razza",
+   "missing_gate": "The lab page names her as a co-investigator but does not say she works at Clarkson, so I am not sure it is her.",
+   "confidence": 68,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 22,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
