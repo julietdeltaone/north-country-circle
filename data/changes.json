@@ -1,6 +1,22 @@
 {
  "entries": [
   {
+   "filed": "2026-12-28",
+   "name": "Owen Kennedy",
+   "what": "Listed the rental at 1001 Congress St, Unit 2, Schenectady, NY at $1,200/month with Empire Real Estate Firm, Dec 2026",
+   "source": "Compass",
+   "url": "https://mobile-api.compass.com/homedetails/1001-Congress-St-Unit-2-Schenectady-NY-12303/2LD3I1_pid/",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-28",
+   "name": "Luann Bailey",
+   "what": "Runs Grace and Liliko'i, a polymer clay earrings business in Williston, VT, sold at stores around Chittenden County including Vivid Coffee, Apr 2024",
+   "source": "WCAX",
+   "url": "https://gray-wcax-prod.cdn.arcpublishing.com/2024/04/01/made-vermont-grace-lilikoi/",
+   "novelty": "new"
+  },
+  {
    "filed": "2026-12-27",
    "name": "Ben Hull",
    "what": "Completed his Juris Doctor degree at Syracuse University, passed the bar exam, and was admitted as an attorney in New York, Jul 2026",
@@ -22717,5 +22733,5 @@
    "key": "ig:joshua_white3"
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }
