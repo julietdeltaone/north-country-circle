@@ -4,14 +4,6 @@
  "suggestions": [],
  "auto_apply": [
   {
-   "key": "ct:ben hull",
-   "display": "Ben Hull",
-   "field": "universities",
-   "value": "Syracuse University",
-   "conf": 74,
-   "id": "pf-bb87327cb9"
-  },
-  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
