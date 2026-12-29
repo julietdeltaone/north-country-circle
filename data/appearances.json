@@ -1,29 +1,65 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1901,
-  "dated": 79,
-  "undated": 1822,
-  "placed": 1716,
+  "total": 1909,
+  "dated": 86,
+  "undated": 1823,
+  "placed": 1724,
   "unplaced": 185,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 34,
-  "brief_standalone": 46,
+  "brief_standalone": 53,
   "brief_unresolved": 1
  },
  "items": [
   {
-   "di": 596,
-   "display": "Owen Kennedy",
-   "text": "Listed the rental at 1001 Congress St, Unit 2, Schenectady, NY at $1,200/month with Empire Real Estate Firm, Dec 2026 (Compass)",
-   "source": "Compass",
-   "url": "https://mobile-api.compass.com/homedetails/1001-Congress-St-Unit-2-Schenectady-NY-12303/2LD3I1_pid/",
-   "published": "2026-12-03",
+   "di": 286,
+   "display": "Rick Sinclair",
+   "text": "Preached 'Heaven's Response to the Glory of God' at Christian Fellowship Center, Dec 20, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-12-20-heavens-response-to-the-glory-of-god/transcript.txt",
+   "published": "2026-12-20",
    "fresh": false,
-   "pid": "",
-   "place": "",
-   "place_src": ""
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 286,
+   "display": "Rick Sinclair",
+   "text": "Preached 'The Wise Men: Seeking the King and Walking in Divine Intervention' at Christian Fellowship Center, Dec 13, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-12-13-the-wise-men-seeking-the-king-and-walking-in-divine-intervention/transcript.txt",
+   "published": "2026-12-13",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 90,
+   "display": "Dillynn Grant",
+   "text": "Placed second in the Level 5 Spins Challenge (22.64) at the 40th Snowflake Invitational in Potsdam, Dec 12, 2026",
+   "source": "Skater Stats",
+   "url": "https://skater-stats.com/dillynn-grant",
+   "published": "2026-12-12",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 286,
+   "display": "Rick Sinclair",
+   "text": "Preached 'Faithful Service in the Shadow of Disappointment' at Christian Fellowship Center, Dec 6, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-12-06-faithful-service-in-the-shadow-of-disappointment/transcript.txt",
+   "published": "2026-12-06",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 719,
@@ -302,6 +338,18 @@
    "place_src": "text"
   },
   {
+   "di": 613,
+   "display": "Rumbidzai Mushamba",
+   "text": "Co-authored a Genome Biology and Evolution journal article with Beata Moyo-Heath, Gracious Chigome, Chimaroke Onyeaghala, Susan F. Bailey and Annette Rowe, Oct 2026 (ORCID)",
+   "source": "ORCID",
+   "url": "https://orcid.org/0000-0002-2294-1229",
+   "published": "2026-10-01",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 719,
    "display": "Raedyn Spademan",
    "text": "Recorded a hat trick in Clarkson's 8-1 win over RIT at Cheel Arena, Sep 26, 2026 (Clarkson University Athletics)",
@@ -324,6 +372,18 @@
    "pid": "43.0019,-75.2731",
    "place": "Sauquoit, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 362,
+   "display": "Jonathan Puglia",
+   "text": "Launched a sermon series through the book of Revelation at Christian Fellowship Center Moira, starting Jun 28, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-06-28-the-revelation-of-jesus-christ/transcript.txt",
+   "published": "2026-06-28",
+   "fresh": false,
+   "pid": "44.8131,-74.5419",
+   "place": "Moira",
+   "place_src": "text"
   },
   {
    "di": 97,
@@ -372,6 +432,30 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 90,
+   "display": "Dillynn Grant",
+   "text": "Won the Level 4 Spin Challenge at the 2026 Champlain Valley Open, May 1, 2026",
+   "source": "Skater Stats",
+   "url": "https://skater-stats.com/dillynn-grant",
+   "published": "2026-05-01",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 90,
+   "display": "Dillynn Grant",
+   "text": "Won the Level 4 Jump Challenge at the 2026 Champlain Valley Open, May 1, 2026",
+   "source": "Skater Stats",
+   "url": "https://skater-stats.com/dillynn-grant",
+   "published": "2026-05-01",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 167,
@@ -602,18 +686,6 @@
    "place_src": "text"
   },
   {
-   "di": 218,
-   "display": "Luann Bailey",
-   "text": "Runs Grace and Liliko'i, a polymer clay earrings business in Williston, VT, sold at stores around Chittenden County including Vivid Coffee, Apr 2024",
-   "source": "WCAX",
-   "url": "https://gray-wcax-prod.cdn.arcpublishing.com/2024/04/01/made-vermont-grace-lilikoi/",
-   "published": "2024-04-01",
-   "fresh": false,
-   "pid": "44.4372,-73.0685",
-   "place": "Williston, VT",
-   "place_src": "text"
-  },
-  {
    "di": 552,
    "display": "Kayleigh Clary",
    "text": "Named to SUNY Canton's President's List for Fall 2025 as a Health Care Management student (listed as Kayleigh Peets), Jan 2026 (SUNY Canton)",
@@ -660,6 +732,18 @@
    "pid": "44.5956,-75.1691",
    "place": "St. Lawrence University",
    "place_src": "text"
+  },
+  {
+   "di": 90,
+   "display": "Dillynn Grant",
+   "text": "Won the Excel Intermediate Women free skate (31.47) at the 2023 Southern Connecticut Open, Apr 21, 2023",
+   "source": "Skater Stats",
+   "url": "https://skater-stats.com/dillynn-grant",
+   "published": "2023-04-21",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 82,
@@ -18024,6 +18108,18 @@
    "pid": "44.7472,-74.9900",
    "place": "Norwood",
    "place_src": "text"
+  },
+  {
+   "di": 596,
+   "display": "Owen Kennedy",
+   "text": "Listed the rental at 1001 Congress St, Unit 2, Schenectady, NY at $1,200/month with Empire Real Estate Firm, Dec 2026 (Compass)",
+   "source": "Compass",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 596,
