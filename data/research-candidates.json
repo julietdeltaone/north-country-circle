@@ -27705,6 +27705,241 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261228-kale-hitchman-kale-hitchman-pursued-cvsa-instructo",
+   "name": "kale_hitchman",
+   "display": "Kale Hitchman",
+   "run_date": "2026-12-28",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Kale Hitchman was listed for CVSA Instructor Certification (NASI Part B) from New York and for an Instructor Qualification exam on October 21, 2026, with Brian Constantineau as second student.",
+   "file_text": "Kale Hitchman pursued CVSA instructor qualification in October 2026, listed for Instructor Certification (NASI Part B) from New York.",
+   "source": "Commercial Vehicle Safety Alliance",
+   "url": "https://cvsa.org/view/instructor-certification-course-attendance-request",
+   "anchors": [
+    "Kale Hitchman of New York"
+   ],
+   "quote": "Kale | Hitchman | New York | Instructor Certification | NASI Part B",
+   "missing_gate": "The CVSA pages name Kale Hitchman and New York but do not state his employer (New York State Police), town (Colton), or school, so the listing cannot yet be tied to this profile with two anchors.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 20,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261228-meggreg4-placed-3rd-in-the-women-s-50-59-divi",
+   "name": "meggreg4",
+   "display": "Meg Lapinski",
+   "run_date": "2026-12-28",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Meg Lapinski, age 54, placed 3rd in the Female 50-59 division of the Maple Run 5K in Canton, NY (30:58.6).",
+   "file_text": "Placed 3rd in the women's 50-59 division at the Maple Run 5K in Canton (30:58.6)",
+   "source": "Underdog Race Timing (Maple Run 5K results)",
+   "url": "https://uploads.documents.cimpress.io/v1/uploads/8c78294c-5629-49c2-9af6-49deadb8a1d1~110/original?tenant=vbu-digital",
+   "anchors": [
+    "Name and age only on the results sheet"
+   ],
+   "quote": "3  150 MEG LAPINSKI  30:58.6  9:59 54  F  3rd Female 50-59",
+   "missing_gate": "The results sheet gives only a name and age with no city or other anchor tying this runner to the Canton / Christian Fellowship Center Meg Lapinski, and the document carries no race date.",
+   "confidence": 35,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 12,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261228-sf-rumbidzai-mushamba-rumbidzai-mushamba-served-as-a-gradu",
+   "name": "sf:rumbidzai-mushamba",
+   "display": "Rumbidzai Mushamba",
+   "run_date": "2026-12-28",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "Her own ORCID profile lists Graduate Research Assistant roles (Data Analysis, Coulter School of Engineering; Bioinformatics & Metagenomics, Biology, Jan 2025\u2013May 2026) and a poster at the 2026 Capital Region College Poster Expo in April 2026.",
+   "file_text": "Rumbidzai Mushamba served as a Graduate Research Assistant in data analysis and in bioinformatics and metagenomics at Clarkson from 2025 to 2026, and presented a poster at the 2026 Capital Region College Poster Expo.",
+   "source": "ORCID \u2014 Rumbidzai Nyaradzo Mushamba",
+   "url": "",
+   "anchors": [
+    "Clarkson University student on file"
+   ],
+   "quote": "",
+   "missing_gate": "These roles and the poster expo appear only on her own self-curated ORCID profile (source listed as herself) and no independent page opened in this run verified them, so they failed verification for filing.",
+   "confidence": 50,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 5,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261228-jamesondunphey-jameson-dunphey-contributed-music-to",
+   "name": "jamesondunphey",
+   "display": "Jameson Dunphey",
+   "run_date": "2026-12-28",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "Jameson Dunphey contributed music to a Composers Secret Santa event featured in a Ben Berkenbosch video",
+   "file_text": "Jameson Dunphey contributed music to a Composers Secret Santa event featured in a Ben Berkenbosch video.",
+   "source": "YouTube",
+   "url": "",
+   "anchors": [
+    "Name tied to music only"
+   ],
+   "quote": "Music by: Ben Berkenbosch -    / @benberkenboschmusic Rapha\u00eblle -    / @awilan789 Ilay Skripch -   / ilayskripch Jameson Dunphey -   / jamesondunphey",
+   "missing_gate": "No fileable page was opened for this lead because the search result tied the name only to music, with no second profile anchor such as Madrid, New York or Christian Fellowship Center to confirm this is the same Jameson Dunphey.",
+   "confidence": 35,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 10,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261228-jalesturkishdelights-jale-hosted-guests-who-came-to-visit",
+   "name": "jalesturkishdelights",
+   "display": "Jale -",
+   "run_date": "2026-12-28",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "Jale was hosting guests in Bursa and described Bursa in connection with a village breakfast visit",
+   "file_text": "Jale hosted guests who came to visit her city of Bursa for a few days.",
+   "source": "Jale's Turkish Delights",
+   "url": "",
+   "anchors": [
+    "Jale's Turkish Delights, her own site"
+   ],
+   "quote": "Recently while hosting guests who came to visit my lovely city of Bursa for a few days I took them to Misi K\u00f6y\u00fc for a village breakfast (serpme kahvalt\u0131).",
+   "missing_gate": "This claim was not filed because the only source found was Jale's own site, which is self-reported only, and no independent page opened tied her to Bursa as a home base rather than Istanbul.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 10,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261228-gab20n-gabriela-melendez-serves-in-the-u-s",
+   "name": "gab20n",
+   "display": "Gabriela Melendez",
+   "run_date": "2026-12-28",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "Gabriela Melendez serves in the U.S. Army",
+   "file_text": "Gabriela Melendez serves in the U.S. Army.",
+   "source": "",
+   "url": "",
+   "anchors": [
+    "No second anchor found"
+   ],
+   "quote": "",
+   "missing_gate": "This already-on-file claim failed verification in this run because no page was opened that tied a Gabriela Melendez to the U.S. Army with a second profile anchor; search results were for other Gabriela Melendezes in communications, health and school contexts with no Army link.",
+   "confidence": 20,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 6,
+    "detail": 6
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261228-jdmeyers-jd-meyers-productions-carries-a-5-0",
+   "name": "jdmeyers_",
+   "display": "JD Meyers",
+   "run_date": "2026-12-28",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "Zola search listings now show JD Meyers Productions at 5.0 stars across 20 reviews, up from the 19 reviews already on file.",
+   "file_text": "JD Meyers Productions carries a 5.0-star rating across 20 reviews on Zola.",
+   "source": "Zola",
+   "url": "",
+   "anchors": [
+    "JD Meyers Productions, Potsdam wedding videography"
+   ],
+   "quote": "",
+   "missing_gate": "Failed verification for filing: the 20-review count was seen only on a Zola vendor search/aggregator page opened in this run, with no independent non-aggregator source page opened tying JD Meyers in Potsdam to the new count.",
+   "confidence": 45,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 10,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261228-sf-ann-parow-mackey-graduated-from-sauquoit-valley-senio",
+   "name": "sf:ann-parow-mackey",
+   "display": "Ann Parow Mackey",
+   "run_date": "2026-12-28",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "Ann (Parow) Mackey signed a June 11, 2020 condolence as 'Class of '92' of Sauquoit Valley Central School, recalling its Peer Counseling Group 'Friend to Friend' and a senior trip to Washington DC",
+   "file_text": "Graduated from Sauquoit Valley Senior High School with the Class of 1992",
+   "source": "Owens-Pavlot & Rogers Funeral Service",
+   "url": "",
+   "anchors": [
+    "Sauquoit Valley and the Parow name"
+   ],
+   "quote": "Sincerely, Ann (Parow) Mackey Class of '92",
+   "missing_gate": "The only source found is her own self-written condolence post on the funeral home tribute page, so the Class of 1992 detail failed independent verification and was not opened as a fileable source",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 30,
+    "source": 10,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "2020-06-11",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261228-ig-jlevens18-graduated-from-avon-central-high-sch",
+   "name": "ig:jlevens18",
+   "display": "Joye Levendusky",
+   "run_date": "2026-12-28",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "Graduated from Avon Central High School in Avon, New York in 2018, per a researched Women's Wrestling Club wrestler profile updated Oct 10, 2026",
+   "file_text": "Graduated from Avon Central High School in Avon, New York in 2018",
+   "source": "Women's Wrestling Club",
+   "url": "https://womenswrestlingclub.com/wrestlers/joye-levendusky",
+   "anchors": [
+    "Avon, New York hometown (on file)",
+    "Southern Oregon University (profile header lists Avon Central HS and Southern Oregon University)"
+   ],
+   "quote": "Joye Levendusky graduated from Avon Central in Avon, New York, in 2018.",
+   "missing_gate": "This follows from what is already on Joye's record, but the 2018 Avon Central graduation itself is confirmed by one profile page only, so I want you to decide.",
+   "confidence": 78,
+   "confidence_parts": {
+    "detail": 15,
+    "identity": 45,
+    "source": 18
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
