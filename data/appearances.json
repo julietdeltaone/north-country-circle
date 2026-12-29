@@ -1,65 +1,29 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1909,
-  "dated": 86,
-  "undated": 1823,
-  "placed": 1724,
-  "unplaced": 185,
+  "total": 1904,
+  "dated": 80,
+  "undated": 1824,
+  "placed": 1718,
+  "unplaced": 186,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 34,
-  "brief_standalone": 53,
+  "brief_standalone": 47,
   "brief_unresolved": 1
  },
  "items": [
   {
-   "di": 286,
-   "display": "Rick Sinclair",
-   "text": "Preached 'Heaven's Response to the Glory of God' at Christian Fellowship Center, Dec 20, 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-12-20-heavens-response-to-the-glory-of-god/transcript.txt",
-   "published": "2026-12-20",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
-  },
-  {
-   "di": 286,
-   "display": "Rick Sinclair",
-   "text": "Preached 'The Wise Men: Seeking the King and Walking in Divine Intervention' at Christian Fellowship Center, Dec 13, 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-12-13-the-wise-men-seeking-the-king-and-walking-in-divine-intervention/transcript.txt",
-   "published": "2026-12-13",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
-  },
-  {
-   "di": 90,
-   "display": "Dillynn Grant",
-   "text": "Placed second in the Level 5 Spins Challenge (22.64) at the 40th Snowflake Invitational in Potsdam, Dec 12, 2026",
-   "source": "Skater Stats",
-   "url": "https://skater-stats.com/dillynn-grant",
-   "published": "2026-12-12",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam",
-   "place_src": "text"
-  },
-  {
-   "di": 286,
-   "display": "Rick Sinclair",
-   "text": "Preached 'Faithful Service in the Shadow of Disappointment' at Christian Fellowship Center, Dec 6, 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-12-06-faithful-service-in-the-shadow-of-disappointment/transcript.txt",
-   "published": "2026-12-06",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
+   "di": 27,
+   "display": "Aeriel Skinner",
+   "text": "Won gold in Women's Trap Team and gold in Mixed Team Trap, equaling the world record with 37 of 40 targets, at the 2026 Championship of the Americas in Lima, Peru, Nov 21-Dec 1, 2026",
+   "source": "USA Shooting",
+   "url": "https://usashooting.org/usa-shooting-earns-eight-la28-olympic-quotas-and-35-medals-in-lima/",
+   "published": "2026-12-09",
+   "fresh": true,
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 719,
@@ -338,18 +302,6 @@
    "place_src": "text"
   },
   {
-   "di": 613,
-   "display": "Rumbidzai Mushamba",
-   "text": "Co-authored a Genome Biology and Evolution journal article with Beata Moyo-Heath, Gracious Chigome, Chimaroke Onyeaghala, Susan F. Bailey and Annette Rowe, Oct 2026 (ORCID)",
-   "source": "ORCID",
-   "url": "https://orcid.org/0000-0002-2294-1229",
-   "published": "2026-10-01",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
-  },
-  {
    "di": 719,
    "display": "Raedyn Spademan",
    "text": "Recorded a hat trick in Clarkson's 8-1 win over RIT at Cheel Arena, Sep 26, 2026 (Clarkson University Athletics)",
@@ -372,18 +324,6 @@
    "pid": "43.0019,-75.2731",
    "place": "Sauquoit, NY",
    "place_src": "profile"
-  },
-  {
-   "di": 362,
-   "display": "Jonathan Puglia",
-   "text": "Launched a sermon series through the book of Revelation at Christian Fellowship Center Moira, starting Jun 28, 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-06-28-the-revelation-of-jesus-christ/transcript.txt",
-   "published": "2026-06-28",
-   "fresh": false,
-   "pid": "44.8131,-74.5419",
-   "place": "Moira",
-   "place_src": "text"
   },
   {
    "di": 97,
@@ -432,30 +372,6 @@
    "pid": "",
    "place": "",
    "place_src": ""
-  },
-  {
-   "di": 90,
-   "display": "Dillynn Grant",
-   "text": "Won the Level 4 Spin Challenge at the 2026 Champlain Valley Open, May 1, 2026",
-   "source": "Skater Stats",
-   "url": "https://skater-stats.com/dillynn-grant",
-   "published": "2026-05-01",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
-  },
-  {
-   "di": 90,
-   "display": "Dillynn Grant",
-   "text": "Won the Level 4 Jump Challenge at the 2026 Champlain Valley Open, May 1, 2026",
-   "source": "Skater Stats",
-   "url": "https://skater-stats.com/dillynn-grant",
-   "published": "2026-05-01",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
   },
   {
    "di": 167,
@@ -527,6 +443,18 @@
    "fresh": false,
    "pid": "44.9281,-74.8919",
    "place": "Massena, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 520,
+   "display": "Jaime Bicknell",
+   "text": "Elected ACAPT Nominating Committee Member, assuming the role Oct 16, 2025 (American Council of Academic Physical Therapy)",
+   "source": "American Council of Academic Physical Therapy",
+   "url": "https://acapt.org/news/news-detail/2025/08/11/acapt-introduces-new-leaders",
+   "published": "2025-08-11",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
    "place_src": "profile"
   },
   {
@@ -732,18 +660,6 @@
    "pid": "44.5956,-75.1691",
    "place": "St. Lawrence University",
    "place_src": "text"
-  },
-  {
-   "di": 90,
-   "display": "Dillynn Grant",
-   "text": "Won the Excel Intermediate Women free skate (31.47) at the 2023 Southern Connecticut Open, Apr 21, 2023",
-   "source": "Skater Stats",
-   "url": "https://skater-stats.com/dillynn-grant",
-   "published": "2023-04-21",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
   },
   {
    "di": 82,
@@ -959,6 +875,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 279,
+   "display": "Philip Lloyd Paige",
+   "text": "Member of the St. Lawrence County Historical Association Board of Trustees and co-owner of Madrid Mercantile, a kayak rental and antique store in Madrid, Mar 2019",
+   "source": "New York Almanack",
+   "url": "https://www.newyorkalmanack.com/2019/03/ogdens-of-ogdensburg-topic-of-brown-bag-lunch/",
+   "published": "2019-03-19",
+   "fresh": false,
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid",
    "place_src": "text"
   },
   {
@@ -19818,6 +19746,18 @@
    "display": "Rumbidzai Mushamba",
    "text": "Co-authored \"Spatial Visualization Gains by Mode in Lower-PSVT:R First-Year Engineers,\" presented at the ASEE 2026 conference, Jun 2026 (University of Cincinnati)",
    "source": "University of Cincinnati",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 613,
+   "display": "Rumbidzai Mushamba",
+   "text": "Co-authored a Genome Biology and Evolution journal article with Beata Moyo-Heath, Gracious Chigome, Chimaroke Onyeaghala, Susan F. Bailey and Annette Rowe, Oct 2026 (ORCID)",
+   "source": "ORCID",
    "url": "",
    "published": "",
    "fresh": false,
