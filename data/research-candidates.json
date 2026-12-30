@@ -27966,6 +27966,111 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261229-marissa-carl-program-administration-coordinator-a",
+   "name": "sf:marissa-carl",
+   "display": "Marissa Carl",
+   "run_date": "2026-12-29",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Marissa Carl works as a Program Administration Coordinator at United South End Settlements, a nonprofit in Boston, Massachusetts, according to ZoomInfo's employee directory.",
+   "file_text": "Program Administration Coordinator at United South End Settlements, Boston",
+   "source": "ZoomInfo",
+   "url": "https://www.zoominfo.com/pic/united-south-end-settlements/39584091",
+   "anchors": [
+    "Name only — the listing ties her to no fact on Marissa's record"
+   ],
+   "quote": "Marissa Carl — Program Administration Coordinator — United States, Massachusetts, Boston",
+   "missing_gate": "The listing names a Marissa Carl in Boston, but nothing on it ties her to Mount Holyoke, Houston, or Rochester Regional Health, so I am not sure it is her.",
+   "confidence": 26,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 8,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261229-rachelle-amo-board-member-of-onechild-onechild-gl",
+   "name": "ig:amotwinsmom",
+   "display": "Rachelle Amo",
+   "run_date": "2026-12-29",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "OneChild, a child sponsorship charity in Colorado Springs, lists a Rachelle Amo as a member of its board on its leadership page. A tax filing index lists a Rachelle Amo as a director of the same charity.",
+   "file_text": "Board member of OneChild (OneChild Global), Colorado Springs",
+   "source": "OneChild",
+   "url": "https://onechild.org/about/leadership/",
+   "anchors": [
+    "Name only — neither page ties her to Ogdensburg or her literacy work"
+   ],
+   "quote": "Scott Todd, President, Laura Fisher, Treasurer, Yupin Lee, Secretary, Stephen J. Komanapalli, Member, Rachelle Amo, Member, Michelle Tolentino, Member",
+   "missing_gate": "The pages name a Rachelle Amo, but nothing on them ties her to Ogdensburg or the BOCES literacy job on her record, so I am not sure it is her.",
+   "confidence": 42,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 18,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2019-08-28",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261229-bob-dale-elder-at-christian-fellowship-center",
+   "name": "sf:bob-dale",
+   "display": "Bob Dale",
+   "run_date": "2026-12-29",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Christian Fellowship Center sermon transcript from Aug 21, 2024 names a Bob Dale as one of the church's elders, alongside RJ, Steve Glick, and Harry Harmer.",
+   "file_text": "Elder at Christian Fellowship Center, Aug 2024",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/august-21-2024-making-room-for-jesus-at-church/transcript.txt",
+   "anchors": [
+    "Name only — the transcript ties him to none of the facts on Bob's record"
+   ],
+   "quote": "So if you're an elder, could you stand up? RJ, Bob Dale, Steve Glick, Harry Harmer.",
+   "missing_gate": "The transcript names a Bob Dale as an elder, but nothing on it ties him to the TESOL or Albany facts on his record, so I am not sure it is him.",
+   "confidence": 42,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 20,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2024-08-21",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261229-jennifer-gallagher-moore-interim-director-of-obstetrics-at-ca",
+   "name": "sf:jennifer-gallagher-moore",
+   "display": "Jennifer Gallagher Moore",
+   "run_date": "2026-12-29",
+   "run_label": "Compounding lane",
+   "category": "source",
+   "claim": "A Rochester Regional Health article about the Cuddles infant protection system at Canton-Potsdam Hospital quotes Jennifer L. Moore, RN, CCRN, as the hospital's Interim Director of Obstetrics.",
+   "file_text": "Interim Director of Obstetrics at Canton-Potsdam Hospital",
+   "source": "Rochester Regional Health",
+   "url": "https://www.rochesterregional.org/hub/cph-babies-receive-cuddles-protection",
+   "anchors": [
+    "Canton-Potsdam Hospital, where her record already places her as Director of Critical Care",
+    "RN and CCRN nursing credentials"
+   ],
+   "quote": "“We are thrilled to have an additional layer of protection for our patients,” stated CPH Interim Director of Obstetrics Jennifer L. Moore, RN, CCRN.",
+   "missing_gate": "This follows from something already on Jennifer's record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 70,
+   "confidence_parts": {
+    "identity": 38,
+    "source": 22,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
