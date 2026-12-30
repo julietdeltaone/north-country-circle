@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -28067,6 +28067,242 @@
     "identity": 38,
     "source": 22,
     "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-jared-thibodeau-engaged-to-maggie-ecker-announced-ju",
+   "name": "sf:jared-thibodeau",
+   "display": "Jared Thibodeau",
+   "run_date": "2026-12-30",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "A Christian Fellowship Center sermon transcript from June 30, 2019 says Jared Thibodeau and Maggie Ecker got engaged.",
+   "file_text": "Engaged to Maggie Ecker, announced Jun 2019",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2019-06-30-comparison-trap/transcript.txt",
+   "anchors": [
+    "Name only — the transcript ties him to no fact on Jared's record"
+   ],
+   "quote": "Jared and Maggie got engaged. If you know Jared Thibodeau and Maggie Ecker, they got engaged.",
+   "missing_gate": "This is about Jared's family life, so I always check with you first.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 18,
+    "detail": 7
+   },
+   "fields": {},
+   "published": "2019-06-30",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-ticia-cudjoe-treasury-committee-intern-national-a",
+   "name": "sf:ticia-cudjoe",
+   "display": "Ticia Cudjoe",
+   "run_date": "2026-12-30",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Syracuse University's Whitman School 2024-25 Orange Accounting News lists a Ticia Cudjoe, class of 2028, as a treasury committee intern for the National Association of Black Accountants chapter officers.",
+   "file_text": "Treasury committee intern, National Association of Black Accountants chapter, Syracuse University Whitman School, 2024-25",
+   "source": "Syracuse University Whitman School of Management",
+   "url": "https://whitman.syracuse.edu/about/whitman-publications/2024-25-orange-accounting-news",
+   "anchors": [
+    "Syracuse, New York, where Ticia's record places her"
+   ],
+   "quote": "Ticia Cudjoe m’28, treasury committee intern",
+   "missing_gate": "The page names a Ticia Cudjoe at Syracuse, but nothing on it ties her to the Army service on her record, so I am not sure it is her.",
+   "confidence": 38,
+   "confidence_parts": {
+    "identity": 14,
+    "source": 16,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-katie-mcgrath-registered-music-therapist-mt-bc-in",
+   "name": "ct:katie mcgrath",
+   "display": "Katie McGrath",
+   "run_date": "2026-12-30",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "The federal NPI registry lists a Katherine Rose McGrath in Rochester, New York, registered as a music therapist (MT-BC) on September 30, 2024.",
+   "file_text": "Registered music therapist (MT-BC) in Rochester, New York, Sep 2024",
+   "source": "NPPES NPI Registry",
+   "url": "https://npiregistry.cms.hhs.gov/provider-view/1518785401",
+   "anchors": [
+    "Rochester, New York, where Katie's record places her"
+   ],
+   "quote": "KATHERINE ROSE MCGRATH MT-BC",
+   "missing_gate": "The registry names a Katherine Rose McGrath in Rochester, but nothing on it ties her to the facts on Katie's record, so I am not sure it is her.",
+   "confidence": 30,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 14,
+    "detail": 6
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-timothy-kunkle-aaoms-resident-travel-award-recipien",
+   "name": "ct:timothy kunkle",
+   "display": "Timothy Kunkle",
+   "run_date": "2026-12-30",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "The Osteo Science Foundation lists a Timothy Kunkle of New York, New York, at Columbia University and NY Presbyterian, as an AAOMS Resident Travel Award recipient in February 2018.",
+   "file_text": "AAOMS Resident Travel Award recipient, Columbia University / NY Presbyterian, Feb 2018",
+   "source": "Osteo Science Foundation",
+   "url": "https://www.osteoscience.org/research-grant-programs/grant-recipients/resident-travel-award-recipients/",
+   "anchors": [
+    "Name only — Timothy's record has no facts on file to tie to"
+   ],
+   "quote": "Timothy Kunkle, New York , NY, Columbia University/ NY Presbyterian Hospital",
+   "missing_gate": "Timothy's record has no facts on file, and the page shows no North Country tie, so I am not sure it is him.",
+   "confidence": 18,
+   "confidence_parts": {
+    "identity": 4,
+    "source": 10,
+    "detail": 4
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-scott-hanlin-firefighter-with-the-boardman-ohio-f",
+   "name": "sf:scott-hanlin",
+   "display": "Scott Hanlin",
+   "run_date": "2026-12-30",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A May 2013 Vindicator report names a Scott Hanlin as a Boardman, Ohio firefighter who helped treat a patient with an AED and received an EMS Star of Life award.",
+   "file_text": "Firefighter with the Boardman, Ohio Fire Department; EMS Star of Life award, May 2013",
+   "source": "The Vindicator",
+   "url": "https://vindyarchives.com/news/2013/may/15/couple-firefighters-to-receive-award/",
+   "anchors": [
+    "Firefighter work only — the page shows no Northpole Fire Company or New York tie"
+   ],
+   "quote": "Capt. Brian Barber and firefighters Jon Lewis, Jeff Gallimore and Scott Hanlin then treated Hadley with an automated external defibrillator, or an AED.",
+   "missing_gate": "The page names a Scott Hanlin as an Ohio firefighter, but nothing on it ties him to Northpole Fire Company or New York, so I am not sure it is him.",
+   "confidence": 28,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 14,
+    "detail": 6
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-michelle-chartier-family-physician-do-at-munson-health",
+   "name": "sf:michelle-chartier",
+   "display": "Michelle Chartier",
+   "run_date": "2026-12-30",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Munson Healthcare announcement says a Michelle Chartier, DO, joined Little Traverse Primary Care in Harbor Springs, Michigan, as a family physician in October 2024.",
+   "file_text": "Family physician (DO) at Munson Healthcare Little Traverse Primary Care, Harbor Springs, Michigan, Oct 2024",
+   "source": "Munson Healthcare",
+   "url": "https://myemail.constantcontact.com/10-31-2024---SkeleTOUR-Winner--Cancer-Prevention-Resources--Thanksgiving-Planning.html?aid=nuf-KEc1U7k&soid=1111404533091",
+   "anchors": [
+    "Name only — the Michigan doctor's schools and job match nothing on Michelle's record"
+   ],
+   "quote": "Munson Healthcare is pleased to welcome Michelle Chartier, DO, to the Little Traverse Primary Care team.",
+   "missing_gate": "The announcement names a Michelle Chartier who is a doctor in Michigan, but Michelle's record is a nurse in North Bangor, so I am not sure it is her.",
+   "confidence": 16,
+   "confidence_parts": {
+    "identity": 3,
+    "source": 9,
+    "detail": 4
+   },
+   "fields": {},
+   "published": "2024-10-31",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-bartlomiej-brodzki-employed-by-new-york-military-and-na",
+   "name": "sf:bartlomiej-brodzki",
+   "display": "Bartlomiej Brodzki",
+   "run_date": "2026-12-30",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "GovSalaries lists a Bartlomiej Brodzki as a New York Military and Naval Affairs employee in 2025, but the page cuts off his job title.",
+   "file_text": "Employed by New York Military and Naval Affairs, 2025",
+   "source": "GovSalaries",
+   "url": "https://govsalaries.com/salaries/NY/military-and-naval-affairs?page=165",
+   "anchors": [
+    "New York Military and Naval Affairs, which fits the Army tie on Bartlomiej's record"
+   ],
+   "quote": "| 2025 E Military and Naval Affairs | Bartlomiej Brodzki B | 2025 | E | Military and Naval Affairs |",
+   "missing_gate": "The listing names a Bartlomiej Brodzki, but it shows no Watertown or Fort Drum tie and cuts off his job title, so I am not sure it is him.",
+   "confidence": 32,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 10,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-eli-larson-played-for-fort-hays-state-in-2025-2",
+   "name": "sf:eli-larson",
+   "display": "Eli Larson",
+   "run_date": "2026-12-30",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "ScoutBasketball's page for Eli Larson lists a 2025-26 season at Fort Hays State, but Fort Hays State's own roster names that player Eli Lawson, from Bennington, Kansas. A line on Eli's record crediting him with Fort Hays State in 2025-26 came from this page and looks wrong.",
+   "file_text": "Played for Fort Hays State in 2025-26",
+   "source": "ScoutBasketball",
+   "url": "https://scoutbasketball.com/player/eli-larson",
+   "anchors": [
+    "SUNY Canton seasons on the same page are Eli's",
+    "Fort Hays State matches nothing on Eli's record"
+   ],
+   "quote": "| NCAA DIV. II 2025-2026 | FORT HAYS STATE |",
+   "missing_gate": "I could not double-check this against Fort Hays State's own roster, which names a different player, so I want you to decide.",
+   "confidence": 20,
+   "confidence_parts": {
+    "identity": 6,
+    "source": 6,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-elena-trempe-placed-20th-in-the-women-s-60-hurdle",
+   "name": "ct:elena trempe",
+   "display": "Elena Trempe",
+   "run_date": "2026-12-30",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "TFRRS lists an Elena Trempe of St. Lawrence in the Women's 60 Hurdles preliminaries at the Utica Winter Opener, in 20th place, but the results row is garbled and the page shows no meet date.",
+   "file_text": "Placed 20th in the Women's 60 Hurdles preliminaries at the Utica Winter Opener for St. Lawrence",
+   "source": "TFRRS",
+   "url": "https://tfrrs.org/results/87987/5352459/Utica_Winter_Opener/Womens-60-Hurdles",
+   "anchors": [
+    "St. Lawrence University team on the results page",
+    "Women's track and field, 60 hurdles"
+   ],
+   "quote": "| 20 | Elena Trempe | SO-2 | St. Lawrence | 10.64 | 11.31 | 14.59 | 8.15 | 11.43 | 12.67 |",
+   "missing_gate": "I could not double-check the time or date because the results row is garbled, so I want you to decide.",
+   "confidence": 45,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 12,
+    "detail": 8
    },
    "fields": {},
    "published": "",
