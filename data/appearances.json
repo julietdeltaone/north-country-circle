@@ -1,18 +1,30 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1904,
-  "dated": 78,
-  "undated": 1826,
-  "placed": 1719,
-  "unplaced": 185,
+  "total": 1912,
+  "dated": 79,
+  "undated": 1833,
+  "placed": 1726,
+  "unplaced": 186,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 34,
-  "brief_standalone": 45,
+  "brief_standalone": 46,
   "brief_unresolved": 1
  },
  "items": [
+  {
+   "di": 336,
+   "display": "Emma Gravlin",
+   "text": "Began as a Potsdam Police Officer Trainee on Dec 8, 2026 and was sworn in as a Potsdam Police Department officer on Dec 16, 2026",
+   "source": "ClickNNY",
+   "url": "https://clicknny.com/news/potsdam-police-add-two-officers-with-local-public-safety-experience-nrdx",
+   "published": "2026-12-29",
+   "fresh": true,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
+   "place_src": "text"
+  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -890,6 +902,18 @@
    "place_src": "profile"
   },
   {
+   "di": 600,
+   "display": "Peter Johnson",
+   "text": "Co-inventor on U.S. Patent 9,818,020, 'Fingerprint Pore Analysis for Liveness Detection,' issued Nov 2017, with Clarkson University as applicant (U.S. Patent and Trademark Office)",
+   "source": "U.S. Patent and Trademark Office",
+   "url": "https://patentimages.storage.googleapis.com/82/85/bb/69cf9090f4383d/US9818020.pdf",
+   "published": "2017-11-14",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
    "di": 276,
    "display": "Jeff McGrath",
    "text": "Was President of Nicholville Telephone Company, Inc. in 2017",
@@ -924,18 +948,6 @@
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
    "place_src": "text"
-  },
-  {
-   "di": 547,
-   "display": "Karen Hoover",
-   "text": "Named to NJ Family's 'NJ's Favorite Kids' Docs 2016' list for occupational therapy in Westfield, New Jersey, Oct 2016 (NJ Family)",
-   "source": "NJ Family",
-   "url": "https://www.njfamily.com/njs-favorite-kids-docs-2016-ot-pt-speech-audiology/",
-   "published": "2016-10-31",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
   },
   {
    "di": 409,
@@ -1512,6 +1524,30 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 424,
+   "display": "Alisha Ohl",
+   "text": "Co-PI on a funded Clarkson University Team Science Projects Planning Grant on machine learning and optimal pathways of childhood self-regulation, with PI Ying Zhang (Culture, Family, Child Development Lab)",
+   "source": "Culture, Family, Child Development Lab",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 424,
+   "display": "Alisha Ohl",
+   "text": "Co-PI on a resubmitted National Science Foundation Developmental Sciences proposal on the developmental mechanisms of self-regulation in early life, with PI Ying Zhang (Culture, Family, Child Development Lab)",
+   "source": "Culture, Family, Child Development Lab",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 424,
@@ -7384,6 +7420,18 @@
   {
    "di": 711,
    "display": "Eli Larson",
+   "text": "Attended Greenville High School, where he was a three-sport athlete, playing three years of varsity basketball and baseball and two years of varsity football (SUNY Canton Athletics)",
+   "source": "SUNY Canton Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "42.4156,-74.0208",
+   "place": "Greenville",
+   "place_src": "text"
+  },
+  {
+   "di": 711,
+   "display": "Eli Larson",
    "text": "Became a Resident Assistant at SUNY Canton and launched the spiritual club Axios, which hosts worship nights in the Kingston Theater (SUNY Canton)",
    "source": "SUNY Canton",
    "url": "",
@@ -10180,6 +10228,18 @@
   {
    "di": 720,
    "display": "Isa Goettl",
+   "text": "Named a WCHA Scholar-Athlete Award winner for 2026 at Bemidji State (Western Collegiate Hockey Association)",
+   "source": "Western Collegiate Hockey Association",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 720,
+   "display": "Isa Goettl",
    "text": "Played at the University of Minnesota (2023-24) and Bemidji State before Clarkson (hockeydb)",
    "source": "hockeydb",
    "url": "",
@@ -11292,6 +11352,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 717,
+   "display": "Janelle Evans",
+   "text": "Ranked tied 2nd in Women's D1 with 5 power-play goals and tied 1st with 2 empty-net goals in College Hockey Index's First-Half Wrapped 2026-27, through Dec 24, 2026 (College Hockey Index)",
+   "source": "College Hockey Index",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 717,
@@ -13720,6 +13792,18 @@
   {
    "di": 547,
    "display": "Karen Hoover",
+   "text": "Named to NJ Family's 'NJ's Favorite Kids' Docs 2016' list for occupational therapy in Westfield, New Jersey, Oct 2016 (NJ Family)",
+   "source": "NJ Family",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 547,
+   "display": "Karen Hoover",
    "text": "Prepared woodcut prints and monotypes for a Potsdam Public Library art show, Sep 2019 (Courier-Observer)",
    "source": "Courier-Observer",
    "url": "",
@@ -14717,6 +14801,18 @@
    "di": 559,
    "display": "Kwadwo Appiah-Kubi",
    "text": "Led a study published in Methods and Protocols validating the GaitSIT virtual-reality walking-balance assessment in 29 healthy young adults across six sensory conditions. (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 559,
+   "display": "Kwadwo Appiah-Kubi",
+   "text": "Mentored a Clarkson McNair Scholar's summer 2026 virtual-reality research on sensory reweighting in walking balance among healthy older adults (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
    "published": "",
