@@ -2,29 +2,17 @@
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
   "total": 1904,
-  "dated": 80,
-  "undated": 1824,
-  "placed": 1718,
-  "unplaced": 186,
+  "dated": 78,
+  "undated": 1826,
+  "placed": 1719,
+  "unplaced": 185,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 34,
-  "brief_standalone": 47,
+  "brief_standalone": 45,
   "brief_unresolved": 1
  },
  "items": [
-  {
-   "di": 27,
-   "display": "Aeriel Skinner",
-   "text": "Won gold in Women's Trap Team and gold in Mixed Team Trap, equaling the world record with 37 of 40 targets, at the 2026 Championship of the Americas in Lima, Peru, Nov 21-Dec 1, 2026",
-   "source": "USA Shooting",
-   "url": "https://usashooting.org/usa-shooting-earns-eight-la28-olympic-quotas-and-35-medals-in-lima/",
-   "published": "2026-12-09",
-   "fresh": true,
-   "pid": "",
-   "place": "",
-   "place_src": ""
-  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -443,18 +431,6 @@
    "fresh": false,
    "pid": "44.9281,-74.8919",
    "place": "Massena, NY",
-   "place_src": "profile"
-  },
-  {
-   "di": 520,
-   "display": "Jaime Bicknell",
-   "text": "Elected ACAPT Nominating Committee Member, assuming the role Oct 16, 2025 (American Council of Academic Physical Therapy)",
-   "source": "American Council of Academic Physical Therapy",
-   "url": "https://acapt.org/news/news-detail/2025/08/11/acapt-introduces-new-leaders",
-   "published": "2025-08-11",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
    "place_src": "profile"
   },
   {
@@ -878,18 +854,6 @@
    "place_src": "text"
   },
   {
-   "di": 279,
-   "display": "Philip Lloyd Paige",
-   "text": "Member of the St. Lawrence County Historical Association Board of Trustees and co-owner of Madrid Mercantile, a kayak rental and antique store in Madrid, Mar 2019",
-   "source": "New York Almanack",
-   "url": "https://www.newyorkalmanack.com/2019/03/ogdens-of-ogdensburg-topic-of-brown-bag-lunch/",
-   "published": "2019-03-19",
-   "fresh": false,
-   "pid": "44.7497,-75.1282",
-   "place": "Madrid",
-   "place_src": "text"
-  },
-  {
    "di": 118,
    "display": "Julia Fulton",
    "text": "Was a French and political science major at Hope College",
@@ -960,6 +924,18 @@
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
    "place_src": "text"
+  },
+  {
+   "di": 547,
+   "display": "Karen Hoover",
+   "text": "Named to NJ Family's 'NJ's Favorite Kids' Docs 2016' list for occupational therapy in Westfield, New Jersey, Oct 2016 (NJ Family)",
+   "source": "NJ Family",
+   "url": "https://www.njfamily.com/njs-favorite-kids-docs-2016-ot-pt-speech-audiology/",
+   "published": "2016-10-31",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 409,
@@ -10908,6 +10884,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 520,
+   "display": "Jaime Bicknell",
+   "text": "Elected ACAPT Nominating Committee Member, assuming the role Oct 16, 2025 (American Council of Academic Physical Therapy)",
+   "source": "American Council of Academic Physical Therapy",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 520,
@@ -21696,6 +21684,18 @@
    "pid": "44.7472,-74.9900",
    "place": "Norwood, New York",
    "place_src": "text"
+  },
+  {
+   "di": 633,
+   "display": "Thomas Quant",
+   "text": "Now listed as Northern Territory Manager & Engineer at Chimera Integrations, Dec 2026 (Chimera Integrations)",
+   "source": "Chimera Integrations",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.7472,-74.9900",
+   "place": "Norwood, NY",
+   "place_src": "profile"
   },
   {
    "di": 633,
