@@ -9598,6 +9598,32 @@
    "pattern": "milestone",
    "source": "The Art of Wayfaring",
    "url": "https://artofwayfaring.com/travel-blog/olive-harvesting-in-iznik/"
+  },
+  {
+   "anchor": "Chimera Integrations \u00b7 Norwood, NY",
+   "batch": "PM run + compounding lane \u2014 Dec 29, 2026",
+   "display": "Thomas Quant",
+   "fact": "Thomas Quant is now listed as Northern Territory Manager & Engineer at Chimera Integrations, a change from his Business Development Manager / Systems Engineer title on file.",
+   "id": "fi-20261229-sf-thomas-quant-northern-territory-manager",
+   "key": "sf:thomas-quant",
+   "learned": "2026-12-29",
+   "name": "sf:thomas-quant",
+   "pattern": "title_change",
+   "source": "Chimera Integrations",
+   "url": "https://www.chimeraintegrations.com/team"
+  },
+  {
+   "anchor": "Canton-Potsdam Hospital \u00b7 Potsdam, NY",
+   "batch": "PM run + compounding lane \u2014 Dec 29, 2026",
+   "display": "Jennifer Gallagher Moore",
+   "fact": "Jennifer L. Moore, RN, CCRN, was quoted as Canton-Potsdam Hospital's Interim Director of Obstetrics in a Rochester Regional Health article about the Cuddles infant protection system.",
+   "id": "fi-20261229-sf-jennifer-gallagher-moore-interim-director-obstetrics",
+   "key": "sf:jennifer-gallagher-moore",
+   "learned": "2026-12-29",
+   "name": "sf:jennifer-gallagher-moore",
+   "pattern": "title_change",
+   "source": "Rochester Regional Health",
+   "url": "https://www.rochesterregional.org/hub/cph-babies-receive-cuddles-protection"
   }
  ],
  "patterns": {
@@ -9608,6 +9634,6 @@
   "new_credential": "New credential",
   "title_change": "Title change"
  },
- "updated": "2026-11-30",
+ "updated": "2026-12-29",
  "version": 1
 }
