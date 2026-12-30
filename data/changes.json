@@ -1,6 +1,70 @@
 {
  "entries": [
   {
+   "filed": "2026-12-30",
+   "name": "Emma Gravlin",
+   "what": "Began as a Potsdam Police Officer Trainee on Dec 8, 2026 and was sworn in as a Potsdam Police Department officer on Dec 16, 2026",
+   "source": "ClickNNY",
+   "url": "https://clicknny.com/news/potsdam-police-add-two-officers-with-local-public-safety-experience-nrdx",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-30",
+   "name": "Janelle Evans",
+   "what": "Ranked tied 2nd in Women's D1 with 5 power-play goals and tied 1st with 2 empty-net goals in College Hockey Index's First-Half Wrapped 2026-27, through Dec 24, 2026",
+   "source": "College Hockey Index",
+   "url": "https://collegehockeyindex.com/womens-d1/player/3484/wrapped",
+   "novelty": "expands"
+  },
+  {
+   "filed": "2026-12-30",
+   "name": "Alisha Ohl",
+   "what": "Co-PI on a resubmitted National Science Foundation Developmental Sciences proposal on the developmental mechanisms of self-regulation in early life, with PI Ying Zhang",
+   "source": "Culture, Family, Child Development Lab",
+   "url": "https://www.culturefamilylab.org/blank-5",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-30",
+   "name": "Alisha Ohl",
+   "what": "Co-PI on a funded Clarkson University Team Science Projects Planning Grant on machine learning and optimal pathways of childhood self-regulation, with PI Ying Zhang",
+   "source": "Culture, Family, Child Development Lab",
+   "url": "https://www.culturefamilylab.org/blank-5",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-30",
+   "name": "Kwadwo Appiah-Kubi",
+   "what": "Mentored a Clarkson McNair Scholar's summer 2026 virtual-reality research on sensory reweighting in walking balance among healthy older adults",
+   "source": "Clarkson University",
+   "url": "https://clarkson.us/cstep-mcnair/mcnair-scholars",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-30",
+   "name": "Peter Johnson",
+   "what": "Co-inventor on U.S. Patent 9,818,020, 'Fingerprint Pore Analysis for Liveness Detection,' issued Nov 2017, with Clarkson University as applicant",
+   "source": "U.S. Patent and Trademark Office",
+   "url": "https://patentimages.storage.googleapis.com/82/85/bb/69cf9090f4383d/US9818020.pdf",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-30",
+   "name": "Isa Goettl",
+   "what": "Named a WCHA Scholar-Athlete Award winner for 2026 at Bemidji State",
+   "source": "Western Collegiate Hockey Association",
+   "url": "https://wcha.com/sports/2024/2/8/WHOCKEY_0208240312.aspx",
+   "novelty": "new"
+  },
+  {
+   "filed": "2026-12-30",
+   "name": "Eli Larson",
+   "what": "Attended Greenville High School, where he was a three-sport athlete, playing three years of varsity basketball and baseball and two years of varsity football",
+   "source": "SUNY Canton Athletics",
+   "url": "https://rooathletics.com/sports/mens-basketball/roster/eli-larson/7127",
+   "novelty": "new"
+  },
+  {
    "filed": "2026-12-29",
    "name": "Thomas Quant",
    "what": "Now listed as Northern Territory Manager & Engineer at Chimera Integrations, Dec 2026",
@@ -22933,5 +22997,5 @@
    "key": "ig:katerina_islost"
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }
