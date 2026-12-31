@@ -4,7 +4,127 @@
  "items": [
   {
    "date": "2026-12-30",
-   "kind": "hot",
+   "kind": "filed",
+   "display": "Savannah Adams",
+   "text": "Appointed to a 3 hr/day Teacher Aide position at St. Lawrence Central School, effective Sep 1, 2021",
+   "source": "Brasher Falls Central School District",
+   "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/1558466/08-16-2021.min.pdf"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
+   "display": "Stephanie Elisa",
+   "text": "Presented a live exhibition demo of eduMRIsim, with Alexander Raaijmakers and Marcel Breeuwer, at TU/e's Learning and Teaching afternoon, Nov 4, 2026",
+   "source": "Eindhoven University of Technology",
+   "url": "https://www.tue.nl/en/our-university/calendar-and-events/04-11-2026-tue-learning-and-teaching-afternoon"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
+   "display": "Grace Cicchinelli",
+   "text": "Named to St. Lawrence University's Dean's List for Fall 2021",
+   "source": "St. Lawrence University",
+   "url": "http://www.stlawu.edu/offices/academic-affairs/deans-list-fall-2021"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
+   "display": "Grace Cicchinelli",
+   "text": "Named to St. Lawrence University's Dean's List for Spring 2022",
+   "source": "St. Lawrence University",
+   "url": "http://www.stlawu.edu/offices/academic-affairs/deans-list-spring-2022"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
+   "display": "Grace Cicchinelli",
+   "text": "Named to St. Lawrence University's Dean's List for Fall 2022",
+   "source": "St. Lawrence University",
+   "url": "http://www.stlawu.edu/offices/academic-affairs/deans-list-fall-2022"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
+   "display": "Debbie Flack",
+   "text": "SUNY Canton's June 2026 write-up of her President's Meritorious Service Award says she works in the Ready Center, which consists of the Advising, Career Services, and International Programs offices, handles logistics for career fairs and the annual professional clothing fair, and was cited by nominators for prompt, accurate responses to student inquiries and for guiding new students through onboarding",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2026/president-meritorious.php"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
+   "display": "Salako Gbenga Oladoyin",
+   "text": "Co-authored 'Exploring the variation between EC and BC in a variety of locations,' Aerosol and Air Quality Research 12(1), 2012, with P.K. Hopke and others",
+   "source": "Earth Sciences New Zealand | GNS Science",
+   "url": "https://www.gns.cri.nz/about-us/staff-search/perry-davy/"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
+   "display": "Mark Cornett",
+   "text": "Before joining NexID Biometrics in 2011, he was a faculty member and academic programme director at Clarkson University for 13 years; before Clarkson he spent nearly a decade with Hewlett-Packard, and before NexID he gained a decade of general management and start-up experience with Fused Solutions/SpiceCSM",
+   "source": "ScienceDirect",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0969476515301570"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
+   "display": "Mark Cornett",
+   "text": "Was NexID Biometrics' chief operating officer in Dec 2016, when Precise Biometrics acquired the Potsdam company for $3.5 million; five people then worked at NexID, and Potsdam was to become Precise's U.S. headquarters",
+   "source": "North Country Public Radio",
+   "url": "https://www.northcountrypublicradio.org/news/story/33082/20161215/swedish-firm-buys-potsdam-fingerprinting-company-for-3-5m"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
+   "display": "Mark Cornett",
+   "text": "Directed Clarkson University's Interdisciplinary Engineering and Management program in Potsdam, 2003",
+   "source": "Electrical Wholesaling",
+   "url": "https://www.ewweb.com/business-management/article/20918955/hire-education"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
+   "display": "Josiah Martin",
+   "text": "Traveled to Uganda with the Ugandan Water Project",
+   "source": "Ugandan Water Project",
+   "url": "https://ugandanwaterproject.com/2026/11/august-2026/"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
+   "display": "Sara Badeau",
+   "text": "Ran the second leg of Alfred University's 4x100m relay that finished 6th in 54.58 at the Empire 8 Outdoor Track & Field Championships, May 2022",
+   "source": "Alfred University Athletics",
+   "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/alfred.sidearmsports.com/documents/2022/5/7/Empire8_Outdoor_TF_Results_2022.pdf"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
+   "display": "Sara Badeau",
+   "text": "Was a cheerleader at Alfred University, listed among its Saxon pledge members as Sara Badeau '24 (Cheerleading)",
+   "source": "Alfred University Athletics",
+   "url": "https://gosaxons.com/sports/2020/10/28/our-ideals"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
+   "display": "Jennifer-Kevin Blanchard",
+   "text": "Created and maintains a large medicinal plant garden at LSU's Hill Farm and is researching the antifungal properties of native Louisiana plants, work planned as her PhD dissertation, Aug 2024",
+   "source": "Herb Society of America, Baton Rouge Unit",
+   "url": "https://www.hsabr.org/uploads/1/2/5/5/12552641/herbletter_august_2024.pdf"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
+   "display": "Jennifer-Kevin Blanchard",
+   "text": "Presented 'Medicinal Plants and Ethnobotany for Gardeners of the Southeast' at the 23rd annual Baton Rouge Spring Garden Show, Mar 9, 2025",
+   "source": "LSU AgCenter",
+   "url": "https://www.LSUAgCenter.com/articles/page1738080899844"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "filed",
    "display": "Emma Gravlin",
    "text": "Began as a Potsdam Police Officer Trainee on Dec 8, 2026 and was sworn in as a Potsdam Police Department officer on Dec 16, 2026",
    "source": "ClickNNY",
@@ -2281,126 +2401,6 @@
    "text": "Addressed the Village of Canton board's September 22, 2021 cannabis opt-out hearing, saying he had met with Gouverneur and Potsdam officials about state license types",
    "source": "Village of Canton",
    "url": "https://cms3.revize.com/revize/canton/Documents/Goverment/Village Boards And Committees/Village Board/2021/Minutes/2021-09-22-Special-Village-Board-Meeting-Minutes.pdf"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "David Perry",
-   "text": "Competed as an amateur disc golfer (PDGA #60066) from Plattsburgh and placed first in the MA2 Intermediate division at the Spring Sling Battle of Cadyville",
-   "source": "PDGA",
-   "url": "https://www.pdga.com/tour/event/50063"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "Don Gruneisen",
-   "text": "Son of Erwin William Gruneisen and Elaine A. (Reynolds) Gruneisen",
-   "source": "PraBook",
-   "url": "https://prabook.com/web/donald_w.gruneisen/3555294"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "Emily Ramer",
-   "text": "Listed as a Tennessee senior in the Home Life Academy Senior Yearbook, 2018",
-   "source": "Home Life Academy Senior Yearbook",
-   "url": "https://online.flipbuilder.com/prfm/xmqx/files/basic-html/page73.html"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "Emma Morse",
-   "text": "Completed a remote summer internship with the Air Force Research Laboratory in Rome, NY, building a geocoding application, 2020",
-   "source": "SUNY Potsdam",
-   "url": "https://www.potsdam.edu/academics/AAS/depts/CS/EmilyMorse"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "Isreal Tyler",
-   "text": "Listed as a dental hygienist at 4 Commerce Lane in Canton, NY",
-   "source": "Intake.Dental",
-   "url": "https://intake.dental/dentists/ny/canton"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "James Harmer",
-   "text": "Was officially disabled from 2012 to 2018 due to severe epilepsy and underwent brain surgery in 2017, after which he regained his health and independence",
-   "source": "Village",
-   "url": "https://village.ai/person/james-harmer-MTUxODY3NDc4"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "Jamie Sinclair",
-   "text": "Jamie Sinclair and his wife Katie had a baby in Nov 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-11-22-a-thankful-heart/transcript.txt"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "Jenna Moulton",
-   "text": "Inducted into Sigma Theta Tau by VCU School of Nursing's Gamma Omega Chapter on Nov 13, 2013",
-   "source": "VCU School of Nursing News Archive",
-   "url": "https://blogs.vcu.edu/nursing/2013/11/19/sigma-theta-tau-inducts-67-new-members/"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "Jillian Chapman",
-   "text": "Practices as a physician assistant, PA-C, with Colorado Surgical Affiliates in Grand Junction, Colorado",
-   "source": "Colorado Surgical Affiliates",
-   "url": "https://www.coloradosurgeons.com/copy-of-kristen-ohe-md-2"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "Kara Ferguson",
-   "text": "Spotlighted as a graduate adjunct educator by Clarkson University Graduate School, Nov 2026",
-   "source": "Clarkson University Graduate School (LinkedIn)",
-   "url": "https://www.linkedin.com/posts/clarkson-university-graduate-school_where-my-degree-took-me-thanks-to-clarkson-activity-7533241850443264001-bXoL"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "Kevin Daniels",
-   "text": "Owner of Tactics Games, LLC in Potsdam since May 2016",
-   "source": "FINRA BrokerCheck",
-   "url": "https://files.brokercheck.finra.org/individual/individual_5951043.pdf"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "Maddy Cusworth",
-   "text": "Named to SUNY Canton's President's List for Spring 2024 as an Individual Studies student",
-   "source": "SUNY Canton",
-   "url": ""
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "Maya M. Atchan",
-   "text": "Authored a Perficient blog post on real-time journeys in Dynamics 365, Dec 2025",
-   "source": "Perficient Blogs",
-   "url": "https://blogs.perficient.com/what-makes-real-time-journeys-in-dynamics-365-so-powerful/"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "Michelle Chartier",
-   "text": "Family physician (DO) at Munson Healthcare Charlevoix Hospital in Michigan, with a medical degree from A.T. Still University",
-   "source": "WebMD",
-   "url": "https://doctor.webmd.com/doctor/michelle-chartier-4e9927df-fb7e-4c8d-a39d-0a6848571b61-overview"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "filed",
-   "display": "Nanette Yervasi Holt",
-   "text": "Listed as Medical Support Staff at Potsdam Central Schools in 2026",
-   "source": "GovSalaries",
-   "url": "https://govsalaries.com/salaries/NY/potsdam-central-schools?page=2"
   }
  ]
 }
