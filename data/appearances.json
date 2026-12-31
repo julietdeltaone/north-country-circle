@@ -1,28 +1,28 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1943,
-  "dated": 84,
-  "undated": 1859,
-  "placed": 1754,
+  "total": 1944,
+  "dated": 81,
+  "undated": 1863,
+  "placed": 1755,
   "unplaced": 189,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 37,
-  "brief_standalone": 48,
+  "brief_attached": 36,
+  "brief_standalone": 46,
   "brief_unresolved": 1
  },
  "items": [
   {
    "di": 336,
    "display": "Emma Gravlin",
-   "text": "Began as a Potsdam Police Officer Trainee on Dec 8, 2026 and was sworn in as a Potsdam Police Department officer on Dec 16, 2026",
+   "text": "Worked more than two years dispatching for SUNY Potsdam University Police and as a full-time security officer at Clarkson University before becoming a Potsdam Police officer, Dec 2026",
    "source": "ClickNNY",
    "url": "https://clicknny.com/news/potsdam-police-add-two-officers-with-local-public-safety-experience-nrdx",
    "published": "2026-12-29",
-   "fresh": true,
+   "fresh": false,
    "pid": "44.6698,-74.9818",
-   "place": "Potsdam",
+   "place": "SUNY Potsdam",
    "place_src": "text"
   },
   {
@@ -110,18 +110,6 @@
    "place_src": "profile"
   },
   {
-   "di": 180,
-   "display": "Josiah Martin",
-   "text": "Traveled to Uganda with the Ugandan Water Project",
-   "source": "Ugandan Water Project",
-   "url": "https://ugandanwaterproject.com/2026/11/august-2026/",
-   "published": "2026-11-12",
-   "fresh": false,
-   "pid": "44.8131,-74.5419",
-   "place": "Moira, NY",
-   "place_src": "profile"
-  },
-  {
    "di": 212,
    "display": "Liam Miller-Lynch",
    "text": "Recorded one solo tackle, for a 3-yard loss, for St. Lawrence in its game against Buffalo State in Canton on Nov 7, 2026",
@@ -132,18 +120,6 @@
    "pid": "44.5956,-75.1691",
    "place": "Canton",
    "place_src": "text"
-  },
-  {
-   "di": 627,
-   "display": "Stephanie Elisa",
-   "text": "Presented a live exhibition demo of eduMRIsim, with Alexander Raaijmakers and Marcel Breeuwer, at TU/e's Learning and Teaching afternoon, Nov 4, 2026 (Eindhoven University of Technology)",
-   "source": "Eindhoven University of Technology",
-   "url": "https://www.tue.nl/en/our-university/calendar-and-events/04-11-2026-tue-learning-and-teaching-afternoon",
-   "published": "2026-11-04",
-   "fresh": false,
-   "pid": "52.0907,5.1214",
-   "place": "Utrecht",
-   "place_src": "profile"
   },
   {
    "di": 322,
@@ -362,18 +338,6 @@
    "place_src": "text"
   },
   {
-   "di": 688,
-   "display": "Debbie Flack",
-   "text": "SUNY Canton's June 2026 write-up of her President's Meritorious Service Award says she works in the Ready Center, which consists of the Advising, Career Services, and International Programs offices, handles logistics for career fairs and the annual professional clothing fair, and was cited by nominators for prompt, accurate responses to student inquiries and for guiding new students through onboarding (SUNY Canton)",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2026/president-meritorious.php",
-   "published": "2026-06-11",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
-   "place_src": "text"
-  },
-  {
    "di": 266,
    "display": "Nevaeh Phillips",
    "text": "Won the Texas UIL 6A Division II state championship with Katy High School, May 30, 2026",
@@ -422,6 +386,18 @@
    "place_src": ""
   },
   {
+   "di": 734,
+   "display": "Patrick Wilbur",
+   "text": "Hologram released Conductor, its SIM orchestration tool for IoT fleets, Apr 2026, with him quoted as Cofounder and CTO (GlobeNewswire)",
+   "source": "GlobeNewswire",
+   "url": "https://www.GlobeNewsWire.com/news-release/2026/04/22/3279317/0/en/hologram-launches-conductor-a-sim-orchestration-tool-for-iot-teams-managing-fleets-at-scale.html",
+   "published": "2026-04-22",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
    "di": 466,
    "display": "Cody Benham",
    "text": "Finished 3rd in the General division at the PBC Disc Golf Mini Glow Night in Watertown, New York, Mar 18, 2026, shooting even par (UDisc)",
@@ -432,6 +408,18 @@
    "pid": "43.9747,-75.9107",
    "place": "Watertown, New York",
    "place_src": "text"
+  },
+  {
+   "di": 729,
+   "display": "Olaolu Olugbenle",
+   "text": "Olùkọ́ joined Clarkson Ignite's Cube student business accelerator, Feb 2026 (Clarkson Ignite)",
+   "source": "Clarkson Ignite",
+   "url": "https://www.linkedin.com/posts/clarkson-ignite_for-many-international-students-studying-activity-7424444103331049472-wpdl",
+   "published": "2026-02-03",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 168,
@@ -516,18 +504,6 @@
    "pid": "",
    "place": "",
    "place_src": ""
-  },
-  {
-   "di": 527,
-   "display": "Jennifer-Kevin Blanchard",
-   "text": "Presented 'Medicinal Plants and Ethnobotany for Gardeners of the Southeast' at the 23rd annual Baton Rouge Spring Garden Show, Mar 9, 2025 (LSU AgCenter)",
-   "source": "LSU AgCenter",
-   "url": "https://www.LSUAgCenter.com/articles/page1738080899844",
-   "published": "2025-01-29",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
   },
   {
    "di": 582,
@@ -746,6 +722,18 @@
    "place_src": "text"
   },
   {
+   "di": 511,
+   "display": "Ian Bailey",
+   "text": "Vivid Coffee's Kenya Gichithaini AA scored 92 in Coffee Review's mission-driven roasters report, Oct 2022 (Coffee Review)",
+   "source": "Coffee Review",
+   "url": "https://www.coffeereview.com/classic-origins-mission-driven-companies-9-roasters-new-to-coffee-review/",
+   "published": "2022-10-09",
+   "fresh": false,
+   "pid": "44.4372,-73.0685",
+   "place": "Williston, VT",
+   "place_src": "profile"
+  },
+  {
    "di": 69,
    "display": "Leslie Perri",
    "text": "Named to SUNY Canton's President's List for the Spring 2022 semester as a Criminal Investigation major",
@@ -780,18 +768,6 @@
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
    "place_src": "text"
-  },
-  {
-   "di": 382,
-   "display": "Savannah Adams",
-   "text": "Appointed to a 3 hr/day Teacher Aide position at St. Lawrence Central School, effective Sep 1, 2021",
-   "source": "Brasher Falls Central School District",
-   "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/1558466/08-16-2021.min.pdf",
-   "published": "2021-08-16",
-   "fresh": false,
-   "pid": "",
-   "place": "",
-   "place_src": ""
   },
   {
    "di": 251,
@@ -995,18 +971,6 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
-   "place_src": "text"
-  },
-  {
-   "di": 684,
-   "display": "Mark Cornett",
-   "text": "Was NexID Biometrics' chief operating officer in Dec 2016, when Precise Biometrics acquired the Potsdam company for $3.5 million; five people then worked at NexID, and Potsdam was to become Precise's U.S. headquarters (North Country Public Radio)",
-   "source": "North Country Public Radio",
-   "url": "https://www.northcountrypublicradio.org/news/story/33082/20161215/swedish-firm-buys-potsdam-fingerprinting-company-for-3-5m",
-   "published": "2016-12-15",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam",
    "place_src": "text"
   },
   {
@@ -7240,6 +7204,18 @@
   {
    "di": 688,
    "display": "Debbie Flack",
+   "text": "SUNY Canton's June 2026 write-up of her President's Meritorious Service Award says she works in the Ready Center, which consists of the Advising, Career Services, and International Programs offices, handles logistics for career fairs and the annual professional clothing fair, and was cited by nominators for prompt, accurate responses to student inquiries and for guiding new students through onboarding (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 688,
+   "display": "Debbie Flack",
    "text": "Served on the ACC publicity team in 2019 (Email, 2019)",
    "source": "Email, 2019",
    "url": "",
@@ -12182,6 +12158,18 @@
    "place_src": "profile"
   },
   {
+   "di": 527,
+   "display": "Jennifer-Kevin Blanchard",
+   "text": "Presented 'Medicinal Plants and Ethnobotany for Gardeners of the Southeast' at the 23rd annual Baton Rouge Spring Garden Show, Mar 9, 2025 (LSU AgCenter)",
+   "source": "LSU AgCenter",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 528,
    "display": "Jeremy Taylor",
    "text": "Educated at Madrid–Waddington Central School (Facebook)",
@@ -16559,6 +16547,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 684,
+   "display": "Mark Cornett",
+   "text": "Was NexID Biometrics' chief operating officer in Dec 2016, when Precise Biometrics acquired the Potsdam company for $3.5 million; five people then worked at NexID, and Potsdam was to become Precise's U.S. headquarters (North Country Public Radio)",
+   "source": "North Country Public Radio",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
    "place_src": "text"
   },
   {
@@ -21726,6 +21726,18 @@
    "display": "Stephanie Elisa",
    "text": "Presented 'Extending an MRI simulator for education (eduMRIsim) with realistically simulated artefacts' at the ISMRM Benelux Chapter Meeting in Antwerp, Jan 2026 (ISMRM Benelux)",
    "source": "ISMRM Benelux",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "52.0907,5.1214",
+   "place": "Utrecht",
+   "place_src": "profile"
+  },
+  {
+   "di": 627,
+   "display": "Stephanie Elisa",
+   "text": "Presented a live exhibition demo of eduMRIsim, with Alexander Raaijmakers and Marcel Breeuwer, at TU/e's Learning and Teaching afternoon, Nov 4, 2026 (Eindhoven University of Technology)",
+   "source": "Eindhoven University of Technology",
    "url": "",
    "published": "",
    "fresh": false,
