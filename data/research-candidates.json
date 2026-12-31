@@ -28307,6 +28307,166 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-murray-promoted-to-captain-new-york-army-na",
+   "name": "sf:murray",
+   "display": "Murray",
+   "run_date": "2026-12-30",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "The New York Division of Military and Naval Affairs announced on Merit Pages that a Joseph Murray of Chittenango, assigned to Headquarters and Headquarters Company, 427th Brigade Support Battalion, was promoted to captain on February 6, 2025. A 2020 Guard Times photo caption also shows a Joseph Murray as a second lieutenant platoon leader in the same battalion.",
+   "file_text": "Promoted to Captain, New York Army National Guard, Feb 6, 2025 (listed as Joseph Murray, HHC 427th Brigade Support Battalion)",
+   "source": "Merit Pages (NY Division of Military and Naval Affairs)",
+   "url": "https://dmna-ny.meritpages.com/stories/Chittenango-National-Guard-Soldier-Receives-New-Rank-New-Responsibilities/156437734",
+   "anchors": [
+    "Surname Murray",
+    "New York Army National Guard, 427th Brigade Support Battalion under the 27th IBCT"
+   ],
+   "quote": "Joseph Murray from Chittenango, N.Y., and assigned to the Headquarters and Headquarters Company, 427th Brigade Support Battalion, received a promotion February 6, 2025 to the rank of captain.",
+   "missing_gate": "The page names a Joseph Murray in the 427th, but nothing on it ties him to the S1 shop on Murray's record, so I am not sure it is him.",
+   "confidence": 35,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 16,
+    "detail": 7
+   },
+   "fields": {},
+   "published": "2025-03-06",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-cody-dennis-ran-cross-country-for-paul-smith-s-c",
+   "name": "sf:cody-dennis",
+   "display": "Cody Dennis",
+   "run_date": "2026-12-30",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "Paul Smith's College's results for the November 7, 2014 USCAA cross-country championships list a freshman runner named Cody Dennis, 140th in the 8K in 34:46.1.",
+   "file_text": "Ran cross country for Paul Smith's College at the 2014 USCAA Championships, Nov 2014",
+   "source": "Paul Smith's College Athletics",
+   "url": "https://paulsmiths.prestosports.com/sports/wxc/2014-15/-14_USCAA_XC_National_Results",
+   "anchors": [
+    "Paul Smith's College only — no SUNY Canton, Norwood, or employer tie on the page"
+   ],
+   "quote": "Cody Dennis | FR | 34:46.1 | 140/",
+   "missing_gate": "The results name a Cody Dennis at Paul Smith's, but nothing on them ties him to SUNY Canton or Norwood on Cody's record, so I am not sure it is him.",
+   "confidence": 30,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 14,
+    "detail": 6
+   },
+   "fields": {},
+   "published": "2014-11-07",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-lexi-kennedy-labombard-listed-on-genesee-photo-systems-suny",
+   "name": "sf:lexi-kennedy-labombard",
+   "display": "Lexi Kennedy LaBombard",
+   "run_date": "2026-12-30",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "Genesee Photo Systems' Potsdam graduation photo list includes the name KENNEDY, LEXI under its Potsdam heading.",
+   "file_text": "Listed on Genesee Photo Systems' SUNY Potsdam graduation photo list as Lexi Kennedy",
+   "source": "Genesee Photo Systems",
+   "url": "https://www.geneseephoto.com/newstore3/gradNames.php?SchoolPassword=potsdam0519",
+   "anchors": [
+    "SUNY Potsdam, where Lexi's record places her"
+   ],
+   "quote": "KENNEDY, LEXI",
+   "missing_gate": "The list names a Lexi Kennedy at Potsdam, but nothing on it ties her to Ogdensburg or nursing on her record, so I am not sure it is her.",
+   "confidence": 28,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 10,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-katelynne-kulp-married-richard-papineau-nov-12-2022",
+   "name": "sf:katelynne-kulp",
+   "display": "Katelynne Kulp",
+   "run_date": "2026-12-30",
+   "run_label": "Daily rotation (PM)",
+   "category": "sensitive",
+   "claim": "A Zola wedding website for Katelynne Kulp and Richard Papineau gives a wedding date of November 12, 2022 in Richville, New York, and lists Katelynne as the bride.",
+   "file_text": "Married Richard Papineau, Nov 12, 2022, Richville, NY",
+   "source": "Zola",
+   "url": "https://www.zola.com/wedding/pvt/richardandkatelynne/wedding_party",
+   "anchors": [
+    "Richville, New York, in the Gouverneur area on Katelynne's record"
+   ],
+   "quote": "Katelynne Kulp / Bride — November 12, 2022, Richville, Ny",
+   "missing_gate": "This is about Katelynne's family life, so I always check with you first.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 15,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-maria-criscitello-became-friends-with-haley-quinlan-ke",
+   "name": "sf:maria-tallo",
+   "display": "Maria Criscitello",
+   "run_date": "2026-12-30",
+   "run_label": "Daily rotation (PM)",
+   "category": "sensitive",
+   "claim": "Haley Quinlan Keough's Zola wedding party page says Maria Criscitello became friends with Haley while both worked at the Potsdam Bagelry, and that Haley saw Maria and her husband Colby fall in love there.",
+   "file_text": "Became friends with Haley Quinlan Keough while both worked at the Potsdam Bagelry, where she and her husband Colby fell in love",
+   "source": "Zola",
+   "url": "https://www.zola.com/wedding/pvt/quinlankeoughwedding/wedding_party",
+   "anchors": [
+    "Potsdam Bagelry, where Maria's record places her work",
+    "Colby Criscitello, her husband on her record"
+   ],
+   "quote": "Maria and Haley became friends during their time spent working at the Potsdam Bagelry. Haley even got to see Maria and her now husband, Colby, fall in love at the Bagelry during all their time spent there.",
+   "missing_gate": "This is about Maria's family life, so I always check with you first.",
+   "confidence": 62,
+   "confidence_parts": {
+    "identity": 32,
+    "source": 14,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261230-bronwyn-paladin-completed-her-undergraduate-degree-a",
+   "name": "bronwynpaladin",
+   "display": "Bronwyn Paladin",
+   "run_date": "2026-12-30",
+   "run_label": "Compounding lane",
+   "category": "conflict",
+   "claim": "Lee University's April 30, 2026 article says Bronwyn Paladin was a senior music performance major finishing her degree and would continue at Lee, pursuing a master's degree in choral conducting. Her profile already records that she began graduate study at Lee in August 2026.",
+   "file_text": "Completed her undergraduate degree at Lee University in 2026 and continued at Lee for a master's degree in choral conducting",
+   "source": "Lee University",
+   "url": "https://www.leeuniversity.edu/news/paladin-earns-2026-presser-award/",
+   "anchors": [
+    "Lee University",
+    "Choral conducting",
+    "Potsdam, New York, her hometown named on the same page"
+   ],
+   "quote": "After graduation, Paladin will continue her education at Lee, pursuing a master's degree in choral conducting.",
+   "missing_gate": "Bronwyn's record says her Lee University degree is still in progress. The two don't match, and I don't change a record on my own when new information disagrees with it.",
+   "confidence": 78,
+   "confidence_parts": {
+    "identity": 45,
+    "source": 20,
+    "detail": 13
+   },
+   "fields": {},
+   "published": "2026-04-30",
+   "novelty": "expands"
   }
  ]
 }
