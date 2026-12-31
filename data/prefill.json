@@ -4,6 +4,14 @@
  "suggestions": [],
  "auto_apply": [
   {
+   "key": "sf:jared-thibodeau",
+   "display": "Jared Thibodeau",
+   "field": "churches",
+   "value": "Christian Fellowship Center",
+   "conf": 74,
+   "id": "pf-c7bd523ae0"
+  },
+  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
