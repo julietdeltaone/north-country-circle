@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "rubric": {
   "identity": "Identity match, 0-50: two or more profile anchors at the top, name-only or conflicting anchors at the bottom.",
   "source": "Source strength, 0-30: an independent primary or authoritative source at the top; aggregator, self-reported, or unverifiable at the bottom.",
@@ -28467,6 +28467,111 @@
    "fields": {},
    "published": "2026-04-30",
    "novelty": "expands"
+  },
+  {
+   "id": "lr-20261231-esther-brown-received-the-thomas-wilcox-voice-sch",
+   "name": "fdb:esther_brown",
+   "display": "Esther Brown",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "Wheaton College's 2024 Honors Convocation program lists an Esther Brown as the winner of the Thomas Wilcox Voice Scholarship under Conservatory of Music Voice Awards.",
+   "file_text": "Received the Thomas Wilcox Voice Scholarship at Wheaton College's Spring Honors Convocation, Apr 24, 2024",
+   "source": "Wheaton College",
+   "url": "https://www.wheaton.edu/__data/assets/file/0013/31720/2024-Honors-Convocation.pdf",
+   "anchors": [
+    "Name only, plus a loose fit with her music specialty on file"
+   ],
+   "quote": "The Thomas Wilcox Voice Scholarship  Esther Brown",
+   "missing_gate": "The program names an Esther Brown at Wheaton, but nothing on it ties her to Potsdam or Christian Fellowship Center on her record, so I am not sure it is her.",
+   "confidence": 38,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 18,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "2024-04-24",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-renee-dale-resides-in-gouverneur-with-her-husba",
+   "name": "sf:renee-dale",
+   "display": "Renee Dale",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "St. James School's staff page says Mrs. Dale resides in Gouverneur with her husband and children; the version already on file says only with her husband.",
+   "file_text": "Resides in Gouverneur with her husband and children",
+   "source": "St. James School",
+   "url": "https://stjamesk-6.org/staff.html?id=1",
+   "anchors": [
+    "St. James School, her employer on file",
+    "Gouverneur, New York, her town on file"
+   ],
+   "quote": "Mrs. Dale began brought her talent and creativity to St. James School in 2019 as our art teacher. She resides in Gouverneur with her husband and children.",
+   "missing_gate": "This is about Renee's family, so I always check with you first.",
+   "confidence": 72,
+   "confidence_parts": {
+    "identity": 40,
+    "source": 20,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2023-11-30",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261231-maggie-ecker-a-health-updates-newsletter-for-magg",
+   "name": "magzta89",
+   "display": "Maggie Ecker",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "A Substack called Maggie's Healthcare Updates was started at Maggie's request to share health updates for Maggie and Jared without putting the burden on Maggie and Jared alone.",
+   "file_text": "A health-updates newsletter for Maggie and Jared was launched, Dec 2026",
+   "source": "Maggie's Healthcare Updates (Substack)",
+   "url": "https://maggieshealthupdates.substack.com/p/welcome-and-faq",
+   "anchors": [
+    "First names Maggie and Jared only — Jared Thibodeau is the fiancé on her record; no last name, town, or job tie on the page"
+   ],
+   "quote": "At Maggie's request, we have started this substack as a way to disseminate information to everyone without putting the burden on Maggie & Jared solely.",
+   "missing_gate": "This is about Maggie's health and family, so I always check with you first.",
+   "confidence": 37,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 12,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2026-12-29",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-malyssa-shenko-affiliated-with-event-medic-services",
+   "name": "malyssar_7",
+   "display": "Malyssa Shenko",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation",
+   "category": "verification",
+   "claim": "A ZoomInfo page for a different person, Michael Malkinski, lists Malyssa Shenko only as one of his colleagues, with no statement of her employer, role, school, or town.",
+   "file_text": "Affiliated with Event Medic Services as an event EMT",
+   "source": "ZoomInfo",
+   "url": "https://www.zoominfo.com/p/Michael-Malkinski/2419973825",
+   "anchors": [
+    "Name only on the page"
+   ],
+   "quote": "Who are Michael Malkinski's colleagues? Some of Michael Malkinski's colleagues are Malyssa Shenko, Alexis Russi, Nicole Cruz, Gladys Saperstein.",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 18,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 5,
+    "detail": 5
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
   }
  ]
 }
