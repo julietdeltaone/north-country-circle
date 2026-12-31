@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1927,
+  "total": 1930,
   "dated": 84,
-  "undated": 1843,
-  "placed": 1740,
+  "undated": 1846,
+  "placed": 1743,
   "unplaced": 187,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -13900,6 +13900,18 @@
   {
    "di": 547,
    "display": "Karen Hoover",
+   "text": "Listed as Chair and Assistant Professor of Occupational Therapy at Clarkson University in her American Journal of Occupational Therapy byline, Nov 2025 (PubMed / American Journal of Occupational Therapy)",
+   "source": "PubMed / American Journal of Occupational Therapy",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 547,
+   "display": "Karen Hoover",
    "text": "Named to NJ Family's 'NJ's Favorite Kids' Docs 2016' list for occupational therapy in Westfield, New Jersey, Oct 2016 (NJ Family)",
    "source": "NJ Family",
    "url": "",
@@ -17699,6 +17711,30 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 703,
+   "display": "Nicholas Matott",
+   "text": "Nicholas Matott earned President's List honors at Onondaga Community College in Fall 2020 and Spring 2021 before transferring to SUNY Canton in Fall 2021. (Merit Pages)",
+   "source": "Merit Pages",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 703,
+   "display": "Nicholas Matott",
+   "text": "Nicholas Matott was on the Honors List on each quarterly report card at Potsdam High School and completed high school in three years. (Merit Pages)",
+   "source": "Merit Pages",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
    "place_src": "text"
   },
   {
