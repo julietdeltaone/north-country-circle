@@ -1,11 +1,11 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1935,
+  "total": 1943,
   "dated": 84,
-  "undated": 1851,
-  "placed": 1747,
-  "unplaced": 188,
+  "undated": 1859,
+  "placed": 1754,
+  "unplaced": 189,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 37,
@@ -11980,6 +11980,18 @@
   {
    "di": 526,
    "display": "Jennifer Gallagher Moore",
+   "text": "Interim Director of Obstetrics at Canton-Potsdam Hospital (Rochester Regional Health)",
+   "source": "Rochester Regional Health",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 526,
+   "display": "Jennifer Gallagher Moore",
    "text": "Jennifer Gallagher Moore is the daughter of Potsdam Fire Department Past Chief Joe Gallagher, per her signed entry in the Potsdam Fire Department guestbook (Potsdam, NY) (Potsdam Fire Department)",
    "source": "Potsdam Fire Department",
    "url": "",
@@ -13684,6 +13696,18 @@
   {
    "di": 721,
    "display": "Kaitlyn Mallette",
+   "text": "Kaitlyn Mallette told her father Kris that if she is not playing hockey, maybe it is coaching, and after four years at Clarkson and obtaining her degree she could join the PWHL. (RocketFAN)",
+   "source": "RocketFAN",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 721,
+   "display": "Kaitlyn Mallette",
    "text": "Named to the 2025-26 ECAC Hockey All-Academic Team, Jul 2026 (ECAC Hockey)",
    "source": "ECAC Hockey",
    "url": "",
@@ -14051,6 +14075,18 @@
    "fresh": false,
    "pid": "44.3369,-75.4658",
    "place": "Gouverneur",
+   "place_src": "text"
+  },
+  {
+   "di": 548,
+   "display": "Katelynne Kulp",
+   "text": "Married Richard Papineau, Nov 12, 2022, Richville, NY (Zola)",
+   "source": "Zola",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.4147,-75.3939",
+   "place": "Richville, NY",
    "place_src": "text"
   },
   {
@@ -15340,6 +15376,18 @@
   {
    "di": 563,
    "display": "Lexi Kennedy LaBombard",
+   "text": "Listed on Genesee Photo Systems' SUNY Potsdam graduation photo list as Lexi Kennedy (Genesee Photo Systems)",
+   "source": "Genesee Photo Systems",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 563,
+   "display": "Lexi Kennedy LaBombard",
    "text": "Registered Nurse with Rochester Regional Health, St. Lawrence Region (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -16248,6 +16296,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 577,
+   "display": "Maria Criscitello",
+   "text": "Became friends with Haley Quinlan Keough while both worked at the Potsdam Bagelry, where she and her husband Colby fell in love (Zola)",
+   "source": "Zola",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
+   "place_src": "text"
   },
   {
    "di": 577,
@@ -19372,6 +19432,18 @@
   {
    "di": 657,
    "display": "Ray Adepegba",
+   "text": "Finished the 2025 YuKan Grand Tour series listed from Schenectady, NY, with 271 points (RunSignup)",
+   "source": "RunSignup",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 657,
+   "display": "Ray Adepegba",
    "text": "HHC first sergeant; home-station lead during the Oct 23–25, 2026 UTA (S1 Shop group chat)",
    "source": "S1 Shop group chat",
    "url": "",
@@ -20568,6 +20640,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 615,
+   "display": "Samantha Marocco",
+   "text": "Her daughter Olivia performed as the wind-up ballerina in Pendragon Theatre's The Velveteen Rabbit and the Camp Pendragon production of Frozen Jr., and interned for its Circle Mirror Transformation production (Pendragon Theatre (Qgiv))",
+   "source": "",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 615,
@@ -22128,6 +22212,18 @@
    "pid": "43.0481,-76.1474",
    "place": "Syracuse, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 650,
+   "display": "Ticia Cudjoe",
+   "text": "Treasury committee intern, National Association of Black Accountants chapter, Syracuse University Whitman School, 2024-25 (Syracuse University Whitman School of Management)",
+   "source": "Syracuse University Whitman School of Management",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.0481,-76.1474",
+   "place": "Syracuse",
+   "place_src": "text"
   },
   {
    "di": 634,
