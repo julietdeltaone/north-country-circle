@@ -1,11 +1,11 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1930,
+  "total": 1935,
   "dated": 84,
-  "undated": 1846,
-  "placed": 1743,
-  "unplaced": 187,
+  "undated": 1851,
+  "placed": 1747,
+  "unplaced": 188,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 37,
@@ -1612,6 +1612,30 @@
   {
    "di": 424,
    "display": "Alisha Ohl",
+   "text": "Co-Principal Investigator on a National Science Foundation Developmental Sciences proposal on the developmental mechanisms of self-regulation in early life (Culture, Family, Child Development Lab (Clarkson University))",
+   "source": "",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 424,
+   "display": "Alisha Ohl",
+   "text": "Co-Principal Investigator on a funded Clarkson University Team Science Projects Planning Grant on machine learning and childhood self-regulation (Culture, Family, Child Development Lab (Clarkson University))",
+   "source": "",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 424,
+   "display": "Alisha Ohl",
    "text": "Co-author of a 2020 Open Journal of Occupational Therapy study surveying occupational therapy services provided for adults with autism spectrum disorder (Open Journal of Occupational Therapy)",
    "source": "Open Journal of Occupational Therapy",
    "url": "",
@@ -2051,6 +2075,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 428,
+   "display": "Ann Parow Mackey",
+   "text": "Graduated from Sauquoit Valley Senior High School with the Class of 1992 (Owens-Pavlot & Rogers Funeral Service)",
+   "source": "Owens-Pavlot & Rogers Funeral Service",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "43.0019,-75.2731",
+   "place": "Sauquoit",
    "place_src": "text"
   },
   {
@@ -3856,6 +3892,18 @@
   {
    "di": 447,
    "display": "Bob Dale",
+   "text": "Elder at Christian Fellowship Center, Aug 2024 (Christian Fellowship Center)",
+   "source": "Christian Fellowship Center",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 447,
+   "display": "Bob Dale",
    "text": "Works with the TESOL International Association (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -4193,6 +4241,18 @@
    "di": 451,
    "display": "Brittany DiSalvo",
    "text": "Advisor to Pi Theta Epsilon, the occupational therapy honor society, at Clarkson University since 2022 (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 451,
+   "display": "Brittany DiSalvo",
+   "text": "Brittany DiSalvo co-presented 'Launching IPE at Clarkson University: Adaptation and Implementation of Team Care Planning' as a Nexus Lightning Talk in November 2023 with Graveline, Salzman, King, Sicks, Herge and Liskov. (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
    "published": "",
