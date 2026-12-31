@@ -4,12 +4,12 @@
  "suggestions": [],
  "auto_apply": [
   {
-   "key": "jdmeyers_",
-   "display": "JD Meyers",
-   "field": "groups",
-   "value": "Christian Fellowship Center",
-   "conf": 100,
-   "id": "pf-543ec14a13"
+   "key": "sf:richard-gilchrist",
+   "display": "Richard Gilchrist",
+   "field": "specialty",
+   "value": "Teaching",
+   "conf": 62,
+   "id": "pf-ca1df6c0b5"
   },
   {
    "key": "sf:murray",
@@ -18,6 +18,14 @@
    "value": "Army National Guard",
    "conf": 100,
    "id": "pf-76ead40583"
+  },
+  {
+   "key": "sf:liana-sinclair",
+   "display": "Liana Hull",
+   "field": "specialty",
+   "value": "Teaching",
+   "conf": 62,
+   "id": "pf-707157a3e0"
   }
  ],
  "shelved": [
@@ -44,7 +52,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 17,
+   "tentative_floor": 18,
    "shelved": 2,
    "corroboration": 1
   },
@@ -55,6 +63,16 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-a4c989c515",
+    "key": "cashhyyy",
+    "display": "Cashlynn Colbert",
+    "field": "location_on_file",
+    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
