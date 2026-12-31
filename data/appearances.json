@@ -1,15 +1,15 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1912,
-  "dated": 79,
-  "undated": 1833,
-  "placed": 1726,
-  "unplaced": 186,
+  "total": 1927,
+  "dated": 84,
+  "undated": 1843,
+  "placed": 1740,
+  "unplaced": 187,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 34,
-  "brief_standalone": 46,
+  "brief_attached": 37,
+  "brief_standalone": 48,
   "brief_unresolved": 1
  },
  "items": [
@@ -110,6 +110,18 @@
    "place_src": "profile"
   },
   {
+   "di": 180,
+   "display": "Josiah Martin",
+   "text": "Traveled to Uganda with the Ugandan Water Project",
+   "source": "Ugandan Water Project",
+   "url": "https://ugandanwaterproject.com/2026/11/august-2026/",
+   "published": "2026-11-12",
+   "fresh": false,
+   "pid": "44.8131,-74.5419",
+   "place": "Moira, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 212,
    "display": "Liam Miller-Lynch",
    "text": "Recorded one solo tackle, for a 3-yard loss, for St. Lawrence in its game against Buffalo State in Canton on Nov 7, 2026",
@@ -120,6 +132,18 @@
    "pid": "44.5956,-75.1691",
    "place": "Canton",
    "place_src": "text"
+  },
+  {
+   "di": 627,
+   "display": "Stephanie Elisa",
+   "text": "Presented a live exhibition demo of eduMRIsim, with Alexander Raaijmakers and Marcel Breeuwer, at TU/e's Learning and Teaching afternoon, Nov 4, 2026 (Eindhoven University of Technology)",
+   "source": "Eindhoven University of Technology",
+   "url": "https://www.tue.nl/en/our-university/calendar-and-events/04-11-2026-tue-learning-and-teaching-afternoon",
+   "published": "2026-11-04",
+   "fresh": false,
+   "pid": "52.0907,5.1214",
+   "place": "Utrecht",
+   "place_src": "profile"
   },
   {
    "di": 322,
@@ -338,6 +362,18 @@
    "place_src": "text"
   },
   {
+   "di": 688,
+   "display": "Debbie Flack",
+   "text": "SUNY Canton's June 2026 write-up of her President's Meritorious Service Award says she works in the Ready Center, which consists of the Advising, Career Services, and International Programs offices, handles logistics for career fairs and the annual professional clothing fair, and was cited by nominators for prompt, accurate responses to student inquiries and for guiding new students through onboarding (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2026/president-meritorious.php",
+   "published": "2026-06-11",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
    "di": 266,
    "display": "Nevaeh Phillips",
    "text": "Won the Texas UIL 6A Division II state championship with Katy High School, May 30, 2026",
@@ -480,6 +516,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 527,
+   "display": "Jennifer-Kevin Blanchard",
+   "text": "Presented 'Medicinal Plants and Ethnobotany for Gardeners of the Southeast' at the 23rd annual Baton Rouge Spring Garden Show, Mar 9, 2025 (LSU AgCenter)",
+   "source": "LSU AgCenter",
+   "url": "https://www.LSUAgCenter.com/articles/page1738080899844",
+   "published": "2025-01-29",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 582,
@@ -734,6 +782,18 @@
    "place_src": "text"
   },
   {
+   "di": 382,
+   "display": "Savannah Adams",
+   "text": "Appointed to a 3 hr/day Teacher Aide position at St. Lawrence Central School, effective Sep 1, 2021",
+   "source": "Brasher Falls Central School District",
+   "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/1558466/08-16-2021.min.pdf",
+   "published": "2021-08-16",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
    "di": 251,
    "display": "Michael Jent",
    "text": "Named to SUNY Canton's President's List for Spring 2021 as a Nursing student",
@@ -902,18 +962,6 @@
    "place_src": "profile"
   },
   {
-   "di": 600,
-   "display": "Peter Johnson",
-   "text": "Co-inventor on U.S. Patent 9,818,020, 'Fingerprint Pore Analysis for Liveness Detection,' issued Nov 2017, with Clarkson University as applicant (U.S. Patent and Trademark Office)",
-   "source": "U.S. Patent and Trademark Office",
-   "url": "https://patentimages.storage.googleapis.com/82/85/bb/69cf9090f4383d/US9818020.pdf",
-   "published": "2017-11-14",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Clarkson University",
-   "place_src": "text"
-  },
-  {
    "di": 276,
    "display": "Jeff McGrath",
    "text": "Was President of Nicholville Telephone Company, Inc. in 2017",
@@ -947,6 +995,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 684,
+   "display": "Mark Cornett",
+   "text": "Was NexID Biometrics' chief operating officer in Dec 2016, when Precise Biometrics acquired the Potsdam company for $3.5 million; five people then worked at NexID, and Potsdam was to become Precise's U.S. headquarters (North Country Public Radio)",
+   "source": "North Country Public Radio",
+   "url": "https://www.northcountrypublicradio.org/news/story/33082/20161215/swedish-firm-buys-potsdam-fingerprinting-company-for-3-5m",
+   "published": "2016-12-15",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
    "place_src": "text"
   },
   {
@@ -8836,6 +8896,42 @@
   {
    "di": 499,
    "display": "Grace Cicchinelli",
+   "text": "Named to St. Lawrence University's Dean's List for Fall 2021 (St. Lawrence University)",
+   "source": "St. Lawrence University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "St. Lawrence University",
+   "place_src": "text"
+  },
+  {
+   "di": 499,
+   "display": "Grace Cicchinelli",
+   "text": "Named to St. Lawrence University's Dean's List for Fall 2022 (St. Lawrence University)",
+   "source": "St. Lawrence University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "St. Lawrence University",
+   "place_src": "text"
+  },
+  {
+   "di": 499,
+   "display": "Grace Cicchinelli",
+   "text": "Named to St. Lawrence University's Dean's List for Spring 2022 (St. Lawrence University)",
+   "source": "St. Lawrence University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "St. Lawrence University",
+   "place_src": "text"
+  },
+  {
+   "di": 499,
+   "display": "Grace Cicchinelli",
    "text": "Named to St. Lawrence University's Dean's List for Spring 2023 (St. Lawrence University)",
    "source": "St. Lawrence University",
    "url": "",
@@ -11934,6 +12030,18 @@
    "display": "Jennifer-Kevin Blanchard",
    "text": "Advises the undergraduate medicinal plant concentration at Louisiana State University and developed a new course focused on the native indigenous plants of Louisiana, Mar 2025 (Mississippi State University Extension)",
    "source": "Mississippi State University Extension",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 527,
+   "display": "Jennifer-Kevin Blanchard",
+   "text": "Created and maintains a large medicinal plant garden at LSU's Hill Farm and is researching the antifungal properties of native Louisiana plants, work planned as her PhD dissertation, Aug 2024 (Herb Society of America, Baton Rouge Unit)",
+   "source": "Herb Society of America, Baton Rouge Unit",
    "url": "",
    "published": "",
    "fresh": false,
@@ -16228,6 +16336,30 @@
   {
    "di": 684,
    "display": "Mark Cornett",
+   "text": "Before joining NexID Biometrics in 2011, he was a faculty member and academic programme director at Clarkson University for 13 years; before Clarkson he spent nearly a decade with Hewlett-Packard, and before NexID he gained a decade of general management and start-up experience with Fused Solutions/SpiceCSM (ScienceDirect)",
+   "source": "ScienceDirect",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 684,
+   "display": "Mark Cornett",
+   "text": "Directed Clarkson University's Interdisciplinary Engineering and Management program in Potsdam, 2003 (Electrical Wholesaling)",
+   "source": "Electrical Wholesaling",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 684,
+   "display": "Mark Cornett",
    "text": "Joined Precise Biometrics in January 2017 when it acquired NexID Biometrics, where he had worked since 2011 helping to bring fingerprint spoof detection technology developed at Clarkson University to market. (Goode Intelligence)",
    "source": "Goode Intelligence",
    "url": "",
@@ -18616,6 +18748,18 @@
   {
    "di": 600,
    "display": "Peter Johnson",
+   "text": "Co-inventor on U.S. Patent 9,818,020, 'Fingerprint Pore Analysis for Liveness Detection,' issued Nov 2017, with Clarkson University as applicant (U.S. Patent and Trademark Office)",
+   "source": "U.S. Patent and Trademark Office",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 600,
+   "display": "Peter Johnson",
    "text": "Educated at Clarkson University and Burnt Hills–Ballston Lake Senior High School (Facebook)",
    "source": "Facebook",
    "url": "",
@@ -19972,6 +20116,18 @@
   {
    "di": 614,
    "display": "Salako Gbenga Oladoyin",
+   "text": "Co-authored 'Exploring the variation between EC and BC in a variety of locations,' Aerosol and Air Quality Research 12(1), 2012, with P.K. Hopke and others (Earth Sciences New Zealand | GNS Science)",
+   "source": "Earth Sciences New Zealand | GNS Science",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 614,
+   "display": "Salako Gbenga Oladoyin",
    "text": "Gbenga Oladoyin Salako of Ile-Ife, Nigeria, received a Master of Science degree in chemical engineering from Clarkson University on May 12, 2012 (Clarkson University · Merit Pages)",
    "source": "Clarkson University · Merit Pages",
    "url": "",
@@ -20596,8 +20752,32 @@
   {
    "di": 617,
    "display": "Sara Badeau",
+   "text": "Ran the second leg of Alfred University's 4x100m relay that finished 6th in 54.58 at the Empire 8 Outdoor Track & Field Championships, May 2022 (Alfred University Athletics)",
+   "source": "Alfred University Athletics",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 617,
+   "display": "Sara Badeau",
    "text": "Redisclosure Specialist at loanDepot; educated at Canaseraga Central School and Alfred University (Facebook)",
    "source": "Facebook",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 617,
+   "display": "Sara Badeau",
+   "text": "Was a cheerleader at Alfred University, listed among its Saxon pledge members as Sara Badeau '24 (Cheerleading) (Alfred University Athletics)",
+   "source": "Alfred University Athletics",
    "url": "",
    "published": "",
    "fresh": false,
