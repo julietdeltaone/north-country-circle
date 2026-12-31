@@ -6,10 +6,10 @@
   {
    "key": "sf:jared-thibodeau",
    "display": "Jared Thibodeau",
-   "field": "churches",
+   "field": "groups",
    "value": "Christian Fellowship Center",
-   "conf": 74,
-   "id": "pf-c7bd523ae0"
+   "conf": 100,
+   "id": "pf-4b95d33a48"
   },
   {
    "key": "sf:murray",
@@ -55,16 +55,6 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
-    "rules": [
-     "tentative_floor"
-    ]
-   },
-   {
-    "id": "pf-a4c989c515",
-    "key": "cashhyyy",
-    "display": "Cashlynn Colbert",
-    "field": "location_on_file",
-    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
@@ -165,6 +155,16 @@
     "display": "Philip Wangerin",
     "field": "location_on_file",
     "value": "Canton, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-5b6da55f7a",
+    "key": "ct:susan buckley",
+    "display": "Susan Buckley",
+    "field": "location_on_file",
+    "value": "Potsdam, NY",
     "rules": [
      "tentative_floor"
     ]
