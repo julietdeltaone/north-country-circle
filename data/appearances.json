@@ -1,10 +1,10 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1944,
+  "total": 1946,
   "dated": 81,
-  "undated": 1863,
-  "placed": 1755,
+  "undated": 1865,
+  "placed": 1757,
   "unplaced": 189,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
@@ -11764,6 +11764,18 @@
   {
    "di": 524,
    "display": "Jared Thibodeau",
+   "text": "Engaged to Maggie Ecker, announced Jun 2019 (Christian Fellowship Center)",
+   "source": "Christian Fellowship Center",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 524,
+   "display": "Jared Thibodeau",
    "text": "Sales Manager, Americas, at QED Technologies (precision optics), after five years at ZYGO (LinkedIn)",
    "source": "LinkedIn",
    "url": "",
@@ -19553,6 +19565,18 @@
    "di": 606,
    "display": "Renee Dale",
    "text": "Renee Dale resides in Gouverneur with her husband while serving as Art Director at St. James School. (St. James School)",
+   "source": "St. James School",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.3369,-75.4658",
+   "place": "Gouverneur",
+   "place_src": "text"
+  },
+  {
+   "di": 606,
+   "display": "Renee Dale",
+   "text": "Resides in Gouverneur with her husband and children (St. James School)",
    "source": "St. James School",
    "url": "",
    "published": "",
