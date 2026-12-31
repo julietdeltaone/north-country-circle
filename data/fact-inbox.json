@@ -9624,6 +9624,45 @@
    "pattern": "title_change",
    "source": "Rochester Regional Health",
    "url": "https://www.rochesterregional.org/hub/cph-babies-receive-cuddles-protection"
+  },
+  {
+   "anchor": "Hologram \u00b7 Chicago, IL",
+   "batch": "AM run \u2014 Dec 31, 2026",
+   "display": "Patrick Wilbur",
+   "fact": "Hologram released Conductor, its SIM orchestration tool for IoT fleets, Apr 2026, with him quoted as Cofounder and CTO",
+   "id": "fi-20261231-patrick-wilbur-hologram-released-conductor",
+   "key": "sf:patrick-wilbur",
+   "learned": "2026-12-31",
+   "name": "sf:patrick-wilbur",
+   "pattern": "milestone",
+   "source": "GlobeNewswire",
+   "url": "https://www.GlobeNewsWire.com/news-release/2026/04/22/3279317/0/en/hologram-launches-conductor-a-sim-orchestration-tool-for-iot-teams-managing-fleets-at-scale.html"
+  },
+  {
+   "anchor": "Christian Fellowship Center \u00b7 Potsdam, NY",
+   "batch": "AM run \u2014 Dec 31, 2026",
+   "display": "Brietta Paladin",
+   "fact": "Launching The Crossing Church in Nashville, Tennessee with husband Daniel Paladin, 2027",
+   "id": "fi-20261231-brietta-paladin-launching-the-crossing-churc",
+   "key": "briettapaladin",
+   "learned": "2026-12-31",
+   "name": "briettapaladin",
+   "pattern": "milestone",
+   "source": "Network of Related Pastors",
+   "url": "https://www.nrpastors.com/nrpchurches"
+  },
+  {
+   "anchor": "Potsdam Police Department \u00b7 Potsdam, NY",
+   "batch": "AM run \u2014 Dec 31, 2026",
+   "display": "Emma Gravlin",
+   "fact": "Worked more than two years dispatching for SUNY Potsdam University Police and as a full-time security officer at Clarkson University before becoming a Potsdam Police officer, Dec 2026",
+   "id": "fi-20261231-emma-gravlin-worked-more-than-two-years-d",
+   "key": "ct:emma gravlin",
+   "learned": "2026-12-31",
+   "name": "ct:emma gravlin",
+   "pattern": "milestone",
+   "source": "ClickNNY",
+   "url": "https://clicknny.com/news/potsdam-police-add-two-officers-with-local-public-safety-experience-nrdx"
   }
  ],
  "patterns": {
@@ -9634,6 +9673,6 @@
   "new_credential": "New credential",
   "title_change": "Title change"
  },
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "version": 1
 }
