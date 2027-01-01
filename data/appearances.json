@@ -1,30 +1,18 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1946,
-  "dated": 81,
-  "undated": 1865,
-  "placed": 1757,
+  "total": 1951,
+  "dated": 83,
+  "undated": 1868,
+  "placed": 1762,
   "unplaced": 189,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 36,
-  "brief_standalone": 46,
+  "brief_standalone": 48,
   "brief_unresolved": 1
  },
  "items": [
-  {
-   "di": 336,
-   "display": "Emma Gravlin",
-   "text": "Worked more than two years dispatching for SUNY Potsdam University Police and as a full-time security officer at Clarkson University before becoming a Potsdam Police officer, Dec 2026",
-   "source": "ClickNNY",
-   "url": "https://clicknny.com/news/potsdam-police-add-two-officers-with-local-public-safety-experience-nrdx",
-   "published": "2026-12-29",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "SUNY Potsdam",
-   "place_src": "text"
-  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -218,6 +206,18 @@
    "place_src": "text"
   },
   {
+   "di": 728,
+   "display": "Ashley Sweeney",
+   "text": "Mentored the student founders of KLAW Industries through the NSF I-Corps process, profiled Oct 2026 (USASBE)",
+   "source": "USASBE",
+   "url": "https://www.usasbe.org/news/board-member-spotlight-ashley-sweeney-board-secretary",
+   "published": "2026-10-27",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 719,
    "display": "Raedyn Spademan",
    "text": "Scored a rebound goal in Clarkson's 6-1 win over Providence, Oct 24, 2026 (Clarkson University Athletics)",
@@ -350,6 +350,18 @@
    "place_src": ""
   },
   {
+   "di": 461,
+   "display": "Charlie-Sharon Sweet",
+   "text": "Preached at Christian Fellowship Center, Potsdam, Apr 26, 2026, during the prophetic presbytery services (Christian Fellowship Center)",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-05-17-the-hope-of-habakkuk/transcript.txt",
+   "published": "2026-05-17",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
+   "place_src": "text"
+  },
+  {
    "di": 167,
    "display": "Joye Levendusky",
    "text": "Qualified for the 2026 Senior World Team Trials Challenge Tournament in Louisville as a U.S. Open top-seven placer and was pre-seeded ninth at 72 kg, May 2026",
@@ -386,18 +398,6 @@
    "place_src": ""
   },
   {
-   "di": 734,
-   "display": "Patrick Wilbur",
-   "text": "Hologram released Conductor, its SIM orchestration tool for IoT fleets, Apr 2026, with him quoted as Cofounder and CTO (GlobeNewswire)",
-   "source": "GlobeNewswire",
-   "url": "https://www.GlobeNewsWire.com/news-release/2026/04/22/3279317/0/en/hologram-launches-conductor-a-sim-orchestration-tool-for-iot-teams-managing-fleets-at-scale.html",
-   "published": "2026-04-22",
-   "fresh": false,
-   "pid": "",
-   "place": "",
-   "place_src": ""
-  },
-  {
    "di": 466,
    "display": "Cody Benham",
    "text": "Finished 3rd in the General division at the PBC Disc Golf Mini Glow Night in Watertown, New York, Mar 18, 2026, shooting even par (UDisc)",
@@ -408,18 +408,6 @@
    "pid": "43.9747,-75.9107",
    "place": "Watertown, New York",
    "place_src": "text"
-  },
-  {
-   "di": 729,
-   "display": "Olaolu Olugbenle",
-   "text": "Olùkọ́ joined Clarkson Ignite's Cube student business accelerator, Feb 2026 (Clarkson Ignite)",
-   "source": "Clarkson Ignite",
-   "url": "https://www.linkedin.com/posts/clarkson-ignite_for-many-international-students-studying-activity-7424444103331049472-wpdl",
-   "published": "2026-02-03",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
   },
   {
    "di": 168,
@@ -504,6 +492,30 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 407,
+   "display": "Lawrence Kring",
+   "text": "Graduated from Morristown Central School in 1994 and earned a Bachelor of Science in Biology at St. Lawrence University",
+   "source": "Morristown Central School",
+   "url": "https://4.files.edl.io/78b1/04/22/25/125115-46e1655d-c89c-48b3-adc4-853e35b38b02.pdf",
+   "published": "2025-05-20",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "St. Lawrence University",
+   "place_src": "text"
+  },
+  {
+   "di": 407,
+   "display": "Lawrence Kring",
+   "text": "Coaches the Morristown Central School Trap Team and has coached other teams for the Morristown Recreation Department",
+   "source": "Morristown Central School",
+   "url": "https://4.files.edl.io/78b1/04/22/25/125115-46e1655d-c89c-48b3-adc4-853e35b38b02.pdf",
+   "published": "2025-05-20",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton, NY",
+   "place_src": "profile"
   },
   {
    "di": 582,
@@ -662,6 +674,18 @@
    "place_src": "profile"
   },
   {
+   "di": 407,
+   "display": "Lawrence Kring",
+   "text": "Serves as a Review Board member for the Roman Catholic Diocese of Ogdensburg's Safe Environment program",
+   "source": "Roman Catholic Diocese of Ogdensburg",
+   "url": "https://www.rcdony.org/safe-environment.html",
+   "published": "2023-10-26",
+   "fresh": false,
+   "pid": "44.6942,-75.4863",
+   "place": "Ogdensburg",
+   "place_src": "text"
+  },
+  {
    "di": 499,
    "display": "Grace Cicchinelli",
    "text": "Her work was featured in St. Lawrence University's Art & Music Video Installation, Apr 28, 2023 (St. Lawrence University)",
@@ -720,18 +744,6 @@
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
    "place_src": "text"
-  },
-  {
-   "di": 511,
-   "display": "Ian Bailey",
-   "text": "Vivid Coffee's Kenya Gichithaini AA scored 92 in Coffee Review's mission-driven roasters report, Oct 2022 (Coffee Review)",
-   "source": "Coffee Review",
-   "url": "https://www.coffeereview.com/classic-origins-mission-driven-companies-9-roasters-new-to-coffee-review/",
-   "published": "2022-10-09",
-   "fresh": false,
-   "pid": "44.4372,-73.0685",
-   "place": "Williston, VT",
-   "place_src": "profile"
   },
   {
    "di": 69,
@@ -896,6 +908,18 @@
    "source": "SUNY Canton",
    "url": "https://www.canton.edu/news/2020/honors-fall2019.php",
    "published": "2020-01-08",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 543,
+   "display": "Judson Foote",
+   "text": "Named to SUNY Canton's President's List in Individual Studies for the Spring 2019 semester (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2019/spring2019-honors.php",
+   "published": "2019-06-03",
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
@@ -9914,6 +9938,18 @@
    "place_src": "profile"
   },
   {
+   "di": 511,
+   "display": "Ian Bailey",
+   "text": "Vivid Coffee's Kenya Gichithaini AA scored 92 in Coffee Review's mission-driven roasters report, Oct 2022 (Coffee Review)",
+   "source": "Coffee Review",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.4372,-73.0685",
+   "place": "Williston, VT",
+   "place_src": "profile"
+  },
+  {
    "di": 660,
    "display": "Ian Blunt",
    "text": "As Sgt. 1st Class and 2nd Battalion, 108th Infantry Regiment mortar platoon sergeant, his crews were the first in New York to qualify with the digital Mortar Fire Control System at Fort Drum, Jul 2019 (U.S. Army Watervliet Arsenal)",
@@ -18160,6 +18196,18 @@
   {
    "di": 729,
    "display": "Olaolu Olugbenle",
+   "text": "Olùkọ́ joined Clarkson Ignite's Cube student business accelerator, Feb 2026 (Clarkson Ignite)",
+   "source": "Clarkson Ignite",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 729,
+   "display": "Olaolu Olugbenle",
    "text": "PhD student in the Astronautics and Robotics Laboratory (ASTRO Lab) at York University (ASTRO Lab)",
    "source": "ASTRO Lab",
    "url": "",
@@ -18744,6 +18792,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 734,
+   "display": "Patrick Wilbur",
+   "text": "Hologram released Conductor, its SIM orchestration tool for IoT fleets, Apr 2026, with him quoted as Cofounder and CTO (GlobeNewswire)",
+   "source": "GlobeNewswire",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 734,
