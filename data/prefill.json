@@ -4,14 +4,6 @@
  "suggestions": [],
  "auto_apply": [
   {
-   "key": "outrageouslyloved",
-   "display": "Jeff McGrath",
-   "field": "groups",
-   "value": "Christian Fellowship Center",
-   "conf": 100,
-   "id": "pf-d956ac0579"
-  },
-  {
    "key": "sf:murray",
    "display": "Murray",
    "field": "groups",
