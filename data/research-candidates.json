@@ -28572,6 +28572,407 @@
    "fields": {},
    "published": "",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-brayden-amo-married-caroline-pinto-at-house-denv",
+   "name": "sf:brayden-amo",
+   "display": "Brayden Amo",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation (PM)",
+   "category": "sensitive",
+   "claim": "Brayden Amo's wedding website says he and Caroline Pinto would marry at House Denver in Denver, Colorado, on December 18, 2026. The page is the couple's own site and is still written as if the day is ahead, so no outside source confirms the wedding took place.",
+   "file_text": "Married Caroline Pinto at House Denver in Denver, Colorado, Dec 18, 2026",
+   "source": "Zola",
+   "url": "https://www.zola.com/wedding/caroline-brayden",
+   "anchors": [
+    "Brayden Amo (name)",
+    "Caroline Pinto, the fiancée on his record",
+    "Denver, Colorado, his town on file"
+   ],
+   "quote": "We officially started dating on August 13, got engaged on October 24, and on December 18, we will enter into the covenant of marriage right where it all began.",
+   "missing_gate": "This is about Brayden's family, so I always check with you first.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 38,
+    "source": 8,
+    "detail": 9
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-caitlin-ramsey-plays-keys-in-the-flying-vees-winner",
+   "name": "ct:caitlin ramsey",
+   "display": "Caitlin Ramsey",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Caitlin Ramsey plays keys in The Flying Vees, a Philadelphia band that won the 2026 WXPN 24 Hour Songwriting Challenge, per the Philly Music Fest event page on Humanitix.",
+   "file_text": "Plays keys in The Flying Vees, winners of the 2026 WXPN 24 Hour Songwriting Challenge",
+   "source": "Humanitix",
+   "url": "https://events.humanitix.com/philly-music-fest-presents-owen-stewart-nik-greeley-sug-daniels-roberta-faceplant",
+   "anchors": [
+    "Name only — her record has no town, job, school, or church on file"
+   ],
+   "quote": "The Flying Vees are a bona fide supergroup composed of four seasoned musicians of varied backgrounds. Brechyn Chace (vocals), Shannon Vasile (vocals), Caitlin Ramsey (keys) and Hannah Taylor (guitar/vocals) joined forces in 2020 to create their unique brand of wry, gothic, harmony-heavy Americana.",
+   "missing_gate": "The page names a Caitlin Ramsey in Philadelphia, but nothing on it ties her to anything on this record, so I am not sure it is her.",
+   "confidence": 25,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 10,
+    "detail": 5
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-vimbai-kuzanga-named-a-winter-2024-lakers-without-b",
+   "name": "hennykv",
+   "display": "Vimbai Kuzanga",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "Grand Valley State University pages name a Vimbai Kuzanga as a Winter 2024 Lakers Without Borders recipient for volunteering with the PEEPS Program, and a Vimbainashe Kuzanga from Zimbabwe as a radiation therapy junior doing a clinical rotation at Spectrum Health Lemmen-Holton Cancer Pavilion in April 2020.",
+   "file_text": "Named a Winter 2024 Lakers Without Borders recipient at Grand Valley State University as a PEEPS Program volunteer ;; A radiation therapy junior at Grand Valley State University from Zimbabwe, doing a clinical rotation at Spectrum Health Lemmen-Holton Cancer Pavilion, Apr 2020",
+   "source": "Grand Valley State University",
+   "url": "https://www.gvsu.edu/istudents/lakers-without-borders-recipients-28",
+   "anchors": [
+    "Name only — the one fact on her record is Christian Fellowship Center, which neither page mentions"
+   ],
+   "quote": "Vimbai Kuzanga - PEEPS Program Volunteer",
+   "missing_gate": "The pages name a Vimbai Kuzanga at Grand Valley State, but nothing on them ties her to Christian Fellowship Center on her record, so I am not sure it is her.",
+   "confidence": 30,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 12,
+    "detail": 6
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-olivia-brown-placed-2nd-individually-as-a-member",
+   "name": "ct:olivia brown",
+   "display": "Olivia Brown",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "Cornell Cooperative Extension of St. Lawrence County's 4-H page says Olivia Brown of Heuvelton placed second on her own and first with the Senior team at the Regional 4-H Horse Bowl in Mexico, New York, on March 10, 2018.",
+   "file_text": "Placed 2nd individually as a member of the Senior team that placed first at the Regional 4-H Horse Bowl competition in Mexico, NY, Mar 10, 2018",
+   "source": "Cornell Cooperative Extension of St. Lawrence County",
+   "url": "https://stlawrence.cce.cornell.edu/4-h/club-news-and-information",
+   "anchors": [
+    "Heuvelton, her town on file — no Clarkson, biology, or SUNY Potsdam tie on the page"
+   ],
+   "quote": "The Senior team was made up of Meaghan Pierce and Olivia Brown of Heuvelton, and Reilly Kenney from Massena. They placed first as a team, and all placed individually: Meaghan Pierce in 1st place, Olivia Brown in 2nd place, and Reilly Kenney in 5th place.",
+   "missing_gate": "The page names an Olivia Brown in Heuvelton, but nothing on it ties her to Clarkson or SUNY Potsdam on her record, so I am not sure it is her.",
+   "confidence": 35,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 12,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-salwa-hmyene-no-longer-listed-as-a-21st-century-a",
+   "name": "choppa_salwa",
+   "display": "Salwa Hmyene",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "Cornell Cooperative Extension of St. Lawrence County's staff page, opened December 31, 2026, no longer lists Salwa Hmyene as a 21st Century Afterschool Educator; an older copy of the same page did list her. Being missing from the page is not proof she left the job.",
+   "file_text": "No longer listed as a 21st Century Afterschool Educator on Cornell Cooperative Extension of St. Lawrence County's staff page, Dec 2026",
+   "source": "Cornell Cooperative Extension of St. Lawrence County",
+   "url": "https://stlawrence.cce.cornell.edu/staff",
+   "anchors": [
+    "Cornell Cooperative Extension of St. Lawrence County, her employer on file",
+    "Canton, New York"
+   ],
+   "quote": "Mackaylae Fisher 21st Century Afterschool Educator mmf255@cornell.edu",
+   "missing_gate": "I could not double-check this, so I want you to decide.",
+   "confidence": 30,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 8,
+    "detail": 4
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-micah-mcculley-competed-at-the-ncaa-division-iii-ni",
+   "name": "micahmcculley_",
+   "display": "Micah McCulley",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation (PM)",
+   "category": "verification",
+   "claim": "A TFRRS roster page lists Micah McCulley on SUNY Geneseo's roster around the November 14, 2026 NCAA Niagara Regional, but the official results for that meet do not list him in the men's 8K, so there is no result to file.",
+   "file_text": "Competed at the NCAA Division III Niagara Region Cross Country Championships, Nov 14, 2026",
+   "source": "TFRRS",
+   "url": "",
+   "anchors": [
+    "SUNY Geneseo, his school on file",
+    "Cross country, his sport on file"
+   ],
+   "quote": "",
+   "missing_gate": "I could not double-check this — the official meet results do not show him, and no source page is attached.",
+   "confidence": 20,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 5,
+    "detail": 5
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-grace-serene-little-hill-made-its-debut-at-fox-ci",
+   "name": "grace.serene",
+   "display": "Grace Serene",
+   "run_date": "2026-12-31",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "The Venue's event listing says Little Hill, her trio with Kayla Lunden and Claire Kelly, was making its debut that year at Fox Cities Irish Fest in Appleton, Wisconsin, alongside the trio's September 15, 2024 show at The Venue in Aurora.",
+   "file_text": "Little Hill made its debut at Fox Cities Irish Fest in Appleton, WI, 2024",
+   "source": "HappeningNext",
+   "url": "https://happeningnext.com/event/claire-kelly-with-little-hill-eid3a0bo9502m",
+   "anchors": [
+    "Little Hill trio with Kayla Lunden and Claire Kelly, on her record",
+    "The Venue, Aurora show, Sep 15, 2024, on her record"
+   ],
+   "quote": "Little Hill is a celtic/folk trio comprised of Nashville based singer/songwriters,Grace Serene, Kayla Lunden & Claire Kelly. The friends bonded over a deep connection with their celtic roots and a love for three part harmony. Performing a mix of classic celtic ballads and their originals, they're making their debut this year at Fox Cities Irish Fest in Appleton, WI.",
+   "missing_gate": "This follows from something already on Grace's record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 60,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 12,
+    "detail": 13
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-jon-cyphers-co-wrote-kylie-odetta-s-single-in-th",
+   "name": "jjcyph",
+   "display": "Jon Cyphers",
+   "run_date": "2026-12-31",
+   "run_label": "Compounding lane",
+   "category": "close",
+   "claim": "ZIONFM's page for Kylie Odetta's single 'In the Middle of It' credits the song to Jake Halm, Jonathan Cyphers and Kylie Odetta, released July 11, 2025, on Wings Music Group.",
+   "file_text": "Co-wrote Kylie Odetta's single 'In the Middle of It' with Jake Halm and Kylie Odetta, Jul 2025",
+   "source": "ZIONFM",
+   "url": "https://zionfm.co/unmuted/kylie-odetta-in-the-middle-of-it/",
+   "anchors": [
+    "Jonathan Cyphers, his full name",
+    "Nashville songwriter work on his record"
+   ],
+   "quote": "'IN THE MIDDLE OF IT' by Kylie Odetta · IN THE MIDDLE OF IT - Single (2025) · Written by Jake Halm, Jonathan Cyphers & Kylie Odetta · Wings Music Group.",
+   "missing_gate": "This follows from something already on Jon's record, but it has not been confirmed on its own yet, so I want you to decide.",
+   "confidence": 62,
+   "confidence_parts": {
+    "identity": 35,
+    "source": 14,
+    "detail": 13
+   },
+   "fields": {},
+   "published": "2025-07-11",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-lawrence-kring-has-four-sons-in-the-morristown-cent",
+   "name": "ct:dr kring",
+   "display": "Lawrence Kring",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation (PM)",
+   "category": "sensitive",
+   "claim": "Morristown Central School's May 2025 budget newsletter says Lawrence Kring has four sons in the district, the oldest a 2024 graduate.",
+   "file_text": "Has four sons in the Morristown Central School District, the oldest a 2024 graduate",
+   "source": "Morristown Central School",
+   "url": "https://4.files.edl.io/78b1/04/22/25/125115-46e1655d-c89c-48b3-adc4-853e35b38b02.pdf",
+   "anchors": [
+    "Morristown Central School, on his record",
+    "Upstate Medical University 2002 and Canton primary care, named on the same page"
+   ],
+   "quote": "With four sons in the District, the oldest a 2024 graduate, Kring has remained active as a coach of the MCS Trap Team and has coached various other teams for the Morristown Recreation Department.",
+   "missing_gate": "This is about Lawrence's family, so I always check with you first.",
+   "confidence": 85,
+   "confidence_parts": {
+    "identity": 45,
+    "source": 25,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "2025-05-20",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20261231-daniel-manor-daniel-manor-jr-moved-to-accept-reso",
+   "name": "daniel__manor",
+   "display": "Daniel Manor",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "Town of Pierrepont minutes for October 27, 2026 name a Daniel Manor Jr. moving to adopt the town's 2027 budget. This record is for Daniel Manor III, a SUNY Canton student, so the councilman in the minutes may be his father.",
+   "file_text": "Daniel Manor Jr. moved to accept Resolution #09-2026 adopting the Town of Pierrepont's annual budget for fiscal year 2027, Oct 27, 2026",
+   "source": "Town of Pierrepont",
+   "url": "https://www.townofpierrepont.gov/uploads/1/4/0/3/140338910/october_2026_minutes.pdf",
+   "anchors": [
+    "Pierrepont town board service is already on his record",
+    "Potsdam area"
+   ],
+   "quote": "A motion to accept RESOLUTION #09-2026: ADOPTION OF THE ANNUAL BUDGET FOR THE TOWN OF PIERREPONT FOR FISCAL YEAR 2027, was made by Daniel Manor Jr. and seconded by John Glasgow.",
+   "missing_gate": "The minutes name a Daniel Manor Jr., but this record is for Daniel Manor III, so I am not sure the councilman is the same person.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 14,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-daniel-manor-manor-s-stump-grinding-and-lawn-rest",
+   "name": "daniel__manor",
+   "display": "Daniel Manor",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "The federal carrier record for Manor's Stump Grinding and Lawn Restoration in Potsdam names Daniel Manor Jr. and Daniel Manor Sr. as the legal owners. This record is for Daniel Manor III, so the carrier record may belong to his father and grandfather.",
+   "file_text": "Manor's Stump Grinding and Lawn Restoration's federal carrier record names Daniel Manor Jr. and Daniel Manor Sr., Potsdam, NY",
+   "source": "FMCSA SAFER",
+   "url": "https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=3264372",
+   "anchors": [
+    "Manor's Stump Grinding, the company on his record",
+    "Potsdam, New York address"
+   ],
+   "quote": "Legal Name: DANIEL MANOR JR & DANIEL MANOR SR | DBA Name: MANOR'S STUMP GRINDING AND LAWN RESTORATION | Physical Address: 5410 STATE HIGHWAY 56 POTSDAM, NY 13676-3006",
+   "missing_gate": "The carrier record names Daniel Manor Jr. and Sr., but this record is for Daniel Manor III, so I am not sure it is his.",
+   "confidence": 40,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 14,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-adriana-levendusky-gave-a-testimony-at-christian-fellow",
+   "name": "adhope2006",
+   "display": "Adriana Levendusky",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Christian Fellowship Center transcript from January 1, 2017 introduces an Adriana, called Pastor Ben's daughter, who gave a testimony about being filled with the Holy Spirit at CFC Potsdam. Her last name never appears on the page.",
+   "file_text": "Gave a testimony at Christian Fellowship Center, Potsdam, about being filled with the Holy Spirit, Jan 1, 2017",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2017-01-01-various-testimonies/transcript.txt",
+   "anchors": [
+    "Christian Fellowship Center, on her record",
+    "Pastor Ben Levendusky, her father on file"
+   ],
+   "quote": "Yeah, I do have one of my daughters has a testimony to share of something that happened in her life this year. So, Adriana, if you'd like to come forward and share what God has done, that'd be great. This is my daughter, Adriana.",
+   "missing_gate": "The page names only an Adriana at her church, with no last name, so I am not sure it is her.",
+   "confidence": 45,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 15,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2017-01-01",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-katie-bertrand-named-to-suny-canton-s-president-s-l",
+   "name": "katie_marie162",
+   "display": "Katie Bertrand",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "SUNY Canton's Fall 2022 honors page lists a Katelyn Bertrand on the President's List in the Bachelor of Science in Nursing program. This Katie Bertrand finished her SUNY Canton nursing degree in 2018, so the dates point to a different student.",
+   "file_text": "Named to SUNY Canton's President's List in the Bachelor of Science in Nursing program, Fall 2022, as Katelyn Bertrand",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2023/honorsf22.php",
+   "anchors": [
+    "SUNY Canton, her school on file",
+    "Nursing, her program on file"
+   ],
+   "quote": "- Katelyn Bertrand, Bachelor of Science in Nursing",
+   "missing_gate": "The page names a Katelyn Bertrand in nursing years after this Katie Bertrand graduated, so I am not sure it is her.",
+   "confidence": 30,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 12,
+    "detail": 6
+   },
+   "fields": {},
+   "published": "2023-01-06",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-julia-fulton-listed-as-a-legal-aid-society-employ",
+   "name": "fulton.julia",
+   "display": "Julia Fulton",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A 2025 union petition on Labor for Palestine lists a Julia Fulton as a Legal Aid Society employee and UAW 2325 member. The page gives no town, school, or other tie to this Julia Fulton.",
+   "file_text": "Listed as a Legal Aid Society employee and UAW 2325 member on a 2025 union petition",
+   "source": "Labor for Palestine",
+   "url": "https://laborforpalestine.net/2025/05/30/petition-demanding-bxd-union-member-reinstatement-of-sophia-gurule-bxdu-uaw-2325/",
+   "anchors": [
+    "Name only"
+   ],
+   "quote": "264. Julia Fulton, Legal Aid Society, UAW 2325 – ALAA",
+   "missing_gate": "The petition names a Julia Fulton in New York City legal aid work, but nothing on it ties her to Hope College or Colton on her record, so I am not sure it is her.",
+   "confidence": 28,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 10,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20261231-jeff-mcgrath-named-among-the-church-fathers-at-ch",
+   "name": "outrageouslyloved",
+   "display": "Jeff McGrath",
+   "run_date": "2026-12-31",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "A Christian Fellowship Center transcript from January 1, 2017 names a Jeff McGrath among the church fathers who are part of the foundation of the church. The page gives no Nicholville, telephone company, or Air Force tie.",
+   "file_text": "Named among the church fathers at Christian Fellowship Center, Jan 1, 2017",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2017-01-01-various-testimonies/transcript.txt",
+   "anchors": [
+    "Christian Fellowship Center in the Potsdam area"
+   ],
+   "quote": "Pastor Rick is one of them. Pastor Daniel, Alan Daniels, John Myers, and Jeff McGrath. And these guys are just so part of the foundation of this church.",
+   "missing_gate": "The page names a Jeff McGrath at the church, but nothing on it ties him to Nicholville Telephone on his record, so I am not sure it is him.",
+   "confidence": 35,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 12,
+    "detail": 8
+   },
+   "fields": {},
+   "published": "2017-01-01",
+   "novelty": "new"
   }
  ]
 }
