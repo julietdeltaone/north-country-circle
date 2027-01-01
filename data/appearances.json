@@ -1,11 +1,11 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1952,
+  "total": 1955,
   "dated": 81,
-  "undated": 1871,
-  "placed": 1762,
-  "unplaced": 190,
+  "undated": 1874,
+  "placed": 1764,
+  "unplaced": 191,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
   "brief_attached": 35,
@@ -3952,6 +3952,18 @@
   {
    "di": 448,
    "display": "Brayden Amo",
+   "text": "Married Caroline Pinto at House Denver in Denver, Colorado, Dec 18, 2026 (Zola)",
+   "source": "Zola",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "39.7392,-104.9903",
+   "place": "Denver",
+   "place_src": "text"
+  },
+  {
+   "di": 448,
+   "display": "Brayden Amo",
    "text": "Owner of Window Cleaning Plus in Littleton, Colorado (Better Business Bureau)",
    "source": "Better Business Bureau",
    "url": "",
@@ -4500,6 +4512,18 @@
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
    "place_src": "text"
+  },
+  {
+   "di": 465,
+   "display": "CJ Tomford",
+   "text": "Moved to Chicago, IL, and returned to Software Support Specialist at IDI Billing Solutions, Nov 2024; selected as an AI Champion, 2026 (Christian Tomford (personal resume site))",
+   "source": "",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 465,
@@ -8237,6 +8261,18 @@
    "di": 491,
    "display": "Erica Arnold",
    "text": "Clarkson's 2025 Annual Security & Fire Safety Report names her Health & Safety Officer and Emergency Management Manager on the Emergency Response Team, and Clarkson's Middle States self-study lists her as Radiation Safety Officer (Clarkson University)",
+   "source": "Clarkson University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Clarkson University",
+   "place_src": "text"
+  },
+  {
+   "di": 491,
+   "display": "Erica Arnold",
+   "text": "Listed as Deputy Coordinator, Human Resources, in Clarkson University's 2026 Annual Security & Fire Safety Report (Clarkson University)",
    "source": "Clarkson University",
    "url": "",
    "published": "",
