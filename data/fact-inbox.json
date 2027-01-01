@@ -9663,6 +9663,45 @@
    "pattern": "milestone",
    "source": "ClickNNY",
    "url": "https://clicknny.com/news/potsdam-police-add-two-officers-with-local-public-safety-experience-nrdx"
+  },
+  {
+   "anchor": "SUNY Canton \u00b7 Individual Studies",
+   "batch": "PM run + compounding lane \u2014 Dec 31, 2026",
+   "display": "Judson Foote",
+   "fact": "Named to SUNY Canton's President's List in Individual Studies for the Spring 2019 semester",
+   "id": "fi-20261231-judson-foote-named-to-suny-canton-s-presi",
+   "key": "sf:judson-foote",
+   "learned": "2026-12-31",
+   "name": "sf:judson-foote",
+   "pattern": "new_credential",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2019/spring2019-honors.php"
+  },
+  {
+   "anchor": "Morristown Central School \u00b7 Morristown, NY",
+   "batch": "PM run + compounding lane \u2014 Dec 31, 2026",
+   "display": "Lawrence Kring",
+   "fact": "Graduated from Morristown Central School in 1994 and earned a Bachelor of Science in Biology at St. Lawrence University",
+   "id": "fi-20261231-lawrence-kring-graduated-from-morristown-ce",
+   "key": "ct:dr kring",
+   "learned": "2026-12-31",
+   "name": "ct:dr kring",
+   "pattern": "new_credential",
+   "source": "Morristown Central School",
+   "url": "https://4.files.edl.io/78b1/04/22/25/125115-46e1655d-c89c-48b3-adc4-853e35b38b02.pdf"
+  },
+  {
+   "anchor": "Clarkson University \u00b7 Potsdam, NY",
+   "batch": "PM run + compounding lane \u2014 Dec 31, 2026",
+   "display": "Ashley Sweeney",
+   "fact": "Mentored the student founders of KLAW Industries through the NSF I-Corps process, profiled Oct 2026",
+   "id": "fi-20261231-ashley-sweeney-mentored-the-student-founder",
+   "key": "sf:ashley-sweeney",
+   "learned": "2026-12-31",
+   "name": "sf:ashley-sweeney",
+   "pattern": "milestone",
+   "source": "USASBE",
+   "url": "https://www.usasbe.org/news/board-member-spotlight-ashley-sweeney-board-secretary"
   }
  ],
  "patterns": {
