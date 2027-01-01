@@ -20,7 +20,7 @@ var WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbwZli1Dv07iWBpR3Oz4jD4
 /* App version — one number shared by both apps (Contacts Pro + explorer); scheme
    and changelog live in VERSION.md at the repo root. MAJOR = design era
    (3 = Clear glass), MINOR = feature batch, PATCH = fixes and small tweaks. */
-var APP_VERSION = '4.31.2';
+var APP_VERSION = '4.31.3';
 
 /* ---- Clear glass theme: mode x gradient scheme (V3.0.0) ----
    The boot script in the HTML head sets data-mode / data-scheme on
@@ -11880,7 +11880,7 @@ function fiLoad(){
   FI_LOADING = true;
   fetch('data/fact-inbox.json', { cache:'no-cache' })
     .then(function(r){ if(!r.ok) throw new Error('none'); return r.json(); })
-    .then(function(d){ FI = d; if(FI && FI.entries) FI.entries = fiDedupe(FI.entries); FI_LOADING = false; FI_MAP_MEMO = null; repaintForData('fi'); })
+    .then(function(d){ FI = d; if(FI && FI.entries) FI.entries = fiDedupe(FI.entries); FI_LOADING = false; FI_MAP_MEMO = null; fiAutoReadSweep(); repaintForData('fi'); })
     .catch(function(){ FI = { empty:true, entries:[] }; FI_LOADING = false; FI_MAP_MEMO = null; repaintForData('fi'); });
 }
 function fiProfLoad(){
@@ -11904,6 +11904,7 @@ function fiProfLoad(){
       if(!found){ FI_PROF_FAILED = true; FI_MAP_MEMO = null; repaintForData('fi'); return; }
       FI_PROF = { map: map };
       FI_MAP_MEMO = null;
+      fiAutoReadSweep();
       repaintForData('fi');
     })
     .catch(function(){ FI_PROF_FAILED = true; repaintForData('fi'); });
@@ -11991,6 +11992,37 @@ function fiSetStatus(id, status){
   if(status) next[id] = { status: status, at: new Date().toISOString() }; else delete next[id];
   fiSaveState(next);
   return true;
+}
+var FI_AUTOREAD_DONE = false;
+function fiAutoReadSweep(){
+  /* V4.31.3 (JD 2027-01-01): the parade-through rule — a new fact
+     JD doesn't clear within a week is marked read on its own. Only
+     facts with NO state at all qualify: never read, never flagged
+     (a flag is JD saying "Luna looks at it later", so flagged facts
+     never age out). Age is date-only, off the fact's learned date:
+     learned + 7 days before today means the week is up. Runs ONCE
+     per app load, only after both the inbox data and the profiles
+     state are in — fiStateBlocked() is the no-clobber gate, and a
+     blocked sweep is skipped silently, never saved. The whole
+     sweep lands as ONE merged fiSaveState call, and there is no
+     toast or announcement: the unread counts simply reflect it on
+     the save's normal repaint. */
+  if(FI_AUTOREAD_DONE) return;
+  if(!FI || !FI.entries || !FI.entries.length) return;
+  if(fiStateBlocked()) return;
+  FI_AUTOREAD_DONE = true;
+  var cutoff = new Date(); cutoff.setHours(0, 0, 0, 0); cutoff.setDate(cutoff.getDate() - 7);
+  var map = fiStateMap(), next = null, nowIso = new Date().toISOString();
+  FI.entries.forEach(function(e){
+    if(!e || !e.id || map[e.id]) return;
+    var d = String(e.learned || '').slice(0, 10);
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(d)) return;
+    var ld = new Date(d + 'T00:00:00');
+    if(isNaN(ld) || !(ld < cutoff)) return;
+    if(!next){ next = {}; Object.keys(map).forEach(function(k){ next[k] = map[k]; }); }
+    next[e.id] = { status:'read', at: nowIso };
+  });
+  if(next) fiSaveState(next);
 }
 function fiEntryDi(e){
   if(e.key && typeof PK2I !== 'undefined' && PK2I[e.key] != null) return PK2I[e.key];
