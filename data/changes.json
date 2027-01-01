@@ -24381,6 +24381,62 @@
    "what": "Profile correction (JD, Jan 1, 2027): the stub filed as Caitlin Ramsey (ct:caitlin ramsey) was Caelin Ramsay, the same person, misspelled from a dictated report; stub merged into ig:caelin.ramsay and its Dec 5, 2026 parade contact moved over. Caelin is male; synopsis pronouns corrected. The Philadelphia Caitlin Ramsey (Flying Vees) candidate dismissed as a different person.",
    "source": "JD",
    "novelty": "correction"
+  },
+  {
+   "filed": "2027-01-01",
+   "name": "Merrick Sinclair",
+   "what": "In-person contact (2026-12-31): Melody Maurer's New Year's Eve gathering at her home",
+   "source": "JD report",
+   "novelty": "contact"
+  },
+  {
+   "filed": "2027-01-01",
+   "name": "Stefaniia Bulakh",
+   "what": "In-person contact (2026-12-31): Melody Maurer's New Year's Eve gathering at her home",
+   "source": "JD report",
+   "novelty": "contact"
+  },
+  {
+   "filed": "2027-01-01",
+   "name": "Sarah Garber",
+   "what": "In-person contact (2026-12-31): Melody Maurer's New Year's Eve gathering at her home",
+   "source": "JD report",
+   "novelty": "contact"
+  },
+  {
+   "filed": "2027-01-01",
+   "name": "Caleb Froats",
+   "what": "In-person contact (2026-12-31): Melody Maurer's New Year's Eve gathering at her home",
+   "source": "JD report",
+   "novelty": "contact"
+  },
+  {
+   "filed": "2027-01-01",
+   "name": "Judah Pare",
+   "what": "In-person contact (2026-12-31): Melody Maurer's New Year's Eve gathering at her home",
+   "source": "JD report",
+   "novelty": "contact"
+  },
+  {
+   "filed": "2027-01-01",
+   "name": "Ginny L. Hunter",
+   "what": "In-person contact (2026-12-31): Melody Maurer's New Year's Eve gathering at her home",
+   "source": "JD report",
+   "novelty": "contact"
+  },
+  {
+   "filed": "2027-01-01",
+   "name": "Shannon Boyle",
+   "what": "In-person contact (2026-12-31): Melody Maurer's New Year's Eve gathering at her home",
+   "source": "JD report",
+   "novelty": "contact"
+  },
+  {
+   "filed": "2027-01-01",
+   "name": "Melody Maurer",
+   "what": "In-person contact (2026-12-31): hosted a New Year's Eve gathering at her home (Merrick Sinclair, Stefaniia Bulakh, Sarah Garber, Caleb Froats, Judah Pare, Ginny L. Hunter, Shannon Boyle, plus Sean and Erin Boyle, who have no profiles)",
+   "source": "JD report",
+   "novelty": "contact"
   }
  ],
  "updated": "2027-01-01"
