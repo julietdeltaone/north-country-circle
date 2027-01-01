@@ -28973,6 +28973,220 @@
    "fields": {},
    "published": "2017-01-01",
    "novelty": "new"
+  },
+  {
+   "id": "lr-20270101-cj-tomford-moved-to-chicago-il-and-returned-to",
+   "name": "sf:cj-tomford",
+   "display": "CJ Tomford",
+   "run_date": "2027-01-01",
+   "run_label": "Daily rotation",
+   "category": "source",
+   "claim": "His own resume site now lists Chicago, IL as his location, lists his current IDI Billing Solutions role as Software Support Specialist from Nov 2024 to present, and says he was selected as an AI Champion in 2026.",
+   "file_text": "Moved to Chicago, IL, and returned to Software Support Specialist at IDI Billing Solutions, Nov 2024; selected as an AI Champion, 2026",
+   "source": "Christian Tomford (personal resume site)",
+   "url": "https://www.christiantomford.com/resume.pdf",
+   "quote": "Chicago, IL · christian.tomford@gmail.com · linkedin.com/in/christian-tomford",
+   "anchors": [
+    "IDI Billing Solutions (employer on file)",
+    "Houghton College (school on file)"
+   ],
+   "missing_gate": "I found this on his own resume site only, so I want you to decide.",
+   "confidence": 71,
+   "confidence_parts": {
+    "identity": 45,
+    "source": 8,
+    "detail": 18
+   },
+   "fields": {
+    "location_on_file": "Chicago, IL"
+   },
+   "published": "",
+   "novelty": "expands"
+  },
+  {
+   "id": "lr-20270101-brooke-joyce-competed-for-potsdam-high-school-in",
+   "name": "brookemariejoyce",
+   "display": "Brooke Joyce",
+   "run_date": "2027-01-01",
+   "run_label": "Daily rotation",
+   "category": "source",
+   "claim": "MileSplit's Potsdam HS results for the Section 10 NAC #1 meet list a senior Brooke Joyce placing 4th in the girls 60m dash (8.86) and 4th in the girls 300m dash (49.71) at St. Lawrence University, Canton, NY, on Dec 10, 2021.",
+   "file_text": "Competed for Potsdam High School in the 60m and 300m dashes at the Section 10 NAC #1 meet, Dec 10, 2021",
+   "source": "MileSplit",
+   "url": "https://ny.milesplit.com/meets/456750-section-10-nac-1-2022/teams/11602",
+   "quote": "| 4th | Brooke Joyce SR (Grade) | 8.86 | Finals H1 |",
+   "anchors": [
+    "Potsdam High School (school on file)"
+   ],
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 63,
+   "confidence_parts": {
+    "identity": 25,
+    "source": 22,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20270101-johnny-martin-in-december-2015-johnny-martin-was-t",
+   "name": "johnnny_martinnn_",
+   "display": "Johnny Martin",
+   "run_date": "2027-01-01",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Royal Rangers Medal of Excellence listing names a Johnny Martin as the boy for a December 2015 award to his mentor Brian Miller (M2015-059, New York District, Outpost 33).",
+   "file_text": "In December 2015, Johnny Martin was the boy named for Brian Miller's second Royal Rangers Medal of Excellence (M2015-059, New York District, Outpost 33).",
+   "source": "Royal Rangers",
+   "url": "https://royalrangers.com/connect/~/~/~/-/media/E84C53F3585C422C93177CB4A303D72E.ashx",
+   "quote": "M2015-059 Dec-15 New York 33 Brian Miller Johnny Martin second",
+   "anchors": [
+    "Royal Rangers program",
+    "New York District"
+   ],
+   "missing_gate": "The page names a Johnny Martin in New York, but nothing on it ties him to the facts already on file.",
+   "confidence": 46,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 20,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20270101-brad-ingram-sermon-podcast-episodes-heaven-s-res",
+   "name": "ct:brad ingram",
+   "display": "Brad Ingram",
+   "run_date": "2027-01-01",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Castbox podcast channel posted December 2026 sermon episodes including a multi-part “Heaven's Rescue Story” series, plus an episode titled “Midweek with Pastor Brad.”",
+   "file_text": "Sermon podcast episodes 'Heaven's Rescue Story - Part 4' (2026-12-20), 'What's Your Gift' (2026-12-09) and 'Midweek with Pastor Brad' (2026-11-04) were posted on Castbox.",
+   "source": "Castbox",
+   "url": "https://castbox.fm/episode/Heaven's-Rescue-Story---Part-4-id7356728-id1038613750?country=us",
+   "quote": "Heaven's Rescue Story - Part 4 / 2026-12-20 01:45:46",
+   "anchors": [
+    "Pastor Brad (title on file)"
+   ],
+   "missing_gate": "The page names a Pastor Brad, but nothing on it ties him to Calvary Baptist Church or Canton, NY.",
+   "confidence": 41,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 15,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "2026-12-20",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20270101-emily-baxter-emily-baxter-wrote-that-she-lives-in",
+   "name": "sf:emily-baxter",
+   "display": "Emily Baxter",
+   "run_date": "2027-01-01",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "An Emily Baxter writing on her own Substack says she lives in rural New York near the Adirondacks, homeschools four of her children, and has been married to her lineman husband for 14 years.",
+   "file_text": "Emily Baxter wrote that she lives in rural New York close enough to the Adirondack mountains for a day hike, homeschooling four of her children while cheering on an adult child, and that she has been married to her lineman husband for 14 years (her Substack, Mar 26, 2024).",
+   "source": "Emily's Substack",
+   "url": "https://emilysbaxter.substack.com/p/a-new-space",
+   "quote": "I live in the beautiful rural New York region close enough to the Adirondack mountains for a day hike and far enough away from the city bustle to need a hotel for a visit.",
+   "anchors": [
+    "Rural New York / Adirondacks region"
+   ],
+   "missing_gate": "The page names an Emily Baxter in rural New York, but nothing on it ties her to the facts already on file.",
+   "confidence": 38,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 8,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "2024-03-26",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20270101-kari-moulton-kari-moulton-was-listed-as-the-requi",
+   "name": "karijmoulton",
+   "display": "Kari Moulton",
+   "run_date": "2027-01-01",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A GovTribe forecast page lists a Kari J. Moulton, with a cbp.dhs.gov email, as the requirements contact for U.S. Customs and Border Protection's firearm sighting systems (optics) forecast, with place of performance Harpers Ferry, WV.",
+   "file_text": "Kari Moulton was listed as the requirements contact, at kari.j.moulton@cbp.dhs.gov, for U.S. Customs and Border Protection's firearm sighting systems (optics) forecast, with place of performance Harpers Ferry, WV (GovTribe).",
+   "source": "GovTribe",
+   "url": "http://govtribe.com/opportunity/federal-forecast/cbp-firearm-sighting-systems-optics-dhsforecastf2026073285",
+   "quote": "The requirements contact is Kari Moulton at kari.j.moulton@cbp.dhs.gov or (304) 535-5458",
+   "anchors": [
+    "Border Patrol / CBP (work on file)"
+   ],
+   "missing_gate": "The page names a Kari Moulton at CBP in West Virginia, but nothing on it ties her to Potsdam or SNHU.",
+   "confidence": 52,
+   "confidence_parts": {
+    "identity": 18,
+    "source": 18,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20270101-gregory-hurlbut-launched-the-new-testament-church-po",
+   "name": "sf:gregory-hurlbut",
+   "display": "Gregory Hurlbut",
+   "run_date": "2027-01-01",
+   "run_label": "Daily rotation",
+   "category": "source",
+   "claim": "A GrowMyPod directory listing shows a New Testament Church podcast with one episode, Greg Hurlbut's sermon “A Life of Repentance,” dated Dec 15, 2026 and recorded at the church's Massena service.",
+   "file_text": "Launched the New Testament Church podcast with the sermon 'A Life of Repentance', recorded at the church's Massena service, Dec 2026",
+   "source": "GrowMyPod",
+   "url": "https://growmypod.com/podcast-directory/show/new-testament-church",
+   "quote": "1 episode — Dec 15, 2026 — A Life of Repentance — Pastor Greg kicks of a new series this fall about discipleship. This message was recorded at our 9am Massena service.",
+   "anchors": [
+    "New Testament Church (church on file)",
+    "Lead Pastor Greg Hurlbut (role on file)"
+   ],
+   "missing_gate": "I found this on one website only, so I want you to decide.",
+   "confidence": 67,
+   "confidence_parts": {
+    "identity": 45,
+    "source": 10,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "2026-12-15",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20270101-erica-arnold-listed-as-deputy-coordinator-human-r",
+   "name": "sf:erica-arnold",
+   "display": "Erica Arnold",
+   "run_date": "2027-01-01",
+   "run_label": "Daily rotation",
+   "category": "conflict",
+   "claim": "Clarkson University's 2026 Annual Security & Fire Safety Report lists Erica Arnold as “Deputy Coordinator, Human Resources” for reporting sexual discrimination and misconduct. Her record instead lists her as Deputy Title IX & Title VI Coordinator.",
+   "file_text": "Listed as Deputy Coordinator, Human Resources, in Clarkson University's 2026 Annual Security & Fire Safety Report",
+   "source": "Clarkson University",
+   "url": "https://clarkson.edu/sites/default/files/2026-10/Clarkson-2026-Annual-Security-Report-SEPT.pdf",
+   "quote": "o Deputy Coordinator, Human Resources, Erica Arnold: 315-268-3788",
+   "anchors": [
+    "Clarkson University (employer on file)",
+    "Potsdam, NY (place on file)"
+   ],
+   "missing_gate": "Erica's record says Deputy Title IX & Title VI Coordinator. The two don't match, and I don't change a record on my own when new information disagrees with it.",
+   "confidence": 84,
+   "confidence_parts": {
+    "identity": 48,
+    "source": 27,
+    "detail": 9
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "expands"
   }
  ]
 }
