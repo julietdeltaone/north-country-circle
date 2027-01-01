@@ -24419,13 +24419,6 @@
   },
   {
    "filed": "2027-01-01",
-   "name": "Ginny L. Hunter",
-   "what": "In-person contact (2026-12-31): Melody Maurer's New Year's Eve gathering at her home",
-   "source": "JD report",
-   "novelty": "contact"
-  },
-  {
-   "filed": "2027-01-01",
    "name": "Shannon Boyle",
    "what": "In-person contact (2026-12-31): Melody Maurer's New Year's Eve gathering at her home",
    "source": "JD report",
@@ -24434,9 +24427,23 @@
   {
    "filed": "2027-01-01",
    "name": "Melody Maurer",
-   "what": "In-person contact (2026-12-31): hosted a New Year's Eve gathering at her home (Merrick Sinclair, Stefaniia Bulakh, Sarah Garber, Caleb Froats, Judah Pare, Ginny L. Hunter, Shannon Boyle, plus Sean and Erin Boyle, who have no profiles)",
+   "what": "In-person contact (2026-12-31): hosted a New Year's Eve gathering at her home (Merrick Sinclair, Stefaniia Bulakh, Sarah Garber, Caleb Froats, Judah Pare, Shannon Boyle, Kiersten Gothem, Jenna Larrabee, Kayla Larrabee, plus Sean and Erin Boyle; Jenna, Kayla, Sean, and Erin have no profiles)",
    "source": "JD report",
    "novelty": "contact"
+  },
+  {
+   "filed": "2027-01-01",
+   "name": "Kiersten Gothem",
+   "what": "In-person contact (2026-12-31): Melody Maurer's New Year's Eve gathering at her home",
+   "source": "JD report",
+   "novelty": "contact"
+  },
+  {
+   "filed": "2027-01-01",
+   "name": "Kiersten Gothem",
+   "what": "New profile created (JD, Jan 1, 2027): Kiersten Gothem (née Larrabee), daughter of Rob Larrabee; sisters Brooke, Jenna, and Kayla Larrabee; married to Kyle Gothem. Correction in the same pass: the gathering contact first filed under Ginny L. Hunter was the wrong Ginny (JD: Hunter is the other Ginny) — removed from her profile; the correct Ginny is still to be identified.",
+   "source": "JD",
+   "novelty": "correction"
   }
  ],
  "updated": "2027-01-01"
