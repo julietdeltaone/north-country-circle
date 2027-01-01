@@ -123,6 +123,22 @@
    "url": ""
   },
   {
+   "date": "2027-01-01",
+   "kind": "filed",
+   "display": "Caelin Ramsay",
+   "text": "In-person contact (2026-12-05): Light the Night Parade in downtown Potsdam",
+   "source": "JD report",
+   "url": ""
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "filed",
+   "display": "Caelin Ramsay",
+   "text": "Profile correction (JD, Jan 1, 2027): the stub filed as Caitlin Ramsey (ct:caitlin ramsey) was Caelin Ramsay, the same person, misspelled from a dictated report; stub merged into ig:caelin.ramsay and its Dec 5, 2026 parade contact moved over. Caelin is male; synopsis pronouns corrected. The Philadelphia Caitlin Ramsey (Flying Vees) candidate dismissed as a different person.",
+   "source": "JD",
+   "url": ""
+  },
+  {
    "date": "2026-12-31",
    "kind": "filed",
    "display": "Renee Dale",
@@ -2385,22 +2401,6 @@
    "text": "Employer Jewett Automation rebranded as THRYVE Automation, Jun 2026",
    "source": "LinkedIn",
    "url": "https://www.linkedin.com/company/jewett-automation"
-  },
-  {
-   "date": "2026-12-21",
-   "kind": "filed",
-   "display": "Kevin Lynch",
-   "text": "Spoke as SLICFiber CEO on STL Tech's 'Solving the FDH Bottleneck' webinar, Sep 2026",
-   "source": "STL Tech",
-   "url": "https://stl.tech/events/solving-the-fdh-bottleneck-lower-costs-faster-turn-up/"
-  },
-  {
-   "date": "2026-12-21",
-   "kind": "filed",
-   "display": "Kailee Paige",
-   "text": "Named in SUNY Potsdam's 2026 departmental scholars, merit and honors awards in the Biology column of the commencement program, May 2026",
-   "source": "SUNY Potsdam",
-   "url": "https://view.publitas.com/47848/3074007/pdfs/8f32b3d1-3c77-4bc4-becc-dabbccd3866a.pdf?response-content-disposition=attachment%3B"
   }
  ]
 }
