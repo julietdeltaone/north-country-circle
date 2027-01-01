@@ -6,10 +6,10 @@
   {
    "key": "outrageouslyloved",
    "display": "Jeff McGrath",
-   "field": "churches",
+   "field": "groups",
    "value": "Christian Fellowship Center",
-   "conf": 92,
-   "id": "pf-c38f7fd43a"
+   "conf": 100,
+   "id": "pf-d956ac0579"
   },
   {
    "key": "sf:murray",
@@ -44,7 +44,7 @@
  ],
  "suppressed": {
   "counts": {
-   "tentative_floor": 17,
+   "tentative_floor": 18,
    "shelved": 2,
    "corroboration": 1
   },
@@ -55,6 +55,16 @@
     "display": "Anne Katherin Wolf",
     "field": "location_on_file",
     "value": "Norwood, NY",
+    "rules": [
+     "tentative_floor"
+    ]
+   },
+   {
+    "id": "pf-a4c989c515",
+    "key": "cashhyyy",
+    "display": "Cashlynn Colbert",
+    "field": "location_on_file",
+    "value": "Fort Covington, NY",
     "rules": [
      "tentative_floor"
     ]
