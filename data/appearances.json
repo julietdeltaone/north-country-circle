@@ -1,30 +1,18 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1966,
-  "dated": 88,
-  "undated": 1878,
-  "placed": 1775,
-  "unplaced": 191,
+  "total": 1965,
+  "dated": 80,
+  "undated": 1885,
+  "placed": 1773,
+  "unplaced": 192,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 37,
-  "brief_standalone": 52,
+  "brief_attached": 33,
+  "brief_standalone": 48,
   "brief_unresolved": 1
  },
  "items": [
-  {
-   "di": 7,
-   "display": "Adria Tebo",
-   "text": "Scored a goal in the University of New England's 4-3 overtime loss to Bowdoin, Nov 24, 2026",
-   "source": "NCAA",
-   "url": "https://www.ncaa.com/game/6641862/scoring-summary",
-   "published": "2026-11-24",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "Canton, NY",
-   "place_src": "profile"
-  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -314,18 +302,6 @@
    "place_src": "text"
   },
   {
-   "di": 155,
-   "display": "Jamie Sinclair",
-   "text": "Preached 'Sharing in the Sufferings of Christ' at Christian Fellowship Center, Aug 31, 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-08-31-sharing-in-the-sufferings-of-christ/transcript.txt",
-   "published": "2026-08-31",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "Canton, NY",
-   "place_src": "profile"
-  },
-  {
    "di": 468,
    "display": "Colin Mackey",
    "text": "Named Treasurer of Mohawk Valley Community College's Board of Trustees for the 2026-2027 academic year, Aug 2026 (Mohawk Valley Community College)",
@@ -338,16 +314,16 @@
    "place_src": "profile"
   },
   {
-   "di": 148,
-   "display": "Isa Luciano Criscitello",
-   "text": "Represented ServiceMaster Apple Valley at the PLRB East Conference in Hartford, Connecticut, Jun 2026",
-   "source": "ServiceMaster Restore",
-   "url": "https://www.linkedin.com/posts/servicemaster-restore_jesse-crutcher-and-nanette-hay-from-home-activity-7473404878485356545-jKHU",
-   "published": "2026-06-18",
+   "di": 81,
+   "display": "Darlene Sinclair",
+   "text": "Hosted Carson Smith at the Sinclair home in Madrid for two years during his college years, and Jamie Sinclair's groomsmen came from the boys' room at the house for Jamie and Katie's wedding, Jun 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-06-28-jason-had-a-house/transcript.txt",
+   "published": "2026-06-28",
    "fresh": false,
-   "pid": "41.5965,-72.8876",
-   "place": "Southington, CT",
-   "place_src": "profile"
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid",
+   "place_src": "text"
   },
   {
    "di": 97,
@@ -360,18 +336,6 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
-  },
-  {
-   "di": 155,
-   "display": "Jamie Sinclair",
-   "text": "Preached 'Jude: Jesus Our Only Master and Lord' at Christian Fellowship Center, Jun 7, 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-06-07-jude-jesus-our-only-master-and-lord/transcript.txt",
-   "published": "2026-06-07",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "Canton, NY",
-   "place_src": "profile"
   },
   {
    "di": 266,
@@ -404,6 +368,18 @@
    "source": "Bitwire",
    "url": "https://www.bitwire.com/feed/cra-marketplace-and-black-lake-digital-markets-launch-gather-tm-the-first-end-to-end-institutional-platform-built-for-cra-eligible-mortgage-assets",
    "published": "2026-05-11",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 150,
+   "display": "Jackson Paladin",
+   "text": "Presented a paper as a faculty-invited presenter at Lee University's 18th Annual SIMS Colloquium, Apr 21, 2026",
+   "source": "Lee University",
+   "url": "https://www.leeuniversity.edu/news/18th-annual-sims-colloquium-highlights-student-research-and-honors/",
+   "published": "2026-05-07",
    "fresh": false,
    "pid": "",
    "place": "",
@@ -479,18 +455,6 @@
    "fresh": false,
    "pid": "44.9281,-74.8919",
    "place": "Massena, NY",
-   "place_src": "profile"
-  },
-  {
-   "di": 508,
-   "display": "Heather Shattuck",
-   "text": "Presented 'The Effects of Virtual Reality for an Adolescent with Ehlers-Danlos Syndrome' at Utica University's Integrative Healthcare Conference, Sep 13, 2025 (Utica University)",
-   "source": "Utica University",
-   "url": "https://www.utica.edu/preventive-and-restorative",
-   "published": "2025-09-13",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
    "place_src": "profile"
   },
   {
@@ -572,18 +536,6 @@
    "source": "Network of Related Pastors",
    "url": "https://www.nrpastors.com/post/the-fruit-of-the-gospel-in-ukraine",
    "published": "2024-08-30",
-   "fresh": false,
-   "pid": "",
-   "place": "",
-   "place_src": ""
-  },
-  {
-   "di": 732,
-   "display": "Owen Compani",
-   "text": "For his Eagle Scout project, Owen Compani created an outdoor Rosary walk at his parish, with stepping stones for the five decades of the Rosary, a handcrafted granite cross, a raised Hail Mary statue and a bench, Jul 2024 (The Evangelist)",
-   "source": "The Evangelist",
-   "url": "https://evangelist.org/news/2024/jul/17/a-true-servant-leader/",
-   "published": "2024-07-17",
    "fresh": false,
    "pid": "",
    "place": "",
@@ -758,30 +710,6 @@
    "place_src": "text"
   },
   {
-   "di": 65,
-   "display": "Colleen Cheney",
-   "text": "Named to SUNY Canton's Dean's List for Fall 2022 as a Graphic and Multimedia Design student",
-   "source": "SUNY Canton",
-   "url": "https://www.canton.edu/news/2023/honorsf22.php",
-   "published": "2023-01-06",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
-   "place_src": "text"
-  },
-  {
-   "di": 592,
-   "display": "Nanette Yervasi Holt",
-   "text": "Appointed a High School Afterschool Tutoring Instructor at Gouverneur Central School District for the 2022-2023 school year at $30 per hour through ARP funding, Sep 2022 (Gouverneur Central School District)",
-   "source": "Gouverneur Central School District",
-   "url": "https://www.gcsk12.org/boe/2022_2023/09_12_22/9_12_22_minutes_.pdf",
-   "published": "2022-09-12",
-   "fresh": false,
-   "pid": "44.3369,-75.4658",
-   "place": "Gouverneur",
-   "place_src": "text"
-  },
-  {
    "di": 69,
    "display": "Leslie Perri",
    "text": "Named to SUNY Canton's President's List for the Spring 2022 semester as a Criminal Investigation major",
@@ -804,6 +732,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, NY",
    "place_src": "profile"
+  },
+  {
+   "di": 135,
+   "display": "Haven Fern",
+   "text": "Started as Music Teacher at Ogdensburg City School District, Jan 2022",
+   "source": "Ogdensburg City School District",
+   "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/3130/OCSD/2151777/BOE_Minutes_02-07-22.pdf",
+   "published": "2022-02-07",
+   "fresh": false,
+   "pid": "44.6942,-75.4863",
+   "place": "Ogdensburg",
+   "place_src": "text"
   },
   {
    "di": 334,
@@ -950,18 +890,6 @@
    "place_src": "text"
   },
   {
-   "di": 20,
-   "display": "Anastasia Cote",
-   "text": "Anastasia's Bakery in Madrid was described as serving coffee, homemade pastries and baked goods, including vegan and gluten-free options, Sep 2018",
-   "source": "The Hill News",
-   "url": "https://thehillnews.org/features/veronicazabala/a-fun-guide-to-family-weekend-2018/",
-   "published": "2018-09-28",
-   "fresh": false,
-   "pid": "44.7497,-75.1282",
-   "place": "Madrid",
-   "place_src": "text"
-  },
-  {
    "di": 118,
    "display": "Julia Fulton",
    "text": "Was a French and political science major at Hope College",
@@ -1034,18 +962,6 @@
    "place_src": "text"
   },
   {
-   "di": 531,
-   "display": "Jessica Osypiewski",
-   "text": "Earned a Nursing A.A.S. at SUNY Canton, listed in the college's 106th Commencement program, May 10, 2014 (SUNY Canton)",
-   "source": "SUNY Canton",
-   "url": "https://doczz.net/doc/1506543/commencement---suny-canton",
-   "published": "2014-05-10",
-   "fresh": false,
-   "pid": "44.5956,-75.1691",
-   "place": "SUNY Canton",
-   "place_src": "text"
-  },
-  {
    "di": 409,
    "display": "Susan Buckley",
    "text": "Named as a Criminal Investigation Associate Professor at SUNY Canton in Jul 2012",
@@ -1055,18 +971,6 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
-   "place_src": "text"
-  },
-  {
-   "di": 89,
-   "display": "Don Gruneisen",
-   "text": "Beneficially owned 87,000 shares of Pipeline Data Inc. common stock as of Jan 30, 2009, listed as its Chief Financial Officer at 3 West Main Street, Brasher Falls, New York, in the company's SEC information statement filed Feb 3, 2009",
-   "source": "U.S. Securities and Exchange Commission",
-   "url": "https://www.sec.gov/Archives/edgar/data/1086533/000116923209000576/d76019_sc14f1.htm",
-   "published": "2009-02-03",
-   "fresh": false,
-   "pid": "44.8097,-74.7758",
-   "place": "Brasher Falls, New York",
    "place_src": "text"
   },
   {
@@ -8332,6 +8236,18 @@
   {
    "di": 490,
    "display": "Emma Turell",
+   "text": "Now serves as Cataloging Technician at St. Lawrence University's library, Jan 2027 (St. Lawrence University)",
+   "source": "St. Lawrence University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "St. Lawrence University",
+   "place_src": "text"
+  },
+  {
+   "di": 490,
+   "display": "Emma Turell",
    "text": "Was presented her St. Lawrence University degree by her mother, Sarah Gates, Associate Professor of English, at Commencement 2016 (St. Lawrence University)",
    "source": "St. Lawrence University",
    "url": "",
@@ -9804,6 +9720,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 508,
+   "display": "Heather Shattuck",
+   "text": "Presented 'The Effects of Virtual Reality for an Adolescent with Ehlers-Danlos Syndrome' at Utica University's Integrative Healthcare Conference, Sep 13, 2025 (Utica University)",
+   "source": "Utica University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 143,
@@ -12540,6 +12468,18 @@
    "pid": "",
    "place": "",
    "place_src": ""
+  },
+  {
+   "di": 531,
+   "display": "Jessica Osypiewski",
+   "text": "Earned a Nursing A.A.S. at SUNY Canton, listed in the college's 106th Commencement program, May 10, 2014 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
   },
   {
    "di": 531,
@@ -17740,6 +17680,18 @@
   {
    "di": 592,
    "display": "Nanette Yervasi Holt",
+   "text": "Appointed a High School Afterschool Tutoring Instructor at Gouverneur Central School District for the 2022-2023 school year at $30 per hour through ARP funding, Sep 2022 (Gouverneur Central School District)",
+   "source": "Gouverneur Central School District",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.3369,-75.4658",
+   "place": "Gouverneur",
+   "place_src": "text"
+  },
+  {
+   "di": 592,
+   "display": "Nanette Yervasi Holt",
    "text": "Appointed an Online Summer School Tutor for Potsdam at $19 per hour by Jefferson-Lewis BOCES, Jun 2017 (Jefferson-Lewis BOCES)",
    "source": "Jefferson-Lewis BOCES",
    "url": "",
@@ -18516,6 +18468,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 732,
+   "display": "Owen Compani",
+   "text": "For his Eagle Scout project, Owen Compani created an outdoor Rosary walk at his parish, with stepping stones for the five decades of the Rosary, a handcrafted granite cross, a raised Hail Mary statue and a bench, Jul 2024 (The Evangelist)",
+   "source": "The Evangelist",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
   },
   {
    "di": 732,
@@ -19600,6 +19564,18 @@
   {
    "di": 719,
    "display": "Raedyn Spademan",
+   "text": "Recorded a +17 plus-minus and a 59.0% faceoff win percentage through 22 games of the 2026-27 season, Jan 2027 (College Hockey Index)",
+   "source": "College Hockey Index",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 719,
+   "display": "Raedyn Spademan",
    "text": "Recorded an assist on Isabelle Goettl's game-winning goal in Clarkson's 7-1 win at Syracuse, Nov 24, 2026 (Syracuse University Athletics)",
    "source": "Syracuse University Athletics",
    "url": "",
@@ -19632,6 +19608,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 719,
+   "display": "Raedyn Spademan",
+   "text": "Scored 5 goals in a period's first five minutes through 22 games of the 2026-27 season, tied 4th in Women's D1, Jan 2027 (College Hockey Index)",
+   "source": "College Hockey Index",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
   },
   {
    "di": 719,
