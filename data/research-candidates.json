@@ -29266,6 +29266,192 @@
    "fields": {},
    "published": "",
    "novelty": "expands"
+  },
+  {
+   "id": "lr-20270102-andrew-haas-shared-parenting-insights-at-a-chris",
+   "name": "ct:andrew haas",
+   "display": "Andrew Haas",
+   "run_date": "2027-01-02",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Christian Fellowship Center sermon from Nov 22, 2026 says Andrew Haas shared parenting insights at a Blueprint conference at the church a couple of months earlier.",
+   "file_text": "Shared parenting insights at a Christian Fellowship Center Blueprint conference, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-11-22-behold-jesus-who-walks-among-the-churchs/transcript.txt",
+   "quote": "A couple months ago, we did a Blueprint conference. And at the Blueprint conference Andrew Haas shared some practical insights of parenting",
+   "anchors": [
+    "Christian Fellowship Center"
+   ],
+   "missing_gate": "The sermon names an Andrew Haas at Christian Fellowship Center, but nothing in it ties him to Potsdam or the other facts already on file.",
+   "confidence": 50,
+   "confidence_parts": {
+    "identity": 15,
+    "source": 25,
+    "detail": 10
+   },
+   "fields": {},
+   "published": "2026-11-22",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20270102-owen-kennedy-listed-as-owner-and-seller-of-1412-s",
+   "name": "sf:owen-kennedy",
+   "display": "Owen Kennedy",
+   "run_date": "2027-01-02",
+   "run_label": "Daily rotation",
+   "category": "sensitive",
+   "claim": "A Global MLS disclosure packet dated Mar 22, 2026 names Owen Kennedy as both the owner selling 1412 Stanford Street in Schenectady and the Sinkoff Realty Group listing agent for the sale.",
+   "file_text": "Listed as owner and seller of 1412 Stanford Street, Schenectady, and as its Sinkoff Realty Group listing agent, Mar 2026",
+   "source": "SparkPlatform (Global MLS documents)",
+   "url": "https://documents.sparkplatform.com/documents/glo/20260328121149820957000000.pdf",
+   "quote": "Seller Name(s): Owen Kennedy Property Address: 1412 Stanford Street, Schenectady, NY 12308",
+   "anchors": [
+    "Real estate work (specialty on file)",
+    "Schenectady service area (on file)",
+    "Sinkoff Realty Group (earlier firm on file)"
+   ],
+   "missing_gate": "This is about Owen's own home sale, so I always check with you first.",
+   "confidence": 84,
+   "confidence_parts": {
+    "identity": 42,
+    "source": 24,
+    "detail": 18
+   },
+   "fields": {},
+   "published": "2026-03-22",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20270102-alli-potter-co-presented-the-nursing-poster-incr",
+   "name": "alli.potter17",
+   "display": "Alli Potter",
+   "run_date": "2027-01-02",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "East Tennessee State University's 2021 Epsilon Sigma conference page lists an Alli Potter as a co-presenter of a nursing poster called Increasing Treatment for Adolescent Depression.",
+   "file_text": "Co-presented the nursing poster 'Increasing Treatment for Adolescent Depression' at East Tennessee State University's Epsilon Sigma conference, Apr 2021",
+   "source": "East Tennessee State University",
+   "url": "https://dc.etsu.edu/es-conf/2021/poster/",
+   "quote": "Increasing Treatment for Adolescent Depression — Hannah Singleton, East Tennessee State University — Alli Potter, East Tennessee State University — Brandi Stamper, East Tennessee State University",
+   "anchors": [
+    "Name only"
+   ],
+   "missing_gate": "The page names an Alli Potter at a Tennessee nursing conference, but nothing on it ties her to the Army facts already on file.",
+   "confidence": 55,
+   "confidence_parts": {
+    "identity": 12,
+    "source": 27,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "2021-04-09",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20270102-carolina-medina-listed-by-the-genvas-artists-agency",
+   "name": "carolinaxxmedina",
+   "display": "Carolina Medina",
+   "run_date": "2027-01-02",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "The Genvas Artists Agency roster describes a Carolina Medina as a Colombian singer-songwriter performing with The International Ensemble.",
+   "file_text": "Listed by the Genvas Artists Agency as a Colombian singer-songwriter performing with The International Ensemble",
+   "source": "Genvas Artists Agency",
+   "url": "https://genvas.org/artists-agency/",
+   "quote": "Colombian singer-songwriter Carolina Medina, is known for her distinctive fusion of traditional Latin rhythms and contemporary pop.",
+   "anchors": [
+    "Name only",
+    "Singing (field on file)"
+   ],
+   "missing_gate": "The agency page names a Colombian pop singer, but nothing on it ties her to SUNY Potsdam's Crane School or Colonie, so she is likely a different person.",
+   "confidence": 44,
+   "confidence_parts": {
+    "identity": 10,
+    "source": 20,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20270102-ashlin-elliott-quoted-as-an-ecu-health-spokeswoman",
+   "name": "sf:ashlin-elliott",
+   "display": "Ashlin Elliott",
+   "run_date": "2027-01-02",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "A Daily Reflector article about Greenville Utilities Commission cybersecurity quotes an Ashlin Elliott as a spokeswoman for ECU Health in Greenville, North Carolina.",
+   "file_text": "Quoted as an ECU Health spokeswoman on the health system's cybersecurity training and safeguards, Dec 2026",
+   "source": "The Daily Reflector",
+   "url": "https://www.reflector.com/news/local/vigilance-is-priority-in-guc-cybersecurity/article_43b37aa9-8f68-421b-8485-3784d7a09071.html",
+   "quote": "ECU Health also requires its employees to undergo cybersecurity training and how multiple safeguards in place, said spokeswoman Ashlin Elliott.",
+   "anchors": [
+    "ECU Health, Greenville, NC (named in earlier items on file)"
+   ],
+   "missing_gate": "The article ties her only to ECU Health in Greenville, with nothing linking her to Alfred University or Massena on file.",
+   "confidence": 57,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 24,
+    "detail": 13
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20270102-maggie-lapinski-worked-as-a-stage-manager-in-ithaca",
+   "name": "ct:maggie lapinski",
+   "display": "Maggie Lapinski",
+   "run_date": "2027-01-02",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "The Cherry Arts in Ithaca lists a Maggie Lapinski as a stage manager, an Ithaca College graduate of 2018 with a theatre degree who grew up in East Lansing, Michigan.",
+   "file_text": "Worked as a stage manager in Ithaca, New York",
+   "source": "The Cherry Arts",
+   "url": "https://thecherry.org/the-wetsuitman/",
+   "quote": "Maggie Lapinski (Stage Manager) Previous Cherry: And What Happens If I Don't, The Fan. Maggie is an Ithaca College alum, graduating in 2018 with a B.A. in Theatre Studies, and has spent the last four years stage managing locally. She grew up in East Lansing, MI",
+   "anchors": [
+    "Name only"
+   ],
+   "missing_gate": "This Maggie's school, hometown and work all differ from the facts already on file, so she looks like a different person.",
+   "confidence": 44,
+   "confidence_parts": {
+    "identity": 8,
+    "source": 24,
+    "detail": 12
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20270102-megan-eurto-appointed-deputy-clerk-and-deputy-re",
+   "name": "sf:megan-eurto",
+   "display": "Megan Eurto",
+   "run_date": "2027-01-02",
+   "run_label": "Daily rotation",
+   "category": "identity",
+   "claim": "An Advance-News report dated Dec 31, 2026 on Canton's reorganizational meeting says Megan Eurto was appointed deputy clerk and deputy registrar, with Megan Mousaw as clerk and registrar. The Village of Canton's own directory instead lists Megan Mousaw as Village Clerk/Registrar and Megan Howard as Deputy Clerk/Deputy Registrar, and the older Village role facts on this record were written about Megan Mousaw.",
+   "file_text": "Appointed deputy clerk and deputy registrar for the Village of Canton, Dec 2026",
+   "source": "Village of Canton",
+   "url": "https://cantonny.gov/directory/index.php",
+   "quote": "| VILLAGE | Megan | Mousaw | Village Clerk/ Registrar | and | VILLAGE | Megan | Howard | Deputy Clerk/ Deputy Registrar |",
+   "anchors": [
+    "Village of Canton",
+    "Canton, NY"
+   ],
+   "missing_gate": "The village's own directory names a different deputy clerk, and the older role facts on file are about Megan Mousaw, so I cannot tell which parts belong to Megan Eurto.",
+   "confidence": 63,
+   "confidence_parts": {
+    "identity": 22,
+    "source": 26,
+    "detail": 15
+   },
+   "fields": {},
+   "published": "2026-12-31",
+   "novelty": "new"
   }
  ]
 }
