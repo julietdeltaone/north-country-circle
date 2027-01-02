@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "counts": {
   "total": 1380,
   "event": 1102,
@@ -16,7 +16,7 @@
   "approx": 0,
   "dated": 1380,
   "verified": 1380,
-  "merged_total": 3042,
+  "merged_total": 3071,
   "visible": 1380,
   "contact_stream": 256,
   "deduped": 1
