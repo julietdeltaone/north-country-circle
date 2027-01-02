@@ -9884,6 +9884,71 @@
    "pattern": "milestone",
    "source": "SUNY Canton",
    "url": "https://www.canton.edu/news/2023/honorsf22.php"
+  },
+  {
+   "anchor": "St. Lawrence University \u00b7 Library",
+   "batch": "AM run \u2014 Jan 2, 2027",
+   "display": "Emma Turell",
+   "fact": "Now serves as Cataloging Technician at St. Lawrence University's library, Jan 2027",
+   "id": "fi-20270102-emma-turell-now-serves-as-cataloging-tec",
+   "key": "sf:emma turell",
+   "learned": "2027-01-02",
+   "name": "sf:emma turell",
+   "pattern": "title_change",
+   "source": "St. Lawrence University",
+   "url": "https://library.stlawu.edu/staff-directory"
+  },
+  {
+   "anchor": "Seaway Valley Prevention Council \u00b7 Massena, NY",
+   "batch": "AM run \u2014 Jan 2, 2027",
+   "display": "Delany Durant",
+   "fact": "Now listed as Youth Clubhouse Manager at the Horizons Youth Clubhouse in Massena for the Seaway Valley Prevention Council, Jan 2027",
+   "id": "fi-20270102-delany-durant-now-listed-as-youth-clubhous",
+   "key": "ig:delany._.durant",
+   "learned": "2027-01-02",
+   "name": "ig:delany._.durant",
+   "pattern": "title_change",
+   "source": "Seaway Valley Prevention Council",
+   "url": "https://svpc.net/our-friendly-team/"
+  },
+  {
+   "anchor": "Lee University \u00b7 Humanities",
+   "batch": "AM run \u2014 Jan 2, 2027",
+   "display": "Jackson Paladin",
+   "fact": "Presented a paper as a faculty-invited presenter at Lee University's 18th Annual SIMS Colloquium, Apr 21, 2026",
+   "id": "fi-20270102-jackson-paladin-presented-a-paper-as-a-facul",
+   "key": "ig:jackson.paladin",
+   "learned": "2027-01-02",
+   "name": "ig:jackson.paladin",
+   "pattern": "milestone",
+   "source": "Lee University",
+   "url": "https://www.leeuniversity.edu/news/18th-annual-sims-colloquium-highlights-student-research-and-honors/"
+  },
+  {
+   "anchor": "Christian Fellowship Center \u00b7 Madrid, NY",
+   "batch": "AM run \u2014 Jan 2, 2027",
+   "display": "Darlene Sinclair",
+   "fact": "Hosted Carson Smith at the Sinclair home in Madrid for two years during his college years, and Jamie Sinclair's groomsmen came from the boys' room at the house for Jamie and Katie's wedding, Jun 2026",
+   "id": "fi-20270102-darlene-sinclair-hosted-carson-smith-at-the-s",
+   "key": "ig:darlenesinclair3643",
+   "learned": "2027-01-02",
+   "name": "ig:darlenesinclair3643",
+   "pattern": "milestone",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-06-28-jason-had-a-house/transcript.txt"
+  },
+  {
+   "anchor": "Ogdensburg City School District \u00b7 Music",
+   "batch": "AM run \u2014 Jan 2, 2027",
+   "display": "Haven Fern",
+   "fact": "Started as Music Teacher at Ogdensburg City School District, Jan 2022",
+   "id": "fi-20270102-haven-fern-started-as-music-teacher-at",
+   "key": "ig:havenfern",
+   "learned": "2027-01-02",
+   "name": "ig:havenfern",
+   "pattern": "milestone",
+   "source": "Ogdensburg City School District",
+   "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/3130/OCSD/2151777/BOE_Minutes_02-07-22.pdf"
   }
  ],
  "patterns": {
