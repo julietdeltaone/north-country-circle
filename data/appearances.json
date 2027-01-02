@@ -1,18 +1,30 @@
 {
  "generated_from": "footprint corpus + Live Records briefs",
  "counts": {
-  "total": 1955,
-  "dated": 81,
-  "undated": 1874,
-  "placed": 1764,
+  "total": 1966,
+  "dated": 88,
+  "undated": 1878,
+  "placed": 1775,
   "unplaced": 191,
   "msg_excluded": 41,
   "dupes_collapsed": 0,
-  "brief_attached": 35,
-  "brief_standalone": 47,
+  "brief_attached": 37,
+  "brief_standalone": 52,
   "brief_unresolved": 1
  },
  "items": [
+  {
+   "di": 7,
+   "display": "Adria Tebo",
+   "text": "Scored a goal in the University of New England's 4-3 overtime loss to Bowdoin, Nov 24, 2026",
+   "source": "NCAA",
+   "url": "https://www.ncaa.com/game/6641862/scoring-summary",
+   "published": "2026-11-24",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton, NY",
+   "place_src": "profile"
+  },
   {
    "di": 719,
    "display": "Raedyn Spademan",
@@ -302,6 +314,18 @@
    "place_src": "text"
   },
   {
+   "di": 155,
+   "display": "Jamie Sinclair",
+   "text": "Preached 'Sharing in the Sufferings of Christ' at Christian Fellowship Center, Aug 31, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-08-31-sharing-in-the-sufferings-of-christ/transcript.txt",
+   "published": "2026-08-31",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 468,
    "display": "Colin Mackey",
    "text": "Named Treasurer of Mohawk Valley Community College's Board of Trustees for the 2026-2027 academic year, Aug 2026 (Mohawk Valley Community College)",
@@ -314,16 +338,16 @@
    "place_src": "profile"
   },
   {
-   "di": 301,
-   "display": "Haddon Brown",
-   "text": "Took over leadership of the sound ministry at Christian Fellowship Center Madrid from Ben Hull, Jun 2026",
-   "source": "Christian Fellowship Center",
-   "url": "https://www.cfconline.org/sermons/2026-07-05-government-gods-idea-and-our-assignment/transcript.txt",
-   "published": "2026-07-05",
+   "di": 148,
+   "display": "Isa Luciano Criscitello",
+   "text": "Represented ServiceMaster Apple Valley at the PLRB East Conference in Hartford, Connecticut, Jun 2026",
+   "source": "ServiceMaster Restore",
+   "url": "https://www.linkedin.com/posts/servicemaster-restore_jesse-crutcher-and-nanette-hay-from-home-activity-7473404878485356545-jKHU",
+   "published": "2026-06-18",
    "fresh": false,
-   "pid": "44.7497,-75.1282",
-   "place": "Madrid",
-   "place_src": "text"
+   "pid": "41.5965,-72.8876",
+   "place": "Southington, CT",
+   "place_src": "profile"
   },
   {
    "di": 97,
@@ -336,6 +360,18 @@
    "pid": "44.6698,-74.9818",
    "place": "Clarkson University",
    "place_src": "text"
+  },
+  {
+   "di": 155,
+   "display": "Jamie Sinclair",
+   "text": "Preached 'Jude: Jesus Our Only Master and Lord' at Christian Fellowship Center, Jun 7, 2026",
+   "source": "Christian Fellowship Center",
+   "url": "https://www.cfconline.org/sermons/2026-06-07-jude-jesus-our-only-master-and-lord/transcript.txt",
+   "published": "2026-06-07",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "Canton, NY",
+   "place_src": "profile"
   },
   {
    "di": 266,
@@ -372,18 +408,6 @@
    "pid": "",
    "place": "",
    "place_src": ""
-  },
-  {
-   "di": 504,
-   "display": "Gregory Hurlbut",
-   "text": "Released episode 104 of the Full Spectrum Parent podcast, 'Seen, Known, Loved, the Story Behind the Movie, Learning You', interviewing filmmaker Tyler Sansom, May 2026 (Podscan.fm)",
-   "source": "Podscan.fm",
-   "url": "https://podscan.fm/podcasts/full-spectrum-parent-christian-autism-support-special-needs-parenting-faith-amp-autism-resources",
-   "published": "2026-05-07",
-   "fresh": false,
-   "pid": "44.9281,-74.8919",
-   "place": "Massena, NY",
-   "place_src": "profile"
   },
   {
    "di": 167,
@@ -458,6 +482,18 @@
    "place_src": "profile"
   },
   {
+   "di": 508,
+   "display": "Heather Shattuck",
+   "text": "Presented 'The Effects of Virtual Reality for an Adolescent with Ehlers-Danlos Syndrome' at Utica University's Integrative Healthcare Conference, Sep 13, 2025 (Utica University)",
+   "source": "Utica University",
+   "url": "https://www.utica.edu/preventive-and-restorative",
+   "published": "2025-09-13",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
    "di": 375,
    "display": "Bryan Noble",
    "text": "Crewed a DEC vessel that escorted the USS New York into New York Harbor for the Fleet Week Parade of Ships, May 2025",
@@ -492,30 +528,6 @@
    "pid": "",
    "place": "",
    "place_src": ""
-  },
-  {
-   "di": 167,
-   "display": "Joye Levendusky",
-   "text": "Was succeeded as Southern Oregon University interim head women's wrestling coach by Katlyn Monroe for the 2025-26 season after leading the Raiders to a Cascade Conference title and seventh place at the NAIA Championships in her one season as interim head coach, May 2025",
-   "source": "Southern Oregon University Athletics",
-   "url": "https://souraiders.com/news/2025/5/28/womens-wrestling-monroe-named-new-sou-womens-wrestling-head-coach.aspx",
-   "published": "2025-05-28",
-   "fresh": false,
-   "pid": "",
-   "place": "",
-   "place_src": ""
-  },
-  {
-   "di": 439,
-   "display": "Baxter Brown",
-   "text": "Gave his graduate viola recital at Northern Illinois University in partial fulfillment of his Master of Music degree, Apr 26, 2025 (Northern Illinois University)",
-   "source": "Northern Illinois University",
-   "url": "https://niuarts.com/tag/viola/",
-   "published": "2025-04-21",
-   "fresh": false,
-   "pid": "44.6698,-74.9818",
-   "place": "Potsdam, NY",
-   "place_src": "profile"
   },
   {
    "di": 582,
@@ -560,6 +572,18 @@
    "source": "Network of Related Pastors",
    "url": "https://www.nrpastors.com/post/the-fruit-of-the-gospel-in-ukraine",
    "published": "2024-08-30",
+   "fresh": false,
+   "pid": "",
+   "place": "",
+   "place_src": ""
+  },
+  {
+   "di": 732,
+   "display": "Owen Compani",
+   "text": "For his Eagle Scout project, Owen Compani created an outdoor Rosary walk at his parish, with stepping stones for the five decades of the Rosary, a handcrafted granite cross, a raised Hail Mary statue and a bench, Jul 2024 (The Evangelist)",
+   "source": "The Evangelist",
+   "url": "https://evangelist.org/news/2024/jul/17/a-true-servant-leader/",
+   "published": "2024-07-17",
    "fresh": false,
    "pid": "",
    "place": "",
@@ -734,6 +758,30 @@
    "place_src": "text"
   },
   {
+   "di": 65,
+   "display": "Colleen Cheney",
+   "text": "Named to SUNY Canton's Dean's List for Fall 2022 as a Graphic and Multimedia Design student",
+   "source": "SUNY Canton",
+   "url": "https://www.canton.edu/news/2023/honorsf22.php",
+   "published": "2023-01-06",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 592,
+   "display": "Nanette Yervasi Holt",
+   "text": "Appointed a High School Afterschool Tutoring Instructor at Gouverneur Central School District for the 2022-2023 school year at $30 per hour through ARP funding, Sep 2022 (Gouverneur Central School District)",
+   "source": "Gouverneur Central School District",
+   "url": "https://www.gcsk12.org/boe/2022_2023/09_12_22/9_12_22_minutes_.pdf",
+   "published": "2022-09-12",
+   "fresh": false,
+   "pid": "44.3369,-75.4658",
+   "place": "Gouverneur",
+   "place_src": "text"
+  },
+  {
    "di": 69,
    "display": "Leslie Perri",
    "text": "Named to SUNY Canton's President's List for the Spring 2022 semester as a Criminal Investigation major",
@@ -902,6 +950,18 @@
    "place_src": "text"
   },
   {
+   "di": 20,
+   "display": "Anastasia Cote",
+   "text": "Anastasia's Bakery in Madrid was described as serving coffee, homemade pastries and baked goods, including vegan and gluten-free options, Sep 2018",
+   "source": "The Hill News",
+   "url": "https://thehillnews.org/features/veronicazabala/a-fun-guide-to-family-weekend-2018/",
+   "published": "2018-09-28",
+   "fresh": false,
+   "pid": "44.7497,-75.1282",
+   "place": "Madrid",
+   "place_src": "text"
+  },
+  {
    "di": 118,
    "display": "Julia Fulton",
    "text": "Was a French and political science major at Hope College",
@@ -974,6 +1034,18 @@
    "place_src": "text"
   },
   {
+   "di": 531,
+   "display": "Jessica Osypiewski",
+   "text": "Earned a Nursing A.A.S. at SUNY Canton, listed in the college's 106th Commencement program, May 10, 2014 (SUNY Canton)",
+   "source": "SUNY Canton",
+   "url": "https://doczz.net/doc/1506543/commencement---suny-canton",
+   "published": "2014-05-10",
+   "fresh": false,
+   "pid": "44.5956,-75.1691",
+   "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
    "di": 409,
    "display": "Susan Buckley",
    "text": "Named as a Criminal Investigation Associate Professor at SUNY Canton in Jul 2012",
@@ -983,6 +1055,18 @@
    "fresh": false,
    "pid": "44.5956,-75.1691",
    "place": "SUNY Canton",
+   "place_src": "text"
+  },
+  {
+   "di": 89,
+   "display": "Don Gruneisen",
+   "text": "Beneficially owned 87,000 shares of Pipeline Data Inc. common stock as of Jan 30, 2009, listed as its Chief Financial Officer at 3 West Main Street, Brasher Falls, New York, in the company's SEC information statement filed Feb 3, 2009",
+   "source": "U.S. Securities and Exchange Commission",
+   "url": "https://www.sec.gov/Archives/edgar/data/1086533/000116923209000576/d76019_sc14f1.htm",
+   "published": "2009-02-03",
+   "fresh": false,
+   "pid": "44.8097,-74.7758",
+   "place": "Brasher Falls, New York",
    "place_src": "text"
   },
   {
@@ -3184,6 +3268,18 @@
   {
    "di": 439,
    "display": "Baxter Brown",
+   "text": "Gave his graduate viola recital at Northern Illinois University in partial fulfillment of his Master of Music degree, Apr 26, 2025 (Northern Illinois University)",
+   "source": "Northern Illinois University",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 439,
+   "display": "Baxter Brown",
    "text": "His full name is Richard 'Baxter' Brown (Northern Illinois University)",
    "source": "Northern Illinois University",
    "url": "",
@@ -4757,6 +4853,18 @@
    "di": 726,
    "display": "Caleb Froats",
    "text": "Received the Jordan Walker Award for vocal performance in SUNY Potsdam's 2026 Departmental Scholars, Merit & Honors Awards (SUNY Potsdam)",
+   "source": "SUNY Potsdam",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "SUNY Potsdam",
+   "place_src": "text"
+  },
+  {
+   "di": 726,
+   "display": "Caleb Froats",
+   "text": "Sang in the Crane Chorus at SUNY Potsdam's Crane School of Music Candlelight Concert, Dec 4, 2022 (SUNY Potsdam)",
    "source": "SUNY Potsdam",
    "url": "",
    "published": "",
@@ -9318,6 +9426,18 @@
    "display": "Gregory Hurlbut",
    "text": "Presented 'Church Multiplication in Small Towns' with Jessica Hurlbut on the MFI Leaders Podcast, Nov 2025 (Listen Notes)",
    "source": "Listen Notes",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.9281,-74.8919",
+   "place": "Massena, NY",
+   "place_src": "profile"
+  },
+  {
+   "di": 504,
+   "display": "Gregory Hurlbut",
+   "text": "Released episode 104 of the Full Spectrum Parent podcast, 'Seen, Known, Loved, the Story Behind the Movie, Learning You', interviewing filmmaker Tyler Sansom, May 2026 (Podscan.fm)",
+   "source": "Podscan.fm",
    "url": "",
    "published": "",
    "fresh": false,
@@ -17687,6 +17807,18 @@
    "fresh": false,
    "pid": "44.6698,-74.9818",
    "place": "Potsdam, New York",
+   "place_src": "text"
+  },
+  {
+   "di": 592,
+   "display": "Nanette Yervasi Holt",
+   "text": "Named a recipient of a $500 Potsdam Educational Opportunity Fund grant, with colleagues, to fund a series of family field trips for AIS students and parents at Potsdam Central School, Jan 2017 (Potsdam Central School District)",
+   "source": "Potsdam Central School District",
+   "url": "",
+   "published": "",
+   "fresh": false,
+   "pid": "44.6698,-74.9818",
+   "place": "Potsdam",
    "place_src": "text"
   },
   {
