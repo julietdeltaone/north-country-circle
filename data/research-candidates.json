@@ -29187,6 +29187,85 @@
    "fields": {},
    "published": "",
    "novelty": "expands"
+  },
+  {
+   "id": "lr-20270101-kiersten-gothem-won-st-lawrence-university-s-joan-m",
+   "name": "ct:kiersten gothem",
+   "display": "Kiersten Gothem",
+   "run_date": "2027-01-01",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "St. Lawrence University's Moving Up Day award winners page lists a Kiersten Larrabee as a 2020 winner of the Joan M. Fuzak Award, given to a senior in performance and communication arts.",
+   "file_text": "Won St. Lawrence University's Joan M. Fuzak Award as a senior in performance and communication arts, 2020",
+   "source": "St. Lawrence University",
+   "url": "https://www.stlawu.edu/offices/performance-and-communication-arts/moving-day-award-winners",
+   "quote": "2020, Sarah Dobrin, Anna Elston, Kiersten Larrabee",
+   "anchors": [
+    "Kiersten Larrabee (maiden name on file)"
+   ],
+   "missing_gate": "The page names a Kiersten Larrabee at St. Lawrence University, but nothing on it ties her to the family facts already on file.",
+   "confidence": 63,
+   "confidence_parts": {
+    "identity": 20,
+    "source": 27,
+    "detail": 16
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20270101-michael-jent-enumerated-in-the-npi-registry-as-a",
+   "name": "michaeljent1",
+   "display": "Michael Jent",
+   "run_date": "2027-01-01",
+   "run_label": "Daily rotation (PM)",
+   "category": "identity",
+   "claim": "The federal NPI registry lists a Michael B. Jent, enumerated on Jan 12, 2026, as a student in a health care education program, with a practice address at 1250 E Marshall St, Richmond, VA.",
+   "file_text": "Enumerated in the NPI registry as a student in a health care education program, Richmond, VA, Jan 2026",
+   "source": "NPPES NPI Registry",
+   "url": "https://npiregistry.cms.hhs.gov/provider-view/1427916170",
+   "quote": "1250 E MARSHALL ST RICHMOND, VA 23298-5023",
+   "anchors": [
+    "Nursing (field on file)"
+   ],
+   "missing_gate": "The registry page never names his school or employer, so I cannot tell from it alone that this is him.",
+   "confidence": 64,
+   "confidence_parts": {
+    "identity": 22,
+    "source": 28,
+    "detail": 14
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "new"
+  },
+  {
+   "id": "lr-20270101-john-meyers-taxi-zero-published-dedicated-airpor",
+   "name": "johnmeyers_sr",
+   "display": "John Meyers",
+   "run_date": "2027-01-01",
+   "run_label": "Compounding lane",
+   "category": "source",
+   "claim": "Taxi Zero's own website now has dedicated airport pages for Watertown, Saranac Lake, Ogdensburg, Burlington, Plattsburgh and Massena airports, with flat fares from Potsdam and Canton and the 315-262-0444 booking number.",
+   "file_text": "Taxi Zero published dedicated airport service pages for Watertown, Saranac Lake, Ogdensburg, Burlington, Plattsburgh and Massena airports, 2026",
+   "source": "Taxi Zero",
+   "url": "https://txizero.com/airports/watertown-airport-taxi/",
+   "quote": "Watertown Airport Taxi transportation is available through Taxi Zero for travelers arriving at or departing from Watertown International Airport (ART).",
+   "anchors": [
+    "Taxi Zero (business on file)",
+    "Potsdam, NY (home base on file)"
+   ],
+   "missing_gate": "I found this on Taxi Zero's own website only, so I want you to decide.",
+   "confidence": 74,
+   "confidence_parts": {
+    "identity": 48,
+    "source": 8,
+    "detail": 18
+   },
+   "fields": {},
+   "published": "",
+   "novelty": "expands"
   }
  ]
 }
